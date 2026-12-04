@@ -509,6 +509,38 @@ private static final long serialVersionUID = 0L;
          * <code>DEVICE_NAVIGATION = 19;</code>
          */
         DEVICE_NAVIGATION(19),
+        /**
+         * <pre>
+         * Expand axis of Device in the Preview panel
+         * </pre>
+         *
+         * <code>DEVICE_EXPAND = 20;</code>
+         */
+        DEVICE_EXPAND(20),
+        /**
+         * <pre>
+         * Max width when expanding a Device horizontally in the Preview panel
+         * </pre>
+         *
+         * <code>DEVICE_MAX_WIDTH = 21;</code>
+         */
+        DEVICE_MAX_WIDTH(21),
+        /**
+         * <pre>
+         * Max height when expanding a Device vertically in the Preview panel
+         * </pre>
+         *
+         * <code>DEVICE_MAX_HEIGHT = 22;</code>
+         */
+        DEVICE_MAX_HEIGHT(22),
+        /**
+         * <pre>
+         * Initial scroll target of Device in the Preview panel
+         * </pre>
+         *
+         * <code>DEVICE_SCROLL_TO = 23;</code>
+         */
+        DEVICE_SCROLL_TO(23),
         ;
 
         /**
@@ -668,6 +700,38 @@ private static final long serialVersionUID = 0L;
          * <code>DEVICE_NAVIGATION = 19;</code>
          */
         public static final int DEVICE_NAVIGATION_VALUE = 19;
+        /**
+         * <pre>
+         * Expand axis of Device in the Preview panel
+         * </pre>
+         *
+         * <code>DEVICE_EXPAND = 20;</code>
+         */
+        public static final int DEVICE_EXPAND_VALUE = 20;
+        /**
+         * <pre>
+         * Max width when expanding a Device horizontally in the Preview panel
+         * </pre>
+         *
+         * <code>DEVICE_MAX_WIDTH = 21;</code>
+         */
+        public static final int DEVICE_MAX_WIDTH_VALUE = 21;
+        /**
+         * <pre>
+         * Max height when expanding a Device vertically in the Preview panel
+         * </pre>
+         *
+         * <code>DEVICE_MAX_HEIGHT = 22;</code>
+         */
+        public static final int DEVICE_MAX_HEIGHT_VALUE = 22;
+        /**
+         * <pre>
+         * Initial scroll target of Device in the Preview panel
+         * </pre>
+         *
+         * <code>DEVICE_SCROLL_TO = 23;</code>
+         */
+        public static final int DEVICE_SCROLL_TO_VALUE = 23;
 
 
         public final int getNumber() {
@@ -710,6 +774,10 @@ private static final long serialVersionUID = 0L;
             case 17: return DEVICE_ORIENTATION;
             case 18: return DEVICE_CUTOUT;
             case 19: return DEVICE_NAVIGATION;
+            case 20: return DEVICE_EXPAND;
+            case 21: return DEVICE_MAX_WIDTH;
+            case 22: return DEVICE_MAX_HEIGHT;
+            case 23: return DEVICE_SCROLL_TO;
             default: return null;
           }
         }
@@ -1193,6 +1261,46 @@ private static final long serialVersionUID = 0L;
          * <code>NAVIGATION_GESTURE = 28;</code>
          */
         NAVIGATION_GESTURE(28),
+        /**
+         * <pre>
+         * Set expand axis to 'none'
+         * </pre>
+         *
+         * <code>EXPAND_NONE = 29;</code>
+         */
+        EXPAND_NONE(29),
+        /**
+         * <pre>
+         * Set expand axis to 'vertical'
+         * </pre>
+         *
+         * <code>EXPAND_VERTICAL = 30;</code>
+         */
+        EXPAND_VERTICAL(30),
+        /**
+         * <pre>
+         * Set expand axis to 'horizontal'
+         * </pre>
+         *
+         * <code>EXPAND_HORIZONTAL = 31;</code>
+         */
+        EXPAND_HORIZONTAL(31),
+        /**
+         * <pre>
+         * Set scroll target to 'none'
+         * </pre>
+         *
+         * <code>SCROLL_TO_NONE = 32;</code>
+         */
+        SCROLL_TO_NONE(32),
+        /**
+         * <pre>
+         * Set scroll target to 'end'
+         * </pre>
+         *
+         * <code>SCROLL_TO_END = 33;</code>
+         */
+        SCROLL_TO_END(33),
         ;
 
         /**
@@ -1428,6 +1536,46 @@ private static final long serialVersionUID = 0L;
          * <code>NAVIGATION_GESTURE = 28;</code>
          */
         public static final int NAVIGATION_GESTURE_VALUE = 28;
+        /**
+         * <pre>
+         * Set expand axis to 'none'
+         * </pre>
+         *
+         * <code>EXPAND_NONE = 29;</code>
+         */
+        public static final int EXPAND_NONE_VALUE = 29;
+        /**
+         * <pre>
+         * Set expand axis to 'vertical'
+         * </pre>
+         *
+         * <code>EXPAND_VERTICAL = 30;</code>
+         */
+        public static final int EXPAND_VERTICAL_VALUE = 30;
+        /**
+         * <pre>
+         * Set expand axis to 'horizontal'
+         * </pre>
+         *
+         * <code>EXPAND_HORIZONTAL = 31;</code>
+         */
+        public static final int EXPAND_HORIZONTAL_VALUE = 31;
+        /**
+         * <pre>
+         * Set scroll target to 'none'
+         * </pre>
+         *
+         * <code>SCROLL_TO_NONE = 32;</code>
+         */
+        public static final int SCROLL_TO_NONE_VALUE = 32;
+        /**
+         * <pre>
+         * Set scroll target to 'end'
+         * </pre>
+         *
+         * <code>SCROLL_TO_END = 33;</code>
+         */
+        public static final int SCROLL_TO_END_VALUE = 33;
 
 
         public final int getNumber() {
@@ -1479,6 +1627,11 @@ private static final long serialVersionUID = 0L;
             case 26: return CUTOUT_TALL;
             case 27: return NAVIGATION_BUTTONS;
             case 28: return NAVIGATION_GESTURE;
+            case 29: return EXPAND_NONE;
+            case 30: return EXPAND_VERTICAL;
+            case 31: return EXPAND_HORIZONTAL;
+            case 32: return SCROLL_TO_NONE;
+            case 33: return SCROLL_TO_END;
             default: return null;
           }
         }

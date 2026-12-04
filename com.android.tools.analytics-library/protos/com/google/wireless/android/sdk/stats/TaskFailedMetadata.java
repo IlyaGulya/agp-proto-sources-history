@@ -4214,6 +4214,18 @@ private static final long serialVersionUID = 0L;
        * <code>PARSING_FAILURE = 6;</code>
        */
       PARSING_FAILURE(6),
+      /**
+       * <code>UNSUPPORTED_LEAKCANARY_VERSION = 7;</code>
+       */
+      UNSUPPORTED_LEAKCANARY_VERSION(7),
+      /**
+       * <code>ON_DEVICE_SAVE_FAILED = 8;</code>
+       */
+      ON_DEVICE_SAVE_FAILED(8),
+      /**
+       * <code>ON_DEVICE_RESULT_READ_FAILED = 9;</code>
+       */
+      ON_DEVICE_RESULT_READ_FAILED(9),
       ;
 
       /**
@@ -4244,6 +4256,18 @@ private static final long serialVersionUID = 0L;
        * <code>PARSING_FAILURE = 6;</code>
        */
       public static final int PARSING_FAILURE_VALUE = 6;
+      /**
+       * <code>UNSUPPORTED_LEAKCANARY_VERSION = 7;</code>
+       */
+      public static final int UNSUPPORTED_LEAKCANARY_VERSION_VALUE = 7;
+      /**
+       * <code>ON_DEVICE_SAVE_FAILED = 8;</code>
+       */
+      public static final int ON_DEVICE_SAVE_FAILED_VALUE = 8;
+      /**
+       * <code>ON_DEVICE_RESULT_READ_FAILED = 9;</code>
+       */
+      public static final int ON_DEVICE_RESULT_READ_FAILED_VALUE = 9;
 
 
       public final int getNumber() {
@@ -4273,6 +4297,9 @@ private static final long serialVersionUID = 0L;
           case 4: return SHARK_ANALYSIS_OOM;
           case 5: return SHARK_ANALYSIS_EXCEPTION;
           case 6: return PARSING_FAILURE;
+          case 7: return UNSUPPORTED_LEAKCANARY_VERSION;
+          case 8: return ON_DEVICE_SAVE_FAILED;
+          case 9: return ON_DEVICE_RESULT_READ_FAILED;
           default: return null;
         }
       }

@@ -1008,6 +1008,1503 @@ private static final long serialVersionUID = 0L;
 
   }
 
+  public interface PreviewRenderStatsOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:android_studio.AndroidCliInvocation.PreviewRenderStats)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * Total number of previews rendered in this invocation.
+     * </pre>
+     *
+     * <code>optional int32 total_previews = 1;</code>
+     * @return Whether the totalPreviews field is set.
+     */
+    boolean hasTotalPreviews();
+    /**
+     * <pre>
+     * Total number of previews rendered in this invocation.
+     * </pre>
+     *
+     * <code>optional int32 total_previews = 1;</code>
+     * @return The totalPreviews.
+     */
+    int getTotalPreviews();
+
+    /**
+     * <pre>
+     * Number of rendered previews using `expand=vertical`.
+     * </pre>
+     *
+     * <code>optional int32 expand_vertical_count = 2;</code>
+     * @return Whether the expandVerticalCount field is set.
+     */
+    boolean hasExpandVerticalCount();
+    /**
+     * <pre>
+     * Number of rendered previews using `expand=vertical`.
+     * </pre>
+     *
+     * <code>optional int32 expand_vertical_count = 2;</code>
+     * @return The expandVerticalCount.
+     */
+    int getExpandVerticalCount();
+
+    /**
+     * <pre>
+     * Number of rendered previews using `expand=horizontal`.
+     * </pre>
+     *
+     * <code>optional int32 expand_horizontal_count = 3;</code>
+     * @return Whether the expandHorizontalCount field is set.
+     */
+    boolean hasExpandHorizontalCount();
+    /**
+     * <pre>
+     * Number of rendered previews using `expand=horizontal`.
+     * </pre>
+     *
+     * <code>optional int32 expand_horizontal_count = 3;</code>
+     * @return The expandHorizontalCount.
+     */
+    int getExpandHorizontalCount();
+
+    /**
+     * <pre>
+     * Number of rendered previews with an explicit `maxHeight` or `maxWidth`.
+     * </pre>
+     *
+     * <code>optional int32 custom_max_size_count = 4;</code>
+     * @return Whether the customMaxSizeCount field is set.
+     */
+    boolean hasCustomMaxSizeCount();
+    /**
+     * <pre>
+     * Number of rendered previews with an explicit `maxHeight` or `maxWidth`.
+     * </pre>
+     *
+     * <code>optional int32 custom_max_size_count = 4;</code>
+     * @return The customMaxSizeCount.
+     */
+    int getCustomMaxSizeCount();
+
+    /**
+     * <pre>
+     * Number of rendered previews using `scrollTo=end`.
+     * </pre>
+     *
+     * <code>optional int32 scroll_to_end_count = 5;</code>
+     * @return Whether the scrollToEndCount field is set.
+     */
+    boolean hasScrollToEndCount();
+    /**
+     * <pre>
+     * Number of rendered previews using `scrollTo=end`.
+     * </pre>
+     *
+     * <code>optional int32 scroll_to_end_count = 5;</code>
+     * @return The scrollToEndCount.
+     */
+    int getScrollToEndCount();
+
+    /**
+     * <pre>
+     * Number of expanded previews that reached the effective
+     * `maxHeight`/`maxWidth` cap (or the default 4096px cap).
+     * </pre>
+     *
+     * <code>optional int32 hit_expand_size_cap_count = 6;</code>
+     * @return Whether the hitExpandSizeCapCount field is set.
+     */
+    boolean hasHitExpandSizeCapCount();
+    /**
+     * <pre>
+     * Number of expanded previews that reached the effective
+     * `maxHeight`/`maxWidth` cap (or the default 4096px cap).
+     * </pre>
+     *
+     * <code>optional int32 hit_expand_size_cap_count = 6;</code>
+     * @return The hitExpandSizeCapCount.
+     */
+    int getHitExpandSizeCapCount();
+
+    /**
+     * <pre>
+     * Number of rendered previews whose measured layout exceeded the 8 MP
+     * MAX_IMAGE_SIZE limit and were downscaled.
+     * </pre>
+     *
+     * <code>optional int32 hit_max_image_size_limit_count = 7;</code>
+     * @return Whether the hitMaxImageSizeLimitCount field is set.
+     */
+    boolean hasHitMaxImageSizeLimitCount();
+    /**
+     * <pre>
+     * Number of rendered previews whose measured layout exceeded the 8 MP
+     * MAX_IMAGE_SIZE limit and were downscaled.
+     * </pre>
+     *
+     * <code>optional int32 hit_max_image_size_limit_count = 7;</code>
+     * @return The hitMaxImageSizeLimitCount.
+     */
+    int getHitMaxImageSizeLimitCount();
+
+    /**
+     * <pre>
+     * Number of rendered previews where the project's `ui-tooling` did not
+     * support the requested expand/scrollTo parameter(s) and triggered the
+     * fallback warning.
+     * </pre>
+     *
+     * <code>optional int32 unsupported_ui_tooling_fallback_count = 8;</code>
+     * @return Whether the unsupportedUiToolingFallbackCount field is set.
+     */
+    boolean hasUnsupportedUiToolingFallbackCount();
+    /**
+     * <pre>
+     * Number of rendered previews where the project's `ui-tooling` did not
+     * support the requested expand/scrollTo parameter(s) and triggered the
+     * fallback warning.
+     * </pre>
+     *
+     * <code>optional int32 unsupported_ui_tooling_fallback_count = 8;</code>
+     * @return The unsupportedUiToolingFallbackCount.
+     */
+    int getUnsupportedUiToolingFallbackCount();
+  }
+  /**
+   * <pre>
+   * Aggregate expand/scrollTo preview render metrics for an `android preview`
+   * invocation. Only populated when previews are rendered.
+   * </pre>
+   *
+   * Protobuf type {@code android_studio.AndroidCliInvocation.PreviewRenderStats}
+   */
+  public static final class PreviewRenderStats extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:android_studio.AndroidCliInvocation.PreviewRenderStats)
+      PreviewRenderStatsOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use PreviewRenderStats.newBuilder() to construct.
+    private PreviewRenderStats(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private PreviewRenderStats() {
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new PreviewRenderStats();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return com.google.wireless.android.sdk.stats.AndroidCliStats.internal_static_android_studio_AndroidCliInvocation_PreviewRenderStats_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return com.google.wireless.android.sdk.stats.AndroidCliStats.internal_static_android_studio_AndroidCliInvocation_PreviewRenderStats_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats.class, com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats.Builder.class);
+    }
+
+    private int bitField0_;
+    public static final int TOTAL_PREVIEWS_FIELD_NUMBER = 1;
+    private int totalPreviews_ = 0;
+    /**
+     * <pre>
+     * Total number of previews rendered in this invocation.
+     * </pre>
+     *
+     * <code>optional int32 total_previews = 1;</code>
+     * @return Whether the totalPreviews field is set.
+     */
+    @java.lang.Override
+    public boolean hasTotalPreviews() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <pre>
+     * Total number of previews rendered in this invocation.
+     * </pre>
+     *
+     * <code>optional int32 total_previews = 1;</code>
+     * @return The totalPreviews.
+     */
+    @java.lang.Override
+    public int getTotalPreviews() {
+      return totalPreviews_;
+    }
+
+    public static final int EXPAND_VERTICAL_COUNT_FIELD_NUMBER = 2;
+    private int expandVerticalCount_ = 0;
+    /**
+     * <pre>
+     * Number of rendered previews using `expand=vertical`.
+     * </pre>
+     *
+     * <code>optional int32 expand_vertical_count = 2;</code>
+     * @return Whether the expandVerticalCount field is set.
+     */
+    @java.lang.Override
+    public boolean hasExpandVerticalCount() {
+      return ((bitField0_ & 0x00000002) != 0);
+    }
+    /**
+     * <pre>
+     * Number of rendered previews using `expand=vertical`.
+     * </pre>
+     *
+     * <code>optional int32 expand_vertical_count = 2;</code>
+     * @return The expandVerticalCount.
+     */
+    @java.lang.Override
+    public int getExpandVerticalCount() {
+      return expandVerticalCount_;
+    }
+
+    public static final int EXPAND_HORIZONTAL_COUNT_FIELD_NUMBER = 3;
+    private int expandHorizontalCount_ = 0;
+    /**
+     * <pre>
+     * Number of rendered previews using `expand=horizontal`.
+     * </pre>
+     *
+     * <code>optional int32 expand_horizontal_count = 3;</code>
+     * @return Whether the expandHorizontalCount field is set.
+     */
+    @java.lang.Override
+    public boolean hasExpandHorizontalCount() {
+      return ((bitField0_ & 0x00000004) != 0);
+    }
+    /**
+     * <pre>
+     * Number of rendered previews using `expand=horizontal`.
+     * </pre>
+     *
+     * <code>optional int32 expand_horizontal_count = 3;</code>
+     * @return The expandHorizontalCount.
+     */
+    @java.lang.Override
+    public int getExpandHorizontalCount() {
+      return expandHorizontalCount_;
+    }
+
+    public static final int CUSTOM_MAX_SIZE_COUNT_FIELD_NUMBER = 4;
+    private int customMaxSizeCount_ = 0;
+    /**
+     * <pre>
+     * Number of rendered previews with an explicit `maxHeight` or `maxWidth`.
+     * </pre>
+     *
+     * <code>optional int32 custom_max_size_count = 4;</code>
+     * @return Whether the customMaxSizeCount field is set.
+     */
+    @java.lang.Override
+    public boolean hasCustomMaxSizeCount() {
+      return ((bitField0_ & 0x00000008) != 0);
+    }
+    /**
+     * <pre>
+     * Number of rendered previews with an explicit `maxHeight` or `maxWidth`.
+     * </pre>
+     *
+     * <code>optional int32 custom_max_size_count = 4;</code>
+     * @return The customMaxSizeCount.
+     */
+    @java.lang.Override
+    public int getCustomMaxSizeCount() {
+      return customMaxSizeCount_;
+    }
+
+    public static final int SCROLL_TO_END_COUNT_FIELD_NUMBER = 5;
+    private int scrollToEndCount_ = 0;
+    /**
+     * <pre>
+     * Number of rendered previews using `scrollTo=end`.
+     * </pre>
+     *
+     * <code>optional int32 scroll_to_end_count = 5;</code>
+     * @return Whether the scrollToEndCount field is set.
+     */
+    @java.lang.Override
+    public boolean hasScrollToEndCount() {
+      return ((bitField0_ & 0x00000010) != 0);
+    }
+    /**
+     * <pre>
+     * Number of rendered previews using `scrollTo=end`.
+     * </pre>
+     *
+     * <code>optional int32 scroll_to_end_count = 5;</code>
+     * @return The scrollToEndCount.
+     */
+    @java.lang.Override
+    public int getScrollToEndCount() {
+      return scrollToEndCount_;
+    }
+
+    public static final int HIT_EXPAND_SIZE_CAP_COUNT_FIELD_NUMBER = 6;
+    private int hitExpandSizeCapCount_ = 0;
+    /**
+     * <pre>
+     * Number of expanded previews that reached the effective
+     * `maxHeight`/`maxWidth` cap (or the default 4096px cap).
+     * </pre>
+     *
+     * <code>optional int32 hit_expand_size_cap_count = 6;</code>
+     * @return Whether the hitExpandSizeCapCount field is set.
+     */
+    @java.lang.Override
+    public boolean hasHitExpandSizeCapCount() {
+      return ((bitField0_ & 0x00000020) != 0);
+    }
+    /**
+     * <pre>
+     * Number of expanded previews that reached the effective
+     * `maxHeight`/`maxWidth` cap (or the default 4096px cap).
+     * </pre>
+     *
+     * <code>optional int32 hit_expand_size_cap_count = 6;</code>
+     * @return The hitExpandSizeCapCount.
+     */
+    @java.lang.Override
+    public int getHitExpandSizeCapCount() {
+      return hitExpandSizeCapCount_;
+    }
+
+    public static final int HIT_MAX_IMAGE_SIZE_LIMIT_COUNT_FIELD_NUMBER = 7;
+    private int hitMaxImageSizeLimitCount_ = 0;
+    /**
+     * <pre>
+     * Number of rendered previews whose measured layout exceeded the 8 MP
+     * MAX_IMAGE_SIZE limit and were downscaled.
+     * </pre>
+     *
+     * <code>optional int32 hit_max_image_size_limit_count = 7;</code>
+     * @return Whether the hitMaxImageSizeLimitCount field is set.
+     */
+    @java.lang.Override
+    public boolean hasHitMaxImageSizeLimitCount() {
+      return ((bitField0_ & 0x00000040) != 0);
+    }
+    /**
+     * <pre>
+     * Number of rendered previews whose measured layout exceeded the 8 MP
+     * MAX_IMAGE_SIZE limit and were downscaled.
+     * </pre>
+     *
+     * <code>optional int32 hit_max_image_size_limit_count = 7;</code>
+     * @return The hitMaxImageSizeLimitCount.
+     */
+    @java.lang.Override
+    public int getHitMaxImageSizeLimitCount() {
+      return hitMaxImageSizeLimitCount_;
+    }
+
+    public static final int UNSUPPORTED_UI_TOOLING_FALLBACK_COUNT_FIELD_NUMBER = 8;
+    private int unsupportedUiToolingFallbackCount_ = 0;
+    /**
+     * <pre>
+     * Number of rendered previews where the project's `ui-tooling` did not
+     * support the requested expand/scrollTo parameter(s) and triggered the
+     * fallback warning.
+     * </pre>
+     *
+     * <code>optional int32 unsupported_ui_tooling_fallback_count = 8;</code>
+     * @return Whether the unsupportedUiToolingFallbackCount field is set.
+     */
+    @java.lang.Override
+    public boolean hasUnsupportedUiToolingFallbackCount() {
+      return ((bitField0_ & 0x00000080) != 0);
+    }
+    /**
+     * <pre>
+     * Number of rendered previews where the project's `ui-tooling` did not
+     * support the requested expand/scrollTo parameter(s) and triggered the
+     * fallback warning.
+     * </pre>
+     *
+     * <code>optional int32 unsupported_ui_tooling_fallback_count = 8;</code>
+     * @return The unsupportedUiToolingFallbackCount.
+     */
+    @java.lang.Override
+    public int getUnsupportedUiToolingFallbackCount() {
+      return unsupportedUiToolingFallbackCount_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeInt32(1, totalPreviews_);
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        output.writeInt32(2, expandVerticalCount_);
+      }
+      if (((bitField0_ & 0x00000004) != 0)) {
+        output.writeInt32(3, expandHorizontalCount_);
+      }
+      if (((bitField0_ & 0x00000008) != 0)) {
+        output.writeInt32(4, customMaxSizeCount_);
+      }
+      if (((bitField0_ & 0x00000010) != 0)) {
+        output.writeInt32(5, scrollToEndCount_);
+      }
+      if (((bitField0_ & 0x00000020) != 0)) {
+        output.writeInt32(6, hitExpandSizeCapCount_);
+      }
+      if (((bitField0_ & 0x00000040) != 0)) {
+        output.writeInt32(7, hitMaxImageSizeLimitCount_);
+      }
+      if (((bitField0_ & 0x00000080) != 0)) {
+        output.writeInt32(8, unsupportedUiToolingFallbackCount_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(1, totalPreviews_);
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(2, expandVerticalCount_);
+      }
+      if (((bitField0_ & 0x00000004) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(3, expandHorizontalCount_);
+      }
+      if (((bitField0_ & 0x00000008) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(4, customMaxSizeCount_);
+      }
+      if (((bitField0_ & 0x00000010) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(5, scrollToEndCount_);
+      }
+      if (((bitField0_ & 0x00000020) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(6, hitExpandSizeCapCount_);
+      }
+      if (((bitField0_ & 0x00000040) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(7, hitMaxImageSizeLimitCount_);
+      }
+      if (((bitField0_ & 0x00000080) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(8, unsupportedUiToolingFallbackCount_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats)) {
+        return super.equals(obj);
+      }
+      com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats other = (com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats) obj;
+
+      if (hasTotalPreviews() != other.hasTotalPreviews()) return false;
+      if (hasTotalPreviews()) {
+        if (getTotalPreviews()
+            != other.getTotalPreviews()) return false;
+      }
+      if (hasExpandVerticalCount() != other.hasExpandVerticalCount()) return false;
+      if (hasExpandVerticalCount()) {
+        if (getExpandVerticalCount()
+            != other.getExpandVerticalCount()) return false;
+      }
+      if (hasExpandHorizontalCount() != other.hasExpandHorizontalCount()) return false;
+      if (hasExpandHorizontalCount()) {
+        if (getExpandHorizontalCount()
+            != other.getExpandHorizontalCount()) return false;
+      }
+      if (hasCustomMaxSizeCount() != other.hasCustomMaxSizeCount()) return false;
+      if (hasCustomMaxSizeCount()) {
+        if (getCustomMaxSizeCount()
+            != other.getCustomMaxSizeCount()) return false;
+      }
+      if (hasScrollToEndCount() != other.hasScrollToEndCount()) return false;
+      if (hasScrollToEndCount()) {
+        if (getScrollToEndCount()
+            != other.getScrollToEndCount()) return false;
+      }
+      if (hasHitExpandSizeCapCount() != other.hasHitExpandSizeCapCount()) return false;
+      if (hasHitExpandSizeCapCount()) {
+        if (getHitExpandSizeCapCount()
+            != other.getHitExpandSizeCapCount()) return false;
+      }
+      if (hasHitMaxImageSizeLimitCount() != other.hasHitMaxImageSizeLimitCount()) return false;
+      if (hasHitMaxImageSizeLimitCount()) {
+        if (getHitMaxImageSizeLimitCount()
+            != other.getHitMaxImageSizeLimitCount()) return false;
+      }
+      if (hasUnsupportedUiToolingFallbackCount() != other.hasUnsupportedUiToolingFallbackCount()) return false;
+      if (hasUnsupportedUiToolingFallbackCount()) {
+        if (getUnsupportedUiToolingFallbackCount()
+            != other.getUnsupportedUiToolingFallbackCount()) return false;
+      }
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (hasTotalPreviews()) {
+        hash = (37 * hash) + TOTAL_PREVIEWS_FIELD_NUMBER;
+        hash = (53 * hash) + getTotalPreviews();
+      }
+      if (hasExpandVerticalCount()) {
+        hash = (37 * hash) + EXPAND_VERTICAL_COUNT_FIELD_NUMBER;
+        hash = (53 * hash) + getExpandVerticalCount();
+      }
+      if (hasExpandHorizontalCount()) {
+        hash = (37 * hash) + EXPAND_HORIZONTAL_COUNT_FIELD_NUMBER;
+        hash = (53 * hash) + getExpandHorizontalCount();
+      }
+      if (hasCustomMaxSizeCount()) {
+        hash = (37 * hash) + CUSTOM_MAX_SIZE_COUNT_FIELD_NUMBER;
+        hash = (53 * hash) + getCustomMaxSizeCount();
+      }
+      if (hasScrollToEndCount()) {
+        hash = (37 * hash) + SCROLL_TO_END_COUNT_FIELD_NUMBER;
+        hash = (53 * hash) + getScrollToEndCount();
+      }
+      if (hasHitExpandSizeCapCount()) {
+        hash = (37 * hash) + HIT_EXPAND_SIZE_CAP_COUNT_FIELD_NUMBER;
+        hash = (53 * hash) + getHitExpandSizeCapCount();
+      }
+      if (hasHitMaxImageSizeLimitCount()) {
+        hash = (37 * hash) + HIT_MAX_IMAGE_SIZE_LIMIT_COUNT_FIELD_NUMBER;
+        hash = (53 * hash) + getHitMaxImageSizeLimitCount();
+      }
+      if (hasUnsupportedUiToolingFallbackCount()) {
+        hash = (37 * hash) + UNSUPPORTED_UI_TOOLING_FALLBACK_COUNT_FIELD_NUMBER;
+        hash = (53 * hash) + getUnsupportedUiToolingFallbackCount();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * <pre>
+     * Aggregate expand/scrollTo preview render metrics for an `android preview`
+     * invocation. Only populated when previews are rendered.
+     * </pre>
+     *
+     * Protobuf type {@code android_studio.AndroidCliInvocation.PreviewRenderStats}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:android_studio.AndroidCliInvocation.PreviewRenderStats)
+        com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStatsOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return com.google.wireless.android.sdk.stats.AndroidCliStats.internal_static_android_studio_AndroidCliInvocation_PreviewRenderStats_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return com.google.wireless.android.sdk.stats.AndroidCliStats.internal_static_android_studio_AndroidCliInvocation_PreviewRenderStats_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats.class, com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats.Builder.class);
+      }
+
+      // Construct using com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        totalPreviews_ = 0;
+        expandVerticalCount_ = 0;
+        expandHorizontalCount_ = 0;
+        customMaxSizeCount_ = 0;
+        scrollToEndCount_ = 0;
+        hitExpandSizeCapCount_ = 0;
+        hitMaxImageSizeLimitCount_ = 0;
+        unsupportedUiToolingFallbackCount_ = 0;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return com.google.wireless.android.sdk.stats.AndroidCliStats.internal_static_android_studio_AndroidCliInvocation_PreviewRenderStats_descriptor;
+      }
+
+      @java.lang.Override
+      public com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats getDefaultInstanceForType() {
+        return com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats build() {
+        com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats buildPartial() {
+        com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats result = new com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats result) {
+        int from_bitField0_ = bitField0_;
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.totalPreviews_ = totalPreviews_;
+          to_bitField0_ |= 0x00000001;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.expandVerticalCount_ = expandVerticalCount_;
+          to_bitField0_ |= 0x00000002;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.expandHorizontalCount_ = expandHorizontalCount_;
+          to_bitField0_ |= 0x00000004;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.customMaxSizeCount_ = customMaxSizeCount_;
+          to_bitField0_ |= 0x00000008;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.scrollToEndCount_ = scrollToEndCount_;
+          to_bitField0_ |= 0x00000010;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.hitExpandSizeCapCount_ = hitExpandSizeCapCount_;
+          to_bitField0_ |= 0x00000020;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.hitMaxImageSizeLimitCount_ = hitMaxImageSizeLimitCount_;
+          to_bitField0_ |= 0x00000040;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.unsupportedUiToolingFallbackCount_ = unsupportedUiToolingFallbackCount_;
+          to_bitField0_ |= 0x00000080;
+        }
+        result.bitField0_ |= to_bitField0_;
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats) {
+          return mergeFrom((com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats other) {
+        if (other == com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats.getDefaultInstance()) return this;
+        if (other.hasTotalPreviews()) {
+          setTotalPreviews(other.getTotalPreviews());
+        }
+        if (other.hasExpandVerticalCount()) {
+          setExpandVerticalCount(other.getExpandVerticalCount());
+        }
+        if (other.hasExpandHorizontalCount()) {
+          setExpandHorizontalCount(other.getExpandHorizontalCount());
+        }
+        if (other.hasCustomMaxSizeCount()) {
+          setCustomMaxSizeCount(other.getCustomMaxSizeCount());
+        }
+        if (other.hasScrollToEndCount()) {
+          setScrollToEndCount(other.getScrollToEndCount());
+        }
+        if (other.hasHitExpandSizeCapCount()) {
+          setHitExpandSizeCapCount(other.getHitExpandSizeCapCount());
+        }
+        if (other.hasHitMaxImageSizeLimitCount()) {
+          setHitMaxImageSizeLimitCount(other.getHitMaxImageSizeLimitCount());
+        }
+        if (other.hasUnsupportedUiToolingFallbackCount()) {
+          setUnsupportedUiToolingFallbackCount(other.getUnsupportedUiToolingFallbackCount());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                totalPreviews_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 16: {
+                expandVerticalCount_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
+              case 24: {
+                expandHorizontalCount_ = input.readInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 24
+              case 32: {
+                customMaxSizeCount_ = input.readInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 32
+              case 40: {
+                scrollToEndCount_ = input.readInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 40
+              case 48: {
+                hitExpandSizeCapCount_ = input.readInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 48
+              case 56: {
+                hitMaxImageSizeLimitCount_ = input.readInt32();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 56
+              case 64: {
+                unsupportedUiToolingFallbackCount_ = input.readInt32();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 64
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private int totalPreviews_ ;
+      /**
+       * <pre>
+       * Total number of previews rendered in this invocation.
+       * </pre>
+       *
+       * <code>optional int32 total_previews = 1;</code>
+       * @return Whether the totalPreviews field is set.
+       */
+      @java.lang.Override
+      public boolean hasTotalPreviews() {
+        return ((bitField0_ & 0x00000001) != 0);
+      }
+      /**
+       * <pre>
+       * Total number of previews rendered in this invocation.
+       * </pre>
+       *
+       * <code>optional int32 total_previews = 1;</code>
+       * @return The totalPreviews.
+       */
+      @java.lang.Override
+      public int getTotalPreviews() {
+        return totalPreviews_;
+      }
+      /**
+       * <pre>
+       * Total number of previews rendered in this invocation.
+       * </pre>
+       *
+       * <code>optional int32 total_previews = 1;</code>
+       * @param value The totalPreviews to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTotalPreviews(int value) {
+
+        totalPreviews_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * Total number of previews rendered in this invocation.
+       * </pre>
+       *
+       * <code>optional int32 total_previews = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTotalPreviews() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        totalPreviews_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int expandVerticalCount_ ;
+      /**
+       * <pre>
+       * Number of rendered previews using `expand=vertical`.
+       * </pre>
+       *
+       * <code>optional int32 expand_vertical_count = 2;</code>
+       * @return Whether the expandVerticalCount field is set.
+       */
+      @java.lang.Override
+      public boolean hasExpandVerticalCount() {
+        return ((bitField0_ & 0x00000002) != 0);
+      }
+      /**
+       * <pre>
+       * Number of rendered previews using `expand=vertical`.
+       * </pre>
+       *
+       * <code>optional int32 expand_vertical_count = 2;</code>
+       * @return The expandVerticalCount.
+       */
+      @java.lang.Override
+      public int getExpandVerticalCount() {
+        return expandVerticalCount_;
+      }
+      /**
+       * <pre>
+       * Number of rendered previews using `expand=vertical`.
+       * </pre>
+       *
+       * <code>optional int32 expand_vertical_count = 2;</code>
+       * @param value The expandVerticalCount to set.
+       * @return This builder for chaining.
+       */
+      public Builder setExpandVerticalCount(int value) {
+
+        expandVerticalCount_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * Number of rendered previews using `expand=vertical`.
+       * </pre>
+       *
+       * <code>optional int32 expand_vertical_count = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearExpandVerticalCount() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        expandVerticalCount_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int expandHorizontalCount_ ;
+      /**
+       * <pre>
+       * Number of rendered previews using `expand=horizontal`.
+       * </pre>
+       *
+       * <code>optional int32 expand_horizontal_count = 3;</code>
+       * @return Whether the expandHorizontalCount field is set.
+       */
+      @java.lang.Override
+      public boolean hasExpandHorizontalCount() {
+        return ((bitField0_ & 0x00000004) != 0);
+      }
+      /**
+       * <pre>
+       * Number of rendered previews using `expand=horizontal`.
+       * </pre>
+       *
+       * <code>optional int32 expand_horizontal_count = 3;</code>
+       * @return The expandHorizontalCount.
+       */
+      @java.lang.Override
+      public int getExpandHorizontalCount() {
+        return expandHorizontalCount_;
+      }
+      /**
+       * <pre>
+       * Number of rendered previews using `expand=horizontal`.
+       * </pre>
+       *
+       * <code>optional int32 expand_horizontal_count = 3;</code>
+       * @param value The expandHorizontalCount to set.
+       * @return This builder for chaining.
+       */
+      public Builder setExpandHorizontalCount(int value) {
+
+        expandHorizontalCount_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * Number of rendered previews using `expand=horizontal`.
+       * </pre>
+       *
+       * <code>optional int32 expand_horizontal_count = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearExpandHorizontalCount() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        expandHorizontalCount_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int customMaxSizeCount_ ;
+      /**
+       * <pre>
+       * Number of rendered previews with an explicit `maxHeight` or `maxWidth`.
+       * </pre>
+       *
+       * <code>optional int32 custom_max_size_count = 4;</code>
+       * @return Whether the customMaxSizeCount field is set.
+       */
+      @java.lang.Override
+      public boolean hasCustomMaxSizeCount() {
+        return ((bitField0_ & 0x00000008) != 0);
+      }
+      /**
+       * <pre>
+       * Number of rendered previews with an explicit `maxHeight` or `maxWidth`.
+       * </pre>
+       *
+       * <code>optional int32 custom_max_size_count = 4;</code>
+       * @return The customMaxSizeCount.
+       */
+      @java.lang.Override
+      public int getCustomMaxSizeCount() {
+        return customMaxSizeCount_;
+      }
+      /**
+       * <pre>
+       * Number of rendered previews with an explicit `maxHeight` or `maxWidth`.
+       * </pre>
+       *
+       * <code>optional int32 custom_max_size_count = 4;</code>
+       * @param value The customMaxSizeCount to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCustomMaxSizeCount(int value) {
+
+        customMaxSizeCount_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * Number of rendered previews with an explicit `maxHeight` or `maxWidth`.
+       * </pre>
+       *
+       * <code>optional int32 custom_max_size_count = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCustomMaxSizeCount() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        customMaxSizeCount_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int scrollToEndCount_ ;
+      /**
+       * <pre>
+       * Number of rendered previews using `scrollTo=end`.
+       * </pre>
+       *
+       * <code>optional int32 scroll_to_end_count = 5;</code>
+       * @return Whether the scrollToEndCount field is set.
+       */
+      @java.lang.Override
+      public boolean hasScrollToEndCount() {
+        return ((bitField0_ & 0x00000010) != 0);
+      }
+      /**
+       * <pre>
+       * Number of rendered previews using `scrollTo=end`.
+       * </pre>
+       *
+       * <code>optional int32 scroll_to_end_count = 5;</code>
+       * @return The scrollToEndCount.
+       */
+      @java.lang.Override
+      public int getScrollToEndCount() {
+        return scrollToEndCount_;
+      }
+      /**
+       * <pre>
+       * Number of rendered previews using `scrollTo=end`.
+       * </pre>
+       *
+       * <code>optional int32 scroll_to_end_count = 5;</code>
+       * @param value The scrollToEndCount to set.
+       * @return This builder for chaining.
+       */
+      public Builder setScrollToEndCount(int value) {
+
+        scrollToEndCount_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * Number of rendered previews using `scrollTo=end`.
+       * </pre>
+       *
+       * <code>optional int32 scroll_to_end_count = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearScrollToEndCount() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        scrollToEndCount_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int hitExpandSizeCapCount_ ;
+      /**
+       * <pre>
+       * Number of expanded previews that reached the effective
+       * `maxHeight`/`maxWidth` cap (or the default 4096px cap).
+       * </pre>
+       *
+       * <code>optional int32 hit_expand_size_cap_count = 6;</code>
+       * @return Whether the hitExpandSizeCapCount field is set.
+       */
+      @java.lang.Override
+      public boolean hasHitExpandSizeCapCount() {
+        return ((bitField0_ & 0x00000020) != 0);
+      }
+      /**
+       * <pre>
+       * Number of expanded previews that reached the effective
+       * `maxHeight`/`maxWidth` cap (or the default 4096px cap).
+       * </pre>
+       *
+       * <code>optional int32 hit_expand_size_cap_count = 6;</code>
+       * @return The hitExpandSizeCapCount.
+       */
+      @java.lang.Override
+      public int getHitExpandSizeCapCount() {
+        return hitExpandSizeCapCount_;
+      }
+      /**
+       * <pre>
+       * Number of expanded previews that reached the effective
+       * `maxHeight`/`maxWidth` cap (or the default 4096px cap).
+       * </pre>
+       *
+       * <code>optional int32 hit_expand_size_cap_count = 6;</code>
+       * @param value The hitExpandSizeCapCount to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHitExpandSizeCapCount(int value) {
+
+        hitExpandSizeCapCount_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * Number of expanded previews that reached the effective
+       * `maxHeight`/`maxWidth` cap (or the default 4096px cap).
+       * </pre>
+       *
+       * <code>optional int32 hit_expand_size_cap_count = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHitExpandSizeCapCount() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        hitExpandSizeCapCount_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int hitMaxImageSizeLimitCount_ ;
+      /**
+       * <pre>
+       * Number of rendered previews whose measured layout exceeded the 8 MP
+       * MAX_IMAGE_SIZE limit and were downscaled.
+       * </pre>
+       *
+       * <code>optional int32 hit_max_image_size_limit_count = 7;</code>
+       * @return Whether the hitMaxImageSizeLimitCount field is set.
+       */
+      @java.lang.Override
+      public boolean hasHitMaxImageSizeLimitCount() {
+        return ((bitField0_ & 0x00000040) != 0);
+      }
+      /**
+       * <pre>
+       * Number of rendered previews whose measured layout exceeded the 8 MP
+       * MAX_IMAGE_SIZE limit and were downscaled.
+       * </pre>
+       *
+       * <code>optional int32 hit_max_image_size_limit_count = 7;</code>
+       * @return The hitMaxImageSizeLimitCount.
+       */
+      @java.lang.Override
+      public int getHitMaxImageSizeLimitCount() {
+        return hitMaxImageSizeLimitCount_;
+      }
+      /**
+       * <pre>
+       * Number of rendered previews whose measured layout exceeded the 8 MP
+       * MAX_IMAGE_SIZE limit and were downscaled.
+       * </pre>
+       *
+       * <code>optional int32 hit_max_image_size_limit_count = 7;</code>
+       * @param value The hitMaxImageSizeLimitCount to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHitMaxImageSizeLimitCount(int value) {
+
+        hitMaxImageSizeLimitCount_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * Number of rendered previews whose measured layout exceeded the 8 MP
+       * MAX_IMAGE_SIZE limit and were downscaled.
+       * </pre>
+       *
+       * <code>optional int32 hit_max_image_size_limit_count = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHitMaxImageSizeLimitCount() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        hitMaxImageSizeLimitCount_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int unsupportedUiToolingFallbackCount_ ;
+      /**
+       * <pre>
+       * Number of rendered previews where the project's `ui-tooling` did not
+       * support the requested expand/scrollTo parameter(s) and triggered the
+       * fallback warning.
+       * </pre>
+       *
+       * <code>optional int32 unsupported_ui_tooling_fallback_count = 8;</code>
+       * @return Whether the unsupportedUiToolingFallbackCount field is set.
+       */
+      @java.lang.Override
+      public boolean hasUnsupportedUiToolingFallbackCount() {
+        return ((bitField0_ & 0x00000080) != 0);
+      }
+      /**
+       * <pre>
+       * Number of rendered previews where the project's `ui-tooling` did not
+       * support the requested expand/scrollTo parameter(s) and triggered the
+       * fallback warning.
+       * </pre>
+       *
+       * <code>optional int32 unsupported_ui_tooling_fallback_count = 8;</code>
+       * @return The unsupportedUiToolingFallbackCount.
+       */
+      @java.lang.Override
+      public int getUnsupportedUiToolingFallbackCount() {
+        return unsupportedUiToolingFallbackCount_;
+      }
+      /**
+       * <pre>
+       * Number of rendered previews where the project's `ui-tooling` did not
+       * support the requested expand/scrollTo parameter(s) and triggered the
+       * fallback warning.
+       * </pre>
+       *
+       * <code>optional int32 unsupported_ui_tooling_fallback_count = 8;</code>
+       * @param value The unsupportedUiToolingFallbackCount to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUnsupportedUiToolingFallbackCount(int value) {
+
+        unsupportedUiToolingFallbackCount_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * Number of rendered previews where the project's `ui-tooling` did not
+       * support the requested expand/scrollTo parameter(s) and triggered the
+       * fallback warning.
+       * </pre>
+       *
+       * <code>optional int32 unsupported_ui_tooling_fallback_count = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUnsupportedUiToolingFallbackCount() {
+        bitField0_ = (bitField0_ & ~0x00000080);
+        unsupportedUiToolingFallbackCount_ = 0;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:android_studio.AndroidCliInvocation.PreviewRenderStats)
+    }
+
+    // @@protoc_insertion_point(class_scope:android_studio.AndroidCliInvocation.PreviewRenderStats)
+    private static final com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats();
+    }
+
+    public static com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    @java.lang.Deprecated public static final com.google.protobuf.Parser<PreviewRenderStats>
+        PARSER = new com.google.protobuf.AbstractParser<PreviewRenderStats>() {
+      @java.lang.Override
+      public PreviewRenderStats parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<PreviewRenderStats> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<PreviewRenderStats> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   private int bitField0_;
   public static final int COMMAND_NAME_FIELD_NUMBER = 1;
   @SuppressWarnings("serial")
@@ -1419,6 +2916,47 @@ private static final long serialVersionUID = 0L;
     return envVarNames_.getByteString(index);
   }
 
+  public static final int PREVIEW_RENDER_STATS_FIELD_NUMBER = 8;
+  private com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats previewRenderStats_;
+  /**
+   * <pre>
+   * Aggregate preview render metrics, set for `android preview` render
+   * invocations.
+   * </pre>
+   *
+   * <code>optional .android_studio.AndroidCliInvocation.PreviewRenderStats preview_render_stats = 8;</code>
+   * @return Whether the previewRenderStats field is set.
+   */
+  @java.lang.Override
+  public boolean hasPreviewRenderStats() {
+    return ((bitField0_ & 0x00000008) != 0);
+  }
+  /**
+   * <pre>
+   * Aggregate preview render metrics, set for `android preview` render
+   * invocations.
+   * </pre>
+   *
+   * <code>optional .android_studio.AndroidCliInvocation.PreviewRenderStats preview_render_stats = 8;</code>
+   * @return The previewRenderStats.
+   */
+  @java.lang.Override
+  public com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats getPreviewRenderStats() {
+    return previewRenderStats_ == null ? com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats.getDefaultInstance() : previewRenderStats_;
+  }
+  /**
+   * <pre>
+   * Aggregate preview render metrics, set for `android preview` render
+   * invocations.
+   * </pre>
+   *
+   * <code>optional .android_studio.AndroidCliInvocation.PreviewRenderStats preview_render_stats = 8;</code>
+   */
+  @java.lang.Override
+  public com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStatsOrBuilder getPreviewRenderStatsOrBuilder() {
+    return previewRenderStats_ == null ? com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats.getDefaultInstance() : previewRenderStats_;
+  }
+
   private byte memoizedIsInitialized = -1;
   @java.lang.Override
   public final boolean isInitialized() {
@@ -1453,6 +2991,9 @@ private static final long serialVersionUID = 0L;
     }
     for (int i = 0; i < envVarNames_.size(); i++) {
       com.google.protobuf.GeneratedMessageV3.writeString(output, 7, envVarNames_.getRaw(i));
+    }
+    if (((bitField0_ & 0x00000008) != 0)) {
+      output.writeMessage(8, getPreviewRenderStats());
     }
     getUnknownFields().writeTo(output);
   }
@@ -1501,6 +3042,10 @@ private static final long serialVersionUID = 0L;
       size += dataSize;
       size += 1 * getEnvVarNamesList().size();
     }
+    if (((bitField0_ & 0x00000008) != 0)) {
+      size += com.google.protobuf.CodedOutputStream
+        .computeMessageSize(8, getPreviewRenderStats());
+    }
     size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
     return size;
@@ -1538,6 +3083,11 @@ private static final long serialVersionUID = 0L;
         .equals(other.getArgsList())) return false;
     if (!getEnvVarNamesList()
         .equals(other.getEnvVarNamesList())) return false;
+    if (hasPreviewRenderStats() != other.hasPreviewRenderStats()) return false;
+    if (hasPreviewRenderStats()) {
+      if (!getPreviewRenderStats()
+          .equals(other.getPreviewRenderStats())) return false;
+    }
     if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
@@ -1576,6 +3126,10 @@ private static final long serialVersionUID = 0L;
     if (getEnvVarNamesCount() > 0) {
       hash = (37 * hash) + ENV_VAR_NAMES_FIELD_NUMBER;
       hash = (53 * hash) + getEnvVarNamesList().hashCode();
+    }
+    if (hasPreviewRenderStats()) {
+      hash = (37 * hash) + PREVIEW_RENDER_STATS_FIELD_NUMBER;
+      hash = (53 * hash) + getPreviewRenderStats().hashCode();
     }
     hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
@@ -1696,13 +3250,20 @@ private static final long serialVersionUID = 0L;
 
     // Construct using com.google.wireless.android.sdk.stats.AndroidCliInvocation.newBuilder()
     private Builder() {
-
+      maybeForceBuilderInitialization();
     }
 
     private Builder(
         com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
       super(parent);
-
+      maybeForceBuilderInitialization();
+    }
+    private void maybeForceBuilderInitialization() {
+      if (com.google.protobuf.GeneratedMessageV3
+              .alwaysUseFieldBuilders) {
+        getArgsFieldBuilder();
+        getPreviewRenderStatsFieldBuilder();
+      }
     }
     @java.lang.Override
     public Builder clear() {
@@ -1724,6 +3285,11 @@ private static final long serialVersionUID = 0L;
       bitField0_ = (bitField0_ & ~0x00000020);
       envVarNames_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
+      previewRenderStats_ = null;
+      if (previewRenderStatsBuilder_ != null) {
+        previewRenderStatsBuilder_.dispose();
+        previewRenderStatsBuilder_ = null;
+      }
       return this;
     }
 
@@ -1794,6 +3360,12 @@ private static final long serialVersionUID = 0L;
       if (((from_bitField0_ & 0x00000040) != 0)) {
         envVarNames_.makeImmutable();
         result.envVarNames_ = envVarNames_;
+      }
+      if (((from_bitField0_ & 0x00000080) != 0)) {
+        result.previewRenderStats_ = previewRenderStatsBuilder_ == null
+            ? previewRenderStats_
+            : previewRenderStatsBuilder_.build();
+        to_bitField0_ |= 0x00000008;
       }
       result.bitField0_ |= to_bitField0_;
     }
@@ -1911,6 +3483,9 @@ private static final long serialVersionUID = 0L;
         }
         onChanged();
       }
+      if (other.hasPreviewRenderStats()) {
+        mergePreviewRenderStats(other.getPreviewRenderStats());
+      }
       this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
       return this;
@@ -1990,6 +3565,13 @@ private static final long serialVersionUID = 0L;
               envVarNames_.add(bs);
               break;
             } // case 58
+            case 66: {
+              input.readMessage(
+                  getPreviewRenderStatsFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000080;
+              break;
+            } // case 66
             default: {
               if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                 done = true; // was an endgroup tag
@@ -3126,6 +4708,172 @@ private static final long serialVersionUID = 0L;
       bitField0_ |= 0x00000040;
       onChanged();
       return this;
+    }
+
+    private com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats previewRenderStats_;
+    private com.google.protobuf.SingleFieldBuilderV3<
+        com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats, com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats.Builder, com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStatsOrBuilder> previewRenderStatsBuilder_;
+    /**
+     * <pre>
+     * Aggregate preview render metrics, set for `android preview` render
+     * invocations.
+     * </pre>
+     *
+     * <code>optional .android_studio.AndroidCliInvocation.PreviewRenderStats preview_render_stats = 8;</code>
+     * @return Whether the previewRenderStats field is set.
+     */
+    public boolean hasPreviewRenderStats() {
+      return ((bitField0_ & 0x00000080) != 0);
+    }
+    /**
+     * <pre>
+     * Aggregate preview render metrics, set for `android preview` render
+     * invocations.
+     * </pre>
+     *
+     * <code>optional .android_studio.AndroidCliInvocation.PreviewRenderStats preview_render_stats = 8;</code>
+     * @return The previewRenderStats.
+     */
+    public com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats getPreviewRenderStats() {
+      if (previewRenderStatsBuilder_ == null) {
+        return previewRenderStats_ == null ? com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats.getDefaultInstance() : previewRenderStats_;
+      } else {
+        return previewRenderStatsBuilder_.getMessage();
+      }
+    }
+    /**
+     * <pre>
+     * Aggregate preview render metrics, set for `android preview` render
+     * invocations.
+     * </pre>
+     *
+     * <code>optional .android_studio.AndroidCliInvocation.PreviewRenderStats preview_render_stats = 8;</code>
+     */
+    public Builder setPreviewRenderStats(com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats value) {
+      if (previewRenderStatsBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        previewRenderStats_ = value;
+      } else {
+        previewRenderStatsBuilder_.setMessage(value);
+      }
+      bitField0_ |= 0x00000080;
+      onChanged();
+      return this;
+    }
+    /**
+     * <pre>
+     * Aggregate preview render metrics, set for `android preview` render
+     * invocations.
+     * </pre>
+     *
+     * <code>optional .android_studio.AndroidCliInvocation.PreviewRenderStats preview_render_stats = 8;</code>
+     */
+    public Builder setPreviewRenderStats(
+        com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats.Builder builderForValue) {
+      if (previewRenderStatsBuilder_ == null) {
+        previewRenderStats_ = builderForValue.build();
+      } else {
+        previewRenderStatsBuilder_.setMessage(builderForValue.build());
+      }
+      bitField0_ |= 0x00000080;
+      onChanged();
+      return this;
+    }
+    /**
+     * <pre>
+     * Aggregate preview render metrics, set for `android preview` render
+     * invocations.
+     * </pre>
+     *
+     * <code>optional .android_studio.AndroidCliInvocation.PreviewRenderStats preview_render_stats = 8;</code>
+     */
+    public Builder mergePreviewRenderStats(com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats value) {
+      if (previewRenderStatsBuilder_ == null) {
+        if (((bitField0_ & 0x00000080) != 0) &&
+          previewRenderStats_ != null &&
+          previewRenderStats_ != com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats.getDefaultInstance()) {
+          getPreviewRenderStatsBuilder().mergeFrom(value);
+        } else {
+          previewRenderStats_ = value;
+        }
+      } else {
+        previewRenderStatsBuilder_.mergeFrom(value);
+      }
+      if (previewRenderStats_ != null) {
+        bitField0_ |= 0x00000080;
+        onChanged();
+      }
+      return this;
+    }
+    /**
+     * <pre>
+     * Aggregate preview render metrics, set for `android preview` render
+     * invocations.
+     * </pre>
+     *
+     * <code>optional .android_studio.AndroidCliInvocation.PreviewRenderStats preview_render_stats = 8;</code>
+     */
+    public Builder clearPreviewRenderStats() {
+      bitField0_ = (bitField0_ & ~0x00000080);
+      previewRenderStats_ = null;
+      if (previewRenderStatsBuilder_ != null) {
+        previewRenderStatsBuilder_.dispose();
+        previewRenderStatsBuilder_ = null;
+      }
+      onChanged();
+      return this;
+    }
+    /**
+     * <pre>
+     * Aggregate preview render metrics, set for `android preview` render
+     * invocations.
+     * </pre>
+     *
+     * <code>optional .android_studio.AndroidCliInvocation.PreviewRenderStats preview_render_stats = 8;</code>
+     */
+    public com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats.Builder getPreviewRenderStatsBuilder() {
+      bitField0_ |= 0x00000080;
+      onChanged();
+      return getPreviewRenderStatsFieldBuilder().getBuilder();
+    }
+    /**
+     * <pre>
+     * Aggregate preview render metrics, set for `android preview` render
+     * invocations.
+     * </pre>
+     *
+     * <code>optional .android_studio.AndroidCliInvocation.PreviewRenderStats preview_render_stats = 8;</code>
+     */
+    public com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStatsOrBuilder getPreviewRenderStatsOrBuilder() {
+      if (previewRenderStatsBuilder_ != null) {
+        return previewRenderStatsBuilder_.getMessageOrBuilder();
+      } else {
+        return previewRenderStats_ == null ?
+            com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats.getDefaultInstance() : previewRenderStats_;
+      }
+    }
+    /**
+     * <pre>
+     * Aggregate preview render metrics, set for `android preview` render
+     * invocations.
+     * </pre>
+     *
+     * <code>optional .android_studio.AndroidCliInvocation.PreviewRenderStats preview_render_stats = 8;</code>
+     */
+    private com.google.protobuf.SingleFieldBuilderV3<
+        com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats, com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats.Builder, com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStatsOrBuilder> 
+        getPreviewRenderStatsFieldBuilder() {
+      if (previewRenderStatsBuilder_ == null) {
+        previewRenderStatsBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats, com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats.Builder, com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStatsOrBuilder>(
+                getPreviewRenderStats(),
+                getParentForChildren(),
+                isClean());
+        previewRenderStats_ = null;
+      }
+      return previewRenderStatsBuilder_;
     }
     @java.lang.Override
     public final Builder setUnknownFields(

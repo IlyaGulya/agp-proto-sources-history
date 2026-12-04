@@ -293,4 +293,34 @@ public interface AndroidCliInvocationOrBuilder extends
    */
   com.google.protobuf.ByteString
       getEnvVarNamesBytes(int index);
+
+  /**
+   * <pre>
+   * Aggregate preview render metrics, set for `android preview` render
+   * invocations.
+   * </pre>
+   *
+   * <code>optional .android_studio.AndroidCliInvocation.PreviewRenderStats preview_render_stats = 8;</code>
+   * @return Whether the previewRenderStats field is set.
+   */
+  boolean hasPreviewRenderStats();
+  /**
+   * <pre>
+   * Aggregate preview render metrics, set for `android preview` render
+   * invocations.
+   * </pre>
+   *
+   * <code>optional .android_studio.AndroidCliInvocation.PreviewRenderStats preview_render_stats = 8;</code>
+   * @return The previewRenderStats.
+   */
+  com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStats getPreviewRenderStats();
+  /**
+   * <pre>
+   * Aggregate preview render metrics, set for `android preview` render
+   * invocations.
+   * </pre>
+   *
+   * <code>optional .android_studio.AndroidCliInvocation.PreviewRenderStats preview_render_stats = 8;</code>
+   */
+  com.google.wireless.android.sdk.stats.AndroidCliInvocation.PreviewRenderStatsOrBuilder getPreviewRenderStatsOrBuilder();
 }

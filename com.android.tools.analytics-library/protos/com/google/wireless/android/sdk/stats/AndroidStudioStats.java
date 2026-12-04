@@ -1611,6 +1611,11 @@ public final class AndroidStudioStats {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_android_studio_PreviewRefreshEvent_SinglePreviewRender_fieldAccessorTable;
   static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_android_studio_PreviewRefreshEvent_SinglePreviewRender_DeviceSpecRenderInfo_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_android_studio_PreviewRefreshEvent_SinglePreviewRender_DeviceSpecRenderInfo_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
     internal_static_android_studio_ComposeDeployEvent_descriptor;
   static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -2355,9 +2360,9 @@ public final class AndroidStudioStats {
   static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_android_studio_FastPreviewEvent_CompilationResult_fieldAccessorTable;
-  static final com.google.protobuf.Descriptors.Descriptor
+  static com.google.protobuf.Descriptors.Descriptor
     internal_static_android_studio_MemoryUsageReportEvent_descriptor;
-  static final 
+  static 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_android_studio_MemoryUsageReportEvent_fieldAccessorTable;
   static com.google.protobuf.Descriptors.Descriptor
@@ -6515,15 +6520,15 @@ public final class AndroidStudioStats {
       "space\030\002 \001(\01623.android_studio.AndroidAttr" +
       "ibute.AttributeNamespace\"T\n\022AttributeNam" +
       "espace\022\025\n\021UNKNOWN_NAMESPACE\020\000\022\013\n\007ANDROID" +
-      "\020\001\022\017\n\013APPLICATION\020\002\022\t\n\005TOOLS\020\003\"\235\017\n\021Edito" +
+      "\020\001\022\017\n\013APPLICATION\020\002\022\t\n\005TOOLS\020\003\"\327\020\n\021Edito" +
       "rPickerEvent\022:\n\004type\030\001 \001(\0162,.android_stu" +
       "dio.EditorPickerEvent.PickerType\022D\n\006acti" +
       "on\030\002 \003(\01324.android_studio.EditorPickerEv",
-      "ent.EditorPickerAction\032\321\r\n\022EditorPickerA" +
+      "ent.EditorPickerAction\032\213\017\n\022EditorPickerA" +
       "ction\022r\n\024preview_modification\030\001 \001(\0132N.an" +
       "droid_studio.EditorPickerEvent.EditorPic" +
       "kerAction.PreviewPickerModificationB\002(\001H" +
-      "\000\032\267\014\n\031PreviewPickerModification\022x\n\tparam" +
+      "\000\032\361\r\n\031PreviewPickerModification\022x\n\tparam" +
       "eter\030\001 \001(\0162e.android_studio.EditorPicker" +
       "Event.EditorPickerAction.PreviewPickerMo" +
       "dification.PreviewPickerParameter\022v\n\023clo" +
@@ -6532,7 +6537,7 @@ public final class AndroidStudioStats {
       "viewPickerModification.DeviceType\022y\n\016ass" +
       "igned_value\030\003 \001(\0162a.android_studio.Edito" +
       "rPickerEvent.EditorPickerAction.PreviewP" +
-      "ickerModification.PreviewPickerValue\"\371\002\n" +
+      "ickerModification.PreviewPickerValue\"\317\003\n" +
       "\026PreviewPickerParameter\022$\n UNKNOWN_PREVI" +
       "EW_PICKER_PARAMETER\020\000\022\010\n\004NAME\020\001\022\t\n\005GROUP" +
       "\020\002\022\r\n\tAPI_LEVEL\020\003\022\t\n\005WIDTH\020\004\022\n\n\006HEIGHT\020\005" +
@@ -6542,6266 +6547,6294 @@ public final class AndroidStudioStats {
       "DEVICE_WIDTH\020\r\022\021\n\rDEVICE_HEIGHT\020\016\022\023\n\017DEV" +
       "ICE_DIM_UNIT\020\017\022\016\n\nDEVICE_DPI\020\020\022\026\n\022DEVICE" +
       "_ORIENTATION\020\021\022\021\n\rDEVICE_CUTOUT\020\022\022\025\n\021DEV" +
-      "ICE_NAVIGATION\020\023\"\271\001\n\nDeviceType\022\027\n\023UNKNO" +
-      "WN_DEVICE_TYPE\020\000\022\t\n\005PHONE\020\001\022\n\n\006TABLET\020\002\022" +
-      "\013\n\007DESKTOP\020\003\022\010\n\004WEAR\020\004\022\006\n\002TV\020\005\022\013\n\007GENERI" +
-      "C\020\006\022\n\n\006CUSTOM\020\007\022\016\n\nAUTOMOTIVE\020\010\022\025\n\021ADDIT" +
-      "IONAL_DEVICE\020\t\022\024\n\020CANONICAL_DEVICE\020\n\022\006\n\002" +
-      "XR\020\013\"\364\004\n\022PreviewPickerValue\022 \n\034UNKNOWN_P" +
-      "REVIEW_PICKER_VALUE\020\000\022\035\n\031UNSUPPORTED_OR_" +
-      "OPEN_ENDED\020\001\022\013\n\007CLEARED\020\002\022\023\n\017DEVICE_REF_" +
-      "NONE\020\003\022\024\n\020DEVICE_REF_PHONE\020\004\022\027\n\023DEVICE_R" +
-      "EF_FOLDABLE\020\005\022\025\n\021DEVICE_REF_TABLET\020\006\022\026\n\022" +
-      "DEVICE_REF_DESKTOP\020\007\022\017\n\013UNIT_PIXELS\020\010\022\013\n" +
-      "\007UNIT_DP\020\t\022\030\n\024ORIENTATION_PORTRAIT\020\n\022\031\n\025" +
-      "ORIENTATION_LANDSCAPE\020\013\022\017\n\013DENSITY_LOW\020\014" +
-      "\022\022\n\016DENSITY_MEDIUM\020\r\022\020\n\014DENSITY_HIGH\020\016\022\022" +
-      "\n\016DENSITY_X_HIGH\020\017\022\023\n\017DENSITY_XX_HIGH\020\020\022" +
-      "\024\n\020DENSITY_XXX_HIGH\020\021\022\025\n\021UI_MODE_NOT_NIG" +
-      "HT\020\022\022\021\n\rUI_MODE_NIGHT\020\023\022\020\n\014SHAPE_NORMAL\020" +
-      "\024\022\017\n\013SHAPE_ROUND\020\025\022\017\n\013CUTOUT_NONE\020\026\022\021\n\rC" +
-      "UTOUT_CORNER\020\027\022\021\n\rCUTOUT_DOUBLE\020\030\022\017\n\013CUT" +
-      "OUT_HOLE\020\031\022\017\n\013CUTOUT_TALL\020\032\022\026\n\022NAVIGATIO" +
-      "N_BUTTONS\020\033\022\026\n\022NAVIGATION_GESTURE\020\034B\r\n\013a" +
-      "ction_info\"2\n\nPickerType\022\027\n\023UNKNOWN_PICK" +
-      "ER_TYPE\020\000\022\013\n\007PREVIEW\020\001\"\223\010\n\022LayoutPalette" +
-      "Event\022-\n\004view\030\001 \001(\0132\033.android_studio.And" +
-      "roidViewB\002(\001\022B\n\013view_option\030\002 \001(\0162-.andr" +
-      "oid_studio.LayoutPaletteEvent.ViewOption" +
-      "\022D\n\016selected_group\030\003 \001(\0162,.android_studi" +
-      "o.LayoutPaletteEvent.ViewGroup\0223\n\rsearch" +
-      "_option\030\004 \001(\0162\034.android_studio.SearchOpt" +
-      "ion\022>\n\tview_type\030\005 \001(\0162+.android_studio." +
-      "LayoutPaletteEvent.ViewType\"U\n\010ViewType\022" +
-      "\025\n\021UNKNOWN_VIEW_TYPE\020\000\022\021\n\rICON_AND_NAME\020" +
-      "\001\022\016\n\nLARGE_IONS\020\002\022\017\n\013SMALL_ICONS\020\003\"\217\002\n\tV" +
-      "iewGroup\022\021\n\rUNKNOWN_GROUP\020\000\022\n\n\006CUSTOM\020\001\022" +
-      "\016\n\nALL_GROUPS\020\002\022\013\n\007WIDGETS\020\003\022\010\n\004TEXT\020\004\022\013" +
-      "\n\007LAYOUTS\020\005\022\016\n\nCONTAINERS\020\006\022\n\n\006IMAGES\020\007\022" +
-      "\t\n\005DATES\020\010\022\017\n\013TRANSITIONS\020\t\022\014\n\010ADVANCED\020" +
-      "\n\022\n\n\006GOOGLE\020\013\022\n\n\006DESIGN\020\014\022\016\n\nAPP_COMPAT\020" +
-      "\r\022\013\n\007BUTTONS\020\016\022\n\n\006LEGACY\020\017\022\n\n\006COMMON\020\020\022\017" +
-      "\n\013ALL_RESULTS\020\021\022\013\n\007HELPERS\020\022\"\345\002\n\nViewOpt" +
-      "ion\022\n\n\006NORMAL\020\000\022\021\n\rCUSTOM_OPTION\020\001\022\033\n\027HO" +
-      "RIZONTAL_PROGRESS_BAR\020\002\022\025\n\021DISCRETE_SEEK" +
-      "_BAR\020\003\022\023\n\017PLAIN_EDIT_TEXT\020\004\022\014\n\010PASSWORD\020" +
-      "\005\022\024\n\020PASSWORD_NUMERIC\020\006\022\t\n\005EMAIL\020\007\022\t\n\005PH" +
-      "ONE\020\010\022\022\n\016POSTAL_ADDRESS\020\t\022\022\n\016MULTILINE_T" +
-      "EXT\020\n\022\017\n\013TIME_EDITOR\020\013\022\017\n\013DATE_EDITOR\020\014\022" +
-      "\n\n\006NUMBER\020\r\022\021\n\rSIGNED_NUMBER\020\016\022\022\n\016DECIMA" +
-      "L_NUMBER\020\017\022\034\n\030HORIZONTAL_LINEAR_LAYOUT\020\020" +
-      "\022\032\n\026VERTICAL_LINEAR_LAYOUT\020\021\"\303\002\n\032LayoutA" +
-      "ttributeChangeEvent\0227\n\tattribute\030\001 \001(\0132 " +
-      ".android_studio.AndroidAttributeB\002(\001\0223\n\r" +
-      "search_option\030\002 \001(\0162\034.android_studio.Sea" +
-      "rchOption\022F\n\tview_type\030\003 \001(\01623.android_s" +
-      "tudio.LayoutAttributeChangeEvent.ViewTyp" +
-      "e\022)\n\004view\030\004 \003(\0132\033.android_studio.Android" +
-      "View\"D\n\010ViewType\022\025\n\021UNKNOWN_VIEW_TYPE\020\000\022" +
-      "\r\n\tINSPECTOR\020\001\022\022\n\016PROPERTY_TABLE\020\002\"\302\001\n\"L" +
-      "ayoutFavoriteAttributeChangeEvent\0223\n\005add" +
-      "ed\030\001 \001(\0132 .android_studio.AndroidAttribu" +
-      "teB\002(\001\0225\n\007removed\030\002 \001(\0132 .android_studio" +
-      ".AndroidAttributeB\002(\001\0220\n\006active\030\003 \003(\0132 ." +
-      "android_studio.AndroidAttribute\"\374\021\n\021Layo" +
-      "utEditorEvent\022E\n\004type\030\001 \001(\01627.android_st" +
-      "udio.LayoutEditorEvent.LayoutEditorEvent" +
-      "Type\0224\n\005state\030\002 \001(\0132!.android_studio.Lay" +
-      "outEditorStateB\002(\001\022C\n\rrender_result\030\003 \001(" +
-      "\0132(.android_studio.LayoutEditorRenderRes" +
-      "ultB\002(\001\022=\n\rpalette_event\030\004 \001(\0132\".android" +
-      "_studio.LayoutPaletteEventB\002(\001\022N\n\026attrib" +
-      "ute_change_event\030\005 \001(\0132*.android_studio." +
-      "LayoutAttributeChangeEventB\002(\001\022U\n\025favori" +
-      "te_change_event\030\006 \001(\01322.android_studio.L" +
-      "ayoutFavoriteAttributeChangeEventB\002(\001\022<\n" +
-      "\020atf_audit_result\030\007 \001(\0132\036.android_studio" +
-      ".AtfAuditResultB\002(\001\022A\n\023apply_atf_fix_eve" +
-      "nt\030\010 \001(\0132 .android_studio.ApplyAtfFixEve" +
-      "ntB\002(\001\022I\n\027ignore_atf_result_event\030\t \001(\0132" +
-      "$.android_studio.IgnoreAtfResultEventB\002(" +
-      "\001\022N\n\032undo_applied_atf_fix_event\030\n \001(\0132&." +
-      "android_studio.UndoAppliedAtfFixEventB\002(" +
-      "\001\022J\n\027animation_preview_event\030\013 \001(\0132%.and" +
-      "roid_studio.AnimationPreviewEventB\002(\001\022>\n" +
-      "\021visual_lint_event\030\014 \001(\0132\037.android_studi" +
-      "o.VisualLintEventB\002(\001\022W\n\036universal_probl" +
-      "ems_panel_event\030\r \001(\0132+.android_studio.U" +
-      "niversalProblemsPanelEventB\002(\001\0228\n\020editor" +
-      "_file_type\030\016 \001(\0162\036.android_studio.Editor" +
-      "FileType\"\203\n\n\025LayoutEditorEventType\022\026\n\022UN" +
-      "KNOWN_EVENT_TYPE\020\000\022\n\n\006RENDER\020\001\022\013\n\007ZOOM_I" +
-      "N\020\002\022\014\n\010ZOOM_OUT\020\003\022\014\n\010ZOOM_FIT\020\004\022\017\n\013ZOOM_" +
-      "ACTUAL\020\005\022\025\n\021SHOW_PAN_AND_ZOOM\020\006\022\026\n\022SHOW_" +
-      "LINT_MESSAGES\020\007\022\020\n\014LINT_TOOLTIP\020\010\022\027\n\023RES" +
-      "TORE_ERROR_PANEL\020\t\022\030\n\024MINIMIZE_ERROR_PAN" +
-      "EL\020\n\022\027\n\023SHOW_DESIGN_SURFACE\020\013\022\032\n\026SHOW_BL" +
-      "UEPRINT_SURFACE\020\014\022\025\n\021SHOW_BOTH_SURFACE\020\r" +
-      "\022\026\n\022SWITCH_ORIENTATION\020\016\022\021\n\rDEVICE_CHANG" +
-      "E\020\017\022\024\n\020API_LEVEL_CHANGE\020\020\022\020\n\014THEME_CHANG" +
-      "E\020\021\022\023\n\017LANGUAGE_CHANGE\020\022\022\024\n\020SHOW_CONSTRA" +
-      "INTS\020\023\022\024\n\020HIDE_CONSTRAINTS\020\024\022\027\n\023TURN_ON_" +
-      "AUTOCONNECT\020\025\022\030\n\024TURN_OFF_AUTOCONNECT\020\026\022" +
-      "\031\n\025CLEAR_ALL_CONSTRAINTS\020\027\022\024\n\020INFER_CONS" +
-      "TRAINS\020\030\022\023\n\017DEFAULT_MARGINS\020\031\022\010\n\004PACK\020\032\022" +
-      "\t\n\005ALIGN\020\033\022\032\n\026ADD_VERTICAL_GUIDELINE\020\034\022\034" +
-      "\n\030ADD_HORIZONTAL_GUIDELINE\020\035\022\020\n\014SHOW_PAL" +
-      "ETTE\020\036\022\020\n\014HIDE_PALETTE\020\037\022\032\n\026DROP_VIEW_FR" +
-      "OM_PALETTE\020 \022\024\n\020ATTRIBUTE_CHANGE\020!\022\023\n\017FA" +
-      "VORITE_CHANGE\020\"\022\024\n\020SELECT_TEXT_MODE\020#\022\025\n" +
-      "\021SELECT_SPLIT_MODE\020$\022\026\n\022SELECT_VISUAL_MO" +
-      "DE\020%\022\"\n\036OPEN_MOTION_LAYOUT_EDITOR_MODE\020&" +
-      "\022\"\n\036SHOW_LAYOUT_VISUALIZATION_TOOL\020\'\022\"\n\036" +
-      "HIDE_LAYOUT_VISUALIZATION_TOOL\020(\022\022\n\016ADD_" +
-      "CONSTRAINT\020)\022\025\n\021DELETE_CONSTRAINT\020*\022\020\n\014I" +
-      "NFLATE_ONLY\020+\022\017\n\013RENDER_ONLY\020,\022\033\n\027ENABLE" +
-      "_LAYOUTLIB_NATIVE\020-\022\034\n\030DISABLE_LAYOUTLIB" +
-      "_NATIVE\020.\022\024\n\020ATF_AUDIT_RESULT\020/\022\021\n\rAPPLY" +
-      "_ATF_FIX\0200\022\025\n\021IGNORE_ATF_RESULT\0201\022\030\n\024UND" +
-      "O_APPLIED_ATF_FIX\0202\022\025\n\021ANIMATION_PREVIEW" +
-      "\0203\022\017\n\013VISUAL_LINT\0204\022\034\n\030UNIVERSAL_PROBLEM" +
-      "S_PANEL\0205\022\025\n\021COMPOSE_FILE_OPEN\0206\022\024\n\020NATI" +
-      "VE_MEMORY_GC\0207\"\344\013\n\016NavEditorEvent\022?\n\004typ" +
-      "e\030\001 \001(\01621.android_studio.NavEditorEvent." +
-      "NavEditorEventType\0225\n\006source\030\002 \001(\0162%.and" +
-      "roid_studio.NavEditorEvent.Source\022:\n\rpro" +
-      "perty_info\030\003 \001(\0132\037.android_studio.NavPro" +
-      "pertyInfoB\002(\001\0226\n\013action_info\030\004 \001(\0132\035.and" +
-      "roid_studio.NavActionInfoB\002(\001\022@\n\020destina" +
-      "tion_info\030\005 \001(\0132\".android_studio.NavDest" +
-      "inationInfoB\002(\001\0226\n\013schema_info\030\006 \001(\0132\035.a" +
-      "ndroid_studio.NavSchemaInfoB\002(\001\0228\n\010conte" +
-      "nts\030\007 \001(\0132\".android_studio.NavigationCon" +
-      "tentsB\002(\001\022:\n\004mode\030\010 \001(\0162,.android_studio" +
-      ".NavEditorEvent.NavEditorMode\"\250\006\n\022NavEdi" +
-      "torEventType\022\026\n\022UNKNOWN_EVENT_TYPE\020\000\022\r\n\t" +
-      "OPEN_FILE\020\001\022\031\n\021SELECT_DESIGN_TAB\020\002\032\002\010\001\022\026" +
-      "\n\016SELECT_XML_TAB\020\003\032\002\010\001\022\021\n\rCREATE_ACTION\020" +
-      "\004\022\017\n\013EDIT_ACTION\020\005\022\023\n\017CREATE_ARGUMENT\020\006\022" +
-      "\021\n\rEDIT_ARGUMENT\020$\022\024\n\020CREATE_DEEP_LINK\020\007" +
-      "\022\022\n\016EDIT_DEEP_LINK\020%\022\023\n\017CHANGE_PROPERTY\020" +
-      "\010\022\023\n\017ADD_DESTINATION\020\t\022\023\n\017CREATE_FRAGMEN" +
-      "T\020\n\022\017\n\013ADD_INCLUDE\020\013\022\027\n\023CREATE_NESTED_GR" +
-      "APH\020\014\022\021\n\rMOVE_TO_GRAPH\020&\022\023\n\017ACTIVATE_LAY" +
-      "OUT\020\r\022\022\n\016ACTIVATE_CLASS\020\016\022\023\n\017ACTIVATE_NE" +
-      "STED\020\017\022\024\n\020ACTIVATE_INCLUDE\020\020\022\025\n\021EXIT_NES" +
-      "TED_GRAPH\020\021\022\031\n\025SET_START_DESTINATION\020\022\022\020" +
-      "\n\014AUTO_ARRANGE\020\023\022\030\n\024POSITION_DESTINATION" +
-      "\020\024\022\027\n\023RESTORE_ERROR_PANEL\020\025\022\030\n\024MINIMIZE_" +
-      "ERROR_PANEL\020\026\022\026\n\022DELETE_DESTINATION\020\027\022\022\n" +
-      "\016DELETE_INCLUDE\020\030\022\021\n\rDELETE_NESTED\020\031\022\021\n\r" +
-      "DELETE_ACTION\020\032\022\023\n\017DELETE_DEEPLINK\020\033\022\023\n\017" +
-      "DELETE_ARGUMENT\020\034\022\022\n\016SCHEMA_CREATED\020\035\022\017\n" +
-      "\007ZOOM_IN\020\036\032\002\010\001\022\020\n\010ZOOM_OUT\020\037\032\002\010\001\022\020\n\010ZOOM" +
-      "_FIT\020 \032\002\010\001\022\007\n\003CUT\020!\022\010\n\004COPY\020\"\022\t\n\005PASTE\020#" +
-      "\"[\n\rNavEditorMode\022\020\n\014UNKNOWN_MODE\020\000\022\024\n\020V" +
-      "ISUAL_ONLY_MODE\020\001\022\016\n\nSPLIT_MODE\020\002\022\022\n\016TEX" +
-      "T_ONLY_MODE\020\003\"n\n\006Source\022\013\n\007UNKNOWN\020\000\022\013\n\007" +
-      "TOOLBAR\020\001\022\022\n\016DESIGN_SURFACE\020\002\022\026\n\022PROPERT" +
-      "Y_INSPECTOR\020\003\022\014\n\010SHORTCUT\020\004\022\020\n\014CONTEXT_M" +
-      "ENU\020\005\"\207\006\n\017NavPropertyInfo\022:\n\010property\030\001 " +
-      "\001(\0162(.android_studio.NavPropertyInfo.Pro" +
-      "perty\022?\n\016containing_tag\030\002 \001(\0162\'.android_" +
-      "studio.NavPropertyInfo.TagType\022\021\n\twas_em" +
-      "pty\030\003 \001(\010\"\271\003\n\010Property\022\013\n\007UNKNOWN\020\000\022\n\n\006C" +
-      "USTOM\020\001\022\n\n\006ACTION\020\002\022\014\n\010ARG_TYPE\020\003\022\017\n\013AUT" +
-      "O_VERIFY\020\004\022\014\n\010UNUSED_1\020\005\022\010\n\004DATA\020\006\022\020\n\014DA" +
-      "TA_PATTERN\020\007\022\024\n\020DEFAULT_NAV_HOST\020\010\022\021\n\rDE" +
-      "FAULT_VALUE\020\t\022\017\n\013DESTINATION\020\n\022\016\n\nENTER_" +
-      "ANIM\020\013\022\r\n\tEXIT_ANIM\020\014\022\t\n\005GRAPH\020\r\022\006\n\002ID\020\016" +
-      "\022\t\n\005LABEL\020\017\022\014\n\010UNUSED_2\020\020\022\025\n\021LAUNCH_SING" +
-      "LE_TOP\020\021\022\010\n\004NAME\020\022\022\r\n\tNAV_GRAPH\020\023\022\014\n\010NUL" +
-      "LABLE\020\024\022\022\n\016POP_ENTER_ANIM\020\025\022\021\n\rPOP_EXIT_" +
-      "ANIM\020\026\022\r\n\tPOP_UP_TO\020\027\022\027\n\023POP_UP_TO_INCLU" +
-      "SIVE\020\030\022\025\n\021START_DESTINATION\020\031\022\007\n\003URI\020\032\022\r" +
-      "\n\tMIME_TYPE\020\033\"\247\001\n\007TagType\022\017\n\013UNKNOWN_TAG" +
-      "\020\000\022\016\n\nCUSTOM_TAG\020\001\022\016\n\nACTION_TAG\020\002\022\020\n\014DE" +
-      "EPLINK_TAG\020\003\022\020\n\014FRAGMENT_TAG\020\004\022\020\n\014ACTIVI" +
-      "TY_TAG\020\005\022\022\n\016NAVIGATION_TAG\020\006\022\017\n\013INCLUDE_" +
-      "TAG\020\007\022\020\n\014ARGUMENT_TAG\020\010\"\200\002\n\rNavActionInf" +
-      "o\0226\n\004type\030\001 \001(\0162(.android_studio.NavActi" +
-      "onInfo.ActionType\022\017\n\007has_pop\030\002 \001(\010\022\021\n\tin" +
-      "clusive\030\003 \001(\010\022\031\n\021count_from_source\030\004 \001(\r" +
-      "\022\034\n\024count_to_destination\030\005 \001(\r\022\022\n\ncount_" +
-      "same\030\006 \001(\r\"F\n\nActionType\022\013\n\007UNKNOWN\020\000\022\013\n" +
-      "\007REGULAR\020\001\022\010\n\004EXIT\020\002\022\n\n\006GLOBAL\020\003\022\010\n\004SELF" +
-      "\020\004\"\304\001\n\022NavDestinationInfo\022@\n\004type\030\001 \001(\0162" +
-      "2.android_studio.NavDestinationInfo.Dest" +
-      "inationType\022\021\n\thas_class\030\002 \001(\010\022\022\n\nhas_la" +
-      "yout\030\003 \001(\010\"E\n\017DestinationType\022\013\n\007UNKNOWN" +
-      "\020\000\022\014\n\010FRAGMENT\020\001\022\014\n\010ACTIVITY\020\002\022\t\n\005OTHER\020" +
-      "\003\"w\n\rNavSchemaInfo\022\031\n\021custom_navigators\030" +
-      "\001 \001(\r\022\023\n\013custom_tags\030\002 \001(\r\022\033\n\023custom_des" +
-      "tinations\030\003 \001(\r\022\031\n\021custom_attributes\030\004 \001" +
-      "(\r\"\364\001\n\022NavigationContents\022\021\n\tfragments\030\001" +
-      " \001(\r\022\022\n\nactivities\030\002 \001(\r\022\033\n\023custom_desti" +
-      "nations\030\003 \001(\r\022\027\n\017regular_actions\030\004 \001(\r\022\024" +
-      "\n\014exit_actions\030\005 \001(\r\022\026\n\016global_actions\030\006" +
-      " \001(\r\022\024\n\014self_actions\030\n \001(\r\022\020\n\010includes\030\007" +
-      " \001(\r\022\025\n\rnested_graphs\030\010 \001(\r\022\024\n\014placehold" +
-      "ers\030\t \001(\r\"\345\002\n\020NavSafeArgsEvent\022D\n\revent_" +
-      "context\030\001 \001(\0162-.android_studio.NavSafeAr" +
-      "gsEvent.EventContext\022N\n\020project_metadata" +
-      "\030\002 \001(\01320.android_studio.NavSafeArgsEvent" +
-      ".ProjectMetadataB\002(\001\032_\n\017ProjectMetadata\022" +
-      "\024\n\014module_count\030\001 \001(\r\022\031\n\021java_plugin_cou" +
-      "nt\030\002 \001(\r\022\033\n\023kotlin_plugin_count\030\003 \001(\r\"Z\n" +
-      "\014EventContext\022\031\n\025UNKNOWN_EVENT_CONTEXT\020\000" +
-      "\022\026\n\022SYNC_EVENT_CONTEXT\020\001\022\027\n\023BUILD_EVENT_" +
-      "CONTEXT\020\002\"\303)\n\026AppLinksAssistantEvent\022\022\n\n" +
-      "project_id\030\001 \001(\t\022\016\n\006app_id\030\002 \001(\t\022H\n\014even" +
-      "t_source\030\003 \001(\01622.android_studio.AppLinks" +
-      "AssistantEvent.EventSource\022F\n\013event_stat" +
-      "e\030\004 \001(\01621.android_studio.AppLinksAssista" +
-      "ntEvent.EventState\022\032\n\022existing_app_links" +
-      "\030\005 \001(\010\022%\n\035assistant_panel_open_duration\030" +
-      "\006 \001(\003\022K\n\022app_link_path_type\030\007 \001(\0162/.andr" +
-      "oid_studio.AppLinksAssistantEvent.PathTy" +
-      "pe\022\033\n\023new_activity_linked\030\010 \001(\010\022\027\n\017new_h" +
-      "ost_linked\030\t \001(\010\022\026\n\016raw_project_id\030\n \001(\t" +
-      "\022X\n\022validation_summary\030\013 \001(\01328.android_s" +
-      "tudio.AppLinksAssistantEvent.ValidationS" +
-      "ummaryB\002(\001\022U\n\021intent_filter_fix\030\014 \001(\01326." +
-      "android_studio.AppLinksAssistantEvent.In" +
-      "tentFilterFixB\002(\001\022S\n\022link_filter_option\030" +
-      "\r \001(\01627.android_studio.AppLinksAssistant" +
-      "Event.LinkFilterOption\022L\n\014links_record\030\016" +
-      " \001(\01322.android_studio.AppLinksAssistantE" +
-      "vent.LinksRecordB\002(\001\022O\n\030service_deprecat" +
-      "ion_info\030\017 \001(\0132).android_studio.DevServi" +
-      "ceDeprecationInfoB\002(\001\032\355\002\n\021ValidationSumm" +
-      "ary\022\026\n\016total_cs_links\030\001 \001(\003\022\034\n\024total_val" +
-      "id_cs_links\030\002 \001(\003\022\027\n\017total_app_links\030\003 \001" +
-      "(\003\022\035\n\025total_valid_app_links\030\004 \001(\003\022\"\n\032app" +
-      "_links_app_check_failed\030\005 \001(\003\022\"\n\032app_lin" +
-      "ks_web_check_failed\030\006 \001(\003\022*\n\"app_links_g" +
-      "oogle_ads_policy_failed\030\007 \001(\003\022\025\n\rtotal_d" +
-      "omains\030\010 \001(\003\022 \n\030domains_web_check_failed" +
-      "\030\t \001(\003\022!\n\031validation_runtime_millis\030\n \001(" +
-      "\004\022\032\n\022dal_apis_consented\030\013 \001(\010\032g\n\017IntentF" +
-      "ilterFix\022\023\n\013total_links\030\001 \001(\003\022\037\n\027num_bro" +
-      "ken_links_before\030\002 \001(\003\022\036\n\026num_broken_lin" +
-      "ks_after\030\003 \001(\003\032\304\005\n\013LinksRecord\022\032\n\022anonym" +
-      "ized_schemes\030\001 \003(\t\022\023\n\013raw_schemes\030\002 \003(\t\022" +
-      "\030\n\020anonymized_hosts\030\003 \003(\t\022\021\n\traw_hosts\030\004" +
-      " \003(\t\022\030\n\020anonymized_paths\030\005 \003(\t\022\021\n\traw_pa" +
-      "ths\030\006 \003(\t\022S\n\npath_types\030\007 \003(\0162;.android_" +
-      "studio.AppLinksAssistantEvent.LinksRecor" +
-      "d.PathTypeB\002\020\001\022\\\n\020interaction_type\030\010 \001(\016" +
-      "2B.android_studio.AppLinksAssistantEvent" +
-      ".LinksRecord.InteractionType\"\216\001\n\010PathTyp" +
-      "e\022\031\n\025PATH_TYPE_UNSPECIFIED\020\000\022\010\n\004PATH\020\001\022\020" +
-      "\n\014PATH_PATTERN\020\002\022\017\n\013PATH_PREFIX\020\003\022\016\n\nPAT" +
-      "H_EMPTY\020\004\022\017\n\013PATH_SUFFIX\020\005\022\031\n\025PATH_ADVAN" +
-      "CED_PATTERN\020\006\"\345\001\n\017InteractionType\022 \n\034INT" +
-      "ERACTION_TYPE_UNSPECIFIED\020\000\022\036\n\032BROKEN_LI" +
-      "NK_IN_DETAIL_PAGE\020\001\022\032\n\026BROKEN_LINK_AUTO_" +
-      "FIXED\020\002\022\036\n\032BROKEN_LINK_MANUALLY_FIXED\020\003\022" +
-      "\024\n\020NEW_LINK_CREATED\020\004\022\037\n\033BROKEN_LINK_MAN" +
-      "UAL_FIX_PAGE\020\005\022\035\n\031VALID_LINK_IN_DETAIL_P" +
-      "AGE\020\006\"\206\030\n\013EventSource\022\030\n\024ASSISTANT_SIDE_" +
-      "PANEL\020\001\022\025\n\021URL_MAPPING_PANEL\020\002\022#\n\037URL_MA" +
-      "PPING_APP_LINK_ADD_DIALOG\020\003\022,\n(URL_MAPPI" +
-      "NG_APP_LINK_ADD_ADVANCED_DIALOG\020\004\022$\n URL" +
-      "_MAPPING_APP_LINK_EDIT_DIALOG\020\005\022&\n\"URL_M" +
-      "APPING_APP_LINK_DELETE_BUTTON\020\006\022$\n URL_M" +
-      "APPING_CHECK_MAPPING_BUTTON\020\007\022,\n(URL_MAP" +
-      "PING_OPEN_ANDROID_MANIFEST_BUTTON\020\010\022#\n\037U" +
-      "RL_MAPPING_ADD_TEST_URL_BUTTON\020\025\022\026\n\022CODE" +
-      "_INSERT_DIALOG\020\t\022$\n CODE_INSERT_DIALOG_I" +
-      "NSERT_BUTTON\020\n\022%\n!CODE_INSERT_DIALOG_LIS" +
-      "T_SELECTION\020\013\022\031\n\025CODE_INSERT_DIALOG_V2\020C" +
-      "\022\'\n#CODE_INSERT_DIALOG_INSERT_BUTTON_V2\020" +
-      "D\022(\n$CODE_INSERT_DIALOG_LIST_SELECTION_V" +
-      "2\020E\022\r\n\tDAL_PANEL\020\014\022$\n DAL_PANEL_BROWSE_K" +
-      "EYSTORE_BUTTON\020\r\022\035\n\031DAL_PANEL_GENERATE_B" +
-      "UTTON\020\016\022\031\n\025DAL_PANEL_SAVE_BUTTON\020\017\022\033\n\027DA" +
-      "L_PANEL_VERIFY_BUTTON\020\020\022\"\n\035DAL_PANEL_SMA" +
-      "RT_LOCK_CHECKBOX\020\310\001\0222\n-DAL_PANEL_SIGN_IN" +
-      "_URL_SAME_AS_DOMAIN_CHECKBOX\020\311\001\022\030\n\024APP_L" +
-      "INKS_TEST_PANEL\020\021\022)\n%APP_LINKS_TEST_PANE" +
-      "L_MODULE_SELECTION\020\022\022(\n$APP_LINKS_TEST_P" +
-      "ANEL_RUN_TEST_BUTTON\020\023\022 \n\034NEW_LINK_CREAT" +
-      "ION_SIDE_PANEL\020\024\022#\n\037NEW_LINK_CREATION_SI" +
-      "DE_PANEL_V2\020F\022\022\n\016OVERVIEW_TABLE\020\026\022,\n(OVE" +
-      "RVIEW_TABLE_FIX_ALL_APP_CHECKS_BUTTON\020\027\022" +
-      ",\n(OVERVIEW_TABLE_FIX_ALL_WEB_CHECKS_BUT" +
-      "TON\020\030\022\035\n\031OVERVIEW_TABLE_SEARCH_BOX\020\031\022\032\n\026" +
-      "OVERVIEW_TABLE_FILTERS\020\032\022\013\n\007DETAILS\020\033\022*\n" +
-      "&DETAILS_FIX_ONE_LINK_APP_CHECKS_BUTTON\020" +
-      "\034\022*\n&DETAILS_FIX_ONE_LINK_WEB_CHECKS_BUT" +
-      "TON\020\035\022\035\n\031DETAILS_RUN_CHECKS_BUTTON\020\036\022\016\n\n" +
-      "MANUAL_FIX\020\037\022\022\n\016MANUAL_FIX_ROW\020 \022%\n!FIX_" +
-      "WEB_CHECKS_CREATE_JSON_BUTTON\020!\022#\n\037FIX_W" +
-      "EB_CHECKS_SAVE_JSON_BUTTON\020\"\022\027\n\023FIX_WEB_" +
-      "CHECKS_PAGE\020$\022,\n(FIX_WEB_CHECKS_SINGLE_D" +
-      "OMAIN_DIFF_BUTTON\020%\022\016\n\nVALIDATION\020#\022\027\n\023F" +
-      "IX_ONE_DOMAIN_PAGE\020&\022.\n*FIX_ONE_DOMAIN_W" +
-      "EB_CHECKS_SAVE_JSON_BUTTON\020\'\022\036\n\032LAUNCH_A" +
-      "PP_LINKS_ASSISTANT\020(\022#\n\037PLAY_DYNAMIC_FIL" +
-      "TERS_INSPECTION\020)\0227\n3PLAY_DYNAMIC_FILTER" +
-      "S_INSPECTION_DISABLE_IN_SETTINGS\020*\0224\n0PL" +
+      "ICE_NAVIGATION\020\023\022\021\n\rDEVICE_EXPAND\020\024\022\024\n\020D" +
+      "EVICE_MAX_WIDTH\020\025\022\025\n\021DEVICE_MAX_HEIGHT\020\026" +
+      "\022\024\n\020DEVICE_SCROLL_TO\020\027\"\271\001\n\nDeviceType\022\027\n" +
+      "\023UNKNOWN_DEVICE_TYPE\020\000\022\t\n\005PHONE\020\001\022\n\n\006TAB" +
+      "LET\020\002\022\013\n\007DESKTOP\020\003\022\010\n\004WEAR\020\004\022\006\n\002TV\020\005\022\013\n\007" +
+      "GENERIC\020\006\022\n\n\006CUSTOM\020\007\022\016\n\nAUTOMOTIVE\020\010\022\025\n" +
+      "\021ADDITIONAL_DEVICE\020\t\022\024\n\020CANONICAL_DEVICE" +
+      "\020\n\022\006\n\002XR\020\013\"\330\005\n\022PreviewPickerValue\022 \n\034UNK" +
+      "NOWN_PREVIEW_PICKER_VALUE\020\000\022\035\n\031UNSUPPORT" +
+      "ED_OR_OPEN_ENDED\020\001\022\013\n\007CLEARED\020\002\022\023\n\017DEVIC" +
+      "E_REF_NONE\020\003\022\024\n\020DEVICE_REF_PHONE\020\004\022\027\n\023DE" +
+      "VICE_REF_FOLDABLE\020\005\022\025\n\021DEVICE_REF_TABLET" +
+      "\020\006\022\026\n\022DEVICE_REF_DESKTOP\020\007\022\017\n\013UNIT_PIXEL" +
+      "S\020\010\022\013\n\007UNIT_DP\020\t\022\030\n\024ORIENTATION_PORTRAIT" +
+      "\020\n\022\031\n\025ORIENTATION_LANDSCAPE\020\013\022\017\n\013DENSITY" +
+      "_LOW\020\014\022\022\n\016DENSITY_MEDIUM\020\r\022\020\n\014DENSITY_HI" +
+      "GH\020\016\022\022\n\016DENSITY_X_HIGH\020\017\022\023\n\017DENSITY_XX_H" +
+      "IGH\020\020\022\024\n\020DENSITY_XXX_HIGH\020\021\022\025\n\021UI_MODE_N" +
+      "OT_NIGHT\020\022\022\021\n\rUI_MODE_NIGHT\020\023\022\020\n\014SHAPE_N" +
+      "ORMAL\020\024\022\017\n\013SHAPE_ROUND\020\025\022\017\n\013CUTOUT_NONE\020" +
+      "\026\022\021\n\rCUTOUT_CORNER\020\027\022\021\n\rCUTOUT_DOUBLE\020\030\022" +
+      "\017\n\013CUTOUT_HOLE\020\031\022\017\n\013CUTOUT_TALL\020\032\022\026\n\022NAV" +
+      "IGATION_BUTTONS\020\033\022\026\n\022NAVIGATION_GESTURE\020" +
+      "\034\022\017\n\013EXPAND_NONE\020\035\022\023\n\017EXPAND_VERTICAL\020\036\022" +
+      "\025\n\021EXPAND_HORIZONTAL\020\037\022\022\n\016SCROLL_TO_NONE" +
+      "\020 \022\021\n\rSCROLL_TO_END\020!B\r\n\013action_info\"2\n\n" +
+      "PickerType\022\027\n\023UNKNOWN_PICKER_TYPE\020\000\022\013\n\007P" +
+      "REVIEW\020\001\"\223\010\n\022LayoutPaletteEvent\022-\n\004view\030" +
+      "\001 \001(\0132\033.android_studio.AndroidViewB\002(\001\022B" +
+      "\n\013view_option\030\002 \001(\0162-.android_studio.Lay" +
+      "outPaletteEvent.ViewOption\022D\n\016selected_g" +
+      "roup\030\003 \001(\0162,.android_studio.LayoutPalett" +
+      "eEvent.ViewGroup\0223\n\rsearch_option\030\004 \001(\0162" +
+      "\034.android_studio.SearchOption\022>\n\tview_ty" +
+      "pe\030\005 \001(\0162+.android_studio.LayoutPaletteE" +
+      "vent.ViewType\"U\n\010ViewType\022\025\n\021UNKNOWN_VIE" +
+      "W_TYPE\020\000\022\021\n\rICON_AND_NAME\020\001\022\016\n\nLARGE_ION" +
+      "S\020\002\022\017\n\013SMALL_ICONS\020\003\"\217\002\n\tViewGroup\022\021\n\rUN" +
+      "KNOWN_GROUP\020\000\022\n\n\006CUSTOM\020\001\022\016\n\nALL_GROUPS\020" +
+      "\002\022\013\n\007WIDGETS\020\003\022\010\n\004TEXT\020\004\022\013\n\007LAYOUTS\020\005\022\016\n" +
+      "\nCONTAINERS\020\006\022\n\n\006IMAGES\020\007\022\t\n\005DATES\020\010\022\017\n\013" +
+      "TRANSITIONS\020\t\022\014\n\010ADVANCED\020\n\022\n\n\006GOOGLE\020\013\022" +
+      "\n\n\006DESIGN\020\014\022\016\n\nAPP_COMPAT\020\r\022\013\n\007BUTTONS\020\016" +
+      "\022\n\n\006LEGACY\020\017\022\n\n\006COMMON\020\020\022\017\n\013ALL_RESULTS\020" +
+      "\021\022\013\n\007HELPERS\020\022\"\345\002\n\nViewOption\022\n\n\006NORMAL\020" +
+      "\000\022\021\n\rCUSTOM_OPTION\020\001\022\033\n\027HORIZONTAL_PROGR" +
+      "ESS_BAR\020\002\022\025\n\021DISCRETE_SEEK_BAR\020\003\022\023\n\017PLAI" +
+      "N_EDIT_TEXT\020\004\022\014\n\010PASSWORD\020\005\022\024\n\020PASSWORD_" +
+      "NUMERIC\020\006\022\t\n\005EMAIL\020\007\022\t\n\005PHONE\020\010\022\022\n\016POSTA" +
+      "L_ADDRESS\020\t\022\022\n\016MULTILINE_TEXT\020\n\022\017\n\013TIME_" +
+      "EDITOR\020\013\022\017\n\013DATE_EDITOR\020\014\022\n\n\006NUMBER\020\r\022\021\n" +
+      "\rSIGNED_NUMBER\020\016\022\022\n\016DECIMAL_NUMBER\020\017\022\034\n\030" +
+      "HORIZONTAL_LINEAR_LAYOUT\020\020\022\032\n\026VERTICAL_L" +
+      "INEAR_LAYOUT\020\021\"\303\002\n\032LayoutAttributeChange" +
+      "Event\0227\n\tattribute\030\001 \001(\0132 .android_studi" +
+      "o.AndroidAttributeB\002(\001\0223\n\rsearch_option\030" +
+      "\002 \001(\0162\034.android_studio.SearchOption\022F\n\tv" +
+      "iew_type\030\003 \001(\01623.android_studio.LayoutAt" +
+      "tributeChangeEvent.ViewType\022)\n\004view\030\004 \003(" +
+      "\0132\033.android_studio.AndroidView\"D\n\010ViewTy" +
+      "pe\022\025\n\021UNKNOWN_VIEW_TYPE\020\000\022\r\n\tINSPECTOR\020\001" +
+      "\022\022\n\016PROPERTY_TABLE\020\002\"\302\001\n\"LayoutFavoriteA" +
+      "ttributeChangeEvent\0223\n\005added\030\001 \001(\0132 .and" +
+      "roid_studio.AndroidAttributeB\002(\001\0225\n\007remo" +
+      "ved\030\002 \001(\0132 .android_studio.AndroidAttrib" +
+      "uteB\002(\001\0220\n\006active\030\003 \003(\0132 .android_studio" +
+      ".AndroidAttribute\"\374\021\n\021LayoutEditorEvent\022" +
+      "E\n\004type\030\001 \001(\01627.android_studio.LayoutEdi" +
+      "torEvent.LayoutEditorEventType\0224\n\005state\030" +
+      "\002 \001(\0132!.android_studio.LayoutEditorState" +
+      "B\002(\001\022C\n\rrender_result\030\003 \001(\0132(.android_st" +
+      "udio.LayoutEditorRenderResultB\002(\001\022=\n\rpal" +
+      "ette_event\030\004 \001(\0132\".android_studio.Layout" +
+      "PaletteEventB\002(\001\022N\n\026attribute_change_eve" +
+      "nt\030\005 \001(\0132*.android_studio.LayoutAttribut" +
+      "eChangeEventB\002(\001\022U\n\025favorite_change_even" +
+      "t\030\006 \001(\01322.android_studio.LayoutFavoriteA" +
+      "ttributeChangeEventB\002(\001\022<\n\020atf_audit_res" +
+      "ult\030\007 \001(\0132\036.android_studio.AtfAuditResul" +
+      "tB\002(\001\022A\n\023apply_atf_fix_event\030\010 \001(\0132 .and" +
+      "roid_studio.ApplyAtfFixEventB\002(\001\022I\n\027igno" +
+      "re_atf_result_event\030\t \001(\0132$.android_stud" +
+      "io.IgnoreAtfResultEventB\002(\001\022N\n\032undo_appl" +
+      "ied_atf_fix_event\030\n \001(\0132&.android_studio" +
+      ".UndoAppliedAtfFixEventB\002(\001\022J\n\027animation" +
+      "_preview_event\030\013 \001(\0132%.android_studio.An" +
+      "imationPreviewEventB\002(\001\022>\n\021visual_lint_e" +
+      "vent\030\014 \001(\0132\037.android_studio.VisualLintEv" +
+      "entB\002(\001\022W\n\036universal_problems_panel_even" +
+      "t\030\r \001(\0132+.android_studio.UniversalProble" +
+      "msPanelEventB\002(\001\0228\n\020editor_file_type\030\016 \001" +
+      "(\0162\036.android_studio.EditorFileType\"\203\n\n\025L" +
+      "ayoutEditorEventType\022\026\n\022UNKNOWN_EVENT_TY" +
+      "PE\020\000\022\n\n\006RENDER\020\001\022\013\n\007ZOOM_IN\020\002\022\014\n\010ZOOM_OU" +
+      "T\020\003\022\014\n\010ZOOM_FIT\020\004\022\017\n\013ZOOM_ACTUAL\020\005\022\025\n\021SH" +
+      "OW_PAN_AND_ZOOM\020\006\022\026\n\022SHOW_LINT_MESSAGES\020" +
+      "\007\022\020\n\014LINT_TOOLTIP\020\010\022\027\n\023RESTORE_ERROR_PAN" +
+      "EL\020\t\022\030\n\024MINIMIZE_ERROR_PANEL\020\n\022\027\n\023SHOW_D" +
+      "ESIGN_SURFACE\020\013\022\032\n\026SHOW_BLUEPRINT_SURFAC" +
+      "E\020\014\022\025\n\021SHOW_BOTH_SURFACE\020\r\022\026\n\022SWITCH_ORI" +
+      "ENTATION\020\016\022\021\n\rDEVICE_CHANGE\020\017\022\024\n\020API_LEV" +
+      "EL_CHANGE\020\020\022\020\n\014THEME_CHANGE\020\021\022\023\n\017LANGUAG" +
+      "E_CHANGE\020\022\022\024\n\020SHOW_CONSTRAINTS\020\023\022\024\n\020HIDE" +
+      "_CONSTRAINTS\020\024\022\027\n\023TURN_ON_AUTOCONNECT\020\025\022" +
+      "\030\n\024TURN_OFF_AUTOCONNECT\020\026\022\031\n\025CLEAR_ALL_C" +
+      "ONSTRAINTS\020\027\022\024\n\020INFER_CONSTRAINS\020\030\022\023\n\017DE" +
+      "FAULT_MARGINS\020\031\022\010\n\004PACK\020\032\022\t\n\005ALIGN\020\033\022\032\n\026" +
+      "ADD_VERTICAL_GUIDELINE\020\034\022\034\n\030ADD_HORIZONT" +
+      "AL_GUIDELINE\020\035\022\020\n\014SHOW_PALETTE\020\036\022\020\n\014HIDE" +
+      "_PALETTE\020\037\022\032\n\026DROP_VIEW_FROM_PALETTE\020 \022\024" +
+      "\n\020ATTRIBUTE_CHANGE\020!\022\023\n\017FAVORITE_CHANGE\020" +
+      "\"\022\024\n\020SELECT_TEXT_MODE\020#\022\025\n\021SELECT_SPLIT_" +
+      "MODE\020$\022\026\n\022SELECT_VISUAL_MODE\020%\022\"\n\036OPEN_M" +
+      "OTION_LAYOUT_EDITOR_MODE\020&\022\"\n\036SHOW_LAYOU" +
+      "T_VISUALIZATION_TOOL\020\'\022\"\n\036HIDE_LAYOUT_VI" +
+      "SUALIZATION_TOOL\020(\022\022\n\016ADD_CONSTRAINT\020)\022\025" +
+      "\n\021DELETE_CONSTRAINT\020*\022\020\n\014INFLATE_ONLY\020+\022" +
+      "\017\n\013RENDER_ONLY\020,\022\033\n\027ENABLE_LAYOUTLIB_NAT" +
+      "IVE\020-\022\034\n\030DISABLE_LAYOUTLIB_NATIVE\020.\022\024\n\020A" +
+      "TF_AUDIT_RESULT\020/\022\021\n\rAPPLY_ATF_FIX\0200\022\025\n\021" +
+      "IGNORE_ATF_RESULT\0201\022\030\n\024UNDO_APPLIED_ATF_" +
+      "FIX\0202\022\025\n\021ANIMATION_PREVIEW\0203\022\017\n\013VISUAL_L" +
+      "INT\0204\022\034\n\030UNIVERSAL_PROBLEMS_PANEL\0205\022\025\n\021C" +
+      "OMPOSE_FILE_OPEN\0206\022\024\n\020NATIVE_MEMORY_GC\0207" +
+      "\"\344\013\n\016NavEditorEvent\022?\n\004type\030\001 \001(\01621.andr" +
+      "oid_studio.NavEditorEvent.NavEditorEvent" +
+      "Type\0225\n\006source\030\002 \001(\0162%.android_studio.Na" +
+      "vEditorEvent.Source\022:\n\rproperty_info\030\003 \001" +
+      "(\0132\037.android_studio.NavPropertyInfoB\002(\001\022" +
+      "6\n\013action_info\030\004 \001(\0132\035.android_studio.Na" +
+      "vActionInfoB\002(\001\022@\n\020destination_info\030\005 \001(" +
+      "\0132\".android_studio.NavDestinationInfoB\002(" +
+      "\001\0226\n\013schema_info\030\006 \001(\0132\035.android_studio." +
+      "NavSchemaInfoB\002(\001\0228\n\010contents\030\007 \001(\0132\".an" +
+      "droid_studio.NavigationContentsB\002(\001\022:\n\004m" +
+      "ode\030\010 \001(\0162,.android_studio.NavEditorEven" +
+      "t.NavEditorMode\"\250\006\n\022NavEditorEventType\022\026" +
+      "\n\022UNKNOWN_EVENT_TYPE\020\000\022\r\n\tOPEN_FILE\020\001\022\031\n" +
+      "\021SELECT_DESIGN_TAB\020\002\032\002\010\001\022\026\n\016SELECT_XML_T" +
+      "AB\020\003\032\002\010\001\022\021\n\rCREATE_ACTION\020\004\022\017\n\013EDIT_ACTI" +
+      "ON\020\005\022\023\n\017CREATE_ARGUMENT\020\006\022\021\n\rEDIT_ARGUME" +
+      "NT\020$\022\024\n\020CREATE_DEEP_LINK\020\007\022\022\n\016EDIT_DEEP_" +
+      "LINK\020%\022\023\n\017CHANGE_PROPERTY\020\010\022\023\n\017ADD_DESTI" +
+      "NATION\020\t\022\023\n\017CREATE_FRAGMENT\020\n\022\017\n\013ADD_INC" +
+      "LUDE\020\013\022\027\n\023CREATE_NESTED_GRAPH\020\014\022\021\n\rMOVE_" +
+      "TO_GRAPH\020&\022\023\n\017ACTIVATE_LAYOUT\020\r\022\022\n\016ACTIV" +
+      "ATE_CLASS\020\016\022\023\n\017ACTIVATE_NESTED\020\017\022\024\n\020ACTI" +
+      "VATE_INCLUDE\020\020\022\025\n\021EXIT_NESTED_GRAPH\020\021\022\031\n" +
+      "\025SET_START_DESTINATION\020\022\022\020\n\014AUTO_ARRANGE" +
+      "\020\023\022\030\n\024POSITION_DESTINATION\020\024\022\027\n\023RESTORE_" +
+      "ERROR_PANEL\020\025\022\030\n\024MINIMIZE_ERROR_PANEL\020\026\022" +
+      "\026\n\022DELETE_DESTINATION\020\027\022\022\n\016DELETE_INCLUD" +
+      "E\020\030\022\021\n\rDELETE_NESTED\020\031\022\021\n\rDELETE_ACTION\020" +
+      "\032\022\023\n\017DELETE_DEEPLINK\020\033\022\023\n\017DELETE_ARGUMEN" +
+      "T\020\034\022\022\n\016SCHEMA_CREATED\020\035\022\017\n\007ZOOM_IN\020\036\032\002\010\001" +
+      "\022\020\n\010ZOOM_OUT\020\037\032\002\010\001\022\020\n\010ZOOM_FIT\020 \032\002\010\001\022\007\n\003" +
+      "CUT\020!\022\010\n\004COPY\020\"\022\t\n\005PASTE\020#\"[\n\rNavEditorM" +
+      "ode\022\020\n\014UNKNOWN_MODE\020\000\022\024\n\020VISUAL_ONLY_MOD" +
+      "E\020\001\022\016\n\nSPLIT_MODE\020\002\022\022\n\016TEXT_ONLY_MODE\020\003\"" +
+      "n\n\006Source\022\013\n\007UNKNOWN\020\000\022\013\n\007TOOLBAR\020\001\022\022\n\016D" +
+      "ESIGN_SURFACE\020\002\022\026\n\022PROPERTY_INSPECTOR\020\003\022" +
+      "\014\n\010SHORTCUT\020\004\022\020\n\014CONTEXT_MENU\020\005\"\207\006\n\017NavP" +
+      "ropertyInfo\022:\n\010property\030\001 \001(\0162(.android_" +
+      "studio.NavPropertyInfo.Property\022?\n\016conta" +
+      "ining_tag\030\002 \001(\0162\'.android_studio.NavProp" +
+      "ertyInfo.TagType\022\021\n\twas_empty\030\003 \001(\010\"\271\003\n\010" +
+      "Property\022\013\n\007UNKNOWN\020\000\022\n\n\006CUSTOM\020\001\022\n\n\006ACT" +
+      "ION\020\002\022\014\n\010ARG_TYPE\020\003\022\017\n\013AUTO_VERIFY\020\004\022\014\n\010" +
+      "UNUSED_1\020\005\022\010\n\004DATA\020\006\022\020\n\014DATA_PATTERN\020\007\022\024" +
+      "\n\020DEFAULT_NAV_HOST\020\010\022\021\n\rDEFAULT_VALUE\020\t\022" +
+      "\017\n\013DESTINATION\020\n\022\016\n\nENTER_ANIM\020\013\022\r\n\tEXIT" +
+      "_ANIM\020\014\022\t\n\005GRAPH\020\r\022\006\n\002ID\020\016\022\t\n\005LABEL\020\017\022\014\n" +
+      "\010UNUSED_2\020\020\022\025\n\021LAUNCH_SINGLE_TOP\020\021\022\010\n\004NA" +
+      "ME\020\022\022\r\n\tNAV_GRAPH\020\023\022\014\n\010NULLABLE\020\024\022\022\n\016POP" +
+      "_ENTER_ANIM\020\025\022\021\n\rPOP_EXIT_ANIM\020\026\022\r\n\tPOP_" +
+      "UP_TO\020\027\022\027\n\023POP_UP_TO_INCLUSIVE\020\030\022\025\n\021STAR" +
+      "T_DESTINATION\020\031\022\007\n\003URI\020\032\022\r\n\tMIME_TYPE\020\033\"" +
+      "\247\001\n\007TagType\022\017\n\013UNKNOWN_TAG\020\000\022\016\n\nCUSTOM_T" +
+      "AG\020\001\022\016\n\nACTION_TAG\020\002\022\020\n\014DEEPLINK_TAG\020\003\022\020" +
+      "\n\014FRAGMENT_TAG\020\004\022\020\n\014ACTIVITY_TAG\020\005\022\022\n\016NA" +
+      "VIGATION_TAG\020\006\022\017\n\013INCLUDE_TAG\020\007\022\020\n\014ARGUM" +
+      "ENT_TAG\020\010\"\200\002\n\rNavActionInfo\0226\n\004type\030\001 \001(" +
+      "\0162(.android_studio.NavActionInfo.ActionT" +
+      "ype\022\017\n\007has_pop\030\002 \001(\010\022\021\n\tinclusive\030\003 \001(\010\022" +
+      "\031\n\021count_from_source\030\004 \001(\r\022\034\n\024count_to_d" +
+      "estination\030\005 \001(\r\022\022\n\ncount_same\030\006 \001(\r\"F\n\n" +
+      "ActionType\022\013\n\007UNKNOWN\020\000\022\013\n\007REGULAR\020\001\022\010\n\004" +
+      "EXIT\020\002\022\n\n\006GLOBAL\020\003\022\010\n\004SELF\020\004\"\304\001\n\022NavDest" +
+      "inationInfo\022@\n\004type\030\001 \001(\01622.android_stud" +
+      "io.NavDestinationInfo.DestinationType\022\021\n" +
+      "\thas_class\030\002 \001(\010\022\022\n\nhas_layout\030\003 \001(\010\"E\n\017" +
+      "DestinationType\022\013\n\007UNKNOWN\020\000\022\014\n\010FRAGMENT" +
+      "\020\001\022\014\n\010ACTIVITY\020\002\022\t\n\005OTHER\020\003\"w\n\rNavSchema" +
+      "Info\022\031\n\021custom_navigators\030\001 \001(\r\022\023\n\013custo" +
+      "m_tags\030\002 \001(\r\022\033\n\023custom_destinations\030\003 \001(" +
+      "\r\022\031\n\021custom_attributes\030\004 \001(\r\"\364\001\n\022Navigat" +
+      "ionContents\022\021\n\tfragments\030\001 \001(\r\022\022\n\nactivi" +
+      "ties\030\002 \001(\r\022\033\n\023custom_destinations\030\003 \001(\r\022" +
+      "\027\n\017regular_actions\030\004 \001(\r\022\024\n\014exit_actions" +
+      "\030\005 \001(\r\022\026\n\016global_actions\030\006 \001(\r\022\024\n\014self_a" +
+      "ctions\030\n \001(\r\022\020\n\010includes\030\007 \001(\r\022\025\n\rnested" +
+      "_graphs\030\010 \001(\r\022\024\n\014placeholders\030\t \001(\r\"\345\002\n\020" +
+      "NavSafeArgsEvent\022D\n\revent_context\030\001 \001(\0162" +
+      "-.android_studio.NavSafeArgsEvent.EventC" +
+      "ontext\022N\n\020project_metadata\030\002 \001(\01320.andro" +
+      "id_studio.NavSafeArgsEvent.ProjectMetada" +
+      "taB\002(\001\032_\n\017ProjectMetadata\022\024\n\014module_coun" +
+      "t\030\001 \001(\r\022\031\n\021java_plugin_count\030\002 \001(\r\022\033\n\023ko" +
+      "tlin_plugin_count\030\003 \001(\r\"Z\n\014EventContext\022" +
+      "\031\n\025UNKNOWN_EVENT_CONTEXT\020\000\022\026\n\022SYNC_EVENT" +
+      "_CONTEXT\020\001\022\027\n\023BUILD_EVENT_CONTEXT\020\002\"\303)\n\026" +
+      "AppLinksAssistantEvent\022\022\n\nproject_id\030\001 \001" +
+      "(\t\022\016\n\006app_id\030\002 \001(\t\022H\n\014event_source\030\003 \001(\016" +
+      "22.android_studio.AppLinksAssistantEvent" +
+      ".EventSource\022F\n\013event_state\030\004 \001(\01621.andr" +
+      "oid_studio.AppLinksAssistantEvent.EventS" +
+      "tate\022\032\n\022existing_app_links\030\005 \001(\010\022%\n\035assi" +
+      "stant_panel_open_duration\030\006 \001(\003\022K\n\022app_l" +
+      "ink_path_type\030\007 \001(\0162/.android_studio.App" +
+      "LinksAssistantEvent.PathType\022\033\n\023new_acti" +
+      "vity_linked\030\010 \001(\010\022\027\n\017new_host_linked\030\t \001" +
+      "(\010\022\026\n\016raw_project_id\030\n \001(\t\022X\n\022validation" +
+      "_summary\030\013 \001(\01328.android_studio.AppLinks" +
+      "AssistantEvent.ValidationSummaryB\002(\001\022U\n\021" +
+      "intent_filter_fix\030\014 \001(\01326.android_studio" +
+      ".AppLinksAssistantEvent.IntentFilterFixB" +
+      "\002(\001\022S\n\022link_filter_option\030\r \001(\01627.androi" +
+      "d_studio.AppLinksAssistantEvent.LinkFilt" +
+      "erOption\022L\n\014links_record\030\016 \001(\01322.android" +
+      "_studio.AppLinksAssistantEvent.LinksReco" +
+      "rdB\002(\001\022O\n\030service_deprecation_info\030\017 \001(\013" +
+      "2).android_studio.DevServiceDeprecationI" +
+      "nfoB\002(\001\032\355\002\n\021ValidationSummary\022\026\n\016total_c" +
+      "s_links\030\001 \001(\003\022\034\n\024total_valid_cs_links\030\002 " +
+      "\001(\003\022\027\n\017total_app_links\030\003 \001(\003\022\035\n\025total_va" +
+      "lid_app_links\030\004 \001(\003\022\"\n\032app_links_app_che" +
+      "ck_failed\030\005 \001(\003\022\"\n\032app_links_web_check_f" +
+      "ailed\030\006 \001(\003\022*\n\"app_links_google_ads_poli" +
+      "cy_failed\030\007 \001(\003\022\025\n\rtotal_domains\030\010 \001(\003\022 " +
+      "\n\030domains_web_check_failed\030\t \001(\003\022!\n\031vali" +
+      "dation_runtime_millis\030\n \001(\004\022\032\n\022dal_apis_" +
+      "consented\030\013 \001(\010\032g\n\017IntentFilterFix\022\023\n\013to" +
+      "tal_links\030\001 \001(\003\022\037\n\027num_broken_links_befo" +
+      "re\030\002 \001(\003\022\036\n\026num_broken_links_after\030\003 \001(\003" +
+      "\032\304\005\n\013LinksRecord\022\032\n\022anonymized_schemes\030\001" +
+      " \003(\t\022\023\n\013raw_schemes\030\002 \003(\t\022\030\n\020anonymized_" +
+      "hosts\030\003 \003(\t\022\021\n\traw_hosts\030\004 \003(\t\022\030\n\020anonym" +
+      "ized_paths\030\005 \003(\t\022\021\n\traw_paths\030\006 \003(\t\022S\n\np" +
+      "ath_types\030\007 \003(\0162;.android_studio.AppLink" +
+      "sAssistantEvent.LinksRecord.PathTypeB\002\020\001" +
+      "\022\\\n\020interaction_type\030\010 \001(\0162B.android_stu" +
+      "dio.AppLinksAssistantEvent.LinksRecord.I" +
+      "nteractionType\"\216\001\n\010PathType\022\031\n\025PATH_TYPE" +
+      "_UNSPECIFIED\020\000\022\010\n\004PATH\020\001\022\020\n\014PATH_PATTERN" +
+      "\020\002\022\017\n\013PATH_PREFIX\020\003\022\016\n\nPATH_EMPTY\020\004\022\017\n\013P" +
+      "ATH_SUFFIX\020\005\022\031\n\025PATH_ADVANCED_PATTERN\020\006\"" +
+      "\345\001\n\017InteractionType\022 \n\034INTERACTION_TYPE_" +
+      "UNSPECIFIED\020\000\022\036\n\032BROKEN_LINK_IN_DETAIL_P" +
+      "AGE\020\001\022\032\n\026BROKEN_LINK_AUTO_FIXED\020\002\022\036\n\032BRO" +
+      "KEN_LINK_MANUALLY_FIXED\020\003\022\024\n\020NEW_LINK_CR" +
+      "EATED\020\004\022\037\n\033BROKEN_LINK_MANUAL_FIX_PAGE\020\005" +
+      "\022\035\n\031VALID_LINK_IN_DETAIL_PAGE\020\006\"\206\030\n\013Even" +
+      "tSource\022\030\n\024ASSISTANT_SIDE_PANEL\020\001\022\025\n\021URL" +
+      "_MAPPING_PANEL\020\002\022#\n\037URL_MAPPING_APP_LINK" +
+      "_ADD_DIALOG\020\003\022,\n(URL_MAPPING_APP_LINK_AD" +
+      "D_ADVANCED_DIALOG\020\004\022$\n URL_MAPPING_APP_L" +
+      "INK_EDIT_DIALOG\020\005\022&\n\"URL_MAPPING_APP_LIN" +
+      "K_DELETE_BUTTON\020\006\022$\n URL_MAPPING_CHECK_M" +
+      "APPING_BUTTON\020\007\022,\n(URL_MAPPING_OPEN_ANDR" +
+      "OID_MANIFEST_BUTTON\020\010\022#\n\037URL_MAPPING_ADD" +
+      "_TEST_URL_BUTTON\020\025\022\026\n\022CODE_INSERT_DIALOG" +
+      "\020\t\022$\n CODE_INSERT_DIALOG_INSERT_BUTTON\020\n" +
+      "\022%\n!CODE_INSERT_DIALOG_LIST_SELECTION\020\013\022" +
+      "\031\n\025CODE_INSERT_DIALOG_V2\020C\022\'\n#CODE_INSER" +
+      "T_DIALOG_INSERT_BUTTON_V2\020D\022(\n$CODE_INSE" +
+      "RT_DIALOG_LIST_SELECTION_V2\020E\022\r\n\tDAL_PAN" +
+      "EL\020\014\022$\n DAL_PANEL_BROWSE_KEYSTORE_BUTTON" +
+      "\020\r\022\035\n\031DAL_PANEL_GENERATE_BUTTON\020\016\022\031\n\025DAL" +
+      "_PANEL_SAVE_BUTTON\020\017\022\033\n\027DAL_PANEL_VERIFY" +
+      "_BUTTON\020\020\022\"\n\035DAL_PANEL_SMART_LOCK_CHECKB" +
+      "OX\020\310\001\0222\n-DAL_PANEL_SIGN_IN_URL_SAME_AS_D" +
+      "OMAIN_CHECKBOX\020\311\001\022\030\n\024APP_LINKS_TEST_PANE" +
+      "L\020\021\022)\n%APP_LINKS_TEST_PANEL_MODULE_SELEC" +
+      "TION\020\022\022(\n$APP_LINKS_TEST_PANEL_RUN_TEST_" +
+      "BUTTON\020\023\022 \n\034NEW_LINK_CREATION_SIDE_PANEL" +
+      "\020\024\022#\n\037NEW_LINK_CREATION_SIDE_PANEL_V2\020F\022" +
+      "\022\n\016OVERVIEW_TABLE\020\026\022,\n(OVERVIEW_TABLE_FI" +
+      "X_ALL_APP_CHECKS_BUTTON\020\027\022,\n(OVERVIEW_TA" +
+      "BLE_FIX_ALL_WEB_CHECKS_BUTTON\020\030\022\035\n\031OVERV" +
+      "IEW_TABLE_SEARCH_BOX\020\031\022\032\n\026OVERVIEW_TABLE" +
+      "_FILTERS\020\032\022\013\n\007DETAILS\020\033\022*\n&DETAILS_FIX_O" +
+      "NE_LINK_APP_CHECKS_BUTTON\020\034\022*\n&DETAILS_F" +
+      "IX_ONE_LINK_WEB_CHECKS_BUTTON\020\035\022\035\n\031DETAI" +
+      "LS_RUN_CHECKS_BUTTON\020\036\022\016\n\nMANUAL_FIX\020\037\022\022" +
+      "\n\016MANUAL_FIX_ROW\020 \022%\n!FIX_WEB_CHECKS_CRE" +
+      "ATE_JSON_BUTTON\020!\022#\n\037FIX_WEB_CHECKS_SAVE" +
+      "_JSON_BUTTON\020\"\022\027\n\023FIX_WEB_CHECKS_PAGE\020$\022" +
+      ",\n(FIX_WEB_CHECKS_SINGLE_DOMAIN_DIFF_BUT" +
+      "TON\020%\022\016\n\nVALIDATION\020#\022\027\n\023FIX_ONE_DOMAIN_" +
+      "PAGE\020&\022.\n*FIX_ONE_DOMAIN_WEB_CHECKS_SAVE" +
+      "_JSON_BUTTON\020\'\022\036\n\032LAUNCH_APP_LINKS_ASSIS" +
+      "TANT\020(\022#\n\037PLAY_DYNAMIC_FILTERS_INSPECTIO" +
+      "N\020)\0227\n3PLAY_DYNAMIC_FILTERS_INSPECTION_D" +
+      "ISABLE_IN_SETTINGS\020*\0224\n0PLAY_DYNAMIC_FIL" +
+      "TERS_INSPECTION_DISABLE_FOR_FILE\020+\0223\n/PL" +
       "AY_DYNAMIC_FILTERS_INSPECTION_DISABLE_FO" +
-      "R_FILE\020+\0223\n/PLAY_DYNAMIC_FILTERS_INSPECT" +
-      "ION_DISABLE_FOR_TAG\020,\022\035\n\031DOMAIN_FAILURE_" +
-      "INSPECTION\020-\0221\n-DOMAIN_FAILURE_INSPECTIO" +
-      "N_DISABLE_IN_SETTINGS\020.\022.\n*DOMAIN_FAILUR" +
-      "E_INSPECTION_DISABLE_FOR_FILE\020/\022-\n)DOMAI" +
-      "N_FAILURE_INSPECTION_DISABLE_FOR_TAG\0200\022\025" +
-      "\n\021ADD_URL_DIALOG_V2\0201\022\017\n\013ADD_JSON_V2\0202\022\024" +
-      "\n\020TEST_APP_LINK_V2\0203\022\014\n\010OVERVIEW\0204\022\016\n\nIS" +
-      "SUES_TAB\0205\022\027\n\023CREATE_NEW_LINK_TAB\0206\022\016\n\nS" +
-      "EARCH_TAB\0207\022\"\n\036SERVICES_COMPATIBILITY_WA" +
-      "RNING\0208\0220\n,SERVICES_COMPATIBILITY_WARNIN" +
-      "G_UPDATE_BUTTON\0209\0223\n/SERVICES_COMPATIBIL" +
-      "ITY_WARNING_MORE_INFO_BUTTON\020:\022$\n CODE_I" +
-      "NSERT_DIALOG_GEMINI_BUTTON\020;\022%\n!DLLA_APP" +
-      "_SCREEN_OPEN_CONFIRMATION\020<\022\036\n\032MISSING_U" +
-      "RL_OVERVIEW_TABLE\020=\022-\n)MISSING_URL_OVERV" +
-      "IEW_TABLE_DETAILS_BUTTON\020>\0228\n4MISSING_UR" +
-      "L_OVERVIEW_TABLE_FIX_ALL_APP_CHECKS_BUTT" +
-      "ON\020?\0228\n4MISSING_URL_OVERVIEW_TABLE_FIX_A" +
-      "LL_WEB_CHECKS_BUTTON\020@\022)\n%MISSING_URL_OV" +
-      "ERVIEW_TABLE_SEARCH_BOX\020A\022&\n\"MISSING_URL" +
-      "_OVERVIEW_TABLE_FILTERS\020B\022\024\n\020MISSING_URL" +
-      "S_TAB\020G\022$\n MISSING_URLS_CSV_SOURCE_SELEC" +
-      "TED\020H\022\"\n\036MISSING_URLS_CSV_IMPORT_BUTTON\020" +
-      "I\022)\n%MISSING_URLS_CSV_RECENT_FILE_SELECT" +
-      "OR\020J\022.\n*MISSING_URLS_CSV_FIX_ALL_APP_CHE" +
-      "CKS_BUTTON\020K\022.\n*MISSING_URLS_CSV_FIX_ALL" +
-      "_WEB_CHECKS_BUTTON\020L\022(\n$MISSING_URLS_CSV" +
-      "_URL_DETAILS_CLICKED\020M\022\'\n#MISSING_URLS_M" +
-      "ANUAL_SOURCE_SELECTED\020N\022\"\n\036MISSING_URLS_" +
-      "MANUAL_URLS_ADDED\020O\0221\n-MISSING_URLS_MANU" +
-      "AL_FIX_ALL_APP_CHECKS_BUTTON\020P\0221\n-MISSIN" +
-      "G_URLS_MANUAL_FIX_ALL_WEB_CHECKS_BUTTON\020" +
-      "Q\022+\n\'MISSING_URLS_MANUAL_URL_DETAILS_CLI" +
-      "CKED\020R\"=\n\nEventState\022\n\n\006OPENED\020\001\022\r\n\tCOMP" +
-      "LETED\020\002\022\n\n\006FAILED\020\003\022\010\n\004EXIT\020\004\"7\n\010PathTyp" +
-      "e\022\010\n\004PATH\020\001\022\017\n\013PATH_PREFIX\020\002\022\020\n\014PATH_PAT" +
-      "TERN\020\003\"O\n\020LinkFilterOption\022\013\n\007UNKNOWN\020\000\022" +
-      "\010\n\004NONE\020\001\022\023\n\017MANIFEST_ISSUES\020\002\022\017\n\013JSON_I" +
-      "SSUES\020\003\"\206\001\n\021AdbAssistantStats\022:\n\007trigger" +
-      "\030\001 \001(\0162).android_studio.AdbAssistantStat" +
-      "s.Trigger\"5\n\007Trigger\022\025\n\021NO_RUNNING_DEVIC" +
-      "E\020\001\022\023\n\017DONT_SEE_DEVICE\020\002\"\266\002\n\022CpuProfilin" +
-      "gConfig\0225\n\004type\030\001 \001(\0162\'.android_studio.C" +
-      "puProfilingConfig.Type\0225\n\004mode\030\002 \001(\0162\'.a" +
-      "ndroid_studio.CpuProfilingConfig.Mode\022\022\n" +
-      "\nsize_limit\030\003 \001(\r\022\027\n\017sample_interval\030\004 \001" +
-      "(\r\"L\n\004Type\022\020\n\014UNKNOWN_TYPE\020\000\022\007\n\003ART\020\001\022\017\n" +
-      "\013SIMPLE_PERF\020\002\022\n\n\006ATRACE\020\003\022\014\n\010PERFETTO\020\004" +
-      "\"7\n\004Mode\022\020\n\014UNKNOWN_MODE\020\000\022\013\n\007SAMPLED\020\001\022" +
-      "\020\n\014INSTRUMENTED\020\002\"_\n\033CpuStartupProfiling" +
-      "Metadata\022@\n\020profiling_config\030\001 \001(\0132\".and" +
-      "roid_studio.CpuProfilingConfigB\002(\001\"\212\001\n\025C" +
-      "puApiTracingMetadata\022\024\n\014use_sampling\030\001 \001" +
-      "(\010\022\026\n\016arg_trace_path\030\002 \001(\010\022\027\n\017arg_buffer" +
-      "_size\030\003 \001(\005\022\021\n\targ_flags\030\004 \001(\005\022\027\n\017arg_in" +
-      "terval_us\030\005 \001(\005\"\377\014\n\022CpuCaptureMetadata\022H" +
-      "\n\016capture_status\030\001 \001(\01620.android_studio." +
-      "CpuCaptureMetadata.CaptureStatus\022\033\n\023capt" +
-      "ure_duration_ms\030\002 \001(\004\022\032\n\022record_duration" +
-      "_ms\030\003 \001(\004\022\035\n\025trace_file_size_bytes\030\004 \001(\r" +
-      "\022\027\n\017parsing_time_ms\030\005 \001(\004\022@\n\020profiling_c" +
-      "onfig\030\006 \001(\0132\".android_studio.CpuProfilin" +
-      "gConfigB\002(\001\022\034\n\024art_stop_timeout_sec\030\007 \001(" +
-      "\005\022\030\n\020stopping_time_ms\030\010 \001(\005\022!\n\031has_compo" +
-      "se_tracing_nodes\030\t \001(\010\022Z\n\030cpu_profiler_e" +
-      "ntry_point\030\n \001(\01628.android_studio.CpuCap" +
-      "tureMetadata.CpuProfilerEntryPoint\"\363\007\n\rC" +
-      "aptureStatus\022\022\n\016UNKNOWN_STATUS\020\000\022\013\n\007SUCC" +
-      "ESS\020\001\022\036\n\026STOP_CAPTURING_FAILURE\020\002\032\002\010\001\022\027\n" +
-      "\017PARSING_FAILURE\020\003\032\002\010\001\022\030\n\024USER_ABORTED_P" +
-      "ARSING\020\004\022\032\n\022PREPROCESS_FAILURE\020\005\032\002\010\001\022\"\n\036" +
-      "STOP_FAILED_NO_GOING_PROFILING\020\006\022 \n\034STOP" +
-      "_FAILED_APP_PROCESS_DIED\020\007\022\037\n\033STOP_FAILE" +
-      "D_APP_PID_CHANGED\020\010\022%\n!STOP_FAILED_PROFI" +
-      "LER_PROCESS_DIED\020\t\022#\n\037STOP_FAILED_STOP_C" +
-      "OMMAND_FAILED\020\n\022*\n&STOP_FAILED_STILL_PRO",
-      "FILING_AFTER_STOP\020\013\022$\n STOP_FAILED_CANNO" +
-      "T_START_WAITING\020\014\022\034\n\030STOP_FAILED_WAIT_TI" +
-      "MEOUT\020\r\022\033\n\027STOP_FAILED_WAIT_FAILED\020\016\022&\n\"" +
-      "STOP_FAILED_CANNOT_READ_WAIT_EVENT\020\017\022 \n\034" +
-      "STOP_FAILED_CANNOT_COPY_FILE\020\020\022 \n\034STOP_F" +
-      "AILED_CANNOT_FORM_FILE\020\021\022 \n\034STOP_FAILED_" +
-      "CANNOT_READ_FILE\020\022\022\037\n\033PARSING_FAILED_PAT" +
-      "H_INVALID\020\023\022\035\n\031PARSING_FAILED_READ_ERROR" +
-      "\020\024\022!\n\035PARSING_FAILED_PARSER_UNKNOWN\020\025\022$\n" +
-      " PARSING_FAILED_FILE_HEADER_ERROR\020\026\022\037\n\033P" +
-      "ARSING_FAILED_PARSER_ERROR\020\027\022 \n\034PARSING_" +
-      "FAILED_CAUSE_UNKNOWN\020\030\022+\n\'PREPROCESS_FAI" +
-      "LED_SIMPLEPERF_EMPTY_FILE\020\031\022/\n+PREPROCES" +
-      "S_FAILED_SIMPLEPERF_ERRORS_AT_EXIT\020\032\022)\n%" +
-      "PREPROCESS_FAILED_SIMPLEPERF_IO_ERROR\020\033\022" +
-      "/\n+PREPROCESS_FAILED_SIMPLEPERF_FAILED_T" +
-      "O_WAIT\020\034\"\276\001\n\025CpuProfilerEntryPoint\022\013\n\007UN" +
-      "KNOWN\020\000\022\017\n\013CPU_MONITOR\020\001\022\025\n\021STARTUP_PROF" +
-      "ILING\020\002\022\033\n\027ENERGY_DEPRECATION_LINK\020\003\022\035\n\031" +
-      "ONGOING_SESSION_SELECTION\020\004\022#\n\037CHILD_STA" +
-      "GE_BACK_BTN_OR_FAILURE\020\005\022\017\n\013ENERGY_TASK\020" +
-      "\006\"\273\003\n\026CpuImportTraceMetadata\022J\n\rimport_s" +
-      "tatus\030\001 \001(\01623.android_studio.CpuImportTr" +
-      "aceMetadata.ImportStatus\022E\n\ntechnology\030\002" +
-      " \001(\01621.android_studio.CpuImportTraceMeta" +
-      "data.Technology\022!\n\031has_compose_tracing_n" +
-      "odes\030\003 \001(\010\"e\n\014ImportStatus\022!\n\035UNDEFINED_" +
-      "IMPORT_TRACE_STATUS\020\000\022\030\n\024IMPORT_TRACE_SU" +
-      "CCESS\020\001\022\030\n\024IMPORT_TRACE_FAILURE\020\002\"\203\001\n\nTe" +
-      "chnology\022\026\n\022UNKNOWN_TECHNOLOGY\020\000\022\022\n\016ART_" +
-      "TECHNOLOGY\020\001\022\031\n\025SIMPLEPERF_TECHNOLOGY\020\002\022" +
-      "\025\n\021ATRACE_TECHNOLOGY\020\003\022\027\n\023PERFETTO_TECHN" +
-      "OLOGY\020\004\"\317\003\n\016FilterMetadata\0228\n\013active_vie" +
-      "w\030\001 \001(\0162#.android_studio.FilterMetadata." +
-      "View\022\025\n\rfeatures_used\030\002 \001(\004\022\030\n\020matched_e" +
-      "lements\030\003 \001(\r\022\026\n\016total_elements\030\004 \001(\r\022\025\n" +
-      "\rsearch_length\030\005 \001(\r\"\327\001\n\004View\022\027\n\023UNKNOWN" +
-      "_FILTER_VIEW\020\000\022\020\n\014CPU_TOP_DOWN\020\001\022\021\n\rCPU_" +
-      "BOTTOM_UP\020\002\022\023\n\017CPU_FLAME_CHART\020\003\022\022\n\016CPU_" +
-      "CALL_CHART\020\004\022\022\n\016MEMORY_PACKAGE\020\005\022\020\n\014MEMO" +
-      "RY_CLASS\020\006\022\024\n\020MEMORY_CALLSTACK\020\007\022\023\n\017NETW" +
-      "ORK_THREADS\020\010\022\027\n\023NETWORK_CONNECTIONS\020\t\"I" +
-      "\n\rFeaturesFlags\022\027\n\023UNSET_FEATURE_FLAGS\020\000" +
-      "\022\016\n\nMATCH_CASE\020\001\022\017\n\013MATCH_REGEX\020\002\"\332\002\n\037Pr" +
-      "ofilerSessionCreationMetaData\022Q\n\014created" +
-      "_type\030\001 \001(\0162;.android_studio.ProfilerSes" +
-      "sionCreationMetaData.SessionType\022W\n\017crea" +
-      "tion_source\030\002 \001(\0162>.android_studio.Profi" +
-      "lerSessionCreationMetaData.CreationSourc" +
-      "e\"Y\n\013SessionType\022\023\n\017UNKNOWN_SESSION\020\000\022\020\n" +
-      "\014FULL_SESSION\020\001\022\022\n\016MEMORY_CAPTURE\020\002\022\017\n\013C" +
-      "PU_CAPTURE\020\003\"0\n\016CreationSource\022\022\n\016UNKNOW" +
-      "N_SOURCE\020\000\022\n\n\006MANUAL\020\001\"\243\002\n ProfilerSessi" +
-      "onSelectionMetaData\022T\n\rselected_type\030\001 \001" +
-      "(\0162=.android_studio.ProfilerSessionSelec" +
-      "tionMetaData.ArtifactType\022\030\n\020is_session_" +
-      "alive\030\002 \001(\010\"\216\001\n\014ArtifactType\022\031\n\025UNKNOWN_" +
-      "ARTIFACT_TYPE\020\000\022\024\n\020ARTIFACT_SESSION\020\001\022\022\n" +
-      "\016ARTIFACT_HPROF\020\002\022\030\n\024ARTIFACT_CPU_CAPTUR" +
-      "E\020\003\022\037\n\033ARTIFACT_LEGACY_ALLOCATIONS\020\004\"\236\005\n" +
-      "\013EnergyEvent\"O\n\004Type\022\026\n\022UNKNOWN_EVENT_TY" +
-      "PE\020\000\022\r\n\tWAKE_LOCK\020\001\022\t\n\005ALARM\020\002\022\007\n\003JOB\020\003\022" +
-      "\014\n\010LOCATION\020\004\"\216\002\n\007Subtype\022\031\n\025UNKNOWN_EVE" +
-      "NT_SUBTYPE\020\000\022\025\n\021WAKE_LOCK_PARTIAL\020\001\022\030\n\024W" +
-      "AKE_LOCK_SCREEN_DIM\020\002\022\033\n\027WAKE_LOCK_SCREE" +
-      "N_BRIGHT\020\003\022\022\n\016WAKE_LOCK_FULL\020\004\022\"\n\036WAKE_L" +
-      "OCK_PROXIMITY_SCREEN_OFF\020\005\022\r\n\tALARM_RTC\020" +
-      "e\022\024\n\020ALARM_RTC_WAKEUP\020f\022\032\n\026ALARM_ELAPSED" +
-      "_REALTIME\020g\022!\n\035ALARM_ELAPSED_REALTIME_WA" +
-      "KEUP\020h\"\254\002\n\010Subevent\022\033\n\027UNKNOWN_ENERGY_SU" +
-      "BEVENT\020\000\022\026\n\022WAKE_LOCK_ACQUIRED\020\001\022\026\n\022WAKE" +
-      "_LOCK_RELEASED\020\002\022\r\n\tALARM_SET\020e\022\023\n\017ALARM" +
-      "_CANCELLED\020f\022\017\n\013ALARM_FIRED\020g\022\022\n\rJOB_SCH" +
-      "EDULED\020\311\001\022\020\n\013JOB_STARTED\020\312\001\022\020\n\013JOB_STOPP" +
-      "ED\020\313\001\022\021\n\014JOB_FINISHED\020\314\001\022\036\n\031LOCATION_UPD" +
-      "ATE_REQUESTED\020\255\002\022\034\n\027LOCATION_UPDATE_REMO" +
-      "VED\020\256\002\022\025\n\020LOCATION_CHANGED\020\257\002\"Q\n\020EnergyE" +
-      "ventCount\022.\n\004type\030\001 \001(\0162 .android_studio" +
-      ".EnergyEvent.Type\022\r\n\005count\030\002 \001(\r\"M\n\023Ener" +
-      "gyRangeMetadata\0226\n\014event_counts\030\001 \003(\0132 ." +
-      "android_studio.EnergyEventCount\"\264\001\n\023Ener" +
-      "gyEventMetadata\022.\n\004type\030\001 \001(\0162 .android_" +
-      "studio.EnergyEvent.Type\0224\n\007subtype\030\002 \001(\016" +
-      "2#.android_studio.EnergyEvent.Subtype\0227\n" +
-      "\tsubevents\030\003 \003(\0162$.android_studio.Energy" +
-      "Event.Subevent\"0\n\016PerfdCrashInfo\022\036\n\026back" +
-      "stack_address_list\030\001 \003(\004\"S\n\032TransportDae" +
-      "monStartedInfo\022\022\n\nis_restart\030\001 \001(\010\022!\n\031mi" +
-      "llisec_since_last_start\030\002 \001(\003\"\372\001\n\030Transp" +
-      "ortFailureMetadata\022J\n\014failure_type\030\001 \001(\016" +
-      "24.android_studio.TransportFailureMetada" +
-      "ta.FailureType\"\221\001\n\013FailureType\022\030\n\024UNKNOW" +
-      "N_FAILURE_TYPE\020\000\022\013\n\007TIMEOUT\020\001\022\017\n\013INTERRU" +
-      "PTED\020\002\022\006\n\002IO\020\003\022\010\n\004SYNC\020\004\022\036\n\032SHELL_COMMAN" +
-      "D_UNRESPONSIVE\020\005\022\030\n\024ADB_COMMAND_REJECTED" +
-      "\020\006\"\305\001\n\034MemoryInstanceFilterMetadata\022L\n\013f" +
-      "ilter_type\030\001 \001(\01627.android_studio.Memory" +
-      "InstanceFilterMetadata.FilterType\"W\n\nFil" +
-      "terType\022\027\n\023UNKNOWN_FILTER_TYPE\020\000\022\033\n\027ACTI" +
-      "VITY_FRAGMENT_LEAKS\020\001\022\023\n\017PROJECT_CLASSES" +
-      "\020\002\"<\n TraceProcessorDaemonManagerStats\022\030" +
-      "\n\020time_to_spawn_ms\030\001 \001(\004\"\233\002\n\036TraceProces" +
-      "sorDaemonQueryStats\022\032\n\022method_duration_m" +
-      "s\030\001 \001(\004\022\036\n\026grpc_query_duration_ms\030\002 \001(\004\022" +
-      "V\n\014query_status\030\003 \001(\0162@.android_studio.T" +
-      "raceProcessorDaemonQueryStats.QueryRetur" +
-      "nStatus\022\030\n\020trace_size_bytes\030d \001(\004\"K\n\021Que" +
-      "ryReturnStatus\022\013\n\007UNKNOWN\020\000\022\006\n\002OK\020\001\022\017\n\013Q" +
-      "UERY_ERROR\020\002\022\020\n\014QUERY_FAILED\020\003\"E\n\031AdtUiB" +
-      "oxSelectionMetadata\022\023\n\013duration_us\030\001 \001(\004" +
-      "\022\023\n\013track_count\030\002 \001(\r\"\346\001\n\027AdtUiTrackGrou" +
-      "pMetadata\022\r\n\005title\030\001 \001(\t\022Q\n\013action_type\030" +
-      "\002 \001(\0162<.android_studio.AdtUiTrackGroupMe" +
-      "tadata.TrackGroupActionType\"i\n\024TrackGrou" +
-      "pActionType\022\013\n\007UNKNOWN\020\000\022\013\n\007MOVE_UP\020\001\022\r\n" +
-      "\tMOVE_DOWN\020\002\022\014\n\010COLLAPSE\020\003\022\n\n\006EXPAND\020\004\022\016" +
-      "\n\nMOUSE_OVER\020\005\"\342\002\n\030RunWithProfilingMetad" +
-      "ata\022N\n\016profiling_mode\030\001 \001(\01626.android_st" +
-      "udio.RunWithProfilingMetadata.ProfilingM" +
-      "ode\022a\n\026build_variant_metadata\030\002 \001(\0132=.an" +
-      "droid_studio.RunWithProfilingMetadata.Bu" +
-      "ildVariantMetadataB\002(\001\032E\n\024BuildVariantMe" +
-      "tadata\022\025\n\ris_debuggable\030\001 \001(\010\022\026\n\016is_prof" +
-      "ileable\030\002 \001(\010\"L\n\rProfilingMode\022\032\n\026UNKNOW" +
-      "N_PROFILING_MODE\020\000\022\017\n\013PROFILEABLE\020\001\022\016\n\nD" +
-      "EBUGGABLE\020\002\"\310\002\n\034PerfettoSdkHandshakeMeta" +
-      "data\022V\n\020handshake_result\030\001 \001(\0162<.android" +
-      "_studio.PerfettoSdkHandshakeMetadata.Han" +
-      "dshakeResult\"\317\001\n\017HandshakeResult\022\022\n\016UNKN" +
-      "OWN_RESULT\020\000\022\017\n\013UNSUPPORTED\020\001\022\013\n\007SUCCESS" +
-      "\020\002\022\023\n\017ALREADY_ENABLED\020\003\022\034\n\030ERROR_BINARY_" +
-      "UNAVAILABLE\020\004\022!\n\035ERROR_BINARY_VERSION_MI" +
-      "SMATCH\020\005\022#\n\037ERROR_BINARY_VERIFICATION_ER" +
-      "ROR\020\006\022\017\n\013ERROR_OTHER\020\007\"A\n)ResolveCompose" +
-      "TracingCodeLocationMetadata\022\024\n\014result_co" +
-      "unt\030\001 \001(\005\"W\n\034PowerProfilerCaptureMetadat" +
-      "a\022\030\n\020power_rail_count\030\001 \001(\005\022\035\n\025battery_c" +
-      "ounter_count\030\002 \001(\005\"\264\017\n\014TaskMetadata\022@\n\tt" +
-      "ask_type\030\001 \001(\0162-.android_studio.TaskMeta" +
-      "data.ProfilerTaskType\022\017\n\007task_id\030\002 \001(\003\022E" +
-      "\n\020task_data_origin\030\003 \001(\0162+.android_studi" +
-      "o.TaskMetadata.TaskDataOrigin\022O\n\025task_at" +
-      "tachment_point\030\004 \001(\01620.android_studio.Ta" +
-      "skMetadata.TaskAttachmentPoint\022B\n\016exposu" +
-      "re_level\030\005 \001(\0162*.android_studio.TaskMeta" +
-      "data.ExposureLevel\022@\n\013task_config\030\006 \001(\0132" +
-      "\'.android_studio.TaskMetadata.TaskConfig" +
-      "B\002(\001\032\240\004\n\nTaskConfig\022b\n\034callstack_sample_" +
-      "task_config\030\001 \001(\01326.android_studio.TaskM" +
-      "etadata.CallstackSampleTaskConfigB\002(\001H\000\022" +
-      "p\n$java_kotlin_method_trace_task_config\030" +
-      "\002 \001(\0132<.android_studio.TaskMetadata.Java" +
-      "KotlinMethodTraceTaskConfigB\002(\001H\000\022r\n%jav" +
-      "a_kotlin_method_sample_task_config\030\003 \001(\013" +
-      "2=.android_studio.TaskMetadata.JavaKotli" +
-      "nMethodSampleTaskConfigB\002(\001H\000\022f\n\036native_" +
-      "allocations_task_config\030\004 \001(\01328.android_" +
-      "studio.TaskMetadata.NativeAllocationsTas" +
-      "kConfigB\002(\001H\000\022W\n\026leakcanary_task_config\030" +
-      "\005 \001(\01321.android_studio.TaskMetadata.Leak" +
-      "CanaryTaskConfigB\002(\001H\000B\007\n\005union\0327\n\031Calls" +
-      "tackSampleTaskConfig\022\032\n\022sample_interval_" +
-      "us\030\001 \001(\005\0329\n\037JavaKotlinMethodTraceTaskCon" +
-      "fig\022\026\n\016buffer_size_mb\030\001 \001(\005\032V\n JavaKotli" +
-      "nMethodSampleTaskConfig\022\032\n\022sample_interv" +
-      "al_us\030\001 \001(\005\022\026\n\016buffer_size_mb\030\002 \001(\005\032<\n\033N" +
-      "ativeAllocationsTaskConfig\022\035\n\025sample_int" +
-      "erval_bytes\030\001 \001(\005\032\312\001\n\024LeakCanaryTaskConf" +
-      "ig\022W\n\016execution_mode\030\001 \001(\0162?.android_stu" +
-      "dio.TaskMetadata.LeakCanaryTaskConfig.Ex" +
-      "ecutionMode\022\032\n\022selected_threshold\030\002 \001(\005\"" +
-      "=\n\rExecutionMode\022\020\n\014UNKNOWN_MODE\020\000\022\013\n\007ON" +
-      "_HOST\020\001\022\r\n\tON_DEVICE\020\002\"\250\002\n\020ProfilerTaskT" +
-      "ype\022\"\n\036PROFILER_TASK_TYPE_UNSPECIFIED\020\000\022" +
-      "\024\n\020CALLSTACK_SAMPLE\020\001\022\020\n\014SYSTEM_TRACE\020\002\022" +
-      " \n\030JAVA_KOTLIN_METHOD_TRACE\020\003\032\002\010\001\022!\n\031JAV" +
-      "A_KOTLIN_METHOD_SAMPLE\020\004\032\002\010\001\022\r\n\tHEAP_DUM" +
-      "P\020\005\022\026\n\022NATIVE_ALLOCATIONS\020\006\022\033\n\027JAVA_KOTL" +
-      "IN_ALLOCATIONS\020\007\022\r\n\tLIVE_VIEW\020\010\022 \n\034JAVA_" +
-      "KOTLIN_METHOD_RECORDING\020\t\022\016\n\nLEAKCANARY\020" +
-      "\n\"]\n\016TaskDataOrigin\022 \n\034TASK_DATA_ORIGIN_" +
-      "UNSPECIFIED\020\000\022\007\n\003NEW\020\001\022\022\n\016PAST_RECORDING" +
-      "\020\002\022\014\n\010IMPORTED\020\003\"c\n\023TaskAttachmentPoint\022" +
-      "%\n!TASK_ATTACHMENT_POINT_UNSPECIFIED\020\000\022\017" +
-      "\n\013NEW_PROCESS\020\001\022\024\n\020EXISTING_PROCESS\020\002\"J\n" +
-      "\rExposureLevel\022\013\n\007UNKNOWN\020\000\022\013\n\007RELEASE\020\001" +
-      "\022\017\n\013PROFILEABLE\020\002\022\016\n\nDEBUGGABLE\020\003\"g\n\023Tas" +
-      "kEnteredMetadata\0223\n\ttask_data\030\001 \001(\0132\034.an" +
-      "droid_studio.TaskMetadataB\002(\001\022\033\n\023profile" +
-      "r_tabs_count\030\002 \001(\005\"\375\001\n\024TaskFinishedMetad" +
+      "R_TAG\020,\022\035\n\031DOMAIN_FAILURE_INSPECTION\020-\0221" +
+      "\n-DOMAIN_FAILURE_INSPECTION_DISABLE_IN_S" +
+      "ETTINGS\020.\022.\n*DOMAIN_FAILURE_INSPECTION_D" +
+      "ISABLE_FOR_FILE\020/\022-\n)DOMAIN_FAILURE_INSP" +
+      "ECTION_DISABLE_FOR_TAG\0200\022\025\n\021ADD_URL_DIAL" +
+      "OG_V2\0201\022\017\n\013ADD_JSON_V2\0202\022\024\n\020TEST_APP_LIN" +
+      "K_V2\0203\022\014\n\010OVERVIEW\0204\022\016\n\nISSUES_TAB\0205\022\027\n\023" +
+      "CREATE_NEW_LINK_TAB\0206\022\016\n\nSEARCH_TAB\0207\022\"\n" +
+      "\036SERVICES_COMPATIBILITY_WARNING\0208\0220\n,SER" +
+      "VICES_COMPATIBILITY_WARNING_UPDATE_BUTTO" +
+      "N\0209\0223\n/SERVICES_COMPATIBILITY_WARNING_MO" +
+      "RE_INFO_BUTTON\020:\022$\n CODE_INSERT_DIALOG_G" +
+      "EMINI_BUTTON\020;\022%\n!DLLA_APP_SCREEN_OPEN_C" +
+      "ONFIRMATION\020<\022\036\n\032MISSING_URL_OVERVIEW_TA" +
+      "BLE\020=\022-\n)MISSING_URL_OVERVIEW_TABLE_DETA" +
+      "ILS_BUTTON\020>\0228\n4MISSING_URL_OVERVIEW_TAB" +
+      "LE_FIX_ALL_APP_CHECKS_BUTTON\020?\0228\n4MISSIN" +
+      "G_URL_OVERVIEW_TABLE_FIX_ALL_WEB_CHECKS_" +
+      "BUTTON\020@\022)\n%MISSING_URL_OVERVIEW_TABLE_S" +
+      "EARCH_BOX\020A\022&\n\"MISSING_URL_OVERVIEW_TABL" +
+      "E_FILTERS\020B\022\024\n\020MISSING_URLS_TAB\020G\022$\n MIS" +
+      "SING_URLS_CSV_SOURCE_SELECTED\020H\022\"\n\036MISSI" +
+      "NG_URLS_CSV_IMPORT_BUTTON\020I\022)\n%MISSING_U" +
+      "RLS_CSV_RECENT_FILE_SELECTOR\020J\022.\n*MISSIN" +
+      "G_URLS_CSV_FIX_ALL_APP_CHECKS_BUTTON\020K\022." +
+      "\n*MISSING_URLS_CSV_FIX_ALL_WEB_CHECKS_BU" +
+      "TTON\020L\022(\n$MISSING_URLS_CSV_URL_DETAILS_C" +
+      "LICKED\020M\022\'\n#MISSING_URLS_MANUAL_SOURCE_S" +
+      "ELECTED\020N\022\"\n\036MISSING_URLS_MANUAL_URLS_AD" +
+      "DED\020O\0221\n-MISSING_URLS_MANUAL_FIX_ALL_APP" +
+      "_CHECKS_BUTTON\020P\0221\n-MISSING_URLS_MANUAL_" +
+      "FIX_ALL_WEB_CHECKS_BUTTON\020Q\022+\n\'MISSING_U" +
+      "RLS_MANUAL_URL_DETAILS_CLICKED\020R\"=\n\nEven" +
+      "tState\022\n\n\006OPENED\020\001\022\r\n\tCOMPLETED\020\002\022\n\n\006FAI" +
+      "LED\020\003\022\010\n\004EXIT\020\004\"7\n\010PathType\022\010\n\004PATH\020\001\022\017\n" +
+      "\013PATH_PREFIX\020\002\022\020\n\014PATH_PATTERN\020\003\"O\n\020Link" +
+      "FilterOption\022\013\n\007UNKNOWN\020\000\022\010\n\004NONE\020\001\022\023\n\017M" +
+      "ANIFEST_ISSUES\020\002\022\017\n\013JSON_ISSUES\020\003\"\206\001\n\021Ad" +
+      "bAssistantStats\022:\n\007trigger\030\001 \001(\0162).andro" +
+      "id_studio.AdbAssistantStats.Trigger\"5\n\007T" +
+      "rigger\022\025\n\021NO_RUNNING_DEVICE\020\001\022\023\n\017DONT_SE" +
+      "E_DEVICE\020\002\"\266\002\n\022CpuProfilingConfig\0225\n\004typ" +
+      "e\030\001 \001(\0162\'.android_studio.CpuProfilingCon" +
+      "fig.Type\0225\n\004mode\030\002 \001(\0162\'.android_studio." +
+      "CpuProfilingConfig.Mode\022\022\n\nsize_limit\030\003 " +
+      "\001(\r\022\027\n\017sample_interval\030\004 \001(\r\"L\n\004Type\022\020\n\014" +
+      "UNKNOWN_TYPE\020\000\022\007\n\003ART\020\001\022\017\n\013SIMPLE_PERF\020\002" +
+      "\022\n\n\006ATRACE\020\003\022\014\n\010PERFETTO\020\004\"7\n\004Mode\022\020\n\014UN" +
+      "KNOWN_MODE\020\000\022\013\n\007SAMPLED\020\001\022\020\n\014INSTRUMENTE" +
+      "D\020\002\"_\n\033CpuStartupProfilingMetadata\022@\n\020pr" +
+      "ofiling_config\030\001 \001(\0132\".android_studio.Cp" +
+      "uProfilingConfigB\002(\001\"\212\001\n\025CpuApiTracingMe" +
+      "tadata\022\024\n\014use_sampling\030\001 \001(\010\022\026\n\016arg_trac" +
+      "e_path\030\002 \001(\010\022\027\n\017arg_buffer_size\030\003 \001(\005\022\021\n" +
+      "\targ_flags\030\004 \001(\005\022\027\n\017arg_interval_us\030\005 \001(" +
+      "\005\"\377\014\n\022CpuCaptureMetadata\022H\n\016capture_stat" +
+      "us\030\001 \001(\01620.android_studio.CpuCaptureMeta" +
+      "data.CaptureStatus\022\033\n\023capture_duration_m" +
+      "s\030\002 \001(\004\022\032\n\022record_duration_ms\030\003 \001(\004\022\035\n\025t" +
+      "race_file_size_bytes\030\004 \001(\r\022\027\n\017parsing_ti" +
+      "me_ms\030\005 \001(\004\022@\n\020profiling_config\030\006 \001(\0132\"." +
+      "android_studio.CpuProfilingConfigB\002(\001\022\034\n" +
+      "\024art_stop_timeout_sec\030\007 \001(\005\022\030\n\020stopping_" +
+      "time_ms\030\010 \001(\005\022!\n\031has_compose_tracing_nod" +
+      "es\030\t \001(\010\022Z\n\030cpu_profiler_entry_point\030\n \001" +
+      "(\01628.android_studio.CpuCaptureMetadata.C" +
+      "puProfilerEntryPoint\"\363\007\n\rCaptureStatus\022\022" +
+      "\n\016UNKNOWN_STATUS\020\000\022\013\n\007SUCCESS\020\001\022\036\n\026STOP_" +
+      "CAPTURING_FAILURE\020\002\032\002\010\001\022\027\n\017PARSING_FAILU" +
+      "RE\020\003\032\002\010\001\022\030\n\024USER_ABORTED_PARSING\020\004\022\032\n\022PR" +
+      "EPROCESS_FAILURE\020\005\032\002\010\001\022\"\n\036STOP_FAILED_NO",
+      "_GOING_PROFILING\020\006\022 \n\034STOP_FAILED_APP_PR" +
+      "OCESS_DIED\020\007\022\037\n\033STOP_FAILED_APP_PID_CHAN" +
+      "GED\020\010\022%\n!STOP_FAILED_PROFILER_PROCESS_DI" +
+      "ED\020\t\022#\n\037STOP_FAILED_STOP_COMMAND_FAILED\020" +
+      "\n\022*\n&STOP_FAILED_STILL_PROFILING_AFTER_S" +
+      "TOP\020\013\022$\n STOP_FAILED_CANNOT_START_WAITIN" +
+      "G\020\014\022\034\n\030STOP_FAILED_WAIT_TIMEOUT\020\r\022\033\n\027STO" +
+      "P_FAILED_WAIT_FAILED\020\016\022&\n\"STOP_FAILED_CA" +
+      "NNOT_READ_WAIT_EVENT\020\017\022 \n\034STOP_FAILED_CA" +
+      "NNOT_COPY_FILE\020\020\022 \n\034STOP_FAILED_CANNOT_F" +
+      "ORM_FILE\020\021\022 \n\034STOP_FAILED_CANNOT_READ_FI" +
+      "LE\020\022\022\037\n\033PARSING_FAILED_PATH_INVALID\020\023\022\035\n" +
+      "\031PARSING_FAILED_READ_ERROR\020\024\022!\n\035PARSING_" +
+      "FAILED_PARSER_UNKNOWN\020\025\022$\n PARSING_FAILE" +
+      "D_FILE_HEADER_ERROR\020\026\022\037\n\033PARSING_FAILED_" +
+      "PARSER_ERROR\020\027\022 \n\034PARSING_FAILED_CAUSE_U" +
+      "NKNOWN\020\030\022+\n\'PREPROCESS_FAILED_SIMPLEPERF" +
+      "_EMPTY_FILE\020\031\022/\n+PREPROCESS_FAILED_SIMPL" +
+      "EPERF_ERRORS_AT_EXIT\020\032\022)\n%PREPROCESS_FAI" +
+      "LED_SIMPLEPERF_IO_ERROR\020\033\022/\n+PREPROCESS_" +
+      "FAILED_SIMPLEPERF_FAILED_TO_WAIT\020\034\"\276\001\n\025C" +
+      "puProfilerEntryPoint\022\013\n\007UNKNOWN\020\000\022\017\n\013CPU" +
+      "_MONITOR\020\001\022\025\n\021STARTUP_PROFILING\020\002\022\033\n\027ENE" +
+      "RGY_DEPRECATION_LINK\020\003\022\035\n\031ONGOING_SESSIO" +
+      "N_SELECTION\020\004\022#\n\037CHILD_STAGE_BACK_BTN_OR" +
+      "_FAILURE\020\005\022\017\n\013ENERGY_TASK\020\006\"\273\003\n\026CpuImpor" +
+      "tTraceMetadata\022J\n\rimport_status\030\001 \001(\01623." +
+      "android_studio.CpuImportTraceMetadata.Im" +
+      "portStatus\022E\n\ntechnology\030\002 \001(\01621.android" +
+      "_studio.CpuImportTraceMetadata.Technolog" +
+      "y\022!\n\031has_compose_tracing_nodes\030\003 \001(\010\"e\n\014" +
+      "ImportStatus\022!\n\035UNDEFINED_IMPORT_TRACE_S" +
+      "TATUS\020\000\022\030\n\024IMPORT_TRACE_SUCCESS\020\001\022\030\n\024IMP" +
+      "ORT_TRACE_FAILURE\020\002\"\203\001\n\nTechnology\022\026\n\022UN" +
+      "KNOWN_TECHNOLOGY\020\000\022\022\n\016ART_TECHNOLOGY\020\001\022\031" +
+      "\n\025SIMPLEPERF_TECHNOLOGY\020\002\022\025\n\021ATRACE_TECH" +
+      "NOLOGY\020\003\022\027\n\023PERFETTO_TECHNOLOGY\020\004\"\317\003\n\016Fi" +
+      "lterMetadata\0228\n\013active_view\030\001 \001(\0162#.andr" +
+      "oid_studio.FilterMetadata.View\022\025\n\rfeatur" +
+      "es_used\030\002 \001(\004\022\030\n\020matched_elements\030\003 \001(\r\022" +
+      "\026\n\016total_elements\030\004 \001(\r\022\025\n\rsearch_length" +
+      "\030\005 \001(\r\"\327\001\n\004View\022\027\n\023UNKNOWN_FILTER_VIEW\020\000" +
+      "\022\020\n\014CPU_TOP_DOWN\020\001\022\021\n\rCPU_BOTTOM_UP\020\002\022\023\n" +
+      "\017CPU_FLAME_CHART\020\003\022\022\n\016CPU_CALL_CHART\020\004\022\022" +
+      "\n\016MEMORY_PACKAGE\020\005\022\020\n\014MEMORY_CLASS\020\006\022\024\n\020" +
+      "MEMORY_CALLSTACK\020\007\022\023\n\017NETWORK_THREADS\020\010\022" +
+      "\027\n\023NETWORK_CONNECTIONS\020\t\"I\n\rFeaturesFlag" +
+      "s\022\027\n\023UNSET_FEATURE_FLAGS\020\000\022\016\n\nMATCH_CASE" +
+      "\020\001\022\017\n\013MATCH_REGEX\020\002\"\332\002\n\037ProfilerSessionC" +
+      "reationMetaData\022Q\n\014created_type\030\001 \001(\0162;." +
+      "android_studio.ProfilerSessionCreationMe" +
+      "taData.SessionType\022W\n\017creation_source\030\002 " +
+      "\001(\0162>.android_studio.ProfilerSessionCrea" +
+      "tionMetaData.CreationSource\"Y\n\013SessionTy" +
+      "pe\022\023\n\017UNKNOWN_SESSION\020\000\022\020\n\014FULL_SESSION\020" +
+      "\001\022\022\n\016MEMORY_CAPTURE\020\002\022\017\n\013CPU_CAPTURE\020\003\"0" +
+      "\n\016CreationSource\022\022\n\016UNKNOWN_SOURCE\020\000\022\n\n\006" +
+      "MANUAL\020\001\"\243\002\n ProfilerSessionSelectionMet" +
+      "aData\022T\n\rselected_type\030\001 \001(\0162=.android_s" +
+      "tudio.ProfilerSessionSelectionMetaData.A" +
+      "rtifactType\022\030\n\020is_session_alive\030\002 \001(\010\"\216\001" +
+      "\n\014ArtifactType\022\031\n\025UNKNOWN_ARTIFACT_TYPE\020" +
+      "\000\022\024\n\020ARTIFACT_SESSION\020\001\022\022\n\016ARTIFACT_HPRO" +
+      "F\020\002\022\030\n\024ARTIFACT_CPU_CAPTURE\020\003\022\037\n\033ARTIFAC" +
+      "T_LEGACY_ALLOCATIONS\020\004\"\236\005\n\013EnergyEvent\"O" +
+      "\n\004Type\022\026\n\022UNKNOWN_EVENT_TYPE\020\000\022\r\n\tWAKE_L" +
+      "OCK\020\001\022\t\n\005ALARM\020\002\022\007\n\003JOB\020\003\022\014\n\010LOCATION\020\004\"" +
+      "\216\002\n\007Subtype\022\031\n\025UNKNOWN_EVENT_SUBTYPE\020\000\022\025" +
+      "\n\021WAKE_LOCK_PARTIAL\020\001\022\030\n\024WAKE_LOCK_SCREE" +
+      "N_DIM\020\002\022\033\n\027WAKE_LOCK_SCREEN_BRIGHT\020\003\022\022\n\016" +
+      "WAKE_LOCK_FULL\020\004\022\"\n\036WAKE_LOCK_PROXIMITY_" +
+      "SCREEN_OFF\020\005\022\r\n\tALARM_RTC\020e\022\024\n\020ALARM_RTC" +
+      "_WAKEUP\020f\022\032\n\026ALARM_ELAPSED_REALTIME\020g\022!\n" +
+      "\035ALARM_ELAPSED_REALTIME_WAKEUP\020h\"\254\002\n\010Sub" +
+      "event\022\033\n\027UNKNOWN_ENERGY_SUBEVENT\020\000\022\026\n\022WA" +
+      "KE_LOCK_ACQUIRED\020\001\022\026\n\022WAKE_LOCK_RELEASED" +
+      "\020\002\022\r\n\tALARM_SET\020e\022\023\n\017ALARM_CANCELLED\020f\022\017" +
+      "\n\013ALARM_FIRED\020g\022\022\n\rJOB_SCHEDULED\020\311\001\022\020\n\013J" +
+      "OB_STARTED\020\312\001\022\020\n\013JOB_STOPPED\020\313\001\022\021\n\014JOB_F" +
+      "INISHED\020\314\001\022\036\n\031LOCATION_UPDATE_REQUESTED\020" +
+      "\255\002\022\034\n\027LOCATION_UPDATE_REMOVED\020\256\002\022\025\n\020LOCA" +
+      "TION_CHANGED\020\257\002\"Q\n\020EnergyEventCount\022.\n\004t" +
+      "ype\030\001 \001(\0162 .android_studio.EnergyEvent.T" +
+      "ype\022\r\n\005count\030\002 \001(\r\"M\n\023EnergyRangeMetadat" +
+      "a\0226\n\014event_counts\030\001 \003(\0132 .android_studio" +
+      ".EnergyEventCount\"\264\001\n\023EnergyEventMetadat" +
+      "a\022.\n\004type\030\001 \001(\0162 .android_studio.EnergyE" +
+      "vent.Type\0224\n\007subtype\030\002 \001(\0162#.android_stu" +
+      "dio.EnergyEvent.Subtype\0227\n\tsubevents\030\003 \003" +
+      "(\0162$.android_studio.EnergyEvent.Subevent" +
+      "\"0\n\016PerfdCrashInfo\022\036\n\026backstack_address_" +
+      "list\030\001 \003(\004\"S\n\032TransportDaemonStartedInfo" +
+      "\022\022\n\nis_restart\030\001 \001(\010\022!\n\031millisec_since_l" +
+      "ast_start\030\002 \001(\003\"\372\001\n\030TransportFailureMeta" +
+      "data\022J\n\014failure_type\030\001 \001(\01624.android_stu" +
+      "dio.TransportFailureMetadata.FailureType" +
+      "\"\221\001\n\013FailureType\022\030\n\024UNKNOWN_FAILURE_TYPE" +
+      "\020\000\022\013\n\007TIMEOUT\020\001\022\017\n\013INTERRUPTED\020\002\022\006\n\002IO\020\003" +
+      "\022\010\n\004SYNC\020\004\022\036\n\032SHELL_COMMAND_UNRESPONSIVE" +
+      "\020\005\022\030\n\024ADB_COMMAND_REJECTED\020\006\"\305\001\n\034MemoryI" +
+      "nstanceFilterMetadata\022L\n\013filter_type\030\001 \001" +
+      "(\01627.android_studio.MemoryInstanceFilter" +
+      "Metadata.FilterType\"W\n\nFilterType\022\027\n\023UNK" +
+      "NOWN_FILTER_TYPE\020\000\022\033\n\027ACTIVITY_FRAGMENT_" +
+      "LEAKS\020\001\022\023\n\017PROJECT_CLASSES\020\002\"<\n TracePro" +
+      "cessorDaemonManagerStats\022\030\n\020time_to_spaw" +
+      "n_ms\030\001 \001(\004\"\233\002\n\036TraceProcessorDaemonQuery" +
+      "Stats\022\032\n\022method_duration_ms\030\001 \001(\004\022\036\n\026grp" +
+      "c_query_duration_ms\030\002 \001(\004\022V\n\014query_statu" +
+      "s\030\003 \001(\0162@.android_studio.TraceProcessorD" +
+      "aemonQueryStats.QueryReturnStatus\022\030\n\020tra" +
+      "ce_size_bytes\030d \001(\004\"K\n\021QueryReturnStatus" +
+      "\022\013\n\007UNKNOWN\020\000\022\006\n\002OK\020\001\022\017\n\013QUERY_ERROR\020\002\022\020" +
+      "\n\014QUERY_FAILED\020\003\"E\n\031AdtUiBoxSelectionMet" +
+      "adata\022\023\n\013duration_us\030\001 \001(\004\022\023\n\013track_coun" +
+      "t\030\002 \001(\r\"\346\001\n\027AdtUiTrackGroupMetadata\022\r\n\005t" +
+      "itle\030\001 \001(\t\022Q\n\013action_type\030\002 \001(\0162<.androi" +
+      "d_studio.AdtUiTrackGroupMetadata.TrackGr" +
+      "oupActionType\"i\n\024TrackGroupActionType\022\013\n" +
+      "\007UNKNOWN\020\000\022\013\n\007MOVE_UP\020\001\022\r\n\tMOVE_DOWN\020\002\022\014" +
+      "\n\010COLLAPSE\020\003\022\n\n\006EXPAND\020\004\022\016\n\nMOUSE_OVER\020\005" +
+      "\"\342\002\n\030RunWithProfilingMetadata\022N\n\016profili" +
+      "ng_mode\030\001 \001(\01626.android_studio.RunWithPr" +
+      "ofilingMetadata.ProfilingMode\022a\n\026build_v" +
+      "ariant_metadata\030\002 \001(\0132=.android_studio.R" +
+      "unWithProfilingMetadata.BuildVariantMeta" +
+      "dataB\002(\001\032E\n\024BuildVariantMetadata\022\025\n\ris_d" +
+      "ebuggable\030\001 \001(\010\022\026\n\016is_profileable\030\002 \001(\010\"" +
+      "L\n\rProfilingMode\022\032\n\026UNKNOWN_PROFILING_MO" +
+      "DE\020\000\022\017\n\013PROFILEABLE\020\001\022\016\n\nDEBUGGABLE\020\002\"\310\002" +
+      "\n\034PerfettoSdkHandshakeMetadata\022V\n\020handsh" +
+      "ake_result\030\001 \001(\0162<.android_studio.Perfet" +
+      "toSdkHandshakeMetadata.HandshakeResult\"\317" +
+      "\001\n\017HandshakeResult\022\022\n\016UNKNOWN_RESULT\020\000\022\017" +
+      "\n\013UNSUPPORTED\020\001\022\013\n\007SUCCESS\020\002\022\023\n\017ALREADY_" +
+      "ENABLED\020\003\022\034\n\030ERROR_BINARY_UNAVAILABLE\020\004\022" +
+      "!\n\035ERROR_BINARY_VERSION_MISMATCH\020\005\022#\n\037ER" +
+      "ROR_BINARY_VERIFICATION_ERROR\020\006\022\017\n\013ERROR" +
+      "_OTHER\020\007\"A\n)ResolveComposeTracingCodeLoc" +
+      "ationMetadata\022\024\n\014result_count\030\001 \001(\005\"W\n\034P" +
+      "owerProfilerCaptureMetadata\022\030\n\020power_rai" +
+      "l_count\030\001 \001(\005\022\035\n\025battery_counter_count\030\002" +
+      " \001(\005\"\264\017\n\014TaskMetadata\022@\n\ttask_type\030\001 \001(\016" +
+      "2-.android_studio.TaskMetadata.ProfilerT" +
+      "askType\022\017\n\007task_id\030\002 \001(\003\022E\n\020task_data_or" +
+      "igin\030\003 \001(\0162+.android_studio.TaskMetadata" +
+      ".TaskDataOrigin\022O\n\025task_attachment_point" +
+      "\030\004 \001(\01620.android_studio.TaskMetadata.Tas" +
+      "kAttachmentPoint\022B\n\016exposure_level\030\005 \001(\016" +
+      "2*.android_studio.TaskMetadata.ExposureL" +
+      "evel\022@\n\013task_config\030\006 \001(\0132\'.android_stud" +
+      "io.TaskMetadata.TaskConfigB\002(\001\032\240\004\n\nTaskC" +
+      "onfig\022b\n\034callstack_sample_task_config\030\001 " +
+      "\001(\01326.android_studio.TaskMetadata.Callst" +
+      "ackSampleTaskConfigB\002(\001H\000\022p\n$java_kotlin" +
+      "_method_trace_task_config\030\002 \001(\0132<.androi" +
+      "d_studio.TaskMetadata.JavaKotlinMethodTr" +
+      "aceTaskConfigB\002(\001H\000\022r\n%java_kotlin_metho" +
+      "d_sample_task_config\030\003 \001(\0132=.android_stu" +
+      "dio.TaskMetadata.JavaKotlinMethodSampleT" +
+      "askConfigB\002(\001H\000\022f\n\036native_allocations_ta" +
+      "sk_config\030\004 \001(\01328.android_studio.TaskMet" +
+      "adata.NativeAllocationsTaskConfigB\002(\001H\000\022" +
+      "W\n\026leakcanary_task_config\030\005 \001(\01321.androi" +
+      "d_studio.TaskMetadata.LeakCanaryTaskConf" +
+      "igB\002(\001H\000B\007\n\005union\0327\n\031CallstackSampleTask" +
+      "Config\022\032\n\022sample_interval_us\030\001 \001(\005\0329\n\037Ja" +
+      "vaKotlinMethodTraceTaskConfig\022\026\n\016buffer_" +
+      "size_mb\030\001 \001(\005\032V\n JavaKotlinMethodSampleT" +
+      "askConfig\022\032\n\022sample_interval_us\030\001 \001(\005\022\026\n" +
+      "\016buffer_size_mb\030\002 \001(\005\032<\n\033NativeAllocatio" +
+      "nsTaskConfig\022\035\n\025sample_interval_bytes\030\001 " +
+      "\001(\005\032\312\001\n\024LeakCanaryTaskConfig\022W\n\016executio" +
+      "n_mode\030\001 \001(\0162?.android_studio.TaskMetada" +
+      "ta.LeakCanaryTaskConfig.ExecutionMode\022\032\n" +
+      "\022selected_threshold\030\002 \001(\005\"=\n\rExecutionMo" +
+      "de\022\020\n\014UNKNOWN_MODE\020\000\022\013\n\007ON_HOST\020\001\022\r\n\tON_" +
+      "DEVICE\020\002\"\250\002\n\020ProfilerTaskType\022\"\n\036PROFILE" +
+      "R_TASK_TYPE_UNSPECIFIED\020\000\022\024\n\020CALLSTACK_S" +
+      "AMPLE\020\001\022\020\n\014SYSTEM_TRACE\020\002\022 \n\030JAVA_KOTLIN" +
+      "_METHOD_TRACE\020\003\032\002\010\001\022!\n\031JAVA_KOTLIN_METHO" +
+      "D_SAMPLE\020\004\032\002\010\001\022\r\n\tHEAP_DUMP\020\005\022\026\n\022NATIVE_" +
+      "ALLOCATIONS\020\006\022\033\n\027JAVA_KOTLIN_ALLOCATIONS" +
+      "\020\007\022\r\n\tLIVE_VIEW\020\010\022 \n\034JAVA_KOTLIN_METHOD_" +
+      "RECORDING\020\t\022\016\n\nLEAKCANARY\020\n\"]\n\016TaskDataO" +
+      "rigin\022 \n\034TASK_DATA_ORIGIN_UNSPECIFIED\020\000\022" +
+      "\007\n\003NEW\020\001\022\022\n\016PAST_RECORDING\020\002\022\014\n\010IMPORTED" +
+      "\020\003\"c\n\023TaskAttachmentPoint\022%\n!TASK_ATTACH" +
+      "MENT_POINT_UNSPECIFIED\020\000\022\017\n\013NEW_PROCESS\020" +
+      "\001\022\024\n\020EXISTING_PROCESS\020\002\"J\n\rExposureLevel" +
+      "\022\013\n\007UNKNOWN\020\000\022\013\n\007RELEASE\020\001\022\017\n\013PROFILEABL" +
+      "E\020\002\022\016\n\nDEBUGGABLE\020\003\"g\n\023TaskEnteredMetada" +
+      "ta\0223\n\ttask_data\030\001 \001(\0132\034.android_studio.T" +
+      "askMetadataB\002(\001\022\033\n\023profiler_tabs_count\030\002" +
+      " \001(\005\"\375\001\n\024TaskFinishedMetadata\0223\n\ttask_da" +
+      "ta\030\001 \001(\0132\034.android_studio.TaskMetadataB\002" +
+      "(\001\022S\n\023task_finished_state\030\002 \001(\01626.androi" +
+      "d_studio.TaskFinishedMetadata.TaskFinish" +
+      "edState\"[\n\021TaskFinishedState\022#\n\037TASK_FIN" +
+      "ISHED_STATE_UNSPECIFIED\020\000\022\r\n\tCOMPLETED\020\001" +
+      "\022\022\n\016USER_CANCELLED\020\002\"\366%\n\022TaskFailedMetad" +
       "ata\0223\n\ttask_data\030\001 \001(\0132\034.android_studio." +
-      "TaskMetadataB\002(\001\022S\n\023task_finished_state\030" +
-      "\002 \001(\01626.android_studio.TaskFinishedMetad" +
-      "ata.TaskFinishedState\"[\n\021TaskFinishedSta" +
-      "te\022#\n\037TASK_FINISHED_STATE_UNSPECIFIED\020\000\022" +
-      "\r\n\tCOMPLETED\020\001\022\022\n\016USER_CANCELLED\020\002\"\225%\n\022T" +
-      "askFailedMetadata\0223\n\ttask_data\030\001 \001(\0132\034.a" +
-      "ndroid_studio.TaskMetadataB\002(\001\022F\n\rfailin" +
-      "g_point\030\002 \001(\0162/.android_studio.TaskFaile" +
-      "dMetadata.FailingPoint\022e\n\033task_start_fai" +
-      "lure_metadata\030\003 \001(\0132:.android_studio.Tas" +
-      "kFailedMetadata.TaskStartFailedMetadataB" +
-      "\002(\001H\000\022c\n\032task_stop_failure_metadata\030\004 \001(" +
-      "\01329.android_studio.TaskFailedMetadata.Ta" +
-      "skStopFailedMetadataB\002(\001H\000\022o\n task_proce" +
-      "ssing_failure_metadata\030\005 \001(\0132?.android_s" +
-      "tudio.TaskFailedMetadata.TaskProcessingF" +
-      "ailedMetadataB\002(\001H\000\032\211\003\n\027TaskStartFailedM" +
-      "etadata\022U\n\022trace_start_status\030\001 \001(\01323.an" +
-      "droid_studio.TaskFailedMetadata.TraceSta" +
-      "rtStatusB\002(\001H\000\022T\n\014track_status\030\002 \001(\01328.a" +
-      "ndroid_studio.TaskFailedMetadata.Allocat" +
-      "ionTrackStatusB\002(\001H\000\022W\n\026heap_dump_start_" +
-      "status\030\003 \001(\01321.android_studio.TaskFailed" +
-      "Metadata.HeapDumpStatusB\002(\001H\000\022_\n\027leakcan" +
-      "ary_start_status\030\004 \001(\01328.android_studio." +
-      "TaskFailedMetadata.LeakCanaryStartStatus" +
-      "B\002(\001H\000B\007\n\005union\032\224\002\n\026TaskStopFailedMetada" +
-      "ta\022F\n\024cpu_capture_metadata\030\001 \001(\0132\".andro" +
-      "id_studio.CpuCaptureMetadataB\002(\001H\000\022S\n\021tr" +
-      "ace_stop_status\030\002 \001(\01322.android_studio.T" +
-      "askFailedMetadata.TraceStopStatusB\002(\001H\000\022" +
-      "T\n\014track_status\030\003 \001(\01328.android_studio.T" +
-      "askFailedMetadata.AllocationTrackStatusB" +
-      "\002(\001H\000B\007\n\005union\032\315\001\n\034TaskProcessingFailedM" +
-      "etadata\022D\n\024cpu_capture_metadata\030\001 \001(\0132\"." +
-      "android_studio.CpuCaptureMetadataB\002(\001\022g\n" +
-      "\034leakcanary_processing_status\030\002 \001(\0132=.an" +
-      "droid_studio.TaskFailedMetadata.LeakCana" +
-      "ryProcessingStatusB\002(\001\032\371\001\n\025LeakCanarySta" +
-      "rtStatus\022V\n\nerror_code\030\001 \001(\0162B.android_s" +
-      "tudio.TaskFailedMetadata.LeakCanaryStart" +
-      "Status.ErrorCode\"\207\001\n\tErrorCode\022\021\n\rUNKNOW" +
-      "N_ERROR\020\000\022\027\n\023AGENT_ATTACH_FAILED\020\001\022\024\n\020AP" +
-      "P_CONTEXT_NULL\020\002\022!\n\035LIBRARY_NOT_INSTALLE" +
-      "D_TIMEOUT\020\003\022\025\n\021TRANSPORT_TIMEOUT\020\004\032\300\002\n\032L" +
-      "eakCanaryProcessingStatus\022[\n\nerror_code\030" +
-      "\001 \001(\0162G.android_studio.TaskFailedMetadat" +
-      "a.LeakCanaryProcessingStatus.ErrorCode\"\304" +
-      "\001\n\tErrorCode\022\021\n\rUNKNOWN_ERROR\020\000\022\035\n\031BROAD" +
-      "CAST_DELIVERY_FAILED\020\001\022\037\n\033HEAP_DUMP_GENE" +
-      "RATION_FAILED\020\002\022\031\n\025HPROF_DOWNLOAD_FAILED" +
-      "\020\003\022\026\n\022SHARK_ANALYSIS_OOM\020\004\022\034\n\030SHARK_ANAL" +
-      "YSIS_EXCEPTION\020\005\022\023\n\017PARSING_FAILURE\020\006\032\230\007" +
-      "\n\020TraceStartStatus\022J\n\006status\030\001 \001(\0162:.and" +
-      "roid_studio.TaskFailedMetadata.TraceStar" +
-      "tStatus.Status\022\022\n\nerror_code\030\002 \001(\003\022\025\n\rst" +
-      "art_time_ns\030\003 \001(\003\"L\n\006Status\022\026\n\022STATUS_UN" +
-      "SPECIFIED\020\000\022\013\n\007SUCCESS\020\001\022\013\n\007FAILURE\020\002\022\020\n" +
-      "\014UNRECOGNIZED\020\003\"\276\005\n\tErrorCode\022\030\n\024NO_ERRO" +
-      "R_TRACE_START\020\000\022\033\n\027NO_TRACE_TYPE_SPECIFI" +
-      "ED\020\001\022!\n\035APP_ALREADY_PROFILED_WITH_ART\020\002\022" +
-      "\037\n\033UNABLE_TO_RUN_PROFILE_START\020\004\022#\n\037REQU" +
-      "ESTED_BUFFER_SIZE_TOO_SMALL\020\010\022\036\n\032FAILED_" +
-      "TO_RUN_ATRACE_START\020\020\022.\n*ATRACE_NOT_ALLO" +
-      "CATE_MEMORY_TO_RECORD_TRACE\020 \0223\n/PERFETT" +
-      "O_ALREADY_RUNNING_UNABLE_START_NEW_TRACE" +
-      "\020@\022/\n*TRACER_ALREADY_RUNNING_UNABLE_RUN_" +
-      "PERFETTO\020\200\001\022\036\n\031FAILED_TO_LAUNCH_PERFETTO" +
-      "\020\200\002\022\034\n\027FAILED_TO_LAUNCH_TRACER\020\200\004\022\034\n\027FAI" +
-      "LED_TO_LAUNCH_TRACED\020\200\010\022#\n\036FAILED_TO_LAU" +
-      "NCH_TRACED_PROBES\020\200\020\022\037\n\032SIMPLEPREF_ALREA" +
-      "DY_RUNNING\020\200 \022(\n#UNABLE_TO_GET_PROCESS_I" +
-      "D_TO_PROFILE\020\200@\022+\n%UNABLE_TO_SETPROP_TO_" +
-      "ENABLE_PROFILING\020\200\200\001\022&\n UNABLE_TO_CREATE" +
-      "_FORK_SIMPLEPREF\020\200\200\002\022\034\n\026ONGOING_CAPTURE_" +
-      "EXISTS\020\200\200\004\022\034\n\026NO_TRACING_OPTIONS_SET\020\200\200\010" +
-      "\032\366\t\n\017TraceStopStatus\022I\n\006status\030\001 \001(\01629.a" +
-      "ndroid_studio.TaskFailedMetadata.TraceSt" +
-      "opStatus.Status\022\022\n\nerror_code\030\002 \001(\003\022\034\n\024s" +
-      "topping_duration_ns\030\003 \001(\003\"\206\003\n\006Status\022\026\n\022" +
-      "STATUS_UNSPECIFIED\020\000\022\013\n\007SUCCESS\020\001\022\030\n\024NO_" +
-      "ONGOING_PROFILING\020\002\022\024\n\020APP_PROCESS_DIED\020" +
-      "\003\022\023\n\017APP_PID_CHANGED\020\004\022\031\n\025PROFILER_PROCE" +
-      "SS_DIED\020\005\022\027\n\023STOP_COMMAND_FAILED\020\006\022\036\n\032ST" +
-      "ILL_PROFILING_AFTER_STOP\020\007\022\030\n\024CANNOT_STA" +
-      "RT_WAITING\020\010\022\020\n\014WAIT_TIMEOUT\020\t\022\017\n\013WAIT_F" +
-      "AILED\020\n\022\032\n\026CANNOT_READ_WAIT_EVENT\020\013\022\024\n\020C" +
-      "ANNOT_COPY_FILE\020\014\022\024\n\020CANNOT_FORM_FILE\020\r\022" +
-      "\024\n\020CANNOT_READ_FILE\020\016\022\021\n\rOTHER_FAILURE\020\017" +
-      "\022\020\n\014UNRECOGNIZED\020\020\"\334\005\n\tErrorCode\022\027\n\023NO_E" +
-      "RROR_TRACE_STOP\020\000\022$\n FAILED_TO_READ_TRAC" +
-      "E_FROM_DEVICE\020\001\022/\n+UNABLE_TO_MONITOR_TRA" +
-      "CE_FILE_FOR_COMPLETION\020\002\022\036\n\032UNABLE_TO_RU" +
-      "N_PROFILE_STOP\020\004\0220\n,CANNOT_READ_WHILE_WA" +
-      "ITING_FOR_ART_TRACE_FILE\020\010\022\"\n\036WAIT_FOR_A" +
-      "RT_TRACE_FILE_FAILED\020\020\022%\n!WAIT_FOR_ART_T" +
-      "RACE_FILE_TIMED_OUT\020 \022\031\n\025FAILED_TO_STOP_" +
-      "ATRACE\020@\022\032\n\025FAILED_TO_STOP_TRACER\020\200\001\022\034\n\027" +
-      "FAILED_TO_STOP_PERFETTO\020\200\002\022\037\n\032APP_WAS_NO" +
-      "T_BEING_PROFILED\020\200\004\022&\n!APP_DIED_SINCE_PR" +
-      "OFILEING_STARTED\020\200\010\0222\n-RECORDED_PIP_AND_" +
-      "CURRENT_APP_PID_DO_NOT_MATCH\020\200\020\022)\n$FAILE" +
-      "D_TO_SEND_SIGTERM_TO_SIMPLEPREF\020\200 \022(\n#UN" +
-      "ABLE_TO_COPY_SIMPLEPREF_RAW_TRACE\020\200@\022\025\n\017" +
-      "WAIT_PID_FAILED\020\200\200\001\022&\n SIMPLE_PREF_NOT_E" +
-      "XIT_AS_EXPECTED\020\200\200\002\022\030\n\022NO_ONGOING_CAPTUR" +
-      "E\020\200\200\004\022\036\n\030NO_TRACING_OPTIONS_FOUND\020\200\200\010\022\"\n" +
-      "\034NO_TRACE_TYPE_SPECIFIED_STOP\020\200\200\020\032\244\002\n\025Al" +
-      "locationTrackStatus\022O\n\006status\030\001 \001(\0162?.an" +
-      "droid_studio.TaskFailedMetadata.Allocati" +
-      "onTrackStatus.Status\022\025\n\rstart_time_ns\030\002 " +
-      "\001(\003\"\242\001\n\006Status\022\026\n\022STATUS_UNSPECIFIED\020\000\022\013" +
-      "\n\007SUCCESS\020\001\022\017\n\013IN_PROGRESS\020\002\022\017\n\013NOT_ENAB" +
-      "LED\020\003\022\021\n\rNOT_PROFILING\020\004\022\023\n\017FAILURE_UNKN" +
-      "OWN\020\005\022\020\n\014UNRECOGNIZED\020\006\022\027\n\023AGENT_UN_ATTA" +
-      "CHABLE\020\007\032\353\001\n\016HeapDumpStatus\022H\n\006status\030\001 " +
-      "\001(\01628.android_studio.TaskFailedMetadata." +
-      "HeapDumpStatus.Status\022\025\n\rstart_time_ns\030\002" +
-      " \001(\003\"x\n\006Status\022\026\n\022STATUS_UNSPECIFIED\020\000\022\013" +
-      "\n\007SUCCESS\020\001\022\017\n\013IN_PROGRESS\020\002\022\021\n\rNOT_PROF" +
-      "ILING\020\003\022\023\n\017FAILURE_UNKNOWN\020\004\022\020\n\014UNRECOGN" +
-      "IZED\020\005\"a\n\014FailingPoint\022\035\n\031FAILING_POINT_" +
-      "UNSPECIFIED\020\000\022\016\n\nTASK_START\020\001\022\r\n\tTASK_ST" +
-      "OP\020\002\022\023\n\017TASK_PROCESSING\020\003B\007\n\005union\"\272\t\n\026L" +
-      "eakCanaryTaskMetadata\022\017\n\007task_id\030\001 \001(\003\022\037" +
-      "\n\027auto_inject_popup_shown\030\002 \001(\010\022B\n\tui_ac" +
-      "tion\030\003 \001(\0162/.android_studio.LeakCanaryTa" +
-      "skMetadata.UiAction\022J\n\rleak_analysis\030\004 \001" +
-      "(\01323.android_studio.LeakCanaryTaskMetada" +
-      "ta.LeakAnalysis\032\340\002\n\014LeakAnalysis\022\036\n\026reta" +
-      "ined_objects_count\030\001 \001(\005\022\031\n\021occurrences_" +
-      "count\030\002 \001(\005\022%\n\035estimated_memory_leaked_b" +
-      "ytes\030\003 \001(\003\022\027\n\017leaking_no_rows\030\004 \001(\005\022\032\n\022l" +
-      "eaking_maybe_rows\030\005 \001(\005\022\030\n\020leaking_yes_r" +
-      "ows\030\006 \001(\005\022\"\n\032heap_dump_analysis_time_ms\030" +
-      "\007 \001(\003\022\037\n\027total_recording_time_ms\030\010 \001(\003\022\027" +
-      "\n\017is_library_leak\030\t \001(\010\022\035\n\025hprof_file_si" +
-      "ze_bytes\030\n \001(\003\022\"\n\032hprof_download_duratio" +
-      "n_ms\030\013 \001(\003\"\372\004\n\010UiAction\022\022\n\016UNKNOWN_ACTIO" +
-      "N\020\000\022\026\n\022FORCE_DUMP_CLICKED\020\001\022\032\n\026STOP_RECO" +
-      "RDING_CLICKED\020\002\022\035\n\031GO_TO_DECLARATION_CLI" +
-      "CKED\020\003\022\026\n\022COPY_TRACE_CLICKED\020\004\022\034\n\030EXPAND" +
-      "_ALL_NODES_CLICKED\020\005\022\036\n\032COLLAPSE_ALL_NOD" +
-      "ES_CLICKED\020\006\022\025\n\021NEW_LEAK_SELECTED\020\007\022\035\n\031C" +
-      "ANCELLED_DURING_ANALYSIS\020\010\022\030\n\024INSIGHT_PA" +
-      "NEL_OPENED\020\t\022\030\n\024INSIGHT_PANEL_CLOSED\020\n\022!" +
-      "\n\035INSIGHT_AUTO_GENERATE_ENABLED\020\013\022\"\n\036INS" +
-      "IGHT_AUTO_GENERATE_DISABLED\020\014\022\033\n\027INSIGHT" +
-      "_FETCH_TRIGGERED\020\r\022\033\n\027INSIGHT_FETCH_SUCC" +
-      "EEDED\020\016\022\030\n\024INSIGHT_FETCH_FAILED\020\017\022\033\n\027INS" +
-      "IGHT_FETCH_CANCELLED\020\020\022\030\n\024INSIGHT_SENTIM" +
-      "ENT_UP\020\021\022\032\n\026INSIGHT_SENTIMENT_DOWN\020\022\022\035\n\031" +
-      "INSIGHT_SENTIMENT_CLEARED\020\023\022 \n\034INSIGHT_G" +
-      "ENERATE_FIX_CLICKED\020\024\022\030\n\024INSIGHT_COPY_CL" +
-      "ICKED\020\025\"\310+\n\024AndroidProfilerEvent\0229\n\005stag" +
-      "e\030\001 \001(\0162*.android_studio.AndroidProfiler" +
-      "Event.Stage\0227\n\004type\030\002 \001(\0162).android_stud" +
-      "io.AndroidProfilerEvent.Type\022<\n\ncpu_conf" +
-      "ig\030\003 \001(\0132\".android_studio.CpuProfilingCo" +
-      "nfigB\004\030\001(\001\022D\n\024cpu_capture_metadata\030\004 \001(\013" +
-      "2\".android_studio.CpuCaptureMetadataB\002(\001" +
-      "\022;\n\017filter_metadata\030\005 \001(\0132\036.android_stud" +
-      "io.FilterMetadataB\002(\001\022D\n\013memory_heap\030\006 \001" +
-      "(\0162/.android_studio.AndroidProfilerEvent" +
-      ".MemoryHeap\022S\n\026session_start_metadata\030\007 " +
-      "\001(\0132/.android_studio.ProfilerSessionCrea" +
-      "tionMetaDataB\002(\001\022W\n\031session_artifact_met" +
-      "adata\030\010 \001(\01320.android_studio.ProfilerSes" +
-      "sionSelectionMetaDataB\002(\001\022W\n\036cpu_startup" +
-      "_profiling_metadata\030\t \001(\0132+.android_stud" +
-      "io.CpuStartupProfilingMetadataB\002(\001\022M\n\031cp" +
-      "u_import_trace_metadata\030\n \001(\0132&.android_" +
-      "studio.CpuImportTraceMetadataB\002(\001\022K\n\030cpu" +
-      "_api_tracing_metadata\030\013 \001(\0132%.android_st" +
-      "udio.CpuApiTracingMetadataB\002(\001\022F\n\025energy" +
-      "_range_metadata\030\014 \001(\0132#.android_studio.E" +
-      "nergyRangeMetadataB\002(\001\022F\n\025energy_event_m" +
-      "etadata\030\r \001(\0132#.android_studio.EnergyEve" +
-      "ntMetadataB\002(\001\022<\n\020perfd_crash_info\030\016 \001(\013" +
-      "2\036.android_studio.PerfdCrashInfoB\002(\001\022P\n\032" +
-      "transport_failure_metadata\030\017 \001(\0132(.andro" +
-      "id_studio.TransportFailureMetadataB\002(\001\022Y" +
-      "\n\037memory_instance_filter_metadata\030\020 \001(\0132" +
-      ",.android_studio.MemoryInstanceFilterMet" +
-      "adataB\002(\001\022U\n\035transport_daemon_started_in" +
-      "fo\030\021 \001(\0132*.android_studio.TransportDaemo" +
-      "nStartedInfoB\002(\001\022O\n\021tpd_manager_stats\030\022 " +
-      "\001(\01320.android_studio.TraceProcessorDaemo" +
-      "nManagerStatsB\002(\001\022K\n\017tpd_query_stats\030\023 \001" +
-      "(\0132..android_studio.TraceProcessorDaemon" +
-      "QueryStatsB\002(\001\022M\n\026box_selection_metadata" +
-      "\030\024 \001(\0132).android_studio.AdtUiBoxSelectio" +
-      "nMetadataB\002(\001\022I\n\024track_group_metadata\030\025 " +
-      "\001(\0132\'.android_studio.AdtUiTrackGroupMeta" +
-      "dataB\002(\001\022\023\n\013event_count\030\026 \001(\r\022A\n\007loading" +
-      "\030\027 \001(\0132,.android_studio.AndroidProfilerE" +
-      "vent.LoadingB\002(\001\022Q\n\033run_with_profiling_m" +
-      "etadata\030\030 \001(\0132(.android_studio.RunWithPr" +
-      "ofilingMetadataB\002(\001\022Y\n\037perfetto_sdk_hand" +
-      "shake_metadata\030\031 \001(\0132,.android_studio.Pe" +
-      "rfettoSdkHandshakeMetadataB\002(\001\022u\n.resolv" +
-      "e_compose_tracing_code_location_metadata" +
-      "\030\032 \001(\01329.android_studio.ResolveComposeTr" +
-      "acingCodeLocationMetadataB\002(\001\022Y\n\037power_p" +
-      "rofiler_capture_metadata\030\033 \001(\0132,.android" +
-      "_studio.PowerProfilerCaptureMetadataB\002(\001" +
-      "\022F\n\025task_entered_metadata\030\034 \001(\0132#.androi" +
-      "d_studio.TaskEnteredMetadataB\002(\001\022H\n\026task" +
-      "_finished_metadata\030\035 \001(\0132$.android_studi",
-      "o.TaskFinishedMetadataB\002(\001\022D\n\024task_faile" +
-      "d_metadata\030\036 \001(\0132\".android_studio.TaskFa" +
-      "iledMetadataB\002(\001\022 \n\030is_task_settings_cha" +
-      "nged\030\037 \001(\010\022G\n\023leakcanary_metadata\030  \001(\0132" +
-      "&.android_studio.LeakCanaryTaskMetadataB" +
-      "\002(\001\032\245\003\n\007Loading\022?\n\004type\030\001 \001(\01621.android_" +
-      "studio.AndroidProfilerEvent.Loading.Type" +
-      "\022\022\n\nis_success\030\002 \001(\010\022\017\n\007size_kb\030\003 \001(\r\022\023\n" +
-      "\013event_count\030\004 \001(\004\022\022\n\nelapsed_ms\030\005 \001(\r\022\022" +
-      "\n\ncore_count\030\006 \001(\r\022\031\n\021machine_memory_mb\030" +
-      "\007 \001(\r\022\034\n\024studio_max_memory_mb\030\010 \001(\r\022\035\n\025s" +
-      "tudio_free_memory_mb\030\t \001(\r\"\236\001\n\004Type\022\017\n\013U" +
-      "NSPECIFIED\020\000\022\t\n\005HPROF\020\001\022\016\n\nHEAP_PROFD\020\002\022" +
-      "\020\n\014LEGACY_ALLOC\020\003\022\016\n\nLIVE_ALLOC\020\004\022\031\n\025PER" +
-      "FETTO_PROCESS_LIST\020\005\022\024\n\020PERFETTO_PROCESS" +
-      "\020\006\022\016\n\nSIMPLEPERF\020\007\022\007\n\003ART\020\010\"\212\002\n\005Stage\022\021\n" +
-      "\rUNKNOWN_STAGE\020\000\022\016\n\nNULL_STAGE\020\001\022\022\n\016OVER" +
-      "VIEW_STAGE\020\002\022\r\n\tCPU_STAGE\020\003\022\020\n\014MEMORY_ST" +
-      "AGE\020\004\022\021\n\rNETWORK_STAGE\020\005\022\020\n\014ENERGY_STAGE" +
-      "\020\006\022\025\n\021CPU_CAPTURE_STAGE\020\007\022\032\n\026MEMORY_HEAP" +
-      "_DUMP_STAGE\020\010\022!\n\035MEMORY_NATIVE_RECORDING" +
-      "_STAGE\020\t\022\036\n\032MEMORY_JVM_RECORDING_STAGE\020\n" +
-      "\022\016\n\nLIVE_STAGE\020\013\"\214\001\n\nMemoryHeap\022\020\n\014UNKNO" +
-      "WN_HEAP\020\000\022\020\n\014DEFAULT_HEAP\020\001\022\016\n\nIMAGE_HEA" +
-      "P\020\002\022\017\n\013ZYGOTE_HEAP\020\003\022\014\n\010APP_HEAP\020\004\022\014\n\010JN" +
-      "I_HEAP\020\005\022\017\n\013NATIVE_HEAP\020\006\022\014\n\010ALL_HEAP\020\007\"" +
-      "\250\022\n\004Type\022\020\n\014UNKNOWN_TYPE\020\000\022\025\n\021PROFILING_" +
-      "STARTED\020\001\022\036\n\032ADVANCED_PROFILING_STARTED\020" +
-      "\002\022\021\n\rSTAGE_ENTERED\020\003\022\026\n\022RUN_WITH_PROFILI" +
-      "NG\020\004\022\021\n\rPERFD_CRASHED\020\005\022\037\n\033PRE_TRANSPORT" +
-      "_DAEMON_STARTS\020\006\022\033\n\027TRANSPORT_DAEMON_FAI" +
-      "LED\020\007\022\032\n\026TRANSPORT_PROXY_FAILED\020\010\022\"\n\036PRO" +
-      "FILER_INITIALIZATION_FAILED\020\t\022\034\n\030TRANSPO" +
-      "RT_DAEMON_STARTED\020\n\022 \n\034PROFILER_TOOL_WIN" +
-      "DOW_CREATED\020\013\022\021\n\rCHANGE_DEVICE\020e\022\022\n\016CHAN" +
-      "GE_PROCESS\020f\022\013\n\007GO_BACK\020g\022\022\n\016SELECT_MONI" +
-      "TOR\020h\022\013\n\007ZOOM_IN\020i\022\014\n\010ZOOM_OUT\020j\022\016\n\nZOOM" +
-      "_RESET\020k\022\025\n\021ZOOM_TO_SELECTION\020r\022\013\n\007GO_LI" +
-      "VE\020l\022\024\n\020NAVIGATE_TO_CODE\020m\022\020\n\014SELECT_RAN" +
-      "GE\020n\022\n\n\006FILTER\020o\022\034\n\030AUTO_PROFILING_REQUE" +
-      "STED\020p\022\034\n\030AUTO_PROFILING_SUCCEEDED\020q\022\016\n\n" +
-      "SELECT_BOX\020s\022\026\n\022TRACK_GROUP_ACTION\020t\022\013\n\007" +
-      "LOADING\020u\022)\n%RESOLVE_COMPOSE_TRACING_COD" +
-      "E_LOCATION\020v\022\022\n\rTRACE_SAMPLED\020\311\001\022\027\n\022TRAC" +
-      "E_INSTRUMENTED\020\312\001\022\022\n\rSELECT_THREAD\020\314\001\022\024\n" +
-      "\017SELECT_TOP_DOWN\020\315\001\022\025\n\020SELECT_BOTTOM_UP\020" +
-      "\316\001\022\027\n\022SELECT_FLAME_CHART\020\317\001\022\026\n\021SELECT_CA" +
-      "LL_CHART\020\322\001\022\033\n\026OPEN_CPU_CONFIG_DIALOG\020\320\001" +
-      "\022\026\n\021CREATE_CPU_CONFIG\020\321\001\022\016\n\tTRACE_CPU\020\323\001" +
-      "\022\022\n\rCAPTURE_TRACE\020\324\001\022\026\n\021THREADS_REORDERE" +
-      "D\020\325\001\022\030\n\023KERNEL_VIEW_CLICKED\020\326\001\022\030\n\023KERNEL" +
-      "_VIEW_TOGGLED\020\327\001\022\031\n\024THREADS_VIEW_TOGGLED" +
-      "\020\330\001\022\032\n\025CPU_STARTUP_PROFILING\020\331\001\022\025\n\020CPU_I" +
-      "MPORT_TRACE\020\332\001\022\024\n\017CPU_API_TRACING\020\333\001\022\021\n\014" +
-      "SELECT_FRAME\020\334\001\022\026\n\021TOGGLE_ALL_FRAMES\020\335\001\022" +
-      "\025\n\020TOGGLE_LIFECYCLE\020\336\001\022\033\n\026PERFETTO_SDK_H" +
-      "ANDSHAKE\020\337\001\022\r\n\010FORCE_GC\020\255\002\022\023\n\016SNAPSHOT_H" +
-      "PROF\020\256\002\022\030\n\023CAPTURE_ALLOCATIONS\020\257\002\022\030\n\023SEL" +
-      "ECT_MEMORY_CHART\020\260\002\022\021\n\014EXPORT_HPROF\020\261\002\022\026" +
-      "\n\021EXPORT_ALLOCATION\020\262\002\022\024\n\017ARRANGE_CLASSE" +
-      "S\020\263\002\022\030\n\023SELECT_MEMORY_STACK\020\264\002\022\035\n\030SELECT" +
-      "_MEMORY_REFERENCES\020\265\002\022\027\n\022SELECT_MEMORY_H" +
-      "EAP\020\266\002\022\033\n\026MEMORY_INSTANCE_FILTER\020\267\002\022\026\n\021S" +
-      "ELECT_CONNECTION\020\222\003\022\034\n\027SELECT_DETAILS_RE" +
-      "SPONSE\020\223\003\022\033\n\026SELECT_DETAILS_HEADERS\020\224\003\022\031" +
-      "\n\024SELECT_DETAILS_STACK\020\225\003\022\034\n\027SELECT_DETA" +
-      "ILS_OVERVIEW\020\226\003\022\033\n\026SELECT_DETAILS_REQUES" +
-      "T\020\227\003\022\031\n\024SELECT_DETAILS_ERROR\020\230\003\022\'\n\"SELEC" +
-      "T_CONNECTIONS_CONNECTION_VIEW\020\231\003\022$\n\037SELE" +
-      "CT_CONNECTIONS_THREADS_VIEW\020\232\003\022\030\n\023SELECT" +
-      "_ENERGY_RANGE\020\331\004\022\030\n\023SELECT_ENERGY_EVENT\020" +
-      "\332\004\022!\n\034POWER_PROFILER_DATA_CAPTURED\020\333\004\022\024\n" +
-      "\017SESSION_CREATED\020\365\003\022\024\n\017SESSION_STOPPED\020\366" +
-      "\003\022\030\n\023SESSION_UI_EXPANDED\020\367\003\022\031\n\024SESSION_U" +
-      "I_COLLAPSED\020\370\003\022\027\n\022SESSION_UI_RESIZED\020\371\003\022" +
-      "\036\n\031SESSION_ARTIFACT_SELECTED\020\372\003\022\035\n\030SESSI" +
-      "ON_DROPDOWN_CLICKED\020\373\003\022\031\n\024TPD_MANAGER_SP" +
-      "AWN_OK\020\274\005\022\035\n\030TPD_MANAGER_SPAWN_FAILED\020\275\005" +
-      "\022\031\n\024TPD_QUERY_LOAD_TRACE\020\306\005\022\037\n\032TPD_QUERY" +
-      "_PROCESS_METADATA\020\307\005\022\034\n\027TPD_QUERY_LOAD_C" +
-      "PU_DATA\020\310\005\022\037\n\032TPD_QUERY_LOAD_MEMORY_DATA" +
-      "\020\311\005\022\"\n\035TPD_QUERY_LOAD_HEAP_DUMP_DATA\020\312\005\022" +
-      "\021\n\014TASK_ENTERED\020\240\006\022\022\n\rTASK_FINISHED\020\241\006\022\020" +
-      "\n\013TASK_FAILED\020\242\006\022\031\n\024TASK_SETTINGS_OPENED" +
-      "\020\252\006\022\025\n\020LEAKCANARY_EVENT\020\264\006\";\n\026AndroidPro" +
-      "filerDbTable\022\014\n\004name\030\001 \001(\t\022\023\n\013num_record" +
-      "s\030\002 \001(\r\"x\n\026AndroidProfilerDbStats\022\017\n\007age" +
-      "_sec\030\001 \001(\r\022\025\n\rtotal_disk_mb\030\002 \001(\r\0226\n\006tab" +
-      "les\030\003 \003(\0132&.android_studio.AndroidProfil" +
-      "erDbTable\"\361l\n\rSherlockEvent\0220\n\004type\030\001 \001(" +
-      "\0162\".android_studio.SherlockEvent.Type\022X\n" +
-      "\027sherlock_project_change\030\002 \001(\01323.android" +
-      "_studio.SherlockEvent.SherlockProjectCha" +
-      "ngeB\002(\001\022`\n\033device_initialized_metadata\030\003" +
-      " \001(\01327.android_studio.SherlockEvent.Devi" +
-      "ceInitializedMetadataB\002(\001\022_\n\033new_capture" +
-      "_dialog_metadata\030\004 \001(\01326.android_studio." +
-      "SherlockEvent.NewCaptureDialogMetadataB\002" +
-      "(\001\022e\n\036perfetto_trace_opened_metadata\030\005 \001" +
-      "(\01329.android_studio.SherlockEvent.Perfet" +
-      "toTraceOpenedMetadataB\002(\001\022_\n\033perfetto_sq" +
-      "l_query_metadata\030\006 \001(\01326.android_studio." +
-      "SherlockEvent.PerfettoSqlQueryMetadataB\002" +
-      "(\001\022e\n\036perfetto_trace_loaded_metadata\030\007 \001" +
-      "(\01329.android_studio.SherlockEvent.Perfet" +
-      "toTraceLoadedMetadataB\002(\001\022a\n\034track_item_" +
-      "selected_metadata\030\010 \001(\01327.android_studio" +
-      ".SherlockEvent.TrackItemSelectedMetadata" +
-      "B\002(\001\022]\n\032track_pin_toggled_metadata\030\t \001(\013" +
-      "25.android_studio.SherlockEvent.TrackPin" +
-      "ToggledMetadataB\002(\001\022a\n\034track_group_toggl" +
-      "ed_metadata\030\n \001(\01327.android_studio.Sherl" +
-      "ockEvent.TrackGroupToggledMetadataB\002(\001\022V" +
-      "\n\026capture_event_metadata\030\013 \001(\01322.android" +
-      "_studio.SherlockEvent.CaptureEventMetada" +
-      "taB\002(\001\022{\n*new_capture_frame_profiler_dia" +
-      "log_metadata\030\014 \001(\0132C.android_studio.Sher" +
-      "lockEvent.NewCaptureFrameProfilerDialogM" +
-      "etadataB\002(\001\022]\n\032gfxr_trace_loaded_metadat" +
-      "a\030\r \001(\01325.android_studio.SherlockEvent.G" +
-      "fxrTraceLoadedMetadataB\002(\001\022]\n\032device_tas" +
-      "k_event_metadata\030\016 \001(\01325.android_studio." +
-      "SherlockEvent.DeviceTaskEventMetadataB\002(" +
-      "\001\022R\n\024apk_install_metadata\030\017 \001(\01320.androi" +
-      "d_studio.SherlockEvent.ApkInstallMetadat" +
-      "aB\002(\001\022c\n\035ui_element_displayed_metadata\030\020" +
-      " \001(\01328.android_studio.SherlockEvent.UiEl" +
-      "ementDisplayedMetadataB\002(\001\032.\n\025SherlockPr" +
-      "ojectChange\022\025\n\rprojects_open\030\001 \001(\005\032\276\004\n\022E" +
-      "xtendedDeviceInfo\022/\n\013device_info\030\001 \001(\0132\032" +
-      ".android_studio.DeviceInfo\022J\n\010gpu_info\030\002" +
-      " \001(\01328.android_studio.SherlockEvent.Exte" +
-      "ndedDeviceInfo.GpuInfo\022m\n\032gpu_profiling_" +
-      "capabilities\030\003 \001(\0132I.android_studio.Sher" +
-      "lockEvent.ExtendedDeviceInfo.GpuProfilin" +
-      "gCapabilities\032K\n\007GpuInfo\022\022\n\ngpu_vendor\030\001" +
-      " \001(\t\022\020\n\010gpu_name\030\002 \001(\t\022\032\n\022gpu_driver_ver" +
-      "sion\030\003 \001(\t\032\356\001\n\030GpuProfilingCapabilities\022" +
-      "\030\n\020has_gpu_counters\030\001 \001(\010\022\030\n\020num_gpu_cou" +
-      "nters\030\002 \001(\005\022,\n$num_gpu_counters_selected" +
-      "_by_default\030\003 \001(\005\022\036\n\026num_gpu_counter_gro" +
-      "ups\030\004 \001(\005\022\030\n\020has_render_stage\030\005 \001(\010\022\031\n\021h" +
-      "as_gpu_mem_total\030\006 \001(\010\022\033\n\023has_frame_life" +
-      "cycle\030\007 \001(\010\032\341\007\n\031DeviceInitializedMetadat" +
-      "a\022b\n\006status\030\001 \001(\0162R.android_studio.Sherl" +
-      "ockEvent.DeviceInitializedMetadata.Devic" +
-      "eInitializationStatus\022N\n\024extended_device" +
-      "_info\030\002 \001(\01320.android_studio.SherlockEve" +
-      "nt.ExtendedDeviceInfo\022l\n\rfailed_stages\030\003" +
-      " \003(\0162Q.android_studio.SherlockEvent.Devi" +
-      "ceInitializedMetadata.DeviceInitializati" +
-      "onStageB\002\020\001\"\304\001\n\032DeviceInitializationStat" +
-      "us\022(\n$DEVICE_INITIALIZATION_STATUS_UNKNO" +
-      "WN\020\000\022(\n$DEVICE_INITIALIZATION_STATUS_SUC" +
-      "CESS\020\001\022*\n&DEVICE_INITIALIZATION_STATUS_C" +
-      "ANCELLED\020\002\022&\n\"DEVICE_INITIALIZATION_STAT" +
-      "US_ERROR\020\003\"\332\003\n\031DeviceInitializationStage" +
-      "\022\'\n#DEVICE_INITIALIZATION_STAGE_UNKNOWN\020" +
-      "\000\022)\n%DEVICE_INITIALIZATION_STAGE_SDK_CHE" +
-      "CK\020\001\022$\n DEVICE_INITIALIZATION_STAGE_APKS" +
-      "\020\002\022(\n$DEVICE_INITIALIZATION_STAGE_PACKAG" +
-      "ES\020\003\022.\n*DEVICE_INITIALIZATION_STAGE_DEVI" +
-      "CE_DETAILS\020\004\0225\n1DEVICE_INITIALIZATION_ST" +
-      "AGE_PERFETTO_CAPABILITIES\020\005\022,\n(DEVICE_IN" +
-      "ITIALIZATION_STAGE_GPU_COUNTERS\020\006\0221\n-DEV" +
-      "ICE_INITIALIZATION_STAGE_DEVICE_PROPERTI" +
-      "ES\020\007\022\'\n#DEVICE_INITIALIZATION_STAGE_APA_" +
-      "APK\020\010\022(\n$DEVICE_INITIALIZATION_STAGE_GFX" +
-      "R_APK\020\t\032\261\023\n\022ApkInstallMetadata\022N\n\024extend" +
-      "ed_device_info\030\001 \001(\01320.android_studio.Sh" +
-      "erlockEvent.ExtendedDeviceInfo\022A\n\003apk\030\002 " +
-      "\001(\01624.android_studio.SherlockEvent.ApkIn" +
-      "stallMetadata.Apk\022Q\n\006status\030\003 \001(\0162A.andr" +
-      "oid_studio.SherlockEvent.ApkInstallMetad" +
-      "ata.ApkInstallStatus\022M\n\004kind\030\004 \001(\0162?.and" +
-      "roid_studio.SherlockEvent.ApkInstallMeta" +
-      "data.ApkInstallKind\022T\n\013failed_step\030\005 \001(\016" +
-      "2?.android_studio.SherlockEvent.ApkInsta" +
-      "llMetadata.ApkInstallStep\022^\n\rfailure_cau" +
-      "se\030\006 \001(\0162G.android_studio.SherlockEvent." +
-      "ApkInstallMetadata.ApkInstallFailureCaus" +
-      "e\022Y\n\020pm_install_error\030\007 \001(\0162?.android_st" +
-      "udio.SherlockEvent.ApkInstallMetadata.Pm" +
-      "InstallError\022\023\n\013duration_ms\030\010 \001(\005\022!\n\031pre" +
-      "vious_uninstall_failed\030\t \001(\010\"8\n\003Apk\022\017\n\013A" +
-      "PK_UNKNOWN\020\000\022\013\n\007APK_APA\020\001\022\023\n\017APK_GFXR_RE" +
-      "PLAY\020\002\"\222\001\n\020ApkInstallStatus\022\036\n\032APK_INSTA" +
-      "LL_STATUS_UNKNOWN\020\000\022\036\n\032APK_INSTALL_STATU" +
-      "S_SUCCESS\020\001\022\034\n\030APK_INSTALL_STATUS_ERROR\020" +
-      "\002\022 \n\034APK_INSTALL_STATUS_CANCELLED\020\003\"\223\001\n\016" +
-      "ApkInstallKind\022\034\n\030APK_INSTALL_KIND_UNKNO" +
-      "WN\020\000\022\'\n#APK_INSTALL_KIND_SKIPPED_UP_TO_D" +
-      "ATE\020\001\022\032\n\026APK_INSTALL_KIND_FRESH\020\002\022\036\n\032APK" +
-      "_INSTALL_KIND_REINSTALL\020\003\"\273\002\n\016ApkInstall" +
-      "Step\022\034\n\030APK_INSTALL_STEP_UNKNOWN\020\000\022\"\n\036AP" +
-      "K_INSTALL_STEP_QUERY_PACKAGE\020\001\022\037\n\033APK_IN" +
-      "STALL_STEP_HASH_CHECK\020\002\022\036\n\032APK_INSTALL_S" +
-      "TEP_UNINSTALL\020\003\022\031\n\025APK_INSTALL_STEP_PUSH" +
-      "\020\004\022\037\n\033APK_INSTALL_STEP_PM_INSTALL\020\005\022\034\n\030A" +
-      "PK_INSTALL_STEP_CLEANUP\020\006\022!\n\035APK_INSTALL" +
-      "_STEP_GRANT_APPOPS\020\007\022)\n%APK_INSTALL_STEP" +
-      "_GRANT_PM_PERMISSIONS\020\010\"\376\001\n\026ApkInstallFa" +
-      "ilureCause\022%\n!APK_INSTALL_FAILURE_CAUSE_" +
-      "UNKNOWN\020\000\0222\n.APK_INSTALL_FAILURE_CAUSE_S" +
-      "HELL_COMMAND_FAILED\020\001\0221\n-APK_INSTALL_FAI" +
-      "LURE_CAUSE_DEVICE_DISCONNECTED\020\002\022%\n!APK_" +
-      "INSTALL_FAILURE_CAUSE_TIMEOUT\020\003\022/\n+APK_I" +
-      "NSTALL_FAILURE_CAUSE_HOST_FILE_MISSING\020\004" +
-      "\"\370\006\n\016PmInstallError\022\034\n\030PM_INSTALL_ERROR_" +
-      "UNKNOWN\020\000\022\032\n\026PM_INSTALL_ERROR_OTHER\020\001\022#\n" +
-      "\037PM_INSTALL_ERROR_ALREADY_EXISTS\020\002\022 \n\034PM" +
-      "_INSTALL_ERROR_INVALID_APK\020\003\022)\n%PM_INSTA" +
-      "LL_ERROR_INSUFFICIENT_STORAGE\020\004\022(\n$PM_IN" +
-      "STALL_ERROR_UPDATE_INCOMPATIBLE\020\005\022-\n)PM_" +
-      "INSTALL_ERROR_SHARED_USER_INCOMPATIBLE\020\006" +
-      "\022+\n\'PM_INSTALL_ERROR_MISSING_SHARED_LIBR" +
-      "ARY\020\007\022\036\n\032PM_INSTALL_ERROR_OLDER_SDK\020\010\022\036\n" +
-      "\032PM_INSTALL_ERROR_NEWER_SDK\020\t\022)\n%PM_INST" +
-      "ALL_ERROR_CONFLICTING_PROVIDER\020\n\022\036\n\032PM_I" +
-      "NSTALL_ERROR_TEST_ONLY\020\013\022)\n%PM_INSTALL_E" +
-      "RROR_CPU_ABI_INCOMPATIBLE\020\014\022%\n!PM_INSTAL" +
-      "L_ERROR_NO_MATCHING_ABIS\020\r\022)\n%PM_INSTALL" +
-      "_ERROR_VERIFICATION_FAILURE\020\016\022$\n PM_INST" +
-      "ALL_ERROR_USER_RESTRICTED\020\017\022&\n\"PM_INSTAL" +
-      "L_ERROR_VERSION_DOWNGRADE\020\020\022#\n\037PM_INSTAL" +
-      "L_ERROR_INTERNAL_ERROR\020\021\022\034\n\030PM_INSTALL_E" +
-      "RROR_ABORTED\020\022\022!\n\035PM_INSTALL_ERROR_PARSE" +
-      "_FAILED\020\023\022%\n!PM_INSTALL_ERROR_BAD_CERTIF" +
-      "ICATES\020\024\022 \n\034PM_INSTALL_ERROR_UID_CHANGED" +
-      "\020\025\022/\n+PM_INSTALL_ERROR_PERMISSION_MODEL_" +
-      "DOWNGRADE\020\026\032\366\014\n\030NewCaptureDialogMetadata" +
-      "\022N\n\024extended_device_info\030\001 \001(\01320.android" +
-      "_studio.SherlockEvent.ExtendedDeviceInfo" +
-      "\022V\n\013launch_mode\030\002 \001(\0162A.android_studio.S" +
-      "herlockEvent.NewCaptureDialogMetadata.La" +
-      "unchMode\022Z\n\ractivity_type\030\003 \001(\0162C.androi" +
-      "d_studio.SherlockEvent.NewCaptureDialogM" +
-      "etadata.ActivityType\022\'\n\037additional_launc" +
-      "h_args_provided\030\004 \001(\010\022Z\n\rstart_trigger\030\005" +
-      " \001(\0162C.android_studio.SherlockEvent.NewC" +
-      "aptureDialogMetadata.StartTrigger\022X\n\014sto" +
-      "p_trigger\030\006 \001(\0162B.android_studio.Sherloc" +
-      "kEvent.NewCaptureDialogMetadata.StopTrig" +
-      "ger\022X\n\014trace_config\030\007 \001(\0132B.android_stud" +
+      "TaskMetadataB\002(\001\022F\n\rfailing_point\030\002 \001(\0162" +
+      "/.android_studio.TaskFailedMetadata.Fail" +
+      "ingPoint\022e\n\033task_start_failure_metadata\030" +
+      "\003 \001(\0132:.android_studio.TaskFailedMetadat" +
+      "a.TaskStartFailedMetadataB\002(\001H\000\022c\n\032task_" +
+      "stop_failure_metadata\030\004 \001(\01329.android_st" +
+      "udio.TaskFailedMetadata.TaskStopFailedMe" +
+      "tadataB\002(\001H\000\022o\n task_processing_failure_" +
+      "metadata\030\005 \001(\0132?.android_studio.TaskFail" +
+      "edMetadata.TaskProcessingFailedMetadataB" +
+      "\002(\001H\000\032\211\003\n\027TaskStartFailedMetadata\022U\n\022tra" +
+      "ce_start_status\030\001 \001(\01323.android_studio.T" +
+      "askFailedMetadata.TraceStartStatusB\002(\001H\000" +
+      "\022T\n\014track_status\030\002 \001(\01328.android_studio." +
+      "TaskFailedMetadata.AllocationTrackStatus" +
+      "B\002(\001H\000\022W\n\026heap_dump_start_status\030\003 \001(\01321" +
+      ".android_studio.TaskFailedMetadata.HeapD" +
+      "umpStatusB\002(\001H\000\022_\n\027leakcanary_start_stat" +
+      "us\030\004 \001(\01328.android_studio.TaskFailedMeta" +
+      "data.LeakCanaryStartStatusB\002(\001H\000B\007\n\005unio" +
+      "n\032\224\002\n\026TaskStopFailedMetadata\022F\n\024cpu_capt" +
+      "ure_metadata\030\001 \001(\0132\".android_studio.CpuC" +
+      "aptureMetadataB\002(\001H\000\022S\n\021trace_stop_statu" +
+      "s\030\002 \001(\01322.android_studio.TaskFailedMetad" +
+      "ata.TraceStopStatusB\002(\001H\000\022T\n\014track_statu" +
+      "s\030\003 \001(\01328.android_studio.TaskFailedMetad" +
+      "ata.AllocationTrackStatusB\002(\001H\000B\007\n\005union" +
+      "\032\315\001\n\034TaskProcessingFailedMetadata\022D\n\024cpu" +
+      "_capture_metadata\030\001 \001(\0132\".android_studio" +
+      ".CpuCaptureMetadataB\002(\001\022g\n\034leakcanary_pr" +
+      "ocessing_status\030\002 \001(\0132=.android_studio.T" +
+      "askFailedMetadata.LeakCanaryProcessingSt" +
+      "atusB\002(\001\032\371\001\n\025LeakCanaryStartStatus\022V\n\ner" +
+      "ror_code\030\001 \001(\0162B.android_studio.TaskFail" +
+      "edMetadata.LeakCanaryStartStatus.ErrorCo" +
+      "de\"\207\001\n\tErrorCode\022\021\n\rUNKNOWN_ERROR\020\000\022\027\n\023A" +
+      "GENT_ATTACH_FAILED\020\001\022\024\n\020APP_CONTEXT_NULL" +
+      "\020\002\022!\n\035LIBRARY_NOT_INSTALLED_TIMEOUT\020\003\022\025\n" +
+      "\021TRANSPORT_TIMEOUT\020\004\032\241\003\n\032LeakCanaryProce" +
+      "ssingStatus\022[\n\nerror_code\030\001 \001(\0162G.androi" +
+      "d_studio.TaskFailedMetadata.LeakCanaryPr" +
+      "ocessingStatus.ErrorCode\"\245\002\n\tErrorCode\022\021" +
+      "\n\rUNKNOWN_ERROR\020\000\022\035\n\031BROADCAST_DELIVERY_" +
+      "FAILED\020\001\022\037\n\033HEAP_DUMP_GENERATION_FAILED\020" +
+      "\002\022\031\n\025HPROF_DOWNLOAD_FAILED\020\003\022\026\n\022SHARK_AN" +
+      "ALYSIS_OOM\020\004\022\034\n\030SHARK_ANALYSIS_EXCEPTION" +
+      "\020\005\022\023\n\017PARSING_FAILURE\020\006\022\"\n\036UNSUPPORTED_L" +
+      "EAKCANARY_VERSION\020\007\022\031\n\025ON_DEVICE_SAVE_FA" +
+      "ILED\020\010\022 \n\034ON_DEVICE_RESULT_READ_FAILED\020\t" +
+      "\032\230\007\n\020TraceStartStatus\022J\n\006status\030\001 \001(\0162:." +
+      "android_studio.TaskFailedMetadata.TraceS" +
+      "tartStatus.Status\022\022\n\nerror_code\030\002 \001(\003\022\025\n" +
+      "\rstart_time_ns\030\003 \001(\003\"L\n\006Status\022\026\n\022STATUS" +
+      "_UNSPECIFIED\020\000\022\013\n\007SUCCESS\020\001\022\013\n\007FAILURE\020\002" +
+      "\022\020\n\014UNRECOGNIZED\020\003\"\276\005\n\tErrorCode\022\030\n\024NO_E" +
+      "RROR_TRACE_START\020\000\022\033\n\027NO_TRACE_TYPE_SPEC" +
+      "IFIED\020\001\022!\n\035APP_ALREADY_PROFILED_WITH_ART" +
+      "\020\002\022\037\n\033UNABLE_TO_RUN_PROFILE_START\020\004\022#\n\037R" +
+      "EQUESTED_BUFFER_SIZE_TOO_SMALL\020\010\022\036\n\032FAIL" +
+      "ED_TO_RUN_ATRACE_START\020\020\022.\n*ATRACE_NOT_A" +
+      "LLOCATE_MEMORY_TO_RECORD_TRACE\020 \0223\n/PERF" +
+      "ETTO_ALREADY_RUNNING_UNABLE_START_NEW_TR" +
+      "ACE\020@\022/\n*TRACER_ALREADY_RUNNING_UNABLE_R" +
+      "UN_PERFETTO\020\200\001\022\036\n\031FAILED_TO_LAUNCH_PERFE" +
+      "TTO\020\200\002\022\034\n\027FAILED_TO_LAUNCH_TRACER\020\200\004\022\034\n\027" +
+      "FAILED_TO_LAUNCH_TRACED\020\200\010\022#\n\036FAILED_TO_" +
+      "LAUNCH_TRACED_PROBES\020\200\020\022\037\n\032SIMPLEPREF_AL" +
+      "READY_RUNNING\020\200 \022(\n#UNABLE_TO_GET_PROCES" +
+      "S_ID_TO_PROFILE\020\200@\022+\n%UNABLE_TO_SETPROP_" +
+      "TO_ENABLE_PROFILING\020\200\200\001\022&\n UNABLE_TO_CRE" +
+      "ATE_FORK_SIMPLEPREF\020\200\200\002\022\034\n\026ONGOING_CAPTU" +
+      "RE_EXISTS\020\200\200\004\022\034\n\026NO_TRACING_OPTIONS_SET\020" +
+      "\200\200\010\032\366\t\n\017TraceStopStatus\022I\n\006status\030\001 \001(\0162" +
+      "9.android_studio.TaskFailedMetadata.Trac" +
+      "eStopStatus.Status\022\022\n\nerror_code\030\002 \001(\003\022\034" +
+      "\n\024stopping_duration_ns\030\003 \001(\003\"\206\003\n\006Status\022" +
+      "\026\n\022STATUS_UNSPECIFIED\020\000\022\013\n\007SUCCESS\020\001\022\030\n\024" +
+      "NO_ONGOING_PROFILING\020\002\022\024\n\020APP_PROCESS_DI" +
+      "ED\020\003\022\023\n\017APP_PID_CHANGED\020\004\022\031\n\025PROFILER_PR" +
+      "OCESS_DIED\020\005\022\027\n\023STOP_COMMAND_FAILED\020\006\022\036\n" +
+      "\032STILL_PROFILING_AFTER_STOP\020\007\022\030\n\024CANNOT_" +
+      "START_WAITING\020\010\022\020\n\014WAIT_TIMEOUT\020\t\022\017\n\013WAI" +
+      "T_FAILED\020\n\022\032\n\026CANNOT_READ_WAIT_EVENT\020\013\022\024" +
+      "\n\020CANNOT_COPY_FILE\020\014\022\024\n\020CANNOT_FORM_FILE" +
+      "\020\r\022\024\n\020CANNOT_READ_FILE\020\016\022\021\n\rOTHER_FAILUR" +
+      "E\020\017\022\020\n\014UNRECOGNIZED\020\020\"\334\005\n\tErrorCode\022\027\n\023N" +
+      "O_ERROR_TRACE_STOP\020\000\022$\n FAILED_TO_READ_T" +
+      "RACE_FROM_DEVICE\020\001\022/\n+UNABLE_TO_MONITOR_" +
+      "TRACE_FILE_FOR_COMPLETION\020\002\022\036\n\032UNABLE_TO" +
+      "_RUN_PROFILE_STOP\020\004\0220\n,CANNOT_READ_WHILE" +
+      "_WAITING_FOR_ART_TRACE_FILE\020\010\022\"\n\036WAIT_FO" +
+      "R_ART_TRACE_FILE_FAILED\020\020\022%\n!WAIT_FOR_AR" +
+      "T_TRACE_FILE_TIMED_OUT\020 \022\031\n\025FAILED_TO_ST" +
+      "OP_ATRACE\020@\022\032\n\025FAILED_TO_STOP_TRACER\020\200\001\022" +
+      "\034\n\027FAILED_TO_STOP_PERFETTO\020\200\002\022\037\n\032APP_WAS" +
+      "_NOT_BEING_PROFILED\020\200\004\022&\n!APP_DIED_SINCE" +
+      "_PROFILEING_STARTED\020\200\010\0222\n-RECORDED_PIP_A" +
+      "ND_CURRENT_APP_PID_DO_NOT_MATCH\020\200\020\022)\n$FA" +
+      "ILED_TO_SEND_SIGTERM_TO_SIMPLEPREF\020\200 \022(\n" +
+      "#UNABLE_TO_COPY_SIMPLEPREF_RAW_TRACE\020\200@\022" +
+      "\025\n\017WAIT_PID_FAILED\020\200\200\001\022&\n SIMPLE_PREF_NO" +
+      "T_EXIT_AS_EXPECTED\020\200\200\002\022\030\n\022NO_ONGOING_CAP" +
+      "TURE\020\200\200\004\022\036\n\030NO_TRACING_OPTIONS_FOUND\020\200\200\010" +
+      "\022\"\n\034NO_TRACE_TYPE_SPECIFIED_STOP\020\200\200\020\032\244\002\n" +
+      "\025AllocationTrackStatus\022O\n\006status\030\001 \001(\0162?" +
+      ".android_studio.TaskFailedMetadata.Alloc" +
+      "ationTrackStatus.Status\022\025\n\rstart_time_ns" +
+      "\030\002 \001(\003\"\242\001\n\006Status\022\026\n\022STATUS_UNSPECIFIED\020" +
+      "\000\022\013\n\007SUCCESS\020\001\022\017\n\013IN_PROGRESS\020\002\022\017\n\013NOT_E" +
+      "NABLED\020\003\022\021\n\rNOT_PROFILING\020\004\022\023\n\017FAILURE_U" +
+      "NKNOWN\020\005\022\020\n\014UNRECOGNIZED\020\006\022\027\n\023AGENT_UN_A" +
+      "TTACHABLE\020\007\032\353\001\n\016HeapDumpStatus\022H\n\006status" +
+      "\030\001 \001(\01628.android_studio.TaskFailedMetada" +
+      "ta.HeapDumpStatus.Status\022\025\n\rstart_time_n" +
+      "s\030\002 \001(\003\"x\n\006Status\022\026\n\022STATUS_UNSPECIFIED\020" +
+      "\000\022\013\n\007SUCCESS\020\001\022\017\n\013IN_PROGRESS\020\002\022\021\n\rNOT_P" +
+      "ROFILING\020\003\022\023\n\017FAILURE_UNKNOWN\020\004\022\020\n\014UNREC" +
+      "OGNIZED\020\005\"a\n\014FailingPoint\022\035\n\031FAILING_POI" +
+      "NT_UNSPECIFIED\020\000\022\016\n\nTASK_START\020\001\022\r\n\tTASK" +
+      "_STOP\020\002\022\023\n\017TASK_PROCESSING\020\003B\007\n\005union\"\272\t" +
+      "\n\026LeakCanaryTaskMetadata\022\017\n\007task_id\030\001 \001(" +
+      "\003\022\037\n\027auto_inject_popup_shown\030\002 \001(\010\022B\n\tui" +
+      "_action\030\003 \001(\0162/.android_studio.LeakCanar" +
+      "yTaskMetadata.UiAction\022J\n\rleak_analysis\030" +
+      "\004 \001(\01323.android_studio.LeakCanaryTaskMet" +
+      "adata.LeakAnalysis\032\340\002\n\014LeakAnalysis\022\036\n\026r" +
+      "etained_objects_count\030\001 \001(\005\022\031\n\021occurrenc" +
+      "es_count\030\002 \001(\005\022%\n\035estimated_memory_leake" +
+      "d_bytes\030\003 \001(\003\022\027\n\017leaking_no_rows\030\004 \001(\005\022\032" +
+      "\n\022leaking_maybe_rows\030\005 \001(\005\022\030\n\020leaking_ye" +
+      "s_rows\030\006 \001(\005\022\"\n\032heap_dump_analysis_time_" +
+      "ms\030\007 \001(\003\022\037\n\027total_recording_time_ms\030\010 \001(" +
+      "\003\022\027\n\017is_library_leak\030\t \001(\010\022\035\n\025hprof_file" +
+      "_size_bytes\030\n \001(\003\022\"\n\032hprof_download_dura" +
+      "tion_ms\030\013 \001(\003\"\372\004\n\010UiAction\022\022\n\016UNKNOWN_AC" +
+      "TION\020\000\022\026\n\022FORCE_DUMP_CLICKED\020\001\022\032\n\026STOP_R" +
+      "ECORDING_CLICKED\020\002\022\035\n\031GO_TO_DECLARATION_" +
+      "CLICKED\020\003\022\026\n\022COPY_TRACE_CLICKED\020\004\022\034\n\030EXP" +
+      "AND_ALL_NODES_CLICKED\020\005\022\036\n\032COLLAPSE_ALL_" +
+      "NODES_CLICKED\020\006\022\025\n\021NEW_LEAK_SELECTED\020\007\022\035" +
+      "\n\031CANCELLED_DURING_ANALYSIS\020\010\022\030\n\024INSIGHT" +
+      "_PANEL_OPENED\020\t\022\030\n\024INSIGHT_PANEL_CLOSED\020" +
+      "\n\022!\n\035INSIGHT_AUTO_GENERATE_ENABLED\020\013\022\"\n\036" +
+      "INSIGHT_AUTO_GENERATE_DISABLED\020\014\022\033\n\027INSI" +
+      "GHT_FETCH_TRIGGERED\020\r\022\033\n\027INSIGHT_FETCH_S" +
+      "UCCEEDED\020\016\022\030\n\024INSIGHT_FETCH_FAILED\020\017\022\033\n\027" +
+      "INSIGHT_FETCH_CANCELLED\020\020\022\030\n\024INSIGHT_SEN" +
+      "TIMENT_UP\020\021\022\032\n\026INSIGHT_SENTIMENT_DOWN\020\022\022" +
+      "\035\n\031INSIGHT_SENTIMENT_CLEARED\020\023\022 \n\034INSIGH" +
+      "T_GENERATE_FIX_CLICKED\020\024\022\030\n\024INSIGHT_COPY" +
+      "_CLICKED\020\025\"\310+\n\024AndroidProfilerEvent\0229\n\005s" +
+      "tage\030\001 \001(\0162*.android_studio.AndroidProfi" +
+      "lerEvent.Stage\0227\n\004type\030\002 \001(\0162).android_s" +
+      "tudio.AndroidProfilerEvent.Type\022<\n\ncpu_c" +
+      "onfig\030\003 \001(\0132\".android_studio.CpuProfilin" +
+      "gConfigB\004\030\001(\001\022D\n\024cpu_capture_metadata\030\004 " +
+      "\001(\0132\".android_studio.CpuCaptureMetadataB" +
+      "\002(\001\022;\n\017filter_metadata\030\005 \001(\0132\036.android_s" +
+      "tudio.FilterMetadataB\002(\001\022D\n\013memory_heap\030" +
+      "\006 \001(\0162/.android_studio.AndroidProfilerEv" +
+      "ent.MemoryHeap\022S\n\026session_start_metadata" +
+      "\030\007 \001(\0132/.android_studio.ProfilerSessionC" +
+      "reationMetaDataB\002(\001\022W\n\031session_artifact_" +
+      "metadata\030\010 \001(\01320.android_studio.Profiler" +
+      "SessionSelectionMetaDataB\002(\001\022W\n\036cpu_star" +
+      "tup_profiling_metadata\030\t \001(\0132+.android_s" +
+      "tudio.CpuStartupProfilingMetadataB\002(\001\022M\n" +
+      "\031cpu_import_trace_metadata\030\n \001(\0132&.andro" +
+      "id_studio.CpuImportTraceMetadataB\002(\001\022K\n\030" +
+      "cpu_api_tracing_metadata\030\013 \001(\0132%.android" +
+      "_studio.CpuApiTracingMetadataB\002(\001\022F\n\025ene" +
+      "rgy_range_metadata\030\014 \001(\0132#.android_studi" +
+      "o.EnergyRangeMetadataB\002(\001\022F\n\025energy_even" +
+      "t_metadata\030\r \001(\0132#.android_studio.Energy" +
+      "EventMetadataB\002(\001\022<\n\020perfd_crash_info\030\016 " +
+      "\001(\0132\036.android_studio.PerfdCrashInfoB\002(\001\022" +
+      "P\n\032transport_failure_metadata\030\017 \001(\0132(.an" +
+      "droid_studio.TransportFailureMetadataB\002(" +
+      "\001\022Y\n\037memory_instance_filter_metadata\030\020 \001" +
+      "(\0132,.android_studio.MemoryInstanceFilter" +
+      "MetadataB\002(\001\022U\n\035transport_daemon_started" +
+      "_info\030\021 \001(\0132*.android_studio.TransportDa" +
+      "emonStartedInfoB\002(\001\022O\n\021tpd_manager_stats" +
+      "\030\022 \001(\01320.android_studio.TraceProcessorDa" +
+      "emonManagerStatsB\002(\001\022K\n\017tpd_query_stats\030" +
+      "\023 \001(\0132..android_studio.TraceProcessorDae" +
+      "monQueryStatsB\002(\001\022M\n\026box_selection_metad" +
+      "ata\030\024 \001(\0132).android_studio.AdtUiBoxSelec" +
+      "tionMetadataB\002(\001\022I\n\024track_group_metadata" +
+      "\030\025 \001(\0132\'.android_studio.AdtUiTrackGroupM" +
+      "etadataB\002(\001\022\023\n\013event_count\030\026 \001(\r\022A\n\007load" +
+      "ing\030\027 \001(\0132,.android_studio.AndroidProfil" +
+      "erEvent.LoadingB\002(\001\022Q\n\033run_with_profilin" +
+      "g_metadata\030\030 \001(\0132(.android_studio.RunWit" +
+      "hProfilingMetadataB\002(\001\022Y\n\037perfetto_sdk_h" +
+      "andshake_metadata\030\031 \001(\0132,.android_studio" +
+      ".PerfettoSdkHandshakeMetadataB\002(\001\022u\n.res" +
+      "olve_compose_tracing_code_location_metad",
+      "ata\030\032 \001(\01329.android_studio.ResolveCompos" +
+      "eTracingCodeLocationMetadataB\002(\001\022Y\n\037powe" +
+      "r_profiler_capture_metadata\030\033 \001(\0132,.andr" +
+      "oid_studio.PowerProfilerCaptureMetadataB" +
+      "\002(\001\022F\n\025task_entered_metadata\030\034 \001(\0132#.and" +
+      "roid_studio.TaskEnteredMetadataB\002(\001\022H\n\026t" +
+      "ask_finished_metadata\030\035 \001(\0132$.android_st" +
+      "udio.TaskFinishedMetadataB\002(\001\022D\n\024task_fa" +
+      "iled_metadata\030\036 \001(\0132\".android_studio.Tas" +
+      "kFailedMetadataB\002(\001\022 \n\030is_task_settings_" +
+      "changed\030\037 \001(\010\022G\n\023leakcanary_metadata\030  \001" +
+      "(\0132&.android_studio.LeakCanaryTaskMetada" +
+      "taB\002(\001\032\245\003\n\007Loading\022?\n\004type\030\001 \001(\01621.andro" +
+      "id_studio.AndroidProfilerEvent.Loading.T" +
+      "ype\022\022\n\nis_success\030\002 \001(\010\022\017\n\007size_kb\030\003 \001(\r" +
+      "\022\023\n\013event_count\030\004 \001(\004\022\022\n\nelapsed_ms\030\005 \001(" +
+      "\r\022\022\n\ncore_count\030\006 \001(\r\022\031\n\021machine_memory_" +
+      "mb\030\007 \001(\r\022\034\n\024studio_max_memory_mb\030\010 \001(\r\022\035" +
+      "\n\025studio_free_memory_mb\030\t \001(\r\"\236\001\n\004Type\022\017" +
+      "\n\013UNSPECIFIED\020\000\022\t\n\005HPROF\020\001\022\016\n\nHEAP_PROFD" +
+      "\020\002\022\020\n\014LEGACY_ALLOC\020\003\022\016\n\nLIVE_ALLOC\020\004\022\031\n\025" +
+      "PERFETTO_PROCESS_LIST\020\005\022\024\n\020PERFETTO_PROC" +
+      "ESS\020\006\022\016\n\nSIMPLEPERF\020\007\022\007\n\003ART\020\010\"\212\002\n\005Stage" +
+      "\022\021\n\rUNKNOWN_STAGE\020\000\022\016\n\nNULL_STAGE\020\001\022\022\n\016O" +
+      "VERVIEW_STAGE\020\002\022\r\n\tCPU_STAGE\020\003\022\020\n\014MEMORY" +
+      "_STAGE\020\004\022\021\n\rNETWORK_STAGE\020\005\022\020\n\014ENERGY_ST" +
+      "AGE\020\006\022\025\n\021CPU_CAPTURE_STAGE\020\007\022\032\n\026MEMORY_H" +
+      "EAP_DUMP_STAGE\020\010\022!\n\035MEMORY_NATIVE_RECORD" +
+      "ING_STAGE\020\t\022\036\n\032MEMORY_JVM_RECORDING_STAG" +
+      "E\020\n\022\016\n\nLIVE_STAGE\020\013\"\214\001\n\nMemoryHeap\022\020\n\014UN" +
+      "KNOWN_HEAP\020\000\022\020\n\014DEFAULT_HEAP\020\001\022\016\n\nIMAGE_" +
+      "HEAP\020\002\022\017\n\013ZYGOTE_HEAP\020\003\022\014\n\010APP_HEAP\020\004\022\014\n" +
+      "\010JNI_HEAP\020\005\022\017\n\013NATIVE_HEAP\020\006\022\014\n\010ALL_HEAP" +
+      "\020\007\"\250\022\n\004Type\022\020\n\014UNKNOWN_TYPE\020\000\022\025\n\021PROFILI" +
+      "NG_STARTED\020\001\022\036\n\032ADVANCED_PROFILING_START" +
+      "ED\020\002\022\021\n\rSTAGE_ENTERED\020\003\022\026\n\022RUN_WITH_PROF" +
+      "ILING\020\004\022\021\n\rPERFD_CRASHED\020\005\022\037\n\033PRE_TRANSP" +
+      "ORT_DAEMON_STARTS\020\006\022\033\n\027TRANSPORT_DAEMON_" +
+      "FAILED\020\007\022\032\n\026TRANSPORT_PROXY_FAILED\020\010\022\"\n\036" +
+      "PROFILER_INITIALIZATION_FAILED\020\t\022\034\n\030TRAN" +
+      "SPORT_DAEMON_STARTED\020\n\022 \n\034PROFILER_TOOL_" +
+      "WINDOW_CREATED\020\013\022\021\n\rCHANGE_DEVICE\020e\022\022\n\016C" +
+      "HANGE_PROCESS\020f\022\013\n\007GO_BACK\020g\022\022\n\016SELECT_M" +
+      "ONITOR\020h\022\013\n\007ZOOM_IN\020i\022\014\n\010ZOOM_OUT\020j\022\016\n\nZ" +
+      "OOM_RESET\020k\022\025\n\021ZOOM_TO_SELECTION\020r\022\013\n\007GO" +
+      "_LIVE\020l\022\024\n\020NAVIGATE_TO_CODE\020m\022\020\n\014SELECT_" +
+      "RANGE\020n\022\n\n\006FILTER\020o\022\034\n\030AUTO_PROFILING_RE" +
+      "QUESTED\020p\022\034\n\030AUTO_PROFILING_SUCCEEDED\020q\022" +
+      "\016\n\nSELECT_BOX\020s\022\026\n\022TRACK_GROUP_ACTION\020t\022" +
+      "\013\n\007LOADING\020u\022)\n%RESOLVE_COMPOSE_TRACING_" +
+      "CODE_LOCATION\020v\022\022\n\rTRACE_SAMPLED\020\311\001\022\027\n\022T" +
+      "RACE_INSTRUMENTED\020\312\001\022\022\n\rSELECT_THREAD\020\314\001" +
+      "\022\024\n\017SELECT_TOP_DOWN\020\315\001\022\025\n\020SELECT_BOTTOM_" +
+      "UP\020\316\001\022\027\n\022SELECT_FLAME_CHART\020\317\001\022\026\n\021SELECT" +
+      "_CALL_CHART\020\322\001\022\033\n\026OPEN_CPU_CONFIG_DIALOG" +
+      "\020\320\001\022\026\n\021CREATE_CPU_CONFIG\020\321\001\022\016\n\tTRACE_CPU" +
+      "\020\323\001\022\022\n\rCAPTURE_TRACE\020\324\001\022\026\n\021THREADS_REORD" +
+      "ERED\020\325\001\022\030\n\023KERNEL_VIEW_CLICKED\020\326\001\022\030\n\023KER" +
+      "NEL_VIEW_TOGGLED\020\327\001\022\031\n\024THREADS_VIEW_TOGG" +
+      "LED\020\330\001\022\032\n\025CPU_STARTUP_PROFILING\020\331\001\022\025\n\020CP" +
+      "U_IMPORT_TRACE\020\332\001\022\024\n\017CPU_API_TRACING\020\333\001\022" +
+      "\021\n\014SELECT_FRAME\020\334\001\022\026\n\021TOGGLE_ALL_FRAMES\020" +
+      "\335\001\022\025\n\020TOGGLE_LIFECYCLE\020\336\001\022\033\n\026PERFETTO_SD" +
+      "K_HANDSHAKE\020\337\001\022\r\n\010FORCE_GC\020\255\002\022\023\n\016SNAPSHO" +
+      "T_HPROF\020\256\002\022\030\n\023CAPTURE_ALLOCATIONS\020\257\002\022\030\n\023" +
+      "SELECT_MEMORY_CHART\020\260\002\022\021\n\014EXPORT_HPROF\020\261" +
+      "\002\022\026\n\021EXPORT_ALLOCATION\020\262\002\022\024\n\017ARRANGE_CLA" +
+      "SSES\020\263\002\022\030\n\023SELECT_MEMORY_STACK\020\264\002\022\035\n\030SEL" +
+      "ECT_MEMORY_REFERENCES\020\265\002\022\027\n\022SELECT_MEMOR" +
+      "Y_HEAP\020\266\002\022\033\n\026MEMORY_INSTANCE_FILTER\020\267\002\022\026" +
+      "\n\021SELECT_CONNECTION\020\222\003\022\034\n\027SELECT_DETAILS" +
+      "_RESPONSE\020\223\003\022\033\n\026SELECT_DETAILS_HEADERS\020\224" +
+      "\003\022\031\n\024SELECT_DETAILS_STACK\020\225\003\022\034\n\027SELECT_D" +
+      "ETAILS_OVERVIEW\020\226\003\022\033\n\026SELECT_DETAILS_REQ" +
+      "UEST\020\227\003\022\031\n\024SELECT_DETAILS_ERROR\020\230\003\022\'\n\"SE" +
+      "LECT_CONNECTIONS_CONNECTION_VIEW\020\231\003\022$\n\037S" +
+      "ELECT_CONNECTIONS_THREADS_VIEW\020\232\003\022\030\n\023SEL" +
+      "ECT_ENERGY_RANGE\020\331\004\022\030\n\023SELECT_ENERGY_EVE" +
+      "NT\020\332\004\022!\n\034POWER_PROFILER_DATA_CAPTURED\020\333\004" +
+      "\022\024\n\017SESSION_CREATED\020\365\003\022\024\n\017SESSION_STOPPE" +
+      "D\020\366\003\022\030\n\023SESSION_UI_EXPANDED\020\367\003\022\031\n\024SESSIO" +
+      "N_UI_COLLAPSED\020\370\003\022\027\n\022SESSION_UI_RESIZED\020" +
+      "\371\003\022\036\n\031SESSION_ARTIFACT_SELECTED\020\372\003\022\035\n\030SE" +
+      "SSION_DROPDOWN_CLICKED\020\373\003\022\031\n\024TPD_MANAGER" +
+      "_SPAWN_OK\020\274\005\022\035\n\030TPD_MANAGER_SPAWN_FAILED" +
+      "\020\275\005\022\031\n\024TPD_QUERY_LOAD_TRACE\020\306\005\022\037\n\032TPD_QU" +
+      "ERY_PROCESS_METADATA\020\307\005\022\034\n\027TPD_QUERY_LOA" +
+      "D_CPU_DATA\020\310\005\022\037\n\032TPD_QUERY_LOAD_MEMORY_D" +
+      "ATA\020\311\005\022\"\n\035TPD_QUERY_LOAD_HEAP_DUMP_DATA\020" +
+      "\312\005\022\021\n\014TASK_ENTERED\020\240\006\022\022\n\rTASK_FINISHED\020\241" +
+      "\006\022\020\n\013TASK_FAILED\020\242\006\022\031\n\024TASK_SETTINGS_OPE" +
+      "NED\020\252\006\022\025\n\020LEAKCANARY_EVENT\020\264\006\";\n\026Android" +
+      "ProfilerDbTable\022\014\n\004name\030\001 \001(\t\022\023\n\013num_rec" +
+      "ords\030\002 \001(\r\"x\n\026AndroidProfilerDbStats\022\017\n\007" +
+      "age_sec\030\001 \001(\r\022\025\n\rtotal_disk_mb\030\002 \001(\r\0226\n\006" +
+      "tables\030\003 \003(\0132&.android_studio.AndroidPro" +
+      "filerDbTable\"\361l\n\rSherlockEvent\0220\n\004type\030\001" +
+      " \001(\0162\".android_studio.SherlockEvent.Type" +
+      "\022X\n\027sherlock_project_change\030\002 \001(\01323.andr" +
+      "oid_studio.SherlockEvent.SherlockProject" +
+      "ChangeB\002(\001\022`\n\033device_initialized_metadat" +
+      "a\030\003 \001(\01327.android_studio.SherlockEvent.D" +
+      "eviceInitializedMetadataB\002(\001\022_\n\033new_capt" +
+      "ure_dialog_metadata\030\004 \001(\01326.android_stud" +
       "io.SherlockEvent.NewCaptureDialogMetadat" +
-      "a.TraceConfig\022Z\n\rvulkan_layers\030\010 \001(\0132C.a" +
-      "ndroid_studio.SherlockEvent.NewCaptureDi" +
-      "alogMetadata.VulkanLayers\032\367\002\n\013TraceConfi" +
-      "g\022&\n\036custom_perfetto_config_enabled\030\001 \001(" +
-      "\010\022\035\n\025cpu_frequency_enabled\030\013 \001(\010\022\036\n\026cpu_" +
-      "scheduling_enabled\030\014 \001(\010\022\034\n\024cpu_syscalls" +
-      "_enabled\030\r \001(\010\022!\n\031cpu_thread_slices_enab" +
-      "led\030\016 \001(\010\022\035\n\025gpu_frequency_enabled\030\025 \001(\010" +
-      "\022\032\n\022gpu_memory_enabled\030\026 \001(\010\022\037\n\027gpu_work" +
-      "_period_enabled\030\027 \001(\010\022#\n\033gpu_frame_lifec" +
-      "ycle_enabled\030\030 \001(\010\022\034\n\024gpu_counters_enabl" +
-      "ed\030\031 \001(\010\022!\n\031num_gpu_counters_selected\030\032 " +
-      "\001(\005\032\236\001\n\014VulkanLayers\022\037\n\027cputiming_layer_" +
-      "enabled\030\001 \001(\010\022\"\n\032debug_marker_layer_enab" +
-      "led\030\002 \001(\010\022 \n\030screenshot_layer_enabled\030\003 " +
-      "\001(\010\022\'\n\037screenshot_layer_every_n_frames\030\004" +
-      " \001(\005\"U\n\nLaunchMode\022\027\n\023LAUNCH_MODE_UNKNOW" +
-      "N\020\000\022\026\n\022LAUNCH_MODE_LAUNCH\020\001\022\026\n\022LAUNCH_MO" +
-      "DE_ATTACH\020\002\"e\n\014ActivityType\022\031\n\025ACTIVITY_" +
-      "TYPE_UNKNOWN\020\000\022\031\n\025ACTIVITY_TYPE_DEFAULT\020" +
-      "\001\022\037\n\033ACTIVITY_TYPE_USER_SELECTED\020\002\"\212\001\n\014S" +
-      "tartTrigger\022\031\n\025START_TRIGGER_UNKNOWN\020\000\022\030" +
-      "\n\024START_TRIGGER_MANUAL\020\001\022\034\n\030START_TRIGGE" +
-      "R_ON_STARTUP\020\002\022\'\n#START_TRIGGER_ON_START" +
-      "UP_WITH_DELAY\020\003\"[\n\013StopTrigger\022\030\n\024STOP_T" +
-      "RIGGER_UNKNOWN\020\000\022\027\n\023STOP_TRIGGER_MANUAL\020" +
-      "\001\022\031\n\025STOP_TRIGGER_DURATION\020\002\032\360\002\n%NewCapt" +
-      "ureFrameProfilerDialogMetadata\022N\n\024extend" +
-      "ed_device_info\030\001 \001(\01320.android_studio.Sh" +
-      "erlockEvent.ExtendedDeviceInfo\022g\n\ractivi" +
-      "ty_type\030\002 \001(\0162P.android_studio.SherlockE" +
-      "vent.NewCaptureFrameProfilerDialogMetada" +
-      "ta.ActivityType\022\'\n\037additional_launch_arg" +
-      "s_provided\030\003 \001(\010\"e\n\014ActivityType\022\031\n\025ACTI" +
-      "VITY_TYPE_UNKNOWN\020\000\022\031\n\025ACTIVITY_TYPE_DEF" +
-      "AULT\020\001\022\037\n\033ACTIVITY_TYPE_USER_SELECTED\020\002\032" +
-      "\203\002\n\033PerfettoTraceOpenedMetadata\022c\n\014trace" +
-      "_origin\030\001 \001(\0162M.android_studio.SherlockE" +
-      "vent.PerfettoTraceOpenedMetadata.Perfett" +
-      "oTraceOrigin\"\177\n\023PerfettoTraceOrigin\022!\n\035P" +
-      "ERFETTO_TRACE_ORIGIN_UNKNOWN\020\000\022!\n\035PERFET" +
-      "TO_TRACE_ORIGIN_PROJECT\020\001\022\"\n\036PERFETTO_TR" +
-      "ACE_ORIGIN_EXTERNAL\020\002\032\353\002\n\030PerfettoSqlQue" +
-      "ryMetadata\022]\n\006status\030\001 \001(\0162M.android_stu" +
-      "dio.SherlockEvent.PerfettoSqlQueryMetada" +
-      "ta.PerfettoSqlQueryStatus\022\037\n\027query_execu" +
-      "tion_time_ms\030\002 \001(\003\022\035\n\025query_result_num_r" +
-      "ows\030\003 \001(\003\022 \n\030query_result_num_columns\030\004 " +
-      "\001(\005\"\215\001\n\026PerfettoSqlQueryStatus\022%\n!PERFET" +
-      "TO_SQL_QUERY_STATUS_UNKNOWN\020\000\022%\n!PERFETT" +
-      "O_SQL_QUERY_STATUS_SUCCESS\020\001\022%\n!PERFETTO" +
-      "_SQL_QUERY_STATUS_FAILURE\020\002\032\354\004\n\033Perfetto" +
-      "TraceLoadedMetadata\022d\n\021trace_load_status" +
-      "\030\001 \001(\0162I.android_studio.SherlockEvent.Pe" +
-      "rfettoTraceLoadedMetadata.TraceLoadStatu" +
-      "s\022#\n\033rpc_client_init_duration_ms\030\002 \001(\003\022#" +
-      "\n\033capture_parsing_duration_ms\030\003 \001(\003\022)\n!o" +
-      "verview_data_loading_duration_ms\030\004 \001(\003\022\031" +
-      "\n\021trace_duration_ns\030\005 \001(\003\022#\n\033calculated_" +
-      "view_duration_ns\030\006 \001(\003\022\035\n\025trace_file_siz" +
-      "e_bytes\030\007 \001(\003\022\033\n\023trace_threads_count\030\010 \001" +
-      "(\005\022\035\n\025trace_processes_count\030\t \001(\005\022\034\n\024tra" +
-      "ce_counters_count\030\n \001(\005\"\270\001\n\017TraceLoadSta" +
-      "tus\022\035\n\031TRACE_LOAD_STATUS_UNKNOWN\020\000\022\035\n\031TR" +
-      "ACE_LOAD_STATUS_SUCCESS\020\001\022\035\n\031TRACE_LOAD_" +
-      "STATUS_TIMEOUT\020\002\022\036\n\032TRACE_LOAD_STATUS_IO" +
-      "_ERROR\020\003\022(\n$TRACE_LOAD_STATUS_SERVER_UNA" +
-      "VAILABLE\020\004\032\333\005\n\031TrackItemSelectedMetadata" +
-      "\022U\n\nselections\030\001 \003(\0132A.android_studio.Sh" +
-      "erlockEvent.TrackItemSelectedMetadata.Se" +
-      "lection\032}\n\tSelection\022\021\n\tnum_items\030\001 \001(\005\022" +
-      "]\n\016selection_kind\030\002 \001(\0162E.android_studio" +
+      "aB\002(\001\022e\n\036perfetto_trace_opened_metadata\030" +
+      "\005 \001(\01329.android_studio.SherlockEvent.Per" +
+      "fettoTraceOpenedMetadataB\002(\001\022_\n\033perfetto" +
+      "_sql_query_metadata\030\006 \001(\01326.android_stud" +
+      "io.SherlockEvent.PerfettoSqlQueryMetadat" +
+      "aB\002(\001\022e\n\036perfetto_trace_loaded_metadata\030" +
+      "\007 \001(\01329.android_studio.SherlockEvent.Per" +
+      "fettoTraceLoadedMetadataB\002(\001\022a\n\034track_it" +
+      "em_selected_metadata\030\010 \001(\01327.android_stu" +
+      "dio.SherlockEvent.TrackItemSelectedMetad" +
+      "ataB\002(\001\022]\n\032track_pin_toggled_metadata\030\t " +
+      "\001(\01325.android_studio.SherlockEvent.Track" +
+      "PinToggledMetadataB\002(\001\022a\n\034track_group_to" +
+      "ggled_metadata\030\n \001(\01327.android_studio.Sh" +
+      "erlockEvent.TrackGroupToggledMetadataB\002(" +
+      "\001\022V\n\026capture_event_metadata\030\013 \001(\01322.andr" +
+      "oid_studio.SherlockEvent.CaptureEventMet" +
+      "adataB\002(\001\022{\n*new_capture_frame_profiler_" +
+      "dialog_metadata\030\014 \001(\0132C.android_studio.S" +
+      "herlockEvent.NewCaptureFrameProfilerDial" +
+      "ogMetadataB\002(\001\022]\n\032gfxr_trace_loaded_meta" +
+      "data\030\r \001(\01325.android_studio.SherlockEven" +
+      "t.GfxrTraceLoadedMetadataB\002(\001\022]\n\032device_" +
+      "task_event_metadata\030\016 \001(\01325.android_stud" +
+      "io.SherlockEvent.DeviceTaskEventMetadata" +
+      "B\002(\001\022R\n\024apk_install_metadata\030\017 \001(\01320.and" +
+      "roid_studio.SherlockEvent.ApkInstallMeta" +
+      "dataB\002(\001\022c\n\035ui_element_displayed_metadat" +
+      "a\030\020 \001(\01328.android_studio.SherlockEvent.U" +
+      "iElementDisplayedMetadataB\002(\001\032.\n\025Sherloc" +
+      "kProjectChange\022\025\n\rprojects_open\030\001 \001(\005\032\276\004" +
+      "\n\022ExtendedDeviceInfo\022/\n\013device_info\030\001 \001(" +
+      "\0132\032.android_studio.DeviceInfo\022J\n\010gpu_inf" +
+      "o\030\002 \001(\01328.android_studio.SherlockEvent.E" +
+      "xtendedDeviceInfo.GpuInfo\022m\n\032gpu_profili" +
+      "ng_capabilities\030\003 \001(\0132I.android_studio.S" +
+      "herlockEvent.ExtendedDeviceInfo.GpuProfi" +
+      "lingCapabilities\032K\n\007GpuInfo\022\022\n\ngpu_vendo" +
+      "r\030\001 \001(\t\022\020\n\010gpu_name\030\002 \001(\t\022\032\n\022gpu_driver_" +
+      "version\030\003 \001(\t\032\356\001\n\030GpuProfilingCapabiliti" +
+      "es\022\030\n\020has_gpu_counters\030\001 \001(\010\022\030\n\020num_gpu_" +
+      "counters\030\002 \001(\005\022,\n$num_gpu_counters_selec" +
+      "ted_by_default\030\003 \001(\005\022\036\n\026num_gpu_counter_" +
+      "groups\030\004 \001(\005\022\030\n\020has_render_stage\030\005 \001(\010\022\031" +
+      "\n\021has_gpu_mem_total\030\006 \001(\010\022\033\n\023has_frame_l" +
+      "ifecycle\030\007 \001(\010\032\341\007\n\031DeviceInitializedMeta" +
+      "data\022b\n\006status\030\001 \001(\0162R.android_studio.Sh" +
+      "erlockEvent.DeviceInitializedMetadata.De" +
+      "viceInitializationStatus\022N\n\024extended_dev" +
+      "ice_info\030\002 \001(\01320.android_studio.Sherlock" +
+      "Event.ExtendedDeviceInfo\022l\n\rfailed_stage" +
+      "s\030\003 \003(\0162Q.android_studio.SherlockEvent.D" +
+      "eviceInitializedMetadata.DeviceInitializ" +
+      "ationStageB\002\020\001\"\304\001\n\032DeviceInitializationS" +
+      "tatus\022(\n$DEVICE_INITIALIZATION_STATUS_UN" +
+      "KNOWN\020\000\022(\n$DEVICE_INITIALIZATION_STATUS_" +
+      "SUCCESS\020\001\022*\n&DEVICE_INITIALIZATION_STATU" +
+      "S_CANCELLED\020\002\022&\n\"DEVICE_INITIALIZATION_S" +
+      "TATUS_ERROR\020\003\"\332\003\n\031DeviceInitializationSt" +
+      "age\022\'\n#DEVICE_INITIALIZATION_STAGE_UNKNO" +
+      "WN\020\000\022)\n%DEVICE_INITIALIZATION_STAGE_SDK_" +
+      "CHECK\020\001\022$\n DEVICE_INITIALIZATION_STAGE_A" +
+      "PKS\020\002\022(\n$DEVICE_INITIALIZATION_STAGE_PAC" +
+      "KAGES\020\003\022.\n*DEVICE_INITIALIZATION_STAGE_D" +
+      "EVICE_DETAILS\020\004\0225\n1DEVICE_INITIALIZATION" +
+      "_STAGE_PERFETTO_CAPABILITIES\020\005\022,\n(DEVICE" +
+      "_INITIALIZATION_STAGE_GPU_COUNTERS\020\006\0221\n-" +
+      "DEVICE_INITIALIZATION_STAGE_DEVICE_PROPE" +
+      "RTIES\020\007\022\'\n#DEVICE_INITIALIZATION_STAGE_A" +
+      "PA_APK\020\010\022(\n$DEVICE_INITIALIZATION_STAGE_" +
+      "GFXR_APK\020\t\032\261\023\n\022ApkInstallMetadata\022N\n\024ext" +
+      "ended_device_info\030\001 \001(\01320.android_studio" +
+      ".SherlockEvent.ExtendedDeviceInfo\022A\n\003apk" +
+      "\030\002 \001(\01624.android_studio.SherlockEvent.Ap" +
+      "kInstallMetadata.Apk\022Q\n\006status\030\003 \001(\0162A.a" +
+      "ndroid_studio.SherlockEvent.ApkInstallMe" +
+      "tadata.ApkInstallStatus\022M\n\004kind\030\004 \001(\0162?." +
+      "android_studio.SherlockEvent.ApkInstallM" +
+      "etadata.ApkInstallKind\022T\n\013failed_step\030\005 " +
+      "\001(\0162?.android_studio.SherlockEvent.ApkIn" +
+      "stallMetadata.ApkInstallStep\022^\n\rfailure_" +
+      "cause\030\006 \001(\0162G.android_studio.SherlockEve" +
+      "nt.ApkInstallMetadata.ApkInstallFailureC" +
+      "ause\022Y\n\020pm_install_error\030\007 \001(\0162?.android" +
+      "_studio.SherlockEvent.ApkInstallMetadata" +
+      ".PmInstallError\022\023\n\013duration_ms\030\010 \001(\005\022!\n\031" +
+      "previous_uninstall_failed\030\t \001(\010\"8\n\003Apk\022\017" +
+      "\n\013APK_UNKNOWN\020\000\022\013\n\007APK_APA\020\001\022\023\n\017APK_GFXR" +
+      "_REPLAY\020\002\"\222\001\n\020ApkInstallStatus\022\036\n\032APK_IN" +
+      "STALL_STATUS_UNKNOWN\020\000\022\036\n\032APK_INSTALL_ST" +
+      "ATUS_SUCCESS\020\001\022\034\n\030APK_INSTALL_STATUS_ERR" +
+      "OR\020\002\022 \n\034APK_INSTALL_STATUS_CANCELLED\020\003\"\223" +
+      "\001\n\016ApkInstallKind\022\034\n\030APK_INSTALL_KIND_UN" +
+      "KNOWN\020\000\022\'\n#APK_INSTALL_KIND_SKIPPED_UP_T" +
+      "O_DATE\020\001\022\032\n\026APK_INSTALL_KIND_FRESH\020\002\022\036\n\032" +
+      "APK_INSTALL_KIND_REINSTALL\020\003\"\273\002\n\016ApkInst" +
+      "allStep\022\034\n\030APK_INSTALL_STEP_UNKNOWN\020\000\022\"\n" +
+      "\036APK_INSTALL_STEP_QUERY_PACKAGE\020\001\022\037\n\033APK" +
+      "_INSTALL_STEP_HASH_CHECK\020\002\022\036\n\032APK_INSTAL" +
+      "L_STEP_UNINSTALL\020\003\022\031\n\025APK_INSTALL_STEP_P" +
+      "USH\020\004\022\037\n\033APK_INSTALL_STEP_PM_INSTALL\020\005\022\034" +
+      "\n\030APK_INSTALL_STEP_CLEANUP\020\006\022!\n\035APK_INST" +
+      "ALL_STEP_GRANT_APPOPS\020\007\022)\n%APK_INSTALL_S" +
+      "TEP_GRANT_PM_PERMISSIONS\020\010\"\376\001\n\026ApkInstal" +
+      "lFailureCause\022%\n!APK_INSTALL_FAILURE_CAU" +
+      "SE_UNKNOWN\020\000\0222\n.APK_INSTALL_FAILURE_CAUS" +
+      "E_SHELL_COMMAND_FAILED\020\001\0221\n-APK_INSTALL_" +
+      "FAILURE_CAUSE_DEVICE_DISCONNECTED\020\002\022%\n!A" +
+      "PK_INSTALL_FAILURE_CAUSE_TIMEOUT\020\003\022/\n+AP" +
+      "K_INSTALL_FAILURE_CAUSE_HOST_FILE_MISSIN" +
+      "G\020\004\"\370\006\n\016PmInstallError\022\034\n\030PM_INSTALL_ERR" +
+      "OR_UNKNOWN\020\000\022\032\n\026PM_INSTALL_ERROR_OTHER\020\001" +
+      "\022#\n\037PM_INSTALL_ERROR_ALREADY_EXISTS\020\002\022 \n" +
+      "\034PM_INSTALL_ERROR_INVALID_APK\020\003\022)\n%PM_IN" +
+      "STALL_ERROR_INSUFFICIENT_STORAGE\020\004\022(\n$PM" +
+      "_INSTALL_ERROR_UPDATE_INCOMPATIBLE\020\005\022-\n)" +
+      "PM_INSTALL_ERROR_SHARED_USER_INCOMPATIBL" +
+      "E\020\006\022+\n\'PM_INSTALL_ERROR_MISSING_SHARED_L" +
+      "IBRARY\020\007\022\036\n\032PM_INSTALL_ERROR_OLDER_SDK\020\010" +
+      "\022\036\n\032PM_INSTALL_ERROR_NEWER_SDK\020\t\022)\n%PM_I" +
+      "NSTALL_ERROR_CONFLICTING_PROVIDER\020\n\022\036\n\032P" +
+      "M_INSTALL_ERROR_TEST_ONLY\020\013\022)\n%PM_INSTAL" +
+      "L_ERROR_CPU_ABI_INCOMPATIBLE\020\014\022%\n!PM_INS" +
+      "TALL_ERROR_NO_MATCHING_ABIS\020\r\022)\n%PM_INST" +
+      "ALL_ERROR_VERIFICATION_FAILURE\020\016\022$\n PM_I" +
+      "NSTALL_ERROR_USER_RESTRICTED\020\017\022&\n\"PM_INS" +
+      "TALL_ERROR_VERSION_DOWNGRADE\020\020\022#\n\037PM_INS" +
+      "TALL_ERROR_INTERNAL_ERROR\020\021\022\034\n\030PM_INSTAL" +
+      "L_ERROR_ABORTED\020\022\022!\n\035PM_INSTALL_ERROR_PA" +
+      "RSE_FAILED\020\023\022%\n!PM_INSTALL_ERROR_BAD_CER" +
+      "TIFICATES\020\024\022 \n\034PM_INSTALL_ERROR_UID_CHAN" +
+      "GED\020\025\022/\n+PM_INSTALL_ERROR_PERMISSION_MOD" +
+      "EL_DOWNGRADE\020\026\032\366\014\n\030NewCaptureDialogMetad" +
+      "ata\022N\n\024extended_device_info\030\001 \001(\01320.andr" +
+      "oid_studio.SherlockEvent.ExtendedDeviceI" +
+      "nfo\022V\n\013launch_mode\030\002 \001(\0162A.android_studi" +
+      "o.SherlockEvent.NewCaptureDialogMetadata" +
+      ".LaunchMode\022Z\n\ractivity_type\030\003 \001(\0162C.and" +
+      "roid_studio.SherlockEvent.NewCaptureDial" +
+      "ogMetadata.ActivityType\022\'\n\037additional_la" +
+      "unch_args_provided\030\004 \001(\010\022Z\n\rstart_trigge" +
+      "r\030\005 \001(\0162C.android_studio.SherlockEvent.N" +
+      "ewCaptureDialogMetadata.StartTrigger\022X\n\014" +
+      "stop_trigger\030\006 \001(\0162B.android_studio.Sher" +
+      "lockEvent.NewCaptureDialogMetadata.StopT" +
+      "rigger\022X\n\014trace_config\030\007 \001(\0132B.android_s" +
+      "tudio.SherlockEvent.NewCaptureDialogMeta" +
+      "data.TraceConfig\022Z\n\rvulkan_layers\030\010 \001(\0132" +
+      "C.android_studio.SherlockEvent.NewCaptur" +
+      "eDialogMetadata.VulkanLayers\032\367\002\n\013TraceCo" +
+      "nfig\022&\n\036custom_perfetto_config_enabled\030\001" +
+      " \001(\010\022\035\n\025cpu_frequency_enabled\030\013 \001(\010\022\036\n\026c" +
+      "pu_scheduling_enabled\030\014 \001(\010\022\034\n\024cpu_sysca" +
+      "lls_enabled\030\r \001(\010\022!\n\031cpu_thread_slices_e" +
+      "nabled\030\016 \001(\010\022\035\n\025gpu_frequency_enabled\030\025 " +
+      "\001(\010\022\032\n\022gpu_memory_enabled\030\026 \001(\010\022\037\n\027gpu_w" +
+      "ork_period_enabled\030\027 \001(\010\022#\n\033gpu_frame_li" +
+      "fecycle_enabled\030\030 \001(\010\022\034\n\024gpu_counters_en" +
+      "abled\030\031 \001(\010\022!\n\031num_gpu_counters_selected" +
+      "\030\032 \001(\005\032\236\001\n\014VulkanLayers\022\037\n\027cputiming_lay" +
+      "er_enabled\030\001 \001(\010\022\"\n\032debug_marker_layer_e" +
+      "nabled\030\002 \001(\010\022 \n\030screenshot_layer_enabled" +
+      "\030\003 \001(\010\022\'\n\037screenshot_layer_every_n_frame" +
+      "s\030\004 \001(\005\"U\n\nLaunchMode\022\027\n\023LAUNCH_MODE_UNK" +
+      "NOWN\020\000\022\026\n\022LAUNCH_MODE_LAUNCH\020\001\022\026\n\022LAUNCH" +
+      "_MODE_ATTACH\020\002\"e\n\014ActivityType\022\031\n\025ACTIVI" +
+      "TY_TYPE_UNKNOWN\020\000\022\031\n\025ACTIVITY_TYPE_DEFAU" +
+      "LT\020\001\022\037\n\033ACTIVITY_TYPE_USER_SELECTED\020\002\"\212\001" +
+      "\n\014StartTrigger\022\031\n\025START_TRIGGER_UNKNOWN\020" +
+      "\000\022\030\n\024START_TRIGGER_MANUAL\020\001\022\034\n\030START_TRI" +
+      "GGER_ON_STARTUP\020\002\022\'\n#START_TRIGGER_ON_ST" +
+      "ARTUP_WITH_DELAY\020\003\"[\n\013StopTrigger\022\030\n\024STO" +
+      "P_TRIGGER_UNKNOWN\020\000\022\027\n\023STOP_TRIGGER_MANU" +
+      "AL\020\001\022\031\n\025STOP_TRIGGER_DURATION\020\002\032\360\002\n%NewC" +
+      "aptureFrameProfilerDialogMetadata\022N\n\024ext" +
+      "ended_device_info\030\001 \001(\01320.android_studio" +
+      ".SherlockEvent.ExtendedDeviceInfo\022g\n\ract" +
+      "ivity_type\030\002 \001(\0162P.android_studio.Sherlo" +
+      "ckEvent.NewCaptureFrameProfilerDialogMet" +
+      "adata.ActivityType\022\'\n\037additional_launch_" +
+      "args_provided\030\003 \001(\010\"e\n\014ActivityType\022\031\n\025A" +
+      "CTIVITY_TYPE_UNKNOWN\020\000\022\031\n\025ACTIVITY_TYPE_" +
+      "DEFAULT\020\001\022\037\n\033ACTIVITY_TYPE_USER_SELECTED" +
+      "\020\002\032\203\002\n\033PerfettoTraceOpenedMetadata\022c\n\014tr" +
+      "ace_origin\030\001 \001(\0162M.android_studio.Sherlo" +
+      "ckEvent.PerfettoTraceOpenedMetadata.Perf" +
+      "ettoTraceOrigin\"\177\n\023PerfettoTraceOrigin\022!" +
+      "\n\035PERFETTO_TRACE_ORIGIN_UNKNOWN\020\000\022!\n\035PER" +
+      "FETTO_TRACE_ORIGIN_PROJECT\020\001\022\"\n\036PERFETTO" +
+      "_TRACE_ORIGIN_EXTERNAL\020\002\032\353\002\n\030PerfettoSql" +
+      "QueryMetadata\022]\n\006status\030\001 \001(\0162M.android_" +
+      "studio.SherlockEvent.PerfettoSqlQueryMet" +
+      "adata.PerfettoSqlQueryStatus\022\037\n\027query_ex" +
+      "ecution_time_ms\030\002 \001(\003\022\035\n\025query_result_nu" +
+      "m_rows\030\003 \001(\003\022 \n\030query_result_num_columns" +
+      "\030\004 \001(\005\"\215\001\n\026PerfettoSqlQueryStatus\022%\n!PER" +
+      "FETTO_SQL_QUERY_STATUS_UNKNOWN\020\000\022%\n!PERF" +
+      "ETTO_SQL_QUERY_STATUS_SUCCESS\020\001\022%\n!PERFE" +
+      "TTO_SQL_QUERY_STATUS_FAILURE\020\002\032\354\004\n\033Perfe" +
+      "ttoTraceLoadedMetadata\022d\n\021trace_load_sta" +
+      "tus\030\001 \001(\0162I.android_studio.SherlockEvent" +
+      ".PerfettoTraceLoadedMetadata.TraceLoadSt" +
+      "atus\022#\n\033rpc_client_init_duration_ms\030\002 \001(" +
+      "\003\022#\n\033capture_parsing_duration_ms\030\003 \001(\003\022)" +
+      "\n!overview_data_loading_duration_ms\030\004 \001(" +
+      "\003\022\031\n\021trace_duration_ns\030\005 \001(\003\022#\n\033calculat" +
+      "ed_view_duration_ns\030\006 \001(\003\022\035\n\025trace_file_" +
+      "size_bytes\030\007 \001(\003\022\033\n\023trace_threads_count\030" +
+      "\010 \001(\005\022\035\n\025trace_processes_count\030\t \001(\005\022\034\n\024" +
+      "trace_counters_count\030\n \001(\005\"\270\001\n\017TraceLoad" +
+      "Status\022\035\n\031TRACE_LOAD_STATUS_UNKNOWN\020\000\022\035\n" +
+      "\031TRACE_LOAD_STATUS_SUCCESS\020\001\022\035\n\031TRACE_LO" +
+      "AD_STATUS_TIMEOUT\020\002\022\036\n\032TRACE_LOAD_STATUS" +
+      "_IO_ERROR\020\003\022(\n$TRACE_LOAD_STATUS_SERVER_" +
+      "UNAVAILABLE\020\004\032\333\005\n\031TrackItemSelectedMetad" +
+      "ata\022U\n\nselections\030\001 \003(\0132A.android_studio" +
       ".SherlockEvent.TrackItemSelectedMetadata" +
-      ".SelectionKind\"\347\003\n\rSelectionKind\022\032\n\026SELE" +
-      "CTION_KIND_UNKNOWN\020\000\022\031\n\025SELECTION_KIND_T" +
-      "HREAD\020\001\022\037\n\033SELECTION_KIND_THREAD_STATE\020\002" +
-      "\022\026\n\022SELECTION_KIND_CPU\020\003\022\030\n\024SELECTION_KI" +
-      "ND_ASYNC\020\004\022\026\n\022SELECTION_KIND_GPU\020\005\022\037\n\033SE" +
-      "LECTION_KIND_VULKAN_EVENT\020\006\022\032\n\026SELECTION" +
-      "_KIND_COUNTER\020\007\022\037\n\033SELECTION_KIND_FRAME_" +
-      "EVENTS\020\010\022\031\n\025SELECTION_KIND_MEMORY\020\t\022\032\n\026S" +
-      "ELECTION_KIND_BATTERY\020\n\022!\n\035SELECTION_KIN" +
-      "D_PROCESS_MEMORY\020\013\022\033\n\027SELECTION_KIND_JAN" +
-      "K_CUJ\020\014\022\036\n\032SELECTION_KIND_APP_STARTUP\020\r\022" +
-      "\033\n\027SELECTION_KIND_WAKELOCK\020\016\022\"\n\036SELECTIO" +
-      "N_KIND_STACKED_COUNTER\020\017\032{\n\027TrackPinTogg" +
-      "ledMetadata\022\021\n\tis_pinned\030\001 \001(\010\022;\n\ntrack_" +
-      "kind\030\002 \001(\0162\'.android_studio.SherlockEven" +
-      "t.TrackKind\022\020\n\010is_group\030\003 \001(\010\032m\n\031TrackGr" +
-      "oupToggledMetadata\022\023\n\013is_expanded\030\001 \001(\010\022" +
-      ";\n\ngroup_kind\030\002 \001(\0162\'.android_studio.She" +
-      "rlockEvent.TrackKind\032\303\010\n\024CaptureEventMet" +
-      "adata\022T\n\014capture_type\030\001 \001(\0162>.android_st" +
-      "udio.SherlockEvent.CaptureEventMetadata." +
-      "CaptureType\022M\n\007attempt\030\002 \001(\0132:.android_s" +
-      "tudio.SherlockEvent.CaptureEventMetadata" +
-      ".AttemptH\000\022M\n\007success\030\003 \001(\0132:.android_st" +
-      "udio.SherlockEvent.CaptureEventMetadata." +
-      "SuccessH\000\022M\n\007failure\030\004 \001(\0132:.android_stu" +
-      "dio.SherlockEvent.CaptureEventMetadata.F" +
-      "ailureH\000\032\t\n\007Attempt\032\"\n\007Success\022\027\n\017time_t" +
-      "o_stop_ms\030\001 \001(\005\032\262\003\n\007Failure\022V\n\rcapture_s" +
-      "tage\030\001 \001(\0162?.android_studio.SherlockEven" +
-      "t.CaptureEventMetadata.CaptureStage\022`\n\016f" +
-      "ailure_reason\030\002 \001(\0162H.android_studio.She" +
-      "rlockEvent.CaptureEventMetadata.Failure." +
-      "FailureReason\"\354\001\n\rFailureReason\022\"\n\036CAPTU" +
-      "RE_FAILURE_REASON_UNKNOWN\020\000\022\'\n#CAPTURE_F" +
-      "AILURE_REASON_CANCELLATION\020\001\022.\n*CAPTURE_" +
-      "FAILURE_REASON_DEVICE_DISCONNECTED\020\002\022*\n&" +
-      "CAPTURE_FAILURE_REASON_NO_RESULT_FOUND\020\003" +
-      "\0222\n.CAPTURE_FAILURE_REASON_GFXR_START_NO" +
-      "T_DETECTED\020\004\"Y\n\013CaptureType\022\030\n\024CAPTURE_T" +
-      "YPE_UNKNOWN\020\000\022\031\n\025CAPTURE_TYPE_PERFETTO\020\001" +
-      "\022\025\n\021CAPTURE_TYPE_GFXR\020\002\"\236\001\n\014CaptureStage" +
-      "\022\031\n\025CAPTURE_STAGE_UNKNOWN\020\000\022\031\n\025CAPTURE_S" +
-      "TAGE_PREPARE\020\001\022%\n!CAPTURE_STAGE_CAPTURE_" +
-      "IN_PROGRESS\020\002\022\026\n\022CAPTURE_STAGE_PULL\020\003\022\031\n" +
-      "\025CAPTURE_STAGE_CLEANUP\020\004B\010\n\006result\032\271\002\n\027D" +
-      "eviceTaskEventMetadata\022\022\n\ntask_label\030\001 \001" +
-      "(\t\022\022\n\nis_success\030\002 \001(\010\022[\n\016failure_reason" +
-      "\030\003 \001(\0162C.android_studio.SherlockEvent.De" +
-      "viceTaskEventMetadata.FailureReason\"\230\001\n\r" +
-      "FailureReason\022&\n\"DEVICE_TASK_FAILURE_REA" +
-      "SON_UNKNOWN\020\000\022+\n\'DEVICE_TASK_FAILURE_REA" +
-      "SON_CANCELLATION\020\001\0222\n.DEVICE_TASK_FAILUR" +
-      "E_REASON_DEVICE_DISCONNECTED\020\002\032\300\002\n\027GfxrT" +
-      "raceLoadedMetadata\022`\n\021trace_load_status\030" +
-      "\001 \001(\0162E.android_studio.SherlockEvent.Gfx" +
-      "rTraceLoadedMetadata.TraceLoadStatus\022\035\n\025" +
-      "trace_file_size_bytes\030\002 \001(\003\"\243\001\n\017TraceLoa" +
-      "dStatus\022\035\n\031TRACE_LOAD_STATUS_UNKNOWN\020\000\022\035" +
-      "\n\031TRACE_LOAD_STATUS_SUCCESS\020\001\022%\n!TRACE_L" +
-      "OAD_STATUS_FAILURE_UNKNOWN\020\002\022+\n\'TRACE_LO" +
-      "AD_STATUS_FAILURE_DB_GENERATION\020\003\032\257\003\n\032Ui" +
-      "ElementDisplayedMetadata\022S\n\007element\030\001 \001(" +
-      "\0162B.android_studio.SherlockEvent.UiEleme" +
-      "ntDisplayedMetadata.UiElement\"\273\002\n\tUiElem" +
-      "ent\022\032\n\026APA_UI_ELEMENT_UNKNOWN\020\000\022(\n$APA_U" +
-      "I_ELEMENT_GFXR_PERFORMANCE_VIEW\020\001\022,\n(APA" +
-      "_UI_ELEMENT_GFXR_FRAME_INSPECTOR_VIEW\020\002\022" +
-      "(\n$APA_UI_ELEMENT_GFXR_COMMAND_TREE_TAB\020" +
-      "\003\022)\n%APA_UI_ELEMENT_GFXR_RENDER_PASSES_T" +
-      "AB\020\004\0222\n.APA_UI_ELEMENT_GFXR_COMMAND_TREE" +
-      "_DETAILS_PANEL\020\005\0221\n-APA_UI_ELEMENT_GFXR_" +
-      "RENDER_PASS_DETAILS_PANEL\020\006\"\217\007\n\004Type\022\020\n\014" +
-      "UNKNOWN_TYPE\020\000\022\026\n\022DEVICE_INITIALIZED\020e\022\033" +
-      "\n\027SHERLOCK_PROJECT_OPENED\020f\022\033\n\027SHERLOCK_" +
-      "PROJECT_CLOSED\020g\022\031\n\025APK_INSTALL_COMPLETE" +
-      "D\020h\022\030\n\024UI_ELEMENT_DISPLAYED\020i\022\036\n\031NEW_CAP" +
-      "TURE_DIALOG_OPENED\020\311\001\022!\n\034NEW_CAPTURE_DIA" +
-      "LOG_CANCELLED\020\312\001\022\037\n\032NEW_CAPTURE_DIALOG_P" +
-      "ROCEED\020\313\001\022\034\n\027PERFETTO_TRACE_RECORDED\020\314\001\022" +
-      "\022\n\rCAPTURE_EVENT\020\315\001\0226\n1NEW_CAPTURE_DIALO" +
-      "G_CUSTOM_PERFETTO_CONFIG_ENABLED\020\323\001\0227\n2N",
-      "EW_CAPTURE_DIALOG_CUSTOM_PERFETTO_CONFIG" +
-      "_DISABLED\020\324\001\022(\n#GPU_COUNTER_SELECTION_DI" +
-      "ALOG_OPENED\020\335\001\022+\n&GPU_COUNTER_SELECTION_" +
-      "DIALOG_CANCELLED\020\336\001\022)\n$GPU_COUNTER_SELEC" +
-      "TION_DIALOG_PROCEED\020\337\001\022\032\n\025PERFETTO_TRACE" +
-      "_OPENED\020\255\002\022 \n\033PERFETTO_SQL_QUERY_EXECUTE" +
-      "D\020\256\002\022\032\n\025PERFETTO_TRACE_LOADED\020\257\002\022\030\n\023TRAC" +
-      "K_ITEM_SELECTED\020\260\002\022\026\n\021TRACK_PIN_TOGGLED\020" +
-      "\261\002\022\030\n\023TRACK_GROUP_TOGGLED\020\262\002\022-\n(NEW_CAPT" +
-      "URE_FRAME_PROFILER_DIALOG_OPENED\020\221\003\0220\n+N" +
-      "EW_CAPTURE_FRAME_PROFILER_DIALOG_CANCELL" +
-      "ED\020\222\003\022.\n)NEW_CAPTURE_FRAME_PROFILER_DIAL" +
-      "OG_PROCEED\020\223\003\022\026\n\021GFXR_TRACE_LOADED\020\224\003\022\026\n" +
-      "\021DEVICE_TASK_EVENT\020\225\003\"\305\007\n\tTrackKind\022\026\n\022T" +
-      "RACK_KIND_UNKNOWN\020\000\022\030\n\024TRACK_KIND_CPU_SC" +
-      "HED\020\001\022\027\n\023TRACK_KIND_CPU_FREQ\020\002\022\027\n\023TRACK_" +
-      "KIND_CPU_UTIL\020\003\022\037\n\033TRACK_KIND_CPU_UTIL_S" +
-      "UMMARY\020\004\022\031\n\025TRACK_KIND_GPU_MEMORY\020\005\022\030\n\024T" +
-      "RACK_KIND_GPU_QUEUE\020\006\022\032\n\026TRACK_KIND_GPU_" +
-      "COUNTER\020\007\022\033\n\027TRACK_KIND_VULKAN_EVENT\020\010\022\022" +
-      "\n\016TRACK_KIND_GPU\020\021\022\036\n\032TRACK_KIND_PROCESS" +
-      "_SUMMARY\020\t\022\035\n\031TRACK_KIND_PROCESS_MEMORY\020" +
-      "\n\022\036\n\032TRACK_KIND_PROCESS_COUNTER\020\013\022\032\n\026TRA" +
-      "CK_KIND_ASYNC_EVENT\020\014\022\025\n\021TRACK_KIND_THRE" +
-      "AD\020\r\022\027\n\023TRACK_KIND_TIMELINE\020\016\022\030\n\024TRACK_K" +
-      "IND_PROCESSES\020\022\022\035\n\031TRACK_KIND_IDLE_PROCE" +
-      "SSES\020\023\022\033\n\027TRACK_KIND_FRAME_EVENTS\020\024\022\032\n\026T" +
-      "RACK_KIND_FRAME_LAYER\020\025\022\022\n\016TRACK_KIND_FP" +
-      "S\020\026\022\031\n\025TRACK_KIND_FRAME_TIME\020\027\022\037\n\033TRACK_" +
-      "KIND_FRAME_ON_DISPLAY\020\030\022\027\n\023TRACK_KIND_JA" +
-      "NK_CUJ\020\031\022\026\n\022TRACK_KIND_BATTERY\020\017\022\024\n\020TRAC" +
-      "K_KIND_POWER\020\020\022\032\n\026TRACK_KIND_APP_STARTUP" +
-      "\020\032\022\025\n\021TRACK_KIND_ENERGY\020\033\022\035\n\031TRACK_KIND_" +
-      "MEMORY_SUMMARY\020\034\022\030\n\024TRACK_KIND_WAKELOCKS" +
-      "\020\035\022\026\n\022TRACK_KIND_THERMAL\020\036\022\027\n\023TRACK_KIND" +
-      "_HARDWARE\020\037\022\026\n\022TRACK_KIND_NETWORK\020 \022\021\n\rT" +
-      "RACK_KIND_IO\020!\022\025\n\021TRACK_KIND_SYSTEM\020\"\022\036\n" +
-      "\032TRACK_KIND_GENERIC_COUNTER\020#\"\262\002\n\020ApkAna" +
-      "lyzerStats\022\031\n\021uncompressed_size\030\001 \001(\004\022\027\n" +
-      "\017compressed_size\030\002 \001(\004\022Z\n\014align16_type\030\003" +
-      " \001(\0162D.android_studio.ApkAnalyzerStats.A" +
-      "pkAnalyzerAlignNative16kbEventType\"\215\001\n#A" +
-      "pkAnalyzerAlignNative16kbEventType\022\020\n\014UN" +
-      "KNOWN_TYPE\020\000\022\'\n#ALIGN_NATIVE_COMPLIANT_A" +
-      "PK_ANALYZED\020\001\022+\n\'ALIGN_NATIVE_NON_COMPLI" +
-      "ANT_APK_ANALYZED\020\002\"\377\002\n\036GradlePluginUpgra" +
-      "deDialogStats\022\036\n\026current_gradle_version\030" +
-      "\001 \001(\t\022-\n%current_android_gradle_plugin_v" +
-      "ersion\030\002 \001(\t\022\"\n\032recommended_gradle_versi" +
-      "on\030\003 \001(\t\0221\n)recommended_android_gradle_p" +
-      "lugin_version\030\004 \001(\t\022N\n\013user_action\030\005 \001(\016" +
-      "29.android_studio.GradlePluginUpgradeDia" +
-      "logStats.UserAction\"g\n\nUserAction\022\027\n\023UNK" +
-      "NOWN_USER_ACTION\020\000\022\n\n\006CANCEL\020\001\022\024\n\020DO_NOT" +
-      "_ASK_AGAIN\020\002\022\026\n\022REMIND_ME_TOMORROW\020\003\022\006\n\002" +
-      "OK\020\004\"\3024\n\017GradleSyncStats\0228\n\007trigger\030\001 \001(" +
-      "\0162\'.android_studio.GradleSyncStats.Trigg" +
-      "er\022\025\n\rtotal_time_ms\030\002 \001(\003\022\026\n\016gradle_time" +
-      "_ms\030\003 \001(\003\022\023\n\013ide_time_ms\030\004 \001(\003\022\035\n\025embedd" +
-      "ed_repo_enabled\030\005 \001(\010\022A\n\tsync_type\030\006 \001(\016" +
-      "2..android_studio.GradleSyncStats.Gradle" +
-      "SyncType\022H\n\020actual_sync_type\030\007 \001(\0162..and" +
-      "roid_studio.GradleSyncStats.GradleSyncTy" +
-      "pe\0220\n(last_known_android_gradle_plugin_v" +
-      "ersion\030\010 \001(\t\022%\n\035android_gradle_plugin_ve" +
-      "rsion\030\t \001(\t\022\031\n\021uses_build_gradle\030\n \001(\010\022\035" +
-      "\n\025uses_build_gradle_kts\030\013 \001(\010\022X\n\023sync_ex" +
-      "ecution_type\030\014 \001(\01627.android_studio.Grad" +
-      "leSyncStats.GradleSyncExecutionTypeB\002\030\001\022" +
-      "X\n\030user_requested_sync_type\030\r \001(\01626.andr" +
-      "oid_studio.GradleSyncStats.UserRequested" +
-      "Execution\022\\\n\032studio_requested_sync_type\030" +
-      "\016 \001(\01628.android_studio.GradleSyncStats.S" +
-      "tudioRequestedExecution\022F\n\016downloads_dat" +
-      "a\030\017 \001(\0132*.android_studio.BuildDownloadsA" +
-      "nalysisDataB\002(\001\022_\n\036version_catalog_detec" +
-      "tor_state\030\020 \001(\01627.android_studio.GradleV" +
-      "ersionCatalogDetectorEvent.State\022T\n\027grad" +
-      "le_sync_phases_data\030\021 \003(\01323.android_stud" +
-      "io.GradleSyncStats.GradleSyncPhaseData\032\235" +
-      "\004\n\023GradleSyncPhaseData\022V\n\013phase_stack\030\001 " +
-      "\003(\0162=.android_studio.GradleSyncStats.Gra" +
-      "dleSyncPhaseData.SyncPhaseB\002\020\001\022 \n\030phase_" +
-      "start_timestamp_ms\030\002 \001(\003\022\036\n\026phase_end_ti" +
-      "mestamp_ms\030\003 \001(\003\022U\n\014phase_result\030\004 \001(\0162?" +
-      ".android_studio.GradleSyncStats.GradleSy" +
-      "ncPhaseData.PhaseResult\"\310\001\n\tSyncPhase\022\021\n" +
-      "\rUNKNOWN_PHASE\020\000\022\030\n\024UNKNOWN_GRADLE_PHASE" +
-      "\020\001\022\037\n\033GRADLE_CONFIGURE_ROOT_BUILD\020\002\022\032\n\026G" +
-      "RADLE_CONFIGURE_BUILD\020\003\022\031\n\025GRADLE_RUN_MA" +
-      "IN_TASKS\020\004\022\023\n\017GRADLE_RUN_WORK\020\005\022\021\n\rPROJE" +
-      "CT_SETUP\020\006\022\016\n\nSYNC_TOTAL\020\007\"J\n\013PhaseResul" +
-      "t\022\022\n\016UNKNOWN_RESULT\020\000\022\013\n\007SUCCESS\020\001\022\013\n\007FA" +
-      "ILURE\020\002\022\r\n\tCANCELLED\020\003\"\206$\n\007Trigger\022\023\n\017TR" +
-      "IGGER_UNKNOWN\020\000\022\032\n\026TRIGGER_PROJECT_LOADE" +
-      "D\020\001\022\034\n\030TRIGGER_PROJECT_MODIFIED\020\002\022\030\n\024TRI" +
-      "GGER_USER_REQUEST\020\003\022-\n)TRIGGER_EMBEDDED_" +
-      "REPO_ENABLED_BY_QUICKFIX\020\004\022-\n)TRIGGER_VA" +
-      "RIANT_SELECTION_CHANGED_BY_USER\020\005\022\027\n\023TRI" +
-      "GGER_PSD_CHANGES\020\006\022\032\n\026TRIGGER_TEST_REQUE" +
-      "STED\020\007\022\033\n\027TRIGGER_AGENT_REQUESTED\020\010\022\035\n\031T" +
-      "RIGGER_USER_FIRST_MARKER\020d\022\036\n\032TRIGGER_US" +
-      "ER_STALE_CHANGES\020e\022\032\n\026TRIGGER_USER_TRY_A" +
-      "GAIN\020f\022\034\n\030TRIGGER_USER_SYNC_ACTION\020g\022,\n(" +
-      "TRIGGER_USER_REFRESH_LINKED_CPP_PROJECTS" +
-      "\020h\022\'\n#TRIGGER_USER_REQUEST_WHILE_BUILDIN" +
-      "G\020i\0226\n2TRIGGER_USER_REQUEST_RERUN_WITH_A" +
-      "DDITIONAL_OPTIONS\020j\022\035\n\030TRIGGER_USER_LAST" +
-      "_MARKER\020\307\001\022\034\n\027TRIGGER_QF_FIRST_MARKER\020\220\003" +
-      "\022*\n%TRIGGER_QF_APPENGINE_VERSION_UPGRADE" +
-      "D\020\221\003\022\"\n\035TRIGGER_QF_ARTIFACT_INSTALLED\020\222\003" +
-      "\022%\n TRIGGER_QF_BUILD_TOOLS_INSTALLED\020\223\003\022" +
-      "+\n&TRIGGER_QF_BUILD_TOOLS_VERISON_REMOVE" +
-      "D\020\224\003\022+\n&TRIGGER_QF_BUILD_TOOLS_VERSION_C" +
-      "HANGED\020\225\003\022\037\n\032TRIGGER_QF_CMAKE_INSTALLED\020" +
-      "\226\003\022&\n!TRIGGER_QF_JDK_CHANGED_TO_CURRENT\020" +
-      "\227\003\022\'\n\"TRIGGER_QF_JDK_CHANGED_TO_EMBEDDED" +
-      "\020\230\003\022\035\n\030TRIGGER_QF_NDK_INSTALLED\020\231\003\022.\n)TR" +
-      "IGGER_QF_NDK_INTEGRATION_DEPRECATED_SET\020" +
-      "\232\003\022%\n TRIGGER_QF_OFFLINE_MODE_DISABLED\020\233" +
-      "\003\022$\n\037TRIGGER_QF_OFFLINE_MODE_ENABLED\020\234\003\022" +
-      "\"\n\035TRIGGER_QF_PLATFORM_INSTALLED\020\235\003\022$\n\037T" +
-      "RIGGER_QF_REFRESH_DEPENDENCIES\020\236\003\022 \n\033TRI" +
-      "GGER_QF_REPOSITORY_ADDED\020\237\003\022$\n\037TRIGGER_Q" +
-      "F_REPOSITORY_INSTALLED\020\240\003\022%\n TRIGGER_QF_" +
-      "SDK_PACKAGE_INSTALLED\020\241\003\022 \n\033TRIGGER_QF_S" +
-      "DK_PATH_CHANGED\020\242\003\022%\n TRIGGER_QF_SDK_VER" +
-      "SION_INSTALLED\020\243\003\022\037\n\032TRIGGER_QF_WRAPPER_" +
-      "CREATED\020\244\003\022,\n\'TRIGGER_QF_WRAPPER_GRADLE_" +
-      "VERSION_FIXED\020\245\003\022)\n$TRIGGER_QF_SDK_REMOV" +
-      "ED_FROM_MANIFEST\020\246\003\022+\n&TRIGGER_QF_GRADLE" +
-      "_DISTRIBUTION_DELETED\020\247\003\022:\n5TRIGGER_QF_D" +
-      "ISTRIBUTIONSHA256SUM_REMOVED_FROM_WRAPPE" +
-      "R\020\250\003\0227\n2TRIGGER_QF_DISTRIBUTIONSHA256SUM" +
-      "_CONFIRMED_BY_USER\020\251\003\022,\n\'TRIGGER_QF_GRAD" +
-      "LEJVM_TO_USE_PROJECT_JDK\020\252\003\0220\n+TRIGGER_Q" +
-      "F_REMOVE_JCENTER_FROM_REPOSITORIES\020\253\003\022\'\n" +
-      "\"TRIGGER_QF_SIGNING_CONFIG_SELECTED\020\254\003\022*" +
-      "\n%TRIGGER_QF_REMOVE_UNSUPPORTED_MODULES\020" +
-      "\255\003\022\'\n\"TRIGGER_QF_MIN_COMPILE_SDK_UPDATED" +
-      "\020\256\003\0222\n-TRIGGER_QF_ADD_COMPOSE_COMPILER_G" +
-      "RADLE_PLUGIN\020\257\003\022+\n&TRIGGER_QF_APPLY_COMP" +
-      "ATIBLE_GRADLE_JVM\020\260\003\022\033\n\026TRIGGER_QF_LAST_" +
-      "MARKER\020\347\007\022\"\n\035TRIGGER_REFACTOR_FIRST_MARK" +
-      "ER\020\260\t\022)\n$TRIGGER_REFACTOR_MIGRATE_TO_AND" +
-      "ROIDX\020\261\t\0224\n/TRIGGER_REFACTOR_MIGRATE_TO_" +
-      "RESOURCE_NAMESPACES\020\262\t\022$\n\037TRIGGER_REFACT" +
-      "OR_MODULE_RENAMED\020\263\t\0229\n4TRIGGER_REFACTOR" +
-      "_MIGRATE_TO_NON_TRANSITIVE_R_CLASSES\020\264\t\022" +
-      "A\n<TRIGGER_REFACTOR_MIGRATE_BUILD_CONFIG" +
-      "_FROM_GRADLE_PROPERTIES\020\265\t\022?\n:TRIGGER_RE" +
-      "FACTOR_MIGRATE_RES_VALUES_FROM_GRADLE_PR" +
-      "OPERTIES\020\266\t\022!\n\034TRIGGER_REFACTOR_LAST_MAR" +
-      "KER\020\223\n\022\035\n\030TRIGGER_PSD_FIRST_MARKER\020\334\013\022#\n" +
-      "\036TRIGGER_PSD_DEPENDENCY_REMOVED\020\335\013\022\037\n\032TR" +
-      "IGGER_PSD_MODULE_REMOVED\020\336\013\022\034\n\027TRIGGER_P" +
-      "SD_LAST_MARKER\020\277\014\022\035\n\030TRIGGER_SDK_FIRST_M" +
-      "ARKER\020\210\016\022\035\n\030TRIGGER_SDK_PATH_CHANGED\020\211\016\022" +
-      "\034\n\027TRIGGER_SDK_LAST_MARKER\020\353\016\022\"\n\035TRIGGER" +
-      "_MODIFIER_FIRST_MARKER\020\264\020\022#\n\036TRIGGER_MOD" +
-      "IFIER_ACTION_REDONE\020\265\020\022#\n\036TRIGGER_MODIFI" +
-      "ER_ACTION_UNDONE\020\266\020\022+\n&TRIGGER_MODIFIER_" +
-      "ADD_MODULE_DEPENDENCY\020\267\020\022,\n\'TRIGGER_MODI" +
-      "FIER_ADD_LIBRARY_DEPENDENCY\020\270\020\022,\n\'TRIGGE" +
-      "R_MODIFIER_LANGUAGE_LEVEL_CHANGED\020\271\020\022!\n\034" +
-      "TRIGGER_MODIFIER_LAST_MARKER\020\227\021\022\"\n\035TRIGG" +
-      "ER_LANGUAGE_FIRST_MARKER\020\340\022\022(\n#TRIGGER_L" +
-      "ANGUAGE_JAVA_LEVEL_CHANGED\020\341\022\022\'\n\"TRIGGER" +
-      "_LANGUAGE_KOTLIN_CONFIGURED\020\342\022\022!\n\034TRIGGE" +
-      "R_LANGUAGE_LAST_MARKER\020\303\023\022\035\n\030TRIGGER_SVS" +
-      "_FIRST_MARKER\020\214\025\022\036\n\031TRIGGER_SVS_NOT_SUPP" +
-      "ORTED\020\215\025\022\034\n\027TRIGGER_SVS_LAST_MARKER\020\357\025\022\035" +
-      "\n\030TRIGGER_CPP_FIRST_MARKER\020\270\027\022(\n#TRIGGER" +
-      "_CPP_EXTERNAL_PROJECT_LINKED\020\271\027\022\034\n\027TRIGG" +
-      "ER_CPP_LAST_MARKER\020\233\030\022-\n(TRIGGER_ADDDEPE" +
-      "NDENCYACTION_FIRST_MARKER\020\344\031\022\'\n\"TRIGGER_" +
-      "ADDDEPENDENCYACTION_CALLED\020\345\031\022,\n\'TRIGGER" +
-      "_ADDDEPENDENCYACTION_LAST_MARKER\020\307\032\022\"\n\035T" +
-      "RIGGER_ESPRESSO_FIRST_MARKER\020\220\034\022\033\n\026TRIGG" +
-      "ER_ESPRESSO_SETUP\020\221\034\022!\n\034TRIGGER_ESPRESSO" +
-      "_LAST_MARKER\020\363\034\022\037\n\032TRIGGER_BUILD_FIRST_M" +
-      "ARKER\020\274\036\022&\n!TRIGGER_BUILD_BEFORE_BUILDIN" +
-      "G_APK\020\275\036\022*\n%TRIGGER_BUILD_SYNC_NEEDED_AF" +
-      "TER_BUILD\020\276\036\022\036\n\031TRIGGER_BUILD_LAST_MARKE" +
-      "R\020\237\037\022\035\n\030TRIGGER_RUN_FIRST_MARKER\020\350 \022 \n\033T" +
-      "RIGGER_RUN_NATIVE_UNSYNCED\020\351 \022+\n&TRIGGER" +
-      "_RUN_SYNC_NEEDED_BEFORE_RUNNING\020\352 \022\034\n\027TR" +
-      "IGGER_RUN_LAST_MARKER\020\313!\022\035\n\030TRIGGER_AGP_" +
-      "FIRST_MARKER\020\224#\022 \n\033TRIGGER_AGP_VERSION_U" +
-      "PDATED\020\225#\022+\n&TRIGGER_AGP_VERSION_UPDATE_" +
-      "ROLLED_BACK\020\226#\022\034\n\027TRIGGER_AGP_LAST_MARKE" +
-      "R\020\367#\022(\n#TRIGGER_PROJECT_LOADED_FIRST_MAR" +
-      "KER\020\300%\022\030\n\023TRIGGER_PROJECT_NEW\020\301%\022\033\n\026TRIG" +
-      "GER_PROJECT_REOPEN\020\302%\022(\n#TRIGGER_PROJECT" +
-      "_CACHED_SETUP_FAILED\020\303%\022\'\n\"TRIGGER_PROJE" +
-      "CT_LOADED_LAST_MARKER\020\243&\022 \n\033TRIGGER_IMPO" +
-      "RT_FIRST_MARKER\020\354\'\022\036\n\031TRIGGER_IMPORT_ADT" +
-      "_MODULE\020\355\'\022\"\n\035TRIGGER_IMPORT_MODULES_COP" +
-      "IED\020\356\'\022\037\n\032TRIGGER_IMPORT_LAST_MARKER\020\317(\022" +
-      "!\n\034TRIGGER_VARIANT_FIRST_MARKER\020\230*\022(\n#TR" +
-      "IGGER_VARIANT_SELECTION_FULL_SYNC\020\231*\022 \n\033" +
-      "TRIGGER_VARIANT_LAST_MARKER\020\373*\022*\n%TRIGGE" +
-      "R_GRADLEDEPENDENCY_FIRST_MARKER\020\304,\022#\n\036TR" +
-      "IGGER_GRADLEDEPENDENCY_ADDED\020\305,\022%\n TRIGG" +
-      "ER_GRADLEDEPENDENCY_UPDATED\020\306,\022)\n$TRIGGE" +
-      "R_GRADLEDEPENDENCY_LAST_MARKER\020\247-\022)\n$TRI" +
-      "GGER_VERSION_CATALOG_FIRST_MARKER\020\360.\022\'\n\"" +
-      "TRIGGER_VERSION_CATALOG_FILE_ADDED\020\361.\022(\n" +
-      "#TRIGGER_VERSION_CATALOG_LAST_MARKER\020\323/\"" +
-      "\312\001\n\016GradleSyncType\022\034\n\030GRADLE_SYNC_TYPE_U" +
-      "NKNOWN\020\000\022\031\n\025GRADLE_SYNC_TYPE_IDEA\020\001\022#\n\037G" +
-      "RADLE_SYNC_TYPE_SINGLE_VARIANT\020\002\022\035\n\031GRAD" +
-      "LE_SYNC_TYPE_COMPOUND\020\003\022\034\n\030GRADLE_SYNC_T" +
-      "YPE_SHIPPED\020\004\022\035\n\031GRADLE_SYNC_TYPE_NEW_SY" +
-      "NC\020\005\"b\n\027GradleSyncExecutionType\022!\n\035GRADL" +
-      "E_SYNC_RUNS_SEQUENTIALLY\020\000\022 \n\034GRADLE_SYN" +
-      "C_RUNS_IN_PARALLEL\020\001\032\002\030\001\"\177\n\026UserRequeste" +
-      "dExecution\022)\n%UNKNOWN_USER_REQUESTED_EXE" +
-      "CUTION_TYPE\020\000\022\035\n\031USER_REQUESTED_SEQUENTI" +
-      "AL\020\001\022\033\n\027USER_REQUESTED_PARALLEL\020\002\"\205\001\n\030St" +
-      "udioRequestedExecution\022+\n\'UNKNOWN_STUDIO" +
-      "_REQUESTED_EXECUTION_TYPE\020\000\022\036\n\032STUDIO_RE" +
-      "QUESTD_SEQUENTIAL\020\001\022\034\n\030STUDIO_REQUESTD_P" +
-      "ARALLEL\020\002\"\253\001\n\017GradleSyncIssue\022D\n\004type\030\001 " +
-      "\001(\01626.android_studio.AndroidStudioEvent." +
-      "GradleSyncIssueType\022R\n\023offered_quick_fix" +
-      "es\030\002 \003(\01625.android_studio.AndroidStudioE" +
-      "vent.GradleSyncQuickFix\"\270\004\n\024GradleFailur" +
-      "eDetails\022D\n\006errors\030\001 \003(\01324.android_studi" +
-      "o.GradleFailureDetails.GradleErrorInfo\022_" +
-      "\n\035detected_gradle_sync_failures\030\002 \003(\01624." +
-      "android_studio.AndroidStudioEvent.Gradle" +
-      "SyncFailureB\002\020\001\032\217\001\n\023GradleExceptionInfo\022" +
-      "\034\n\024exception_class_name\030\001 \001(\t\022Z\n\016top_fra" +
-      "me_info\030\002 \001(\0132B.android_studio.GradleFai" +
-      "lureDetails.GradleExceptionStackFrameInf" +
-      "o\032\205\001\n\035GradleExceptionStackFrameInfo\022\022\n\nc" +
-      "lass_name\030\001 \001(\t\022\023\n\013method_name\030\002 \001(\t\022\021\n\t" +
-      "file_name\030\003 \001(\t\022\023\n\013line_number\030\004 \001(\005\022\023\n\013" +
-      "frame_index\030\005 \001(\005\032_\n\017GradleErrorInfo\022L\n\n" +
-      "exceptions\030\001 \003(\01328.android_studio.Gradle" +
-      "FailureDetails.GradleExceptionInfo\"\322\002\n\022G" +
-      "radleCppSyncStats\022%\n\035native_workspace_sy" +
-      "nc_time_ms\030\001 \001(\003\022X\n\032synced_native_module" +
-      "_stats\030\002 \003(\01324.android_studio.GradleCppS" +
-      "yncStats.NativeModuleStats\022\033\n\023cidr_works" +
-      "pace_size\030\003 \001(\005\032\235\001\n\021NativeModuleStats\022\033\n" +
-      "\023c_source_file_count\030\001 \001(\005\022\035\n\025cpp_source" +
-      "_file_count\030\002 \001(\005\022*\n\"distinct_compiler_f" +
-      "lag_lists_count\030\003 \001(\005\022 \n\030cidr_configurat" +
-      "ion_count\030\004 \001(\005\"%\n\017ApkDebugProject\022\022\n\npa" +
-      "ckage_id\030\001 \001(\t\"\326\002\n\024LayoutInspectorEvent\022" +
-      "K\n\004type\030\001 \001(\0162=.android_studio.LayoutIns" +
-      "pectorEvent.LayoutInspectorEventType\022\026\n\016" +
-      "duration_in_ms\030\002 \001(\003\022\021\n\tdata_size\030\003 \001(\003\022" +
-      "\017\n\007version\030\004 \001(\r\"\264\001\n\030LayoutInspectorEven" +
-      "tType\022\026\n\022UNKNOWN_EVENT_TYPE\020\000\022\013\n\007CAPTURE" +
-      "\020\001\022\010\n\004OPEN\020\002\022\024\n\020DUMP_DISPLAYLIST\020\003\022\021\n\rOV" +
-      "ERLAY_IMAGE\020\004\022\023\n\017RENDER_SUB_VIEW\020\005\022\025\n\021GO" +
-      "_TO_DECLARATION\020\006\022\024\n\020CAPTURE_TIME_OUT\020\007\"" +
-      "\362\007\n\033DynamicLayoutInspectorEvent\022Y\n\004type\030" +
-      "\001 \001(\0162K.android_studio.DynamicLayoutInsp" +
-      "ectorEvent.DynamicLayoutInspectorEventTy" +
-      "pe\022B\n\007session\030\002 \001(\0132-.android_studio.Dyn" +
-      "amicLayoutInspectorSessionB\002(\001\022M\n\rsnapsh" +
-      "ot_info\030\003 \001(\01322.android_studio.DynamicLa" +
-      "youtInspectorSnapshotInfoB\002(\001\022G\n\nerror_i" +
-      "nfo\030\004 \001(\0132/.android_studio.DynamicLayout" +
-      "InspectorErrorInfoB\002(\001\022T\n\021auto_connect_i" +
-      "nfo\030\005 \001(\01325.android_studio.DynamicLayout" +
-      "InspectorAutoConnectInfoB\002(\001\022Q\n\017transpor" +
-      "t_error\030\006 \001(\01324.android_studio.DynamicLa" +
-      "youtInspectorTransportErrorB\002(\001\"\362\003\n\037Dyna" +
-      "micLayoutInspectorEventType\022\026\n\022UNKNOWN_E" +
-      "VENT_TYPE\020\000\022\010\n\004OPEN\020\001\022\022\n\016ATTACH_REQUEST\020" +
-      "\002\022\022\n\016ATTACH_SUCCESS\020\003\022\022\n\016INITIAL_RENDER\020" +
-      "\004\022\035\n\031INITIAL_RENDER_NO_PICTURE\020\005\022\032\n\026INIT" +
-      "IAL_RENDER_BITMAPS\020\006\022\031\n\025COMPATIBILITY_RE" +
-      "QUEST\020\007\022\031\n\025COMPATIBILITY_SUCCESS\020\010\022\030\n\024CO" +
-      "MPATIBILITY_RENDER\020\t\022#\n\037COMPATIBILITY_RE" +
-      "NDER_NO_PICTURE\020\n\022\020\n\014SESSION_DATA\020\013\022\025\n\021S" +
-      "NAPSHOT_CAPTURED\020\014\022\023\n\017SNAPSHOT_LOADED\020\r\022" +
-      "\027\n\023SNAPSHOT_LOAD_ERROR\020\016\022\026\n\022SNAPSHOT_CAN" +
-      "CELLED\020\017\022\020\n\014ATTACH_ERROR\020\020\022\024\n\020ATTACH_CAN" +
-      "CELLED\020\021\022\025\n\021AUTO_CONNECT_INFO\020\022\022\023\n\017TRANS" +
-      "PORT_ERROR\020\023\"\353\001\n$DynamicLayoutInspectorT" +
-      "ransportError\022G\n\004type\030\001 \001(\01629.android_st" +
-      "udio.DynamicLayoutInspectorTransportErro" +
-      "r.Type\"z\n\004Type\022\025\n\021UNSPECIFIED_STATE\020\000\022$\n" +
-      " TRANSPORT_FAILED_TO_START_DAEMON\020\001\0225\n1T" +
-      "RANSPORT_OLD_TIMESTAMP_BIGGER_THAN_NEW_T" +
-      "IMESTAMP\020\002\"\332\010\n%DynamicLayoutInspectorAut" +
-      "oConnectInfo\022_\n\020handshake_result\030\001 \001(\0162E" +
-      ".android_studio.DynamicLayoutInspectorAu" +
-      "toConnectInfo.HandshakeResult\022r\n\024handsha" +
-      "ke_conversion\030\002 \001(\0162P.android_studio.Dyn" +
-      "amicLayoutInspectorAutoConnectInfo.Hands" +
-      "hakeUnknownConversionB\002\030\001\022q\n\024reason_not_" +
-      "supported\030\003 \001(\0162S.android_studio.Dynamic" +
-      "LayoutInspectorAutoConnectInfo.AutoConne" +
-      "ctReasonNotSupported\022l\n\031handshake_conver" +
-      "sion_info\030\004 \001(\0162I.android_studio.Dynamic" +
-      "LayoutInspectorAutoConnectInfo.Handshake" +
-      "Conversion\022\035\n\025is_recovery_handshake\030\005 \001(" +
-      "\010\"`\n\017HandshakeResult\022\026\n\022UNSPECIFIED_RESU" +
-      "LT\020\000\022\023\n\017SUPPORT_UNKNOWN\020\001\022\r\n\tSUPPORTED\020\002" +
-      "\022\021\n\rNOT_SUPPORTED\020\003\"n\n\032HandshakeUnknownC" +
-      "onversion\022\030\n\024UNKNOWN_TO_SUPPORTED\020\000\022\034\n\030U" +
-      "NKNOWN_TO_NOT_SUPPORTED\020\001\022\030\n\024UNKNOWN_NOT" +
-      "_RESOLVED\020\002\"\272\001\n\023HandshakeConversion\022\032\n\026U" +
-      "NSPECIFIED_CONVERSION\020\000\022\035\n\031FROM_UNKNOWN_" +
-      "TO_SUPPORTED\020\001\022!\n\035FROM_UNKNOWN_TO_NOT_SU" +
-      "PPORTED\020\002\022 \n\034FROM_UNKNOWN_TO_DISCONNECTE" +
-      "D\020\003\022#\n\037FROM_NOT_SUPPORTED_TO_SUPPORTED\020\004" +
-      "\"\314\001\n\035AutoConnectReasonNotSupported\022\026\n\022UN" +
-      "SPECIFIED_REASON\020\000\022\025\n\021DUMPSYS_NOT_FOUND\020" +
-      "\001\022\022\n\016GREP_NOT_FOUND\020\002\0222\n.DUMPSYS_NO_TOP_" +
-      "ACTIVITY_NO_SLEEPING_ACTIVITIES\020\003\0224\n0DUM" +
-      "PSYS_NO_TOP_ACTIVITY_BUT_HAS_AWAKE_ACTIV" +
-      "ITIES\020\004\"\205\r\n\037DynamicLayoutInspectorErrorI" +
-      "nfo\022\\\n\022attach_error_state\030\001 \001(\0162@.androi" +
-      "d_studio.DynamicLayoutInspectorErrorInfo" +
-      ".AttachErrorState\022Z\n\021attach_error_code\030\002" +
-      " \001(\0162?.android_studio.DynamicLayoutInspe" +
-      "ctorErrorInfo.AttachErrorCode\"\205\005\n\020Attach" +
-      "ErrorState\022\036\n\032UNKNOWN_ATTACH_ERROR_STATE" +
-      "\020\000\022\017\n\013NOT_STARTED\020\001\022\014\n\010ADB_PING\020\004\022\022\n\016ATT" +
-      "ACH_SUCCESS\020\007\022\026\n\022START_REQUEST_SENT\020\n\022\022\n" +
-      "\016START_RECEIVED\020\024\022\013\n\007STARTED\020\036\022\024\n\020ROOTS_" +
-      "EVENT_SENT\020(\022\030\n\024ROOTS_EVENT_RECEIVED\0202\022\036" +
-      "\n\032VIEW_INVALIDATION_CALLBACK\020<\022\027\n\023SCREEN" +
-      "SHOT_CAPTURED\020F\022\033\n\027VIEW_HIERARCHY_CAPTUR" +
-      "ED\020P\022\021\n\rRESPONSE_SENT\020Z\022\031\n\025LAYOUT_EVENT_" +
-      "RECEIVED\020d\022\030\n\024COMPOSE_REQUEST_SENT\020n\022\036\n\031" +
-      "COMPOSE_RESPONSE_RECEIVED\020\310\001\022!\n\034LEGACY_W" +
-      "INDOW_LIST_REQUESTED\020\322\001\022 \n\033LEGACY_WINDOW" +
-      "_LIST_RECEIVED\020\334\001\022\037\n\032LEGACY_HIERARCHY_RE" +
-      "QUESTED\020\346\001\022\036\n\031LEGACY_HIERARCHY_RECEIVED\020" +
-      "\360\001\022 \n\033LEGACY_SCREENSHOT_REQUESTED\020\372\001\022\037\n\032" +
-      "LEGACY_SCREENSHOT_RECEIVED\020\204\002\022\032\n\025PARSED_" +
-      "COMPONENT_TREE\020\216\002\022\022\n\rMODEL_UPDATED\020\230\002\"\237\006" +
-      "\n\017AttachErrorCode\022\026\n\022UNKNOWN_ERROR_CODE\020" +
-      "\000\022\021\n\rLOW_API_LEVEL\020\001\022\023\n\017CONNECT_TIMEOUT\020" +
-      "\002\022\034\n\030UNKNOWN_VIEW_AGENT_ERROR\020e\022\034\n\030NO_HA" +
-      "RDWARE_ACCELERATION\020f\022\027\n\023NO_ROOT_VIEWS_F" +
-      "OUND\020g\022!\n\034UNKNOWN_APP_INSPECTION_ERROR\020\311" +
-      "\001\022&\n!APP_INSPECTION_CANNOT_FIND_DEVICE\020\312" +
-      "\001\022,\n\'APP_INSPECTION_PROCESS_NO_LONGER_EX" +
-      "ISTS\020\313\001\022(\n#APP_INSPECTION_INCOMPATIBLE_V" +
-      "ERSION\020\314\001\022#\n\036APP_INSPECTION_MISSING_LIBR" +
-      "ARY\020\315\001\022\"\n\035APP_INSPECTION_PROGUARDED_APP\020" +
-      "\316\001\022&\n!APP_INSPECTION_ARTIFACT_NOT_FOUND\020" +
-      "\317\001\022*\n%APP_INSPECTION_VERSION_FILE_NOT_FO" +
-      "UND\020\320\001\022*\n%APP_INSPECTION_SNAPSHOT_NOT_SP" +
-      "ECIFIED\020\321\001\022/\n*APP_INSPECTION_COMPOSE_INS" +
-      "PECTOR_NOT_FOUND\020\322\001\022)\n$APP_INSPECTION_FA" +
-      "ILED_MAVEN_DOWNLOAD\020\323\001\022\'\n\"APP_INSPECTION" +
-      "_FORCEFULLY_DISPOSED\020\324\001\022&\n!APP_INSPECTIO" +
-      "N_UNATTACHABLE_AGENT\020\325\001\022\034\n\027TRANSPORT_UNK" +
-      "NOWN_ERROR\020\255\002\022)\n$TRANSPORT_PUSH_FAILED_F" +
-      "ILE_NOT_FOUND\020\256\002\022\025\n\020UNEXPECTED_ERROR\020\221\003\"" +
-      "\234\002\n\"DynamicLayoutInspectorSnapshotInfo\022\030" +
-      "\n\020snapshot_version\030\001 \001(\005\022R\n\013save_source\030" +
-      "\002 \001(\0162=.android_studio.DynamicLayoutInsp" +
-      "ectorSnapshotInfo.SaveSource\022\024\n\014save_ver" +
-      "sion\030\003 \001(\t\022\027\n\017live_when_saved\030\004 \001(\010\022\030\n\020s" +
-      "ave_duration_ms\030\005 \001(\r\022\030\n\020load_duration_m" +
-      "s\030\006 \001(\r\"%\n\nSaveSource\022\013\n\007UNKNOWN\020\000\022\n\n\006ST" +
-      "UDIO\020\001\"\366\004\n\035DynamicLayoutInspectorSession" +
-      "\022@\n\004live\030\001 \001(\0132..android_studio.DynamicL" +
-      "ayoutInspectorLiveModeB\002(\001\022D\n\010rotation\030\002" +
-      " \001(\0132..android_studio.DynamicLayoutInspe" +
-      "ctorRotationB\002(\001\022@\n\006memory\030\003 \001(\0132,.andro" +
-      "id_studio.DynamicLayoutInspectorMemoryB\002" +
-      "(\001\022B\n\007compose\030\004 \001(\0132-.android_studio.Dyn" +
-      "amicLayoutInspectorComposeB\002(\001\022D\n\006system" +
-      "\030\005 \001(\01320.android_studio.DynamicLayoutIns" +
-      "pectorSystemNodeB\002(\001\022S\n\020goto_declaration" +
-      "\030\006 \001(\01325.android_studio.DynamicLayoutIns" +
-      "pectorGotoDeclarationB\002(\001\022I\n\006attach\030\007 \001(" +
+      ".Selection\032}\n\tSelection\022\021\n\tnum_items\030\001 \001" +
+      "(\005\022]\n\016selection_kind\030\002 \001(\0162E.android_stu" +
+      "dio.SherlockEvent.TrackItemSelectedMetad" +
+      "ata.SelectionKind\"\347\003\n\rSelectionKind\022\032\n\026S" +
+      "ELECTION_KIND_UNKNOWN\020\000\022\031\n\025SELECTION_KIN" +
+      "D_THREAD\020\001\022\037\n\033SELECTION_KIND_THREAD_STAT" +
+      "E\020\002\022\026\n\022SELECTION_KIND_CPU\020\003\022\030\n\024SELECTION" +
+      "_KIND_ASYNC\020\004\022\026\n\022SELECTION_KIND_GPU\020\005\022\037\n" +
+      "\033SELECTION_KIND_VULKAN_EVENT\020\006\022\032\n\026SELECT" +
+      "ION_KIND_COUNTER\020\007\022\037\n\033SELECTION_KIND_FRA" +
+      "ME_EVENTS\020\010\022\031\n\025SELECTION_KIND_MEMORY\020\t\022\032" +
+      "\n\026SELECTION_KIND_BATTERY\020\n\022!\n\035SELECTION_" +
+      "KIND_PROCESS_MEMORY\020\013\022\033\n\027SELECTION_KIND_" +
+      "JANK_CUJ\020\014\022\036\n\032SELECTION_KIND_APP_STARTUP" +
+      "\020\r\022\033\n\027SELECTION_KIND_WAKELOCK\020\016\022\"\n\036SELEC" +
+      "TION_KIND_STACKED_COUNTER\020\017\032{\n\027TrackPinT" +
+      "oggledMetadata\022\021\n\tis_pinned\030\001 \001(\010\022;\n\ntra" +
+      "ck_kind\030\002 \001(\0162\'.android_studio.SherlockE" +
+      "vent.TrackKind\022\020\n\010is_group\030\003 \001(\010\032m\n\031Trac" +
+      "kGroupToggledMetadata\022\023\n\013is_expanded\030\001 \001" +
+      "(\010\022;\n\ngroup_kind\030\002 \001(\0162\'.android_studio." +
+      "SherlockEvent.TrackKind\032\303\010\n\024CaptureEvent" +
+      "Metadata\022T\n\014capture_type\030\001 \001(\0162>.android" +
+      "_studio.SherlockEvent.CaptureEventMetada" +
+      "ta.CaptureType\022M\n\007attempt\030\002 \001(\0132:.androi" +
+      "d_studio.SherlockEvent.CaptureEventMetad" +
+      "ata.AttemptH\000\022M\n\007success\030\003 \001(\0132:.android" +
+      "_studio.SherlockEvent.CaptureEventMetada" +
+      "ta.SuccessH\000\022M\n\007failure\030\004 \001(\0132:.android_" +
+      "studio.SherlockEvent.CaptureEventMetadat" +
+      "a.FailureH\000\032\t\n\007Attempt\032\"\n\007Success\022\027\n\017tim" +
+      "e_to_stop_ms\030\001 \001(\005\032\262\003\n\007Failure\022V\n\rcaptur" +
+      "e_stage\030\001 \001(\0162?.android_studio.SherlockE" +
+      "vent.CaptureEventMetadata.CaptureStage\022`" +
+      "\n\016failure_reason\030\002 \001(\0162H.android_studio." +
+      "SherlockEvent.CaptureEventMetadata.Failu" +
+      "re.FailureReason\"\354\001\n\rFailureReason\022\"\n\036CA" +
+      "PTURE_FAILURE_REASON_UNKNOWN\020\000\022\'\n#CAPTUR" +
+      "E_FAILURE_REASON_CANCELLATION\020\001\022.\n*CAPTU" +
+      "RE_FAILURE_REASON_DEVICE_DISCONNECTED\020\002\022" +
+      "*\n&CAPTURE_FAILURE_REASON_NO_RESULT_FOUN" +
+      "D\020\003\0222\n.CAPTURE_FAILURE_REASON_GFXR_START" +
+      "_NOT_DETECTED\020\004\"Y\n\013CaptureType\022\030\n\024CAPTUR" +
+      "E_TYPE_UNKNOWN\020\000\022\031\n\025CAPTURE_TYPE_PERFETT" +
+      "O\020\001\022\025\n\021CAPTURE_TYPE_GFXR\020\002\"\236\001\n\014CaptureSt" +
+      "age\022\031\n\025CAPTURE_STAGE_UNKNOWN\020\000\022\031\n\025CAPTUR" +
+      "E_STAGE_PREPARE\020\001\022%\n!CAPTURE_STAGE_CAPTU" +
+      "RE_IN_PROGRESS\020\002\022\026\n\022CAPTURE_STAGE_PULL\020\003" +
+      "\022\031\n\025CAPTURE_STAGE_CLEANUP\020\004B\010\n\006result\032\271\002" +
+      "\n\027DeviceTaskEventMetadata\022\022\n\ntask_label\030" +
+      "\001 \001(\t\022\022\n\nis_success\030\002 \001(\010\022[\n\016failure_rea" +
+      "son\030\003 \001(\0162C.android_studio.SherlockEvent" +
+      ".DeviceTaskEventMetadata.FailureReason\"\230" +
+      "\001\n\rFailureReason\022&\n\"DEVICE_TASK_FAILURE_" +
+      "REASON_UNKNOWN\020\000\022+\n\'DEVICE_TASK_FAILURE_" +
+      "REASON_CANCELLATION\020\001\0222\n.DEVICE_TASK_FAI" +
+      "LURE_REASON_DEVICE_DISCONNECTED\020\002\032\300\002\n\027Gf" +
+      "xrTraceLoadedMetadata\022`\n\021trace_load_stat" +
+      "us\030\001 \001(\0162E.android_studio.SherlockEvent." +
+      "GfxrTraceLoadedMetadata.TraceLoadStatus\022" +
+      "\035\n\025trace_file_size_bytes\030\002 \001(\003\"\243\001\n\017Trace" +
+      "LoadStatus\022\035\n\031TRACE_LOAD_STATUS_UNKNOWN\020" +
+      "\000\022\035\n\031TRACE_LOAD_STATUS_SUCCESS\020\001\022%\n!TRAC" +
+      "E_LOAD_STATUS_FAILURE_UNKNOWN\020\002\022+\n\'TRACE" +
+      "_LOAD_STATUS_FAILURE_DB_GENERATION\020\003\032\257\003\n" +
+      "\032UiElementDisplayedMetadata\022S\n\007element\030\001" +
+      " \001(\0162B.android_studio.SherlockEvent.UiEl" +
+      "ementDisplayedMetadata.UiElement\"\273\002\n\tUiE" +
+      "lement\022\032\n\026APA_UI_ELEMENT_UNKNOWN\020\000\022(\n$AP" +
+      "A_UI_ELEMENT_GFXR_PERFORMANCE_VIEW\020\001\022,\n(" +
+      "APA_UI_ELEMENT_GFXR_FRAME_INSPECTOR_VIEW" +
+      "\020\002\022(\n$APA_UI_ELEMENT_GFXR_COMMAND_TREE_T" +
+      "AB\020\003\022)\n%APA_UI_ELEMENT_GFXR_RENDER_PASSE" +
+      "S_TAB\020\004\0222\n.APA_UI_ELEMENT_GFXR_COMMAND_T" +
+      "REE_DETAILS_PANEL\020\005\0221\n-APA_UI_ELEMENT_GF" +
+      "XR_RENDER_PASS_DETAILS_PANEL\020\006\"\217\007\n\004Type\022" +
+      "\020\n\014UNKNOWN_TYPE\020\000\022\026\n\022DEVICE_INITIALIZED\020" +
+      "e\022\033\n\027SHERLOCK_PROJECT_OPENED\020f\022\033\n\027SHERLO",
+      "CK_PROJECT_CLOSED\020g\022\031\n\025APK_INSTALL_COMPL" +
+      "ETED\020h\022\030\n\024UI_ELEMENT_DISPLAYED\020i\022\036\n\031NEW_" +
+      "CAPTURE_DIALOG_OPENED\020\311\001\022!\n\034NEW_CAPTURE_" +
+      "DIALOG_CANCELLED\020\312\001\022\037\n\032NEW_CAPTURE_DIALO" +
+      "G_PROCEED\020\313\001\022\034\n\027PERFETTO_TRACE_RECORDED\020" +
+      "\314\001\022\022\n\rCAPTURE_EVENT\020\315\001\0226\n1NEW_CAPTURE_DI" +
+      "ALOG_CUSTOM_PERFETTO_CONFIG_ENABLED\020\323\001\0227" +
+      "\n2NEW_CAPTURE_DIALOG_CUSTOM_PERFETTO_CON" +
+      "FIG_DISABLED\020\324\001\022(\n#GPU_COUNTER_SELECTION" +
+      "_DIALOG_OPENED\020\335\001\022+\n&GPU_COUNTER_SELECTI" +
+      "ON_DIALOG_CANCELLED\020\336\001\022)\n$GPU_COUNTER_SE" +
+      "LECTION_DIALOG_PROCEED\020\337\001\022\032\n\025PERFETTO_TR" +
+      "ACE_OPENED\020\255\002\022 \n\033PERFETTO_SQL_QUERY_EXEC" +
+      "UTED\020\256\002\022\032\n\025PERFETTO_TRACE_LOADED\020\257\002\022\030\n\023T" +
+      "RACK_ITEM_SELECTED\020\260\002\022\026\n\021TRACK_PIN_TOGGL" +
+      "ED\020\261\002\022\030\n\023TRACK_GROUP_TOGGLED\020\262\002\022-\n(NEW_C" +
+      "APTURE_FRAME_PROFILER_DIALOG_OPENED\020\221\003\0220" +
+      "\n+NEW_CAPTURE_FRAME_PROFILER_DIALOG_CANC" +
+      "ELLED\020\222\003\022.\n)NEW_CAPTURE_FRAME_PROFILER_D" +
+      "IALOG_PROCEED\020\223\003\022\026\n\021GFXR_TRACE_LOADED\020\224\003" +
+      "\022\026\n\021DEVICE_TASK_EVENT\020\225\003\"\305\007\n\tTrackKind\022\026" +
+      "\n\022TRACK_KIND_UNKNOWN\020\000\022\030\n\024TRACK_KIND_CPU" +
+      "_SCHED\020\001\022\027\n\023TRACK_KIND_CPU_FREQ\020\002\022\027\n\023TRA" +
+      "CK_KIND_CPU_UTIL\020\003\022\037\n\033TRACK_KIND_CPU_UTI" +
+      "L_SUMMARY\020\004\022\031\n\025TRACK_KIND_GPU_MEMORY\020\005\022\030" +
+      "\n\024TRACK_KIND_GPU_QUEUE\020\006\022\032\n\026TRACK_KIND_G" +
+      "PU_COUNTER\020\007\022\033\n\027TRACK_KIND_VULKAN_EVENT\020" +
+      "\010\022\022\n\016TRACK_KIND_GPU\020\021\022\036\n\032TRACK_KIND_PROC" +
+      "ESS_SUMMARY\020\t\022\035\n\031TRACK_KIND_PROCESS_MEMO" +
+      "RY\020\n\022\036\n\032TRACK_KIND_PROCESS_COUNTER\020\013\022\032\n\026" +
+      "TRACK_KIND_ASYNC_EVENT\020\014\022\025\n\021TRACK_KIND_T" +
+      "HREAD\020\r\022\027\n\023TRACK_KIND_TIMELINE\020\016\022\030\n\024TRAC" +
+      "K_KIND_PROCESSES\020\022\022\035\n\031TRACK_KIND_IDLE_PR" +
+      "OCESSES\020\023\022\033\n\027TRACK_KIND_FRAME_EVENTS\020\024\022\032" +
+      "\n\026TRACK_KIND_FRAME_LAYER\020\025\022\022\n\016TRACK_KIND" +
+      "_FPS\020\026\022\031\n\025TRACK_KIND_FRAME_TIME\020\027\022\037\n\033TRA" +
+      "CK_KIND_FRAME_ON_DISPLAY\020\030\022\027\n\023TRACK_KIND" +
+      "_JANK_CUJ\020\031\022\026\n\022TRACK_KIND_BATTERY\020\017\022\024\n\020T" +
+      "RACK_KIND_POWER\020\020\022\032\n\026TRACK_KIND_APP_STAR" +
+      "TUP\020\032\022\025\n\021TRACK_KIND_ENERGY\020\033\022\035\n\031TRACK_KI" +
+      "ND_MEMORY_SUMMARY\020\034\022\030\n\024TRACK_KIND_WAKELO" +
+      "CKS\020\035\022\026\n\022TRACK_KIND_THERMAL\020\036\022\027\n\023TRACK_K" +
+      "IND_HARDWARE\020\037\022\026\n\022TRACK_KIND_NETWORK\020 \022\021" +
+      "\n\rTRACK_KIND_IO\020!\022\025\n\021TRACK_KIND_SYSTEM\020\"" +
+      "\022\036\n\032TRACK_KIND_GENERIC_COUNTER\020#\"\262\002\n\020Apk" +
+      "AnalyzerStats\022\031\n\021uncompressed_size\030\001 \001(\004" +
+      "\022\027\n\017compressed_size\030\002 \001(\004\022Z\n\014align16_typ" +
+      "e\030\003 \001(\0162D.android_studio.ApkAnalyzerStat" +
+      "s.ApkAnalyzerAlignNative16kbEventType\"\215\001" +
+      "\n#ApkAnalyzerAlignNative16kbEventType\022\020\n" +
+      "\014UNKNOWN_TYPE\020\000\022\'\n#ALIGN_NATIVE_COMPLIAN" +
+      "T_APK_ANALYZED\020\001\022+\n\'ALIGN_NATIVE_NON_COM" +
+      "PLIANT_APK_ANALYZED\020\002\"\377\002\n\036GradlePluginUp" +
+      "gradeDialogStats\022\036\n\026current_gradle_versi" +
+      "on\030\001 \001(\t\022-\n%current_android_gradle_plugi" +
+      "n_version\030\002 \001(\t\022\"\n\032recommended_gradle_ve" +
+      "rsion\030\003 \001(\t\0221\n)recommended_android_gradl" +
+      "e_plugin_version\030\004 \001(\t\022N\n\013user_action\030\005 " +
+      "\001(\01629.android_studio.GradlePluginUpgrade" +
+      "DialogStats.UserAction\"g\n\nUserAction\022\027\n\023" +
+      "UNKNOWN_USER_ACTION\020\000\022\n\n\006CANCEL\020\001\022\024\n\020DO_" +
+      "NOT_ASK_AGAIN\020\002\022\026\n\022REMIND_ME_TOMORROW\020\003\022" +
+      "\006\n\002OK\020\004\"\3024\n\017GradleSyncStats\0228\n\007trigger\030\001" +
+      " \001(\0162\'.android_studio.GradleSyncStats.Tr" +
+      "igger\022\025\n\rtotal_time_ms\030\002 \001(\003\022\026\n\016gradle_t" +
+      "ime_ms\030\003 \001(\003\022\023\n\013ide_time_ms\030\004 \001(\003\022\035\n\025emb" +
+      "edded_repo_enabled\030\005 \001(\010\022A\n\tsync_type\030\006 " +
+      "\001(\0162..android_studio.GradleSyncStats.Gra" +
+      "dleSyncType\022H\n\020actual_sync_type\030\007 \001(\0162.." +
+      "android_studio.GradleSyncStats.GradleSyn" +
+      "cType\0220\n(last_known_android_gradle_plugi" +
+      "n_version\030\010 \001(\t\022%\n\035android_gradle_plugin" +
+      "_version\030\t \001(\t\022\031\n\021uses_build_gradle\030\n \001(" +
+      "\010\022\035\n\025uses_build_gradle_kts\030\013 \001(\010\022X\n\023sync" +
+      "_execution_type\030\014 \001(\01627.android_studio.G" +
+      "radleSyncStats.GradleSyncExecutionTypeB\002" +
+      "\030\001\022X\n\030user_requested_sync_type\030\r \001(\01626.a" +
+      "ndroid_studio.GradleSyncStats.UserReques" +
+      "tedExecution\022\\\n\032studio_requested_sync_ty" +
+      "pe\030\016 \001(\01628.android_studio.GradleSyncStat" +
+      "s.StudioRequestedExecution\022F\n\016downloads_" +
+      "data\030\017 \001(\0132*.android_studio.BuildDownloa" +
+      "dsAnalysisDataB\002(\001\022_\n\036version_catalog_de" +
+      "tector_state\030\020 \001(\01627.android_studio.Grad" +
+      "leVersionCatalogDetectorEvent.State\022T\n\027g" +
+      "radle_sync_phases_data\030\021 \003(\01323.android_s" +
+      "tudio.GradleSyncStats.GradleSyncPhaseDat" +
+      "a\032\235\004\n\023GradleSyncPhaseData\022V\n\013phase_stack" +
+      "\030\001 \003(\0162=.android_studio.GradleSyncStats." +
+      "GradleSyncPhaseData.SyncPhaseB\002\020\001\022 \n\030pha" +
+      "se_start_timestamp_ms\030\002 \001(\003\022\036\n\026phase_end" +
+      "_timestamp_ms\030\003 \001(\003\022U\n\014phase_result\030\004 \001(" +
+      "\0162?.android_studio.GradleSyncStats.Gradl" +
+      "eSyncPhaseData.PhaseResult\"\310\001\n\tSyncPhase" +
+      "\022\021\n\rUNKNOWN_PHASE\020\000\022\030\n\024UNKNOWN_GRADLE_PH" +
+      "ASE\020\001\022\037\n\033GRADLE_CONFIGURE_ROOT_BUILD\020\002\022\032" +
+      "\n\026GRADLE_CONFIGURE_BUILD\020\003\022\031\n\025GRADLE_RUN" +
+      "_MAIN_TASKS\020\004\022\023\n\017GRADLE_RUN_WORK\020\005\022\021\n\rPR" +
+      "OJECT_SETUP\020\006\022\016\n\nSYNC_TOTAL\020\007\"J\n\013PhaseRe" +
+      "sult\022\022\n\016UNKNOWN_RESULT\020\000\022\013\n\007SUCCESS\020\001\022\013\n" +
+      "\007FAILURE\020\002\022\r\n\tCANCELLED\020\003\"\206$\n\007Trigger\022\023\n" +
+      "\017TRIGGER_UNKNOWN\020\000\022\032\n\026TRIGGER_PROJECT_LO" +
+      "ADED\020\001\022\034\n\030TRIGGER_PROJECT_MODIFIED\020\002\022\030\n\024" +
+      "TRIGGER_USER_REQUEST\020\003\022-\n)TRIGGER_EMBEDD" +
+      "ED_REPO_ENABLED_BY_QUICKFIX\020\004\022-\n)TRIGGER" +
+      "_VARIANT_SELECTION_CHANGED_BY_USER\020\005\022\027\n\023" +
+      "TRIGGER_PSD_CHANGES\020\006\022\032\n\026TRIGGER_TEST_RE" +
+      "QUESTED\020\007\022\033\n\027TRIGGER_AGENT_REQUESTED\020\010\022\035" +
+      "\n\031TRIGGER_USER_FIRST_MARKER\020d\022\036\n\032TRIGGER" +
+      "_USER_STALE_CHANGES\020e\022\032\n\026TRIGGER_USER_TR" +
+      "Y_AGAIN\020f\022\034\n\030TRIGGER_USER_SYNC_ACTION\020g\022" +
+      ",\n(TRIGGER_USER_REFRESH_LINKED_CPP_PROJE" +
+      "CTS\020h\022\'\n#TRIGGER_USER_REQUEST_WHILE_BUIL" +
+      "DING\020i\0226\n2TRIGGER_USER_REQUEST_RERUN_WIT" +
+      "H_ADDITIONAL_OPTIONS\020j\022\035\n\030TRIGGER_USER_L" +
+      "AST_MARKER\020\307\001\022\034\n\027TRIGGER_QF_FIRST_MARKER" +
+      "\020\220\003\022*\n%TRIGGER_QF_APPENGINE_VERSION_UPGR" +
+      "ADED\020\221\003\022\"\n\035TRIGGER_QF_ARTIFACT_INSTALLED" +
+      "\020\222\003\022%\n TRIGGER_QF_BUILD_TOOLS_INSTALLED\020" +
+      "\223\003\022+\n&TRIGGER_QF_BUILD_TOOLS_VERISON_REM" +
+      "OVED\020\224\003\022+\n&TRIGGER_QF_BUILD_TOOLS_VERSIO" +
+      "N_CHANGED\020\225\003\022\037\n\032TRIGGER_QF_CMAKE_INSTALL" +
+      "ED\020\226\003\022&\n!TRIGGER_QF_JDK_CHANGED_TO_CURRE" +
+      "NT\020\227\003\022\'\n\"TRIGGER_QF_JDK_CHANGED_TO_EMBED" +
+      "DED\020\230\003\022\035\n\030TRIGGER_QF_NDK_INSTALLED\020\231\003\022.\n" +
+      ")TRIGGER_QF_NDK_INTEGRATION_DEPRECATED_S" +
+      "ET\020\232\003\022%\n TRIGGER_QF_OFFLINE_MODE_DISABLE" +
+      "D\020\233\003\022$\n\037TRIGGER_QF_OFFLINE_MODE_ENABLED\020" +
+      "\234\003\022\"\n\035TRIGGER_QF_PLATFORM_INSTALLED\020\235\003\022$" +
+      "\n\037TRIGGER_QF_REFRESH_DEPENDENCIES\020\236\003\022 \n\033" +
+      "TRIGGER_QF_REPOSITORY_ADDED\020\237\003\022$\n\037TRIGGE" +
+      "R_QF_REPOSITORY_INSTALLED\020\240\003\022%\n TRIGGER_" +
+      "QF_SDK_PACKAGE_INSTALLED\020\241\003\022 \n\033TRIGGER_Q" +
+      "F_SDK_PATH_CHANGED\020\242\003\022%\n TRIGGER_QF_SDK_" +
+      "VERSION_INSTALLED\020\243\003\022\037\n\032TRIGGER_QF_WRAPP" +
+      "ER_CREATED\020\244\003\022,\n\'TRIGGER_QF_WRAPPER_GRAD" +
+      "LE_VERSION_FIXED\020\245\003\022)\n$TRIGGER_QF_SDK_RE" +
+      "MOVED_FROM_MANIFEST\020\246\003\022+\n&TRIGGER_QF_GRA" +
+      "DLE_DISTRIBUTION_DELETED\020\247\003\022:\n5TRIGGER_Q" +
+      "F_DISTRIBUTIONSHA256SUM_REMOVED_FROM_WRA" +
+      "PPER\020\250\003\0227\n2TRIGGER_QF_DISTRIBUTIONSHA256" +
+      "SUM_CONFIRMED_BY_USER\020\251\003\022,\n\'TRIGGER_QF_G" +
+      "RADLEJVM_TO_USE_PROJECT_JDK\020\252\003\0220\n+TRIGGE" +
+      "R_QF_REMOVE_JCENTER_FROM_REPOSITORIES\020\253\003" +
+      "\022\'\n\"TRIGGER_QF_SIGNING_CONFIG_SELECTED\020\254" +
+      "\003\022*\n%TRIGGER_QF_REMOVE_UNSUPPORTED_MODUL" +
+      "ES\020\255\003\022\'\n\"TRIGGER_QF_MIN_COMPILE_SDK_UPDA" +
+      "TED\020\256\003\0222\n-TRIGGER_QF_ADD_COMPOSE_COMPILE" +
+      "R_GRADLE_PLUGIN\020\257\003\022+\n&TRIGGER_QF_APPLY_C" +
+      "OMPATIBLE_GRADLE_JVM\020\260\003\022\033\n\026TRIGGER_QF_LA" +
+      "ST_MARKER\020\347\007\022\"\n\035TRIGGER_REFACTOR_FIRST_M" +
+      "ARKER\020\260\t\022)\n$TRIGGER_REFACTOR_MIGRATE_TO_" +
+      "ANDROIDX\020\261\t\0224\n/TRIGGER_REFACTOR_MIGRATE_" +
+      "TO_RESOURCE_NAMESPACES\020\262\t\022$\n\037TRIGGER_REF" +
+      "ACTOR_MODULE_RENAMED\020\263\t\0229\n4TRIGGER_REFAC" +
+      "TOR_MIGRATE_TO_NON_TRANSITIVE_R_CLASSES\020" +
+      "\264\t\022A\n<TRIGGER_REFACTOR_MIGRATE_BUILD_CON" +
+      "FIG_FROM_GRADLE_PROPERTIES\020\265\t\022?\n:TRIGGER" +
+      "_REFACTOR_MIGRATE_RES_VALUES_FROM_GRADLE" +
+      "_PROPERTIES\020\266\t\022!\n\034TRIGGER_REFACTOR_LAST_" +
+      "MARKER\020\223\n\022\035\n\030TRIGGER_PSD_FIRST_MARKER\020\334\013" +
+      "\022#\n\036TRIGGER_PSD_DEPENDENCY_REMOVED\020\335\013\022\037\n" +
+      "\032TRIGGER_PSD_MODULE_REMOVED\020\336\013\022\034\n\027TRIGGE" +
+      "R_PSD_LAST_MARKER\020\277\014\022\035\n\030TRIGGER_SDK_FIRS" +
+      "T_MARKER\020\210\016\022\035\n\030TRIGGER_SDK_PATH_CHANGED\020" +
+      "\211\016\022\034\n\027TRIGGER_SDK_LAST_MARKER\020\353\016\022\"\n\035TRIG" +
+      "GER_MODIFIER_FIRST_MARKER\020\264\020\022#\n\036TRIGGER_" +
+      "MODIFIER_ACTION_REDONE\020\265\020\022#\n\036TRIGGER_MOD" +
+      "IFIER_ACTION_UNDONE\020\266\020\022+\n&TRIGGER_MODIFI" +
+      "ER_ADD_MODULE_DEPENDENCY\020\267\020\022,\n\'TRIGGER_M" +
+      "ODIFIER_ADD_LIBRARY_DEPENDENCY\020\270\020\022,\n\'TRI" +
+      "GGER_MODIFIER_LANGUAGE_LEVEL_CHANGED\020\271\020\022" +
+      "!\n\034TRIGGER_MODIFIER_LAST_MARKER\020\227\021\022\"\n\035TR" +
+      "IGGER_LANGUAGE_FIRST_MARKER\020\340\022\022(\n#TRIGGE" +
+      "R_LANGUAGE_JAVA_LEVEL_CHANGED\020\341\022\022\'\n\"TRIG" +
+      "GER_LANGUAGE_KOTLIN_CONFIGURED\020\342\022\022!\n\034TRI" +
+      "GGER_LANGUAGE_LAST_MARKER\020\303\023\022\035\n\030TRIGGER_" +
+      "SVS_FIRST_MARKER\020\214\025\022\036\n\031TRIGGER_SVS_NOT_S" +
+      "UPPORTED\020\215\025\022\034\n\027TRIGGER_SVS_LAST_MARKER\020\357" +
+      "\025\022\035\n\030TRIGGER_CPP_FIRST_MARKER\020\270\027\022(\n#TRIG" +
+      "GER_CPP_EXTERNAL_PROJECT_LINKED\020\271\027\022\034\n\027TR" +
+      "IGGER_CPP_LAST_MARKER\020\233\030\022-\n(TRIGGER_ADDD" +
+      "EPENDENCYACTION_FIRST_MARKER\020\344\031\022\'\n\"TRIGG" +
+      "ER_ADDDEPENDENCYACTION_CALLED\020\345\031\022,\n\'TRIG" +
+      "GER_ADDDEPENDENCYACTION_LAST_MARKER\020\307\032\022\"" +
+      "\n\035TRIGGER_ESPRESSO_FIRST_MARKER\020\220\034\022\033\n\026TR" +
+      "IGGER_ESPRESSO_SETUP\020\221\034\022!\n\034TRIGGER_ESPRE" +
+      "SSO_LAST_MARKER\020\363\034\022\037\n\032TRIGGER_BUILD_FIRS" +
+      "T_MARKER\020\274\036\022&\n!TRIGGER_BUILD_BEFORE_BUIL" +
+      "DING_APK\020\275\036\022*\n%TRIGGER_BUILD_SYNC_NEEDED" +
+      "_AFTER_BUILD\020\276\036\022\036\n\031TRIGGER_BUILD_LAST_MA" +
+      "RKER\020\237\037\022\035\n\030TRIGGER_RUN_FIRST_MARKER\020\350 \022 " +
+      "\n\033TRIGGER_RUN_NATIVE_UNSYNCED\020\351 \022+\n&TRIG" +
+      "GER_RUN_SYNC_NEEDED_BEFORE_RUNNING\020\352 \022\034\n" +
+      "\027TRIGGER_RUN_LAST_MARKER\020\313!\022\035\n\030TRIGGER_A" +
+      "GP_FIRST_MARKER\020\224#\022 \n\033TRIGGER_AGP_VERSIO" +
+      "N_UPDATED\020\225#\022+\n&TRIGGER_AGP_VERSION_UPDA" +
+      "TE_ROLLED_BACK\020\226#\022\034\n\027TRIGGER_AGP_LAST_MA" +
+      "RKER\020\367#\022(\n#TRIGGER_PROJECT_LOADED_FIRST_" +
+      "MARKER\020\300%\022\030\n\023TRIGGER_PROJECT_NEW\020\301%\022\033\n\026T" +
+      "RIGGER_PROJECT_REOPEN\020\302%\022(\n#TRIGGER_PROJ" +
+      "ECT_CACHED_SETUP_FAILED\020\303%\022\'\n\"TRIGGER_PR" +
+      "OJECT_LOADED_LAST_MARKER\020\243&\022 \n\033TRIGGER_I" +
+      "MPORT_FIRST_MARKER\020\354\'\022\036\n\031TRIGGER_IMPORT_" +
+      "ADT_MODULE\020\355\'\022\"\n\035TRIGGER_IMPORT_MODULES_" +
+      "COPIED\020\356\'\022\037\n\032TRIGGER_IMPORT_LAST_MARKER\020" +
+      "\317(\022!\n\034TRIGGER_VARIANT_FIRST_MARKER\020\230*\022(\n" +
+      "#TRIGGER_VARIANT_SELECTION_FULL_SYNC\020\231*\022" +
+      " \n\033TRIGGER_VARIANT_LAST_MARKER\020\373*\022*\n%TRI" +
+      "GGER_GRADLEDEPENDENCY_FIRST_MARKER\020\304,\022#\n" +
+      "\036TRIGGER_GRADLEDEPENDENCY_ADDED\020\305,\022%\n TR" +
+      "IGGER_GRADLEDEPENDENCY_UPDATED\020\306,\022)\n$TRI" +
+      "GGER_GRADLEDEPENDENCY_LAST_MARKER\020\247-\022)\n$" +
+      "TRIGGER_VERSION_CATALOG_FIRST_MARKER\020\360.\022" +
+      "\'\n\"TRIGGER_VERSION_CATALOG_FILE_ADDED\020\361." +
+      "\022(\n#TRIGGER_VERSION_CATALOG_LAST_MARKER\020" +
+      "\323/\"\312\001\n\016GradleSyncType\022\034\n\030GRADLE_SYNC_TYP" +
+      "E_UNKNOWN\020\000\022\031\n\025GRADLE_SYNC_TYPE_IDEA\020\001\022#" +
+      "\n\037GRADLE_SYNC_TYPE_SINGLE_VARIANT\020\002\022\035\n\031G" +
+      "RADLE_SYNC_TYPE_COMPOUND\020\003\022\034\n\030GRADLE_SYN" +
+      "C_TYPE_SHIPPED\020\004\022\035\n\031GRADLE_SYNC_TYPE_NEW" +
+      "_SYNC\020\005\"b\n\027GradleSyncExecutionType\022!\n\035GR" +
+      "ADLE_SYNC_RUNS_SEQUENTIALLY\020\000\022 \n\034GRADLE_" +
+      "SYNC_RUNS_IN_PARALLEL\020\001\032\002\030\001\"\177\n\026UserReque" +
+      "stedExecution\022)\n%UNKNOWN_USER_REQUESTED_" +
+      "EXECUTION_TYPE\020\000\022\035\n\031USER_REQUESTED_SEQUE" +
+      "NTIAL\020\001\022\033\n\027USER_REQUESTED_PARALLEL\020\002\"\205\001\n" +
+      "\030StudioRequestedExecution\022+\n\'UNKNOWN_STU" +
+      "DIO_REQUESTED_EXECUTION_TYPE\020\000\022\036\n\032STUDIO" +
+      "_REQUESTD_SEQUENTIAL\020\001\022\034\n\030STUDIO_REQUEST" +
+      "D_PARALLEL\020\002\"\253\001\n\017GradleSyncIssue\022D\n\004type" +
+      "\030\001 \001(\01626.android_studio.AndroidStudioEve" +
+      "nt.GradleSyncIssueType\022R\n\023offered_quick_" +
+      "fixes\030\002 \003(\01625.android_studio.AndroidStud" +
+      "ioEvent.GradleSyncQuickFix\"\270\004\n\024GradleFai" +
+      "lureDetails\022D\n\006errors\030\001 \003(\01324.android_st" +
+      "udio.GradleFailureDetails.GradleErrorInf" +
+      "o\022_\n\035detected_gradle_sync_failures\030\002 \003(\016" +
+      "24.android_studio.AndroidStudioEvent.Gra" +
+      "dleSyncFailureB\002\020\001\032\217\001\n\023GradleExceptionIn" +
+      "fo\022\034\n\024exception_class_name\030\001 \001(\t\022Z\n\016top_" +
+      "frame_info\030\002 \001(\0132B.android_studio.Gradle" +
+      "FailureDetails.GradleExceptionStackFrame" +
+      "Info\032\205\001\n\035GradleExceptionStackFrameInfo\022\022" +
+      "\n\nclass_name\030\001 \001(\t\022\023\n\013method_name\030\002 \001(\t\022" +
+      "\021\n\tfile_name\030\003 \001(\t\022\023\n\013line_number\030\004 \001(\005\022" +
+      "\023\n\013frame_index\030\005 \001(\005\032_\n\017GradleErrorInfo\022" +
+      "L\n\nexceptions\030\001 \003(\01328.android_studio.Gra" +
+      "dleFailureDetails.GradleExceptionInfo\"\322\002" +
+      "\n\022GradleCppSyncStats\022%\n\035native_workspace" +
+      "_sync_time_ms\030\001 \001(\003\022X\n\032synced_native_mod" +
+      "ule_stats\030\002 \003(\01324.android_studio.GradleC" +
+      "ppSyncStats.NativeModuleStats\022\033\n\023cidr_wo" +
+      "rkspace_size\030\003 \001(\005\032\235\001\n\021NativeModuleStats" +
+      "\022\033\n\023c_source_file_count\030\001 \001(\005\022\035\n\025cpp_sou" +
+      "rce_file_count\030\002 \001(\005\022*\n\"distinct_compile" +
+      "r_flag_lists_count\030\003 \001(\005\022 \n\030cidr_configu" +
+      "ration_count\030\004 \001(\005\"%\n\017ApkDebugProject\022\022\n" +
+      "\npackage_id\030\001 \001(\t\"\326\002\n\024LayoutInspectorEve" +
+      "nt\022K\n\004type\030\001 \001(\0162=.android_studio.Layout" +
+      "InspectorEvent.LayoutInspectorEventType\022" +
+      "\026\n\016duration_in_ms\030\002 \001(\003\022\021\n\tdata_size\030\003 \001" +
+      "(\003\022\017\n\007version\030\004 \001(\r\"\264\001\n\030LayoutInspectorE" +
+      "ventType\022\026\n\022UNKNOWN_EVENT_TYPE\020\000\022\013\n\007CAPT" +
+      "URE\020\001\022\010\n\004OPEN\020\002\022\024\n\020DUMP_DISPLAYLIST\020\003\022\021\n" +
+      "\rOVERLAY_IMAGE\020\004\022\023\n\017RENDER_SUB_VIEW\020\005\022\025\n" +
+      "\021GO_TO_DECLARATION\020\006\022\024\n\020CAPTURE_TIME_OUT" +
+      "\020\007\"\362\007\n\033DynamicLayoutInspectorEvent\022Y\n\004ty" +
+      "pe\030\001 \001(\0162K.android_studio.DynamicLayoutI" +
+      "nspectorEvent.DynamicLayoutInspectorEven" +
+      "tType\022B\n\007session\030\002 \001(\0132-.android_studio." +
+      "DynamicLayoutInspectorSessionB\002(\001\022M\n\rsna" +
+      "pshot_info\030\003 \001(\01322.android_studio.Dynami" +
+      "cLayoutInspectorSnapshotInfoB\002(\001\022G\n\nerro" +
+      "r_info\030\004 \001(\0132/.android_studio.DynamicLay" +
+      "outInspectorErrorInfoB\002(\001\022T\n\021auto_connec" +
+      "t_info\030\005 \001(\01325.android_studio.DynamicLay" +
+      "outInspectorAutoConnectInfoB\002(\001\022Q\n\017trans" +
+      "port_error\030\006 \001(\01324.android_studio.Dynami" +
+      "cLayoutInspectorTransportErrorB\002(\001\"\362\003\n\037D" +
+      "ynamicLayoutInspectorEventType\022\026\n\022UNKNOW" +
+      "N_EVENT_TYPE\020\000\022\010\n\004OPEN\020\001\022\022\n\016ATTACH_REQUE" +
+      "ST\020\002\022\022\n\016ATTACH_SUCCESS\020\003\022\022\n\016INITIAL_REND" +
+      "ER\020\004\022\035\n\031INITIAL_RENDER_NO_PICTURE\020\005\022\032\n\026I" +
+      "NITIAL_RENDER_BITMAPS\020\006\022\031\n\025COMPATIBILITY" +
+      "_REQUEST\020\007\022\031\n\025COMPATIBILITY_SUCCESS\020\010\022\030\n" +
+      "\024COMPATIBILITY_RENDER\020\t\022#\n\037COMPATIBILITY" +
+      "_RENDER_NO_PICTURE\020\n\022\020\n\014SESSION_DATA\020\013\022\025" +
+      "\n\021SNAPSHOT_CAPTURED\020\014\022\023\n\017SNAPSHOT_LOADED" +
+      "\020\r\022\027\n\023SNAPSHOT_LOAD_ERROR\020\016\022\026\n\022SNAPSHOT_" +
+      "CANCELLED\020\017\022\020\n\014ATTACH_ERROR\020\020\022\024\n\020ATTACH_" +
+      "CANCELLED\020\021\022\025\n\021AUTO_CONNECT_INFO\020\022\022\023\n\017TR" +
+      "ANSPORT_ERROR\020\023\"\353\001\n$DynamicLayoutInspect" +
+      "orTransportError\022G\n\004type\030\001 \001(\01629.android" +
+      "_studio.DynamicLayoutInspectorTransportE" +
+      "rror.Type\"z\n\004Type\022\025\n\021UNSPECIFIED_STATE\020\000" +
+      "\022$\n TRANSPORT_FAILED_TO_START_DAEMON\020\001\0225" +
+      "\n1TRANSPORT_OLD_TIMESTAMP_BIGGER_THAN_NE" +
+      "W_TIMESTAMP\020\002\"\332\010\n%DynamicLayoutInspector" +
+      "AutoConnectInfo\022_\n\020handshake_result\030\001 \001(" +
+      "\0162E.android_studio.DynamicLayoutInspecto" +
+      "rAutoConnectInfo.HandshakeResult\022r\n\024hand" +
+      "shake_conversion\030\002 \001(\0162P.android_studio." +
+      "DynamicLayoutInspectorAutoConnectInfo.Ha" +
+      "ndshakeUnknownConversionB\002\030\001\022q\n\024reason_n" +
+      "ot_supported\030\003 \001(\0162S.android_studio.Dyna" +
+      "micLayoutInspectorAutoConnectInfo.AutoCo" +
+      "nnectReasonNotSupported\022l\n\031handshake_con" +
+      "version_info\030\004 \001(\0162I.android_studio.Dyna" +
+      "micLayoutInspectorAutoConnectInfo.Handsh" +
+      "akeConversion\022\035\n\025is_recovery_handshake\030\005" +
+      " \001(\010\"`\n\017HandshakeResult\022\026\n\022UNSPECIFIED_R" +
+      "ESULT\020\000\022\023\n\017SUPPORT_UNKNOWN\020\001\022\r\n\tSUPPORTE" +
+      "D\020\002\022\021\n\rNOT_SUPPORTED\020\003\"n\n\032HandshakeUnkno" +
+      "wnConversion\022\030\n\024UNKNOWN_TO_SUPPORTED\020\000\022\034" +
+      "\n\030UNKNOWN_TO_NOT_SUPPORTED\020\001\022\030\n\024UNKNOWN_" +
+      "NOT_RESOLVED\020\002\"\272\001\n\023HandshakeConversion\022\032" +
+      "\n\026UNSPECIFIED_CONVERSION\020\000\022\035\n\031FROM_UNKNO" +
+      "WN_TO_SUPPORTED\020\001\022!\n\035FROM_UNKNOWN_TO_NOT" +
+      "_SUPPORTED\020\002\022 \n\034FROM_UNKNOWN_TO_DISCONNE" +
+      "CTED\020\003\022#\n\037FROM_NOT_SUPPORTED_TO_SUPPORTE" +
+      "D\020\004\"\314\001\n\035AutoConnectReasonNotSupported\022\026\n" +
+      "\022UNSPECIFIED_REASON\020\000\022\025\n\021DUMPSYS_NOT_FOU" +
+      "ND\020\001\022\022\n\016GREP_NOT_FOUND\020\002\0222\n.DUMPSYS_NO_T" +
+      "OP_ACTIVITY_NO_SLEEPING_ACTIVITIES\020\003\0224\n0" +
+      "DUMPSYS_NO_TOP_ACTIVITY_BUT_HAS_AWAKE_AC" +
+      "TIVITIES\020\004\"\205\r\n\037DynamicLayoutInspectorErr" +
+      "orInfo\022\\\n\022attach_error_state\030\001 \001(\0162@.and" +
+      "roid_studio.DynamicLayoutInspectorErrorI" +
+      "nfo.AttachErrorState\022Z\n\021attach_error_cod" +
+      "e\030\002 \001(\0162?.android_studio.DynamicLayoutIn" +
+      "spectorErrorInfo.AttachErrorCode\"\205\005\n\020Att" +
+      "achErrorState\022\036\n\032UNKNOWN_ATTACH_ERROR_ST" +
+      "ATE\020\000\022\017\n\013NOT_STARTED\020\001\022\014\n\010ADB_PING\020\004\022\022\n\016" +
+      "ATTACH_SUCCESS\020\007\022\026\n\022START_REQUEST_SENT\020\n" +
+      "\022\022\n\016START_RECEIVED\020\024\022\013\n\007STARTED\020\036\022\024\n\020ROO" +
+      "TS_EVENT_SENT\020(\022\030\n\024ROOTS_EVENT_RECEIVED\020" +
+      "2\022\036\n\032VIEW_INVALIDATION_CALLBACK\020<\022\027\n\023SCR" +
+      "EENSHOT_CAPTURED\020F\022\033\n\027VIEW_HIERARCHY_CAP" +
+      "TURED\020P\022\021\n\rRESPONSE_SENT\020Z\022\031\n\025LAYOUT_EVE" +
+      "NT_RECEIVED\020d\022\030\n\024COMPOSE_REQUEST_SENT\020n\022" +
+      "\036\n\031COMPOSE_RESPONSE_RECEIVED\020\310\001\022!\n\034LEGAC" +
+      "Y_WINDOW_LIST_REQUESTED\020\322\001\022 \n\033LEGACY_WIN" +
+      "DOW_LIST_RECEIVED\020\334\001\022\037\n\032LEGACY_HIERARCHY" +
+      "_REQUESTED\020\346\001\022\036\n\031LEGACY_HIERARCHY_RECEIV" +
+      "ED\020\360\001\022 \n\033LEGACY_SCREENSHOT_REQUESTED\020\372\001\022" +
+      "\037\n\032LEGACY_SCREENSHOT_RECEIVED\020\204\002\022\032\n\025PARS" +
+      "ED_COMPONENT_TREE\020\216\002\022\022\n\rMODEL_UPDATED\020\230\002" +
+      "\"\237\006\n\017AttachErrorCode\022\026\n\022UNKNOWN_ERROR_CO" +
+      "DE\020\000\022\021\n\rLOW_API_LEVEL\020\001\022\023\n\017CONNECT_TIMEO" +
+      "UT\020\002\022\034\n\030UNKNOWN_VIEW_AGENT_ERROR\020e\022\034\n\030NO" +
+      "_HARDWARE_ACCELERATION\020f\022\027\n\023NO_ROOT_VIEW" +
+      "S_FOUND\020g\022!\n\034UNKNOWN_APP_INSPECTION_ERRO" +
+      "R\020\311\001\022&\n!APP_INSPECTION_CANNOT_FIND_DEVIC" +
+      "E\020\312\001\022,\n\'APP_INSPECTION_PROCESS_NO_LONGER" +
+      "_EXISTS\020\313\001\022(\n#APP_INSPECTION_INCOMPATIBL" +
+      "E_VERSION\020\314\001\022#\n\036APP_INSPECTION_MISSING_L" +
+      "IBRARY\020\315\001\022\"\n\035APP_INSPECTION_PROGUARDED_A" +
+      "PP\020\316\001\022&\n!APP_INSPECTION_ARTIFACT_NOT_FOU" +
+      "ND\020\317\001\022*\n%APP_INSPECTION_VERSION_FILE_NOT" +
+      "_FOUND\020\320\001\022*\n%APP_INSPECTION_SNAPSHOT_NOT" +
+      "_SPECIFIED\020\321\001\022/\n*APP_INSPECTION_COMPOSE_" +
+      "INSPECTOR_NOT_FOUND\020\322\001\022)\n$APP_INSPECTION" +
+      "_FAILED_MAVEN_DOWNLOAD\020\323\001\022\'\n\"APP_INSPECT" +
+      "ION_FORCEFULLY_DISPOSED\020\324\001\022&\n!APP_INSPEC" +
+      "TION_UNATTACHABLE_AGENT\020\325\001\022\034\n\027TRANSPORT_" +
+      "UNKNOWN_ERROR\020\255\002\022)\n$TRANSPORT_PUSH_FAILE" +
+      "D_FILE_NOT_FOUND\020\256\002\022\025\n\020UNEXPECTED_ERROR\020" +
+      "\221\003\"\234\002\n\"DynamicLayoutInspectorSnapshotInf" +
+      "o\022\030\n\020snapshot_version\030\001 \001(\005\022R\n\013save_sour" +
+      "ce\030\002 \001(\0162=.android_studio.DynamicLayoutI" +
+      "nspectorSnapshotInfo.SaveSource\022\024\n\014save_" +
+      "version\030\003 \001(\t\022\027\n\017live_when_saved\030\004 \001(\010\022\030" +
+      "\n\020save_duration_ms\030\005 \001(\r\022\030\n\020load_duratio" +
+      "n_ms\030\006 \001(\r\"%\n\nSaveSource\022\013\n\007UNKNOWN\020\000\022\n\n" +
+      "\006STUDIO\020\001\"\366\004\n\035DynamicLayoutInspectorSess" +
+      "ion\022@\n\004live\030\001 \001(\0132..android_studio.Dynam" +
+      "icLayoutInspectorLiveModeB\002(\001\022D\n\010rotatio" +
+      "n\030\002 \001(\0132..android_studio.DynamicLayoutIn" +
+      "spectorRotationB\002(\001\022@\n\006memory\030\003 \001(\0132,.an" +
+      "droid_studio.DynamicLayoutInspectorMemor" +
+      "yB\002(\001\022B\n\007compose\030\004 \001(\0132-.android_studio." +
+      "DynamicLayoutInspectorComposeB\002(\001\022D\n\006sys" +
+      "tem\030\005 \001(\01320.android_studio.DynamicLayout" +
+      "InspectorSystemNodeB\002(\001\022S\n\020goto_declarat" +
+      "ion\030\006 \001(\01325.android_studio.DynamicLayout" +
+      "InspectorGotoDeclarationB\002(\001\022I\n\006attach\030\007" +
+      " \001(\01325.android_studio.DynamicLayoutInspe" +
+      "ctorAttachToProcessB\002(\001\022\026\n\016has_fold_even" +
+      "t\030\010 \001(\010\022I\n\013state_reads\030\t \001(\01320.android_s" +
+      "tudio.DynamicLayoutInspectorStateReadsB\002" +
+      "(\001\"\206\001\n\036DynamicLayoutInspectorLiveMode\022\035\n" +
+      "\025refresh_button_clicks\030\001 \001(\r\022 \n\030clicks_w" +
+      "ith_live_updates\030\002 \001(\r\022#\n\033clicks_without" +
+      "_live_updates\030\003 \001(\r\"\242\001\n\036DynamicLayoutIns" +
+      "pectorRotation\022\032\n\022image_clicks_in_3d\030\001 \001" +
+      "(\r\022\032\n\022image_clicks_in_2d\030\002 \001(\r\022#\n\033compon" +
+      "ent_tree_clicks_in_3d\030\003 \001(\r\022#\n\033component" +
+      "_tree_clicks_in_2d\030\004 \001(\r\"\374\004\n\035DynamicLayo" +
+      "utInspectorCompose\022#\n\033kotlin_reflection_",
+      "available\030\001 \001(\010\022\024\n\014image_clicks\030\002 \001(\r\022\035\n" +
+      "\025component_tree_clicks\030\003 \001(\r\022/\n\'go_to_so" +
+      "urce_from_property_value_clicks\030\004 \001(\r\022\037\n" +
+      "\027max_recomposition_count\030\005 \001(\r\022\037\n\027max_re" +
+      "composition_skips\030\006 \001(\r\022#\n\033max_recomposi" +
+      "tion_highlight\030\007 \001(\002\022\"\n\032recomposition_re" +
+      "set_clicks\030\010 \001(\r\022+\n#frames_with_recompos" +
+      "ition_counts_on\030\t \001(\r\022+\n#frames_with_rec" +
+      "omposition_color_red\030\n \001(\r\022,\n$frames_wit" +
+      "h_recomposition_color_blue\030\013 \001(\r\022-\n%fram" +
+      "es_with_recomposition_color_green\030\014 \001(\r\022" +
+      ".\n&frames_with_recomposition_color_yello" +
+      "w\030\r \001(\r\022.\n&frames_with_recomposition_col" +
+      "or_purple\030\016 \001(\r\022.\n&frames_with_recomposi" +
+      "tion_color_orange\030\017 \001(\r\"u\n DynamicLayout" +
+      "InspectorSystemNode\022\'\n\037clicks_with_hidde" +
+      "n_system_views\030\001 \001(\r\022(\n clicks_with_visi" +
+      "ble_system_views\030\002 \001(\r\"\242\002\n\034DynamicLayout" +
+      "InspectorMemory\022S\n\020initial_snapshot\030\001 \001(" +
       "\01325.android_studio.DynamicLayoutInspecto" +
-      "rAttachToProcessB\002(\001\022\026\n\016has_fold_event\030\010" +
-      " \001(\010\022I\n\013state_reads\030\t \001(\01320.android_stud" +
-      "io.DynamicLayoutInspectorStateReadsB\002(\001\"" +
-      "\206\001\n\036DynamicLayoutInspectorLiveMode\022\035\n\025re" +
-      "fresh_button_clicks\030\001 \001(\r\022 \n\030clicks_with" +
-      "_live_updates\030\002 \001(\r\022#\n\033clicks_without_li" +
-      "ve_updates\030\003 \001(\r\"\242\001\n\036DynamicLayoutInspec" +
-      "torRotation\022\032\n\022image_clicks_in_3d\030\001 \001(\r\022" +
-      "\032\n\022image_clicks_in_2d\030\002 \001(\r\022#\n\033component" +
-      "_tree_clicks_in_3d\030\003 \001(\r\022#\n\033component_tr" +
-      "ee_clicks_in_2d\030\004 \001(\r\"\374\004\n\035DynamicLayoutI" +
-      "nspectorCompose\022#\n\033kotlin_reflection_ava" +
-      "ilable\030\001 \001(\010\022\024\n\014image_clicks\030\002 \001(\r\022\035\n\025co" +
-      "mponent_tree_clicks\030\003 \001(\r\022/\n\'go_to_sourc" +
-      "e_from_property_value_clicks\030\004 \001(\r\022\037\n\027ma" +
-      "x_recomposition_count\030\005 \001(\r\022\037\n\027max_recom" +
-      "position_skips\030\006 \001(\r\022#\n\033max_recompositio" +
-      "n_highlight\030\007 \001(\002\022\"\n\032recomposition_reset" +
-      "_clicks\030\010 \001(\r\022+\n#frames_with_recompositi",
-      "on_counts_on\030\t \001(\r\022+\n#frames_with_recomp" +
-      "osition_color_red\030\n \001(\r\022,\n$frames_with_r" +
-      "ecomposition_color_blue\030\013 \001(\r\022-\n%frames_" +
-      "with_recomposition_color_green\030\014 \001(\r\022.\n&" +
-      "frames_with_recomposition_color_yellow\030\r" +
-      " \001(\r\022.\n&frames_with_recomposition_color_" +
-      "purple\030\016 \001(\r\022.\n&frames_with_recompositio" +
-      "n_color_orange\030\017 \001(\r\"u\n DynamicLayoutIns" +
-      "pectorSystemNode\022\'\n\037clicks_with_hidden_s" +
-      "ystem_views\030\001 \001(\r\022(\n clicks_with_visible" +
-      "_system_views\030\002 \001(\r\"\242\002\n\034DynamicLayoutIns" +
-      "pectorMemory\022S\n\020initial_snapshot\030\001 \001(\01325" +
-      ".android_studio.DynamicLayoutInspectorMe" +
-      "mory.SnapshotB\002(\001\022S\n\020largest_snapshot\030\002 " +
-      "\001(\01325.android_studio.DynamicLayoutInspec" +
-      "torMemory.SnapshotB\002(\001\032X\n\010Snapshot\022\022\n\nsk" +
-      "ia_image\030\001 \001(\010\022\027\n\017capture_size_mb\030\002 \001(\004\022" +
-      "\037\n\027measurement_duration_ms\030\003 \001(\004\"\233\001\n%Dyn" +
-      "amicLayoutInspectorGotoDeclaration\022\032\n\022cl" +
-      "icks_menu_action\030\001 \001(\r\022\034\n\024key_strokes_sh" +
-      "ortcut\030\002 \001(\r\022\025\n\rdouble_clicks\030\003 \001(\r\022!\n\031d" +
-      "ouble_clicks_from_render\030\004 \001(\r\"\225\005\n%Dynam" +
-      "icLayoutInspectorAttachToProcess\022U\n\013clie" +
-      "nt_type\030\001 \001(\0162@.android_studio.DynamicLa" +
-      "youtInspectorAttachToProcess.ClientType\022" +
-      "\017\n\007success\030\002 \001(\010\022G\n\nerror_info\030\003 \001(\0132/.a" +
-      "ndroid_studio.DynamicLayoutInspectorErro" +
-      "rInfoB\002(\001\022[\n\022compose_error_code\030\004 \001(\0162?." +
-      "android_studio.DynamicLayoutInspectorErr" +
-      "orInfo.AttachErrorCode\022\036\n\026multiple_proje" +
-      "cts_open\030\005 \001(\010\022\031\n\021debugger_attached\030\006 \001(" +
-      "\010\022%\n\035debugger_paused_during_attach\030\007 \001(\010" +
-      "\022\034\n\024auto_connect_enabled\030\010 \001(\010\022$\n\034is_emb" +
-      "edded_layout_inspector\030\t \001(\010\022\032\n\022attach_d" +
-      "uration_ms\030\n \001(\003\022\r\n\005is_xr\030\013 \001(\010\022#\n\033is_on" +
-      "_device_render_enabled\030\014 \001(\010\"h\n\nClientTy" +
-      "pe\022\027\n\023UNKNOWN_CLIENT_TYPE\020\000\022\021\n\rLEGACY_CL" +
-      "IENT\020\001\022\031\n\025APP_INSPECTION_CLIENT\020\002\022\023\n\017SNA" +
-      "PSHOT_CLIENT\020\003\"\337\002\n DynamicLayoutInspecto" +
-      "rStateReads\022\036\n\026observing_all_selected\030\001 " +
-      "\001(\r\022%\n\035observing_node_by_id_selected\030\002 \001" +
-      "(\r\022)\n!observing_sub_tree_by_id_selected\030" +
-      "\003 \001(\r\022!\n\031pages_shown_observing_all\030\004 \001(\r" +
-      "\022#\n\033pages_shown_observing_by_id\030\005 \001(\r\022!\n" +
-      "\031next_recomposition_chosen\030\006 \001(\r\022!\n\031prev" +
-      "_recomposition_chosen\030\007 \001(\r\022!\n\031stack_tra" +
-      "ce_links_clicked\030\010 \001(\r\022\030\n\020ai_links_click" +
-      "ed\030\t \001(\r\"l\n\rKotlinSupport\022\036\n\026include_kot" +
-      "lin_support\030\001 \001(\010\022\036\n\026kotlin_support_vers" +
-      "ion\030\002 \001(\t\022\033\n\023android_ktx_version\030\003 \001(\t\"\207" +
-      "\003\n\030ConnectionAssistantEvent\022S\n\004type\030\001 \001(" +
-      "\0162E.android_studio.ConnectionAssistantEv" +
-      "ent.ConnectionAssistantEventType\022\034\n\024usb_" +
-      "devices_detected\030\002 \001(\005\022\034\n\024adb_devices_de" +
-      "tected\030\003 \001(\005\"\331\001\n\034ConnectionAssistantEven" +
-      "tType\022\026\n\022UNKNOWN_EVENT_TYPE\020\000\022\010\n\004OPEN\020\001\022" +
-      "\034\n\030SCAN_USB_DEVICES_CLICKED\020\002\022\030\n\024USB_DEV" +
-      "ICES_DETECTED\020\003\022\027\n\023RESTART_ADB_CLICKED\020\004" +
-      "\022\030\n\024ADB_DEVICES_DETECTED\020\005\022\030\n\024REPORT_ISS" +
-      "UE_CLICKED\020\006\022\022\n\016ISSUE_REPORTED\020\007\"\317\001\n\037Upg" +
-      "radeAndroidStudioDialogStats\022O\n\013user_act" +
-      "ion\030\001 \001(\0162:.android_studio.UpgradeAndroi" +
-      "dStudioDialogStats.UserAction\"[\n\nUserAct" +
-      "ion\022\027\n\023UNKNOWN_USER_ACTION\020\000\022\n\n\006CANCEL\020\001" +
-      "\022\022\n\016UPGRADE_STUDIO\020\002\022\024\n\020DO_NOT_ASK_AGAIN" +
-      "\020\003\"\313\004\n\016OomDialogEvent\022E\n\nevent_type\030\001 \001(" +
-      "\01621.android_studio.OomDialogEvent.OomDia" +
-      "logEventType\022\031\n\021initial_heap_size\030\002 \001(\005\022" +
-      "\036\n\026initial_metaspace_size\030\003 \001(\005\022\036\n\026initi" +
-      "al_codecache_size\030\004 \001(\005\022\027\n\017saved_heap_si" +
-      "ze\030\005 \001(\005\022\034\n\024saved_metaspace_size\030\006 \001(\005\022\034" +
-      "\n\024saved_codecache_size\030\007 \001(\005\022\027\n\017editing_" +
-      "enabled\030\010 \001(\010\022F\n\017selected_action\030\t \001(\0162-" +
-      ".android_studio.OomDialogEvent.SelectedA" +
-      "ction\"\201\001\n\022OomDialogEventType\022\026\n\022UNKNOWN_" +
-      "EVENT_TYPE\020\000\022\014\n\010OOM_HEAP\020\001\022\020\n\014OOM_PERM_G" +
-      "EN\020\002\022\021\n\rOOM_METASPACE\020\003\022\022\n\016OOM_CODE_CACH" +
-      "E\020\004\022\014\n\010LOW_HEAP\020\005\"]\n\016SelectedAction\022\022\n\016U" +
-      "NKNOWN_ACTION\020\000\022\023\n\017CONTINUE_ACTION\020\001\022\017\n\013" +
-      "QUIT_ACTION\020\002\022\021\n\rCANCEL_ACTION\020\003\"\364\001\n\026Wha" +
-      "tsNewAssistantEvent\022O\n\004type\030\001 \001(\0162A.andr" +
-      "oid_studio.WhatsNewAssistantEvent.WhatsN" +
-      "ewAssistantEventType\"\204\001\n\032WhatsNewAssista" +
-      "ntEventType\022\026\n\022UNKNOWN_EVENT_TYPE\020\000\022\010\n\004O" +
-      "PEN\020\001\022\r\n\tAUTO_OPEN\020\002\022\025\n\021FIRST_INTERACTIO" +
-      "N\020\003\022\n\n\006CLOSED\020\004\022\022\n\016BUTTON_CLICKED\020\005:\002\030\001\"" +
-      "\273\010\n\034WhatsNewAssistantUpdateEvent\022\023\n\013auto" +
-      "_opened\030\001 \001(\010\022\023\n\013update_flow\030\002 \001(\010\022\032\n\022sc" +
-      "rolled_to_bottom\030\003 \001(\010\022\"\n\032time_to_scroll" +
-      "ed_to_bottom\030\007 \001(\003\022\021\n\tdismissed\030\004 \001(\010\022\031\n" +
-      "\021time_to_update_ms\030\005 \001(\003\022\030\n\020time_to_clos" +
-      "e_ms\030\006 \001(\003\022\\\n\024action_button_events\030\010 \003(\013" +
-      "2>.android_studio.WhatsNewAssistantUpdat" +
-      "eEvent.ActionButtonEvent\032\212\006\n\021ActionButto" +
-      "nEvent\022k\n\022action_button_type\030\001 \001(\0162O.and" +
-      "roid_studio.WhatsNewAssistantUpdateEvent" +
-      ".ActionButtonEvent.ActionButtonType\022\\\n\ne" +
-      "vent_type\030\002 \001(\0162H.android_studio.WhatsNe" +
-      "wAssistantUpdateEvent.ActionButtonEvent." +
-      "EventType\022m\n\023action_button_state\030\003 \001(\0162P" +
-      ".android_studio.WhatsNewAssistantUpdateE" +
-      "vent.ActionButtonEvent.ActionButtonState" +
-      "\022\032\n\022time_from_wna_open\030\004 \001(\003\"u\n\020ActionBu" +
-      "ttonType\022\022\n\016UNKNOWN_BUTTON\020\000\022\027\n\023BUILD_AN" +
-      "ALYZER_SHOW\020\001\022\027\n\023APP_INSPECTION_SHOW\020\002\022\033" +
-      "\n\027GET_STARTED_WITH_GEMINI\020\003\"\310\001\n\021ActionBu" +
-      "ttonState\022\021\n\rUNKNOWN_STATE\020\000\022\"\n\036BUILD_AN" +
-      "ALYZER_AGP_VERSION_LOW\020\001\022\032\n\026BUILD_ANALYZ" +
-      "ER_NO_DATA\020\002\022 \n\034BUILD_ANALYZER_BUILD_RUN" +
-      "NING\020\003\022\037\n\033BUILD_ANALYZER_BUILD_FAILED\020\004\022" +
-      "\035\n\031BUILD_ANALYZER_DATA_READY\020\005\"]\n\tEventT" +
-      "ype\022\020\n\014UNKNOWN_TYPE\020\000\022\022\n\016BUTTON_CREATED\020" +
-      "\001\022\020\n\014BUTTON_CLICK\020\002\022\030\n\024BUTTON_STATE_UPDA" +
-      "TED\020\003\"\264\003\n\032DesignEditorHelpPanelEvent\022J\n\006" +
-      "action\030\001 \001(\0162:.android_studio.DesignEdit" +
-      "orHelpPanelEvent.HelpPanelAction\022Q\n\017help" +
-      "_panel_type\030\002 \001(\01628.android_studio.Desig" +
-      "nEditorHelpPanelEvent.HelpPanelType\022\030\n\020t" +
-      "ime_to_close_ms\030\003 \001(\003\"_\n\017HelpPanelAction" +
-      "\022\022\n\016UNKNOWN_ACTION\020\000\022\010\n\004OPEN\020\001\022\022\n\016BUTTON" +
-      "_CLICKED\020\002\022\t\n\005CLOSE\020\003\022\017\n\013REACHED_END\020\004\"|" +
-      "\n\rHelpPanelType\022\026\n\022UNKNOWN_PANEL_TYPE\020\000\022" +
-      "\014\n\010FULL_ALL\020\001\022\025\n\021CONSTRAINT_LAYOUT\020\002\022\021\n\r" +
-      "MOTION_LAYOUT\020\003\022\016\n\nNAV_EDITOR\020\004\022\013\n\007COMPO" +
-      "SE\020\005\"\223\004\n\013LintSession\022?\n\ranalysis_type\030\001 " +
-      "\001(\0162(.android_studio.LintSession.Analysi" +
-      "sType\022=\n\020lint_performance\030\002 \001(\0132\037.androi" +
-      "d_studio.LintPerformanceB\002(\001\022.\n\tissue_id" +
-      "s\030\003 \003(\0132\033.android_studio.LintIssueId\022\022\n\n" +
-      "project_id\030\004 \001(\t\022\030\n\020baseline_enabled\030\005 \001" +
-      "(\010\022\036\n\026including_test_sources\030\006 \001(\010\022#\n\033in" +
-      "cluding_generated_sources\030\007 \001(\010\022\036\n\026inclu" +
-      "ding_dependencies\030\010 \001(\010\022\026\n\016abort_on_erro" +
-      "r\030\t \001(\010\022\027\n\017ignore_warnings\030\n \001(\010\022\032\n\022warn" +
-      "ings_as_errors\030\013 \001(\010\"t\n\014AnalysisType\022\031\n\025" +
-      "UNKNOWN_ANALYSIS_TYPE\020\000\022\t\n\005BUILD\020\001\022\t\n\005VI" +
-      "TAL\020\002\022\r\n\tIDE_BATCH\020\003\022\014\n\010IDE_FILE\020\004\022\026\n\022BU" +
-      "ILD_ALL_VARIANTS\020\005\"\256\002\n\013LintIssueId\022\020\n\010is" +
-      "sue_id\030\001 \001(\t\022\r\n\005count\030\002 \001(\003\022:\n\010severity\030" +
-      "\003 \001(\0162(.android_studio.LintIssueId.LintS" +
-      "everity\"\301\001\n\014LintSeverity\022\024\n\020UNKNOWN_SEVE" +
-      "RITY\020\000\022\024\n\020DEFAULT_SEVERITY\020\001\022\022\n\016FATAL_SE" +
-      "VERITY\020\002\022\022\n\016ERROR_SEVERITY\020\003\022\024\n\020WARNING_" +
-      "SEVERITY\020\004\022\032\n\026INFORMATIONAL_SEVERITY\020\005\022\023" +
-      "\n\017IGNORE_SEVERITY\020\006\022\026\n\022SUPPRESSED_LOCALL" +
-      "Y\020\007\"\331\003\n\017LintPerformance\022\030\n\020analysis_time" +
-      "_ms\030\001 \001(\003\022\022\n\nfile_count\030\002 \001(\003\022\024\n\014module_" +
-      "count\030\003 \001(\003\022\031\n\021java_source_count\030\004 \001(\003\022\033" +
-      "\n\023kotlin_source_count\030\005 \001(\003\022\033\n\023resource_" +
-      "file_count\030\006 \001(\003\022\031\n\021test_source_count\030\007 " +
-      "\001(\003\022\032\n\022initialize_time_ms\030\010 \001(\003\022)\n!regis" +
-      "ter_custom_detectors_time_ms\030\t \001(\003\022!\n\031co" +
-      "mpute_detectors_time_ms\030\n \001(\003\022\035\n\025check_p" +
-      "roject_time_ms\030\013 \001(\003\022\034\n\024extra_phases_tim" +
-      "e_ms\030\014 \001(\003\022&\n\036report_baseline_issues_tim" +
-      "e_ms\030\r \001(\003\022 \n\030dispose_projects_time_ms\030\016" +
-      " \001(\003\022!\n\031report_generation_time_ms\030\017 \001(\003\"" +
-      "\336\001\n\nLintAction\022\020\n\010issue_id\030\001 \001(\t\022\022\n\nproj" +
-      "ect_id\030\002 \001(\t\022\016\n\006fix_id\030\003 \001(\t\022>\n\rlint_fee" +
-      "dback\030\004 \001(\0162\'.android_studio.LintAction." +
-      "LintFeedback\"Z\n\014LintFeedback\022\024\n\020UNKNOWN_" +
-      "FEEDBACK\020\000\022\022\n\016FALSE_POSITIVE\020\001\022\023\n\017UNCLEA" +
-      "R_MESSAGE\020\002\022\013\n\007LOVE_IT\020\003\"\265\t\n\010RunEvent\022/\n" +
-      "\006status\030\001 \001(\0162\037.android_studio.RunEvent." +
-      "Status\022\020\n\010executor\030\002 \001(\t\022\022\n\ndebuggable\030\003" +
-      " \001(\010\022\033\n\023instant_run_enabled\030\004 \001(\010\022\025\n\rapp" +
-      "ly_changes\030\005 \001(\010\022\034\n\024user_selected_target" +
-      "\030\006 \001(\010\022\030\n\020launched_devices\030\007 \001(\010\022\024\n\014devi" +
-      "ce_count\030\010 \001(\005\022\017\n\007partial\030\t \001(\010\022<\n\022launc" +
-      "h_task_detail\030\n \003(\0132 .android_studio.Lau" +
-      "nchTaskDetail\022\032\n\022begin_timestamp_ms\030\013 \001(" +
-      "\003\022+\n#begin_before_run_tasks_timestamp_ms" +
-      "\030\014 \001(\003\022)\n!end_before_run_tasks_timestamp" +
-      "_ms\030\r \001(\003\022*\n\"begin_wait_for_device_times" +
-      "tamp_ms\030\016 \001(\003\022(\n end_wait_for_device_tim" +
-      "estamp_ms\030\017 \001(\003\022\'\n\037begin_launch_tasks_ti" +
-      "mestamp_ms\030\020 \001(\003\022%\n\035end_launch_tasks_tim" +
-      "estamp_ms\030\021 \001(\003\022\030\n\020end_timestamp_ms\030\022 \001(" +
-      "\003\022\033\n\023deployed_as_instant\030\023 \001(\010\022\034\n\024deploy" +
-      "ed_from_bundle\030\024 \001(\010\022\031\n\021deploy_failure_i" +
-      "d\030\025 \001(\t\022%\n\035apply_changes_fallback_to_run" +
-      "\030\026 \001(\010\022*\n\"apply_code_changes_fallback_to" +
-      "_run\030\027 \001(\010\022\"\n\032run_always_install_with_pm" +
-      "\030\030 \001(\010\022\033\n\023use_assume_verified\030\034 \001(\010\022A\n\022a" +
-      "pp_component_type\030\031 \001(\0162%.android_studio" +
-      ".RunEvent.AppComponent\022\032\n\022is_compose_pro" +
-      "ject\030\032 \001(\010\022\022\n\nproject_id\030\033 \001(\t\"k\n\006Status" +
-      "\022\022\n\016UNKNOWN_STATUS\020\000\022\013\n\007SUCCESS\020\001\022\010\n\004FAI" +
-      "L\020\002\022\t\n\005ABORT\020\003\022\034\n\024BEFORE_RUN_TASK_FAIL\020\004" +
-      "\032\002\010\001\022\r\n\tABANDONED\020\005\"\202\001\n\014AppComponent\022\013\n\007" +
-      "UNKNOWN\020\000\022\014\n\010ACTIVITY\020\001\022\016\n\nWATCH_FACE\020\002\022" +
-      "\010\n\004TILE\020\003\022\020\n\014COMPLICATION\020\004\022\032\n\026DECLARATI" +
-      "VE_WATCH_FACE\020\005\022\017\n\013WEAR_WIDGET\020\006\"\243\001\n\020Lau" +
-      "nchTaskDetail\022\n\n\002id\030\001 \001(\t\022\032\n\022start_times" +
-      "tamp_ms\030\002 \001(\003\022\030\n\020end_timestamp_ms\030\003 \001(\003\022" +
-      "0\n\010artifact\030\004 \003(\0132\036.android_studio.Artif" +
-      "actDetail\022\013\n\003tid\030\005 \001(\005\022\016\n\006status\030\006 \001(\t\"\333" +
-      "\001\n\tStopEvent\022/\n\006status\030\001 \001(\0162\037.android_s" +
-      "tudio.RunEvent.Status\022\020\n\010executor\030\002 \001(\t\022" +
-      "\022\n\ndebuggable\030\003 \001(\010\022\032\n\022begin_timestamp_m" +
-      "s\030\004 \001(\003\022\030\n\020end_timestamp_ms\030\005 \001(\003\022A\n\022app" +
-      "_component_type\030\006 \001(\0162%.android_studio.R" +
-      "unEvent.AppComponent\"\206\t\n\016StudioRunEvent\022" +
-      "\016\n\006run_id\030\001 \001(\t\0228\n\010run_type\030\002 \001(\0162&.andr" +
-      "oid_studio.StudioRunEvent.RunType\022@\n\014sec" +
-      "tion_type\030\003 \001(\0162*.android_studio.StudioR" +
-      "unEvent.SectionType\022<\n\nevent_type\030\004 \001(\0162" +
-      "(.android_studio.StudioRunEvent.EventTyp" +
-      "e\022\023\n\013duration_ms\030\005 \001(\r\022<\n\nbuild_mode\030\006 \001" +
-      "(\0162(.android_studio.StudioRunEvent.Build" +
-      "Mode\022\025\n\ris_successful\030\007 \001(\010\022\026\n\016artifact_" +
-      "count\030\010 \001(\r\022>\n\013deploy_task\030\t \001(\0162).andro" +
-      "id_studio.StudioRunEvent.DeployTask\022\'\n\037d" +
-      "isabled_dynamic_features_count\030\013 \001(\r\022\023\n\013" +
-      "instant_run\030\014 \001(\010\022\023\n\013patch_build\030\r \001(\010\022\026" +
-      "\n\016do_not_restart\030\016 \001(\010\022\022\n\ndebuggable\030\017 \001" +
-      "(\010\022\034\n\024user_selected_target\030\020 \001(\010\0228\n\020arti" +
-      "fact_details\030\021 \003(\0132\036.android_studio.Arti" +
-      "factDetail\022\026\n\016force_coldswap\030\022 \001(\010\022\033\n\023in" +
-      "stant_run_enabled\030\023 \001(\010\"7\n\007RunType\022\013\n\007UN" +
-      "KNOWN\020\000\022\007\n\003RUN\020\001\022\t\n\005DEBUG\020\002\022\013\n\007PROFILE\020\003" +
-      "\"_\n\013SectionType\022\023\n\017UNKNOWN_SECTION\020\000\022\t\n\005" +
-      "TOTAL\020\001\022\n\n\006STUDIO\020\002\022\n\n\006GRADLE\020\003\022\014\n\010EMULA" +
-      "TOR\020\004\022\n\n\006DEPLOY\020\005\",\n\tEventType\022\010\n\004NONE\020\000" +
-      "\022\t\n\005START\020\001\022\n\n\006FINISH\020\002\"\244\001\n\tBuildMode\022\026\n" +
-      "\022UNKNOWN_BUILD_MODE\020\000\022\t\n\005CLEAN\020\001\022\014\n\010ASSE" +
-      "MBLE\020\002\022\013\n\007REBUILD\020\003\022\020\n\014COMPILE_JAVA\020\004\022\016\n" +
-      "\nSOURCE_GEN\020\005\022\026\n\022ASSEMBLE_TRANSLATE\020\006\022\n\n" +
-      "\006BUNDLE\020\007\022\023\n\017APK_FROM_BUNDLE\020\010\"i\n\nDeploy" +
-      "Task\022\020\n\014UNKNOWN_TASK\020\000\022\016\n\nDEPLOY_APK\020\001\022\026" +
-      "\n\022DEPLOY_INSTANT_APP\020\002\022\013\n\007HOTSWAP\020\003\022\024\n\020S" +
-      "PLIT_APK_DEPLOY\020\004:\002\030\001\"\225\001\n\016ArtifactDetail" +
-      "\022\014\n\004size\030\001 \001(\004\0229\n\004type\030\002 \001(\0162+.android_s" +
-      "tudio.ArtifactDetail.ArtifactType\":\n\014Art" +
-      "ifactType\022\013\n\007UNKNOWN\020\000\022\007\n\003APK\020\001\022\024\n\020BASEL" +
-      "INE_PROFILE\020\002\"\305\002\n\030IntellijProjectSizeSta" +
-      "ts\022?\n\004type\030\001 \001(\01621.android_studio.Intell" +
-      "ijProjectSizeStats.FileType\022=\n\005scope\030\002 \001" +
-      "(\0162..android_studio.IntellijProjectSizeS" +
-      "tats.Scope\022\r\n\005count\030\003 \001(\005\"[\n\010FileType\022\025\n" +
-      "\021UNKNOWN_FILE_TYPE\020\000\022\010\n\004JAVA\020\001\022\007\n\003XML\020\002\022" +
-      "\r\n\tDOT_CLASS\020\003\022\n\n\006KOTLIN\020\004\022\n\n\006NATIVE\020\005\"=" +
-      "\n\005Scope\022\021\n\rUNKNOWN_SCOPE\020\000\022\007\n\003ALL\020\001\022\013\n\007L" +
-      "IBRARY\020\002\022\013\n\007PROJECT\020\003\"\354\003\n\033StudioToolWind" +
-      "owActionStats\022\026\n\016tool_window_id\030\001 \001(\t\022I\n" +
-      "\nevent_type\030\002 \001(\01625.android_studio.Studi" +
-      "oToolWindowActionStats.EventType\022T\n\020tool" +
-      "_window_type\030\003 \001(\0162:.android_studio.Stud" +
-      "ioToolWindowActionStats.ToolWindowType\"j" +
-      "\n\tEventType\022\026\n\022UNKNOWN_EVENT_TYPE\020\000\022\031\n\025R" +
-      "EGISTERED_EVENT_TYPE\020\001\022\023\n\017OPEN_EVENT_TYP" +
-      "E\020\002\022\025\n\021CLOSED_EVENT_TYPE\020\003\"\247\001\n\016ToolWindo" +
-      "wType\022\034\n\030UNKNOWN_TOOL_WINDOW_TYPE\020\000\022\033\n\027D" +
-      "OCKED_TOOL_WINDOW_TYPE\020\001\022\035\n\031FLOATING_TOO" +
-      "L_WINDOW_TYPE\020\002\022\034\n\030SLIDING_TOOL_WINDOW_T" +
-      "YPE\020\003\022\035\n\031WINDOWED_TOOL_WINDOW_TYPE\020\004\"\221E\n" +
-      "\010PSDEvent\022:\n\ngeneration\030\001 \001(\0162&.android_" +
-      "studio.PSDEvent.PSDGeneration\022G\n\021left_co" +
-      "nfigurable\030\002 \001(\0162,.android_studio.PSDEve" +
-      "nt.PSDLeftConfigurable\0223\n\007top_tab\030\003 \001(\0162" +
-      "\".android_studio.PSDEvent.PSDTopTab\022\023\n\013d" +
-      "uration_ms\030\004 \001(\004\022:\n\017modified_fields\030\005 \003(" +
-      "\0162!.android_studio.PSDEvent.PSDField\022J\n\025" +
-      "repositories_searched\030\006 \003(\0132+.android_st" +
-      "udio.PSDEvent.PSDRepositoryUsage\032\261\003\n\022PSD" +
-      "RepositoryUsage\022M\n\nrepository\030\001 \001(\01629.an" +
-      "droid_studio.PSDEvent.PSDRepositoryUsage" +
-      ".PSDRepository\022\023\n\013duration_ms\030\002 \001(\004\"\266\002\n\r" +
-      "PSDRepository\022/\n+PROJECT_STRUCTURE_DIALO" +
-      "G_REPOSITORY_UNKNOWN\020\000\022.\n*PROJECT_STRUCT" +
-      "URE_DIALOG_REPOSITORY_GOOGLE\020\001\0225\n1PROJEC" +
-      "T_STRUCTURE_DIALOG_REPOSITORY_MAVEN_CENT" +
-      "RAL\020\002\022/\n+PROJECT_STRUCTURE_DIALOG_REPOSI" +
-      "TORY_JCENTER\020\003\022-\n)PROJECT_STRUCTURE_DIAL" +
-      "OG_REPOSITORY_LOCAL\020\004\022-\n)PROJECT_STRUCTU" +
-      "RE_DIALOG_REPOSITORY_OTHER\020\005\"\232\001\n\rPSDGene" +
-      "ration\022/\n+PROJECT_STRUCTURE_DIALOG_GENER" +
-      "ATION_UNKNOWN\020\000\022+\n\'PROJECT_STRUCTURE_DIA" +
-      "LOG_GENERATION_001\020\001\022+\n\'PROJECT_STRUCTUR" +
-      "E_DIALOG_GENERATION_002\020\002\"\322\004\n\023PSDLeftCon" +
-      "figurable\0226\n2PROJECT_STRUCTURE_DIALOG_LE" +
-      "FT_CONFIGURABLE_UNKNOWN\020\000\0222\n.PROJECT_STR" +
-      "UCTURE_DIALOG_LEFT_CONFIGURABLE_SDK\020\001\0226\n" +
-      "2PROJECT_STRUCTURE_DIALOG_LEFT_CONFIGURA" +
-      "BLE_PROJECT\020\002\0226\n2PROJECT_STRUCTURE_DIALO" +
-      "G_LEFT_CONFIGURABLE_SERVICE\020\003\0225\n1PROJECT" +
-      "_STRUCTURE_DIALOG_LEFT_CONFIGURABLE_MODU" +
-      "LE\020\004\0228\n4PROJECT_STRUCTURE_DIALOG_LEFT_CO" +
-      "NFIGURABLE_VARIABLES\020d\0226\n2PROJECT_STRUCT" +
-      "URE_DIALOG_LEFT_CONFIGURABLE_MODULES\020e\022;" +
-      "\n7PROJECT_STRUCTURE_DIALOG_LEFT_CONFIGUR" +
-      "ABLE_DEPENDENCIES\020f\022=\n9PROJECT_STRUCTURE" +
-      "_DIALOG_LEFT_CONFIGURABLE_BUILD_VARIANTS" +
-      "\020g\022:\n6PROJECT_STRUCTURE_DIALOG_LEFT_CONF" +
-      "IGURABLE_SUGGESTIONS\020h\"\310\003\n\tPSDTopTab\022,\n(" +
-      "PROJECT_STRUCTURE_DIALOG_TOP_TAB_UNKNOWN" +
-      "\020\000\0220\n,PROJECT_STRUCTURE_DIALOG_TOP_TAB_I" +
-      "NFORMATION\020\001\022/\n+PROJECT_STRUCTURE_DIALOG" +
-      "_TOP_TAB_PROPERTIES\020\002\022,\n(PROJECT_STRUCTU" +
-      "RE_DIALOG_TOP_TAB_SIGNING\020\003\022,\n(PROJECT_S" +
-      "TRUCTURE_DIALOG_TOP_TAB_FLAVORS\020\004\0220\n,PRO" +
-      "JECT_STRUCTURE_DIALOG_TOP_TAB_BUILD_TYPE" +
-      "S\020\005\0221\n-PROJECT_STRUCTURE_DIALOG_TOP_TAB_" +
-      "DEPENDENCIES\020\006\0223\n/PROJECT_STRUCTURE_DIAL" +
-      "OG_TOP_TAB_DEFAULT_CONFIG\020d\0224\n0PROJECT_S" +
-      "TRUCTURE_DIALOG_TOP_TAB_SIGNING_CONFIGS\020" +
-      "e\"\2745\n\010PSDField\022*\n&PROJECT_STRUCTURE_DIAL" +
-      "OG_FIELD_UNKNOWN\020\000\022D\n@PROJECT_STRUCTURE_" +
-      "DIALOG_FIELD_SDK_LOCATION_ANDROID_SDK_LO" +
-      "CATION\020\024\022<\n8PROJECT_STRUCTURE_DIALOG_FIE" +
-      "LD_SDK_LOCATION_JDK_LOCATION\020\025\022D\n@PROJEC" +
-      "T_STRUCTURE_DIALOG_FIELD_SDK_LOCATION_AN" +
-      "DROID_NDK_LOCATION\020\026\0229\n5PROJECT_STRUCTUR" +
-      "E_DIALOG_FIELD_PROJECT_GRADLE_VERSION\020(\022" +
-      "A\n=PROJECT_STRUCTURE_DIALOG_FIELD_PROJEC" +
-      "T_ANDROID_PLUGIN_VERSION\020)\022D\n@PROJECT_ST" +
-      "RUCTURE_DIALOG_FIELD_PROJECT_ANDROID_PLU" +
-      "GIN_REPOSITORY\020*\022E\nAPROJECT_STRUCTURE_DI" +
-      "ALOG_FIELD_PROJECT_DEFAULT_LIBRARY_REPOS" +
-      "ITORY\020+\022H\nDPROJECT_STRUCTURE_DIALOG_FIEL" +
-      "D_MODULE_PROPERTIES_COMPILE_SDK_VERSION\020" +
-      "x\022G\nCPROJECT_STRUCTURE_DIALOG_FIELD_MODU" +
-      "LE_PROPERTIES_BUILD_TOLS_VERSION\020y\022G\nCPR" +
-      "OJECT_STRUCTURE_DIALOG_FIELD_MODULE_PROP" +
-      "ERTIES_LIBRARY_REPOSITORY\020z\022J\nFPROJECT_S" +
-      "TRUCTURE_DIALOG_FIELD_MODULE_PROPERTIES_" +
-      "IGNORE_ASSETS_PATTERN\020{\022D\n@PROJECT_STRUC" +
-      "TURE_DIALOG_FIELD_MODULE_PROPERTIES_INCR" +
-      "EMENTAL_DEX\020|\022I\nEPROJECT_STRUCTURE_DIALO" +
-      "G_FIELD_MODULE_PROPERTIES_SOURCE_COMPATI" +
-      "BILITY\020}\022I\nEPROJECT_STRUCTURE_DIALOG_FIE" +
-      "LD_MODULE_PROPERTIES_TARGET_COMPATIBILIT" +
-      "Y\020~\0227\n2PROJECT_STRUCTURE_DIALOG_FIELD_MO" +
-      "DULE_SIGNING_NAME\020\214\001\022<\n7PROJECT_STRUCTUR" +
-      "E_DIALOG_FIELD_MODULE_SIGNING_KEY_ALIAS\020" +
-      "\215\001\022?\n:PROJECT_STRUCTURE_DIALOG_FIELD_MOD" +
-      "ULE_SIGNING_KEY_PASSWORD\020\216\001\022=\n8PROJECT_S" +
-      "TRUCTURE_DIALOG_FIELD_MODULE_SIGNING_STO" +
-      "RE_FILE\020\217\001\022A\n<PROJECT_STRUCTURE_DIALOG_F" +
-      "IELD_MODULE_SIGNING_STORE_PASSWORD\020\220\001\0226\n" +
-      "1PROJECT_STRUCTURE_DIALOG_FIELD_MODULE_F" +
-      "LAVOR_NAME\020\240\001\022@\n;PROJECT_STRUCTURE_DIALO" +
-      "G_FIELD_MODULE_FLAVOR_APPLICATION_ID\020\241\001\022" +
-      "?\n:PROJECT_STRUCTURE_DIALOG_FIELD_MODULE" +
-      "_FLAVOR_PROGUARD_FILE\020\242\001\022@\n;PROJECT_STRU" +
-      "CTURE_DIALOG_FIELD_MODULE_FLAVOR_SIGNING" +
-      "_CONFIG\020\243\001\022D\n?PROJECT_STRUCTURE_DIALOG_F" +
-      "IELD_MODULE_FLAVOR_TARGET_SDK_VERSION\020\244\001" +
-      "\022M\nHPROJECT_STRUCTURE_DIALOG_FIELD_MODUL" +
-      "E_FLAVOR_TEST_INSTRUMENTATION_RUNNER\020\245\001\022" +
-      "E\n@PROJECT_STRUCTURE_DIALOG_FIELD_MODULE" +
-      "_FLAVOR_TEST_APPLICATION_ID\020\246\001\022>\n9PROJEC" +
-      "T_STRUCTURE_DIALOG_FIELD_MODULE_FLAVOR_V" +
-      "ERSION_CODE\020\247\001\022>\n9PROJECT_STRUCTURE_DIAL" +
-      "OG_FIELD_MODULE_FLAVOR_VERSION_NAME\020\250\001\022E" +
-      "\n@PROJECT_STRUCTURE_DIALOG_FIELD_MODULE_" +
-      "FLAVOR_VERSION_NAME_SUFFIX\020\251\001\0229\n4PROJECT" +
-      "_STRUCTURE_DIALOG_FIELD_MODULE_BUILDTYPE" +
-      "_NAME\020\264\001\022?\n:PROJECT_STRUCTURE_DIALOG_FIE" +
-      "LD_MODULE_BUILDTYPE_DEBUGGABLE\020\265\001\022C\n>PRO" +
-      "JECT_STRUCTURE_DIALOG_FIELD_MODULE_BUILD" +
-      "TYPE_JNI_DEBUGGABLE\020\266\001\022C\n>PROJECT_STRUCT" +
-      "URE_DIALOG_FIELD_MODULE_BUILDTYPE_SIGNIN" +
-      "G_CONFIG\020\267\001\022L\nGPROJECT_STRUCTURE_DIALOG_" +
-      "FIELD_MODULE_BUILDTYPE_RENDERSCRIPT_DEBU" +
-      "GGABLE\020\270\001\022M\nHPROJECT_STRUCTURE_DIALOG_FI" +
-      "ELD_MODULE_BUILDTYPE_RENDERSCRIPT_OPTIM_" +
-      "LEVEL\020\271\001\022C\n>PROJECT_STRUCTURE_DIALOG_FIE" +
-      "LD_MODULE_BUILDTYPE_MINIFY_ENABLED\020\272\001\022I\n" +
-      "DPROJECT_STRUCTURE_DIALOG_FIELD_MODULE_B" +
-      "UILDTYPE_PSEUDO_LOCAL_ENABLED\020\273\001\022B\n=PROJ" +
+      "rMemory.SnapshotB\002(\001\022S\n\020largest_snapshot" +
+      "\030\002 \001(\01325.android_studio.DynamicLayoutIns" +
+      "pectorMemory.SnapshotB\002(\001\032X\n\010Snapshot\022\022\n" +
+      "\nskia_image\030\001 \001(\010\022\027\n\017capture_size_mb\030\002 \001" +
+      "(\004\022\037\n\027measurement_duration_ms\030\003 \001(\004\"\233\001\n%" +
+      "DynamicLayoutInspectorGotoDeclaration\022\032\n" +
+      "\022clicks_menu_action\030\001 \001(\r\022\034\n\024key_strokes" +
+      "_shortcut\030\002 \001(\r\022\025\n\rdouble_clicks\030\003 \001(\r\022!" +
+      "\n\031double_clicks_from_render\030\004 \001(\r\"\225\005\n%Dy" +
+      "namicLayoutInspectorAttachToProcess\022U\n\013c" +
+      "lient_type\030\001 \001(\0162@.android_studio.Dynami" +
+      "cLayoutInspectorAttachToProcess.ClientTy" +
+      "pe\022\017\n\007success\030\002 \001(\010\022G\n\nerror_info\030\003 \001(\0132" +
+      "/.android_studio.DynamicLayoutInspectorE" +
+      "rrorInfoB\002(\001\022[\n\022compose_error_code\030\004 \001(\016" +
+      "2?.android_studio.DynamicLayoutInspector" +
+      "ErrorInfo.AttachErrorCode\022\036\n\026multiple_pr" +
+      "ojects_open\030\005 \001(\010\022\031\n\021debugger_attached\030\006" +
+      " \001(\010\022%\n\035debugger_paused_during_attach\030\007 " +
+      "\001(\010\022\034\n\024auto_connect_enabled\030\010 \001(\010\022$\n\034is_" +
+      "embedded_layout_inspector\030\t \001(\010\022\032\n\022attac" +
+      "h_duration_ms\030\n \001(\003\022\r\n\005is_xr\030\013 \001(\010\022#\n\033is" +
+      "_on_device_render_enabled\030\014 \001(\010\"h\n\nClien" +
+      "tType\022\027\n\023UNKNOWN_CLIENT_TYPE\020\000\022\021\n\rLEGACY" +
+      "_CLIENT\020\001\022\031\n\025APP_INSPECTION_CLIENT\020\002\022\023\n\017" +
+      "SNAPSHOT_CLIENT\020\003\"\337\002\n DynamicLayoutInspe" +
+      "ctorStateReads\022\036\n\026observing_all_selected" +
+      "\030\001 \001(\r\022%\n\035observing_node_by_id_selected\030" +
+      "\002 \001(\r\022)\n!observing_sub_tree_by_id_select" +
+      "ed\030\003 \001(\r\022!\n\031pages_shown_observing_all\030\004 " +
+      "\001(\r\022#\n\033pages_shown_observing_by_id\030\005 \001(\r" +
+      "\022!\n\031next_recomposition_chosen\030\006 \001(\r\022!\n\031p" +
+      "rev_recomposition_chosen\030\007 \001(\r\022!\n\031stack_" +
+      "trace_links_clicked\030\010 \001(\r\022\030\n\020ai_links_cl" +
+      "icked\030\t \001(\r\"l\n\rKotlinSupport\022\036\n\026include_" +
+      "kotlin_support\030\001 \001(\010\022\036\n\026kotlin_support_v" +
+      "ersion\030\002 \001(\t\022\033\n\023android_ktx_version\030\003 \001(" +
+      "\t\"\207\003\n\030ConnectionAssistantEvent\022S\n\004type\030\001" +
+      " \001(\0162E.android_studio.ConnectionAssistan" +
+      "tEvent.ConnectionAssistantEventType\022\034\n\024u" +
+      "sb_devices_detected\030\002 \001(\005\022\034\n\024adb_devices" +
+      "_detected\030\003 \001(\005\"\331\001\n\034ConnectionAssistantE" +
+      "ventType\022\026\n\022UNKNOWN_EVENT_TYPE\020\000\022\010\n\004OPEN" +
+      "\020\001\022\034\n\030SCAN_USB_DEVICES_CLICKED\020\002\022\030\n\024USB_" +
+      "DEVICES_DETECTED\020\003\022\027\n\023RESTART_ADB_CLICKE" +
+      "D\020\004\022\030\n\024ADB_DEVICES_DETECTED\020\005\022\030\n\024REPORT_" +
+      "ISSUE_CLICKED\020\006\022\022\n\016ISSUE_REPORTED\020\007\"\317\001\n\037" +
+      "UpgradeAndroidStudioDialogStats\022O\n\013user_" +
+      "action\030\001 \001(\0162:.android_studio.UpgradeAnd" +
+      "roidStudioDialogStats.UserAction\"[\n\nUser" +
+      "Action\022\027\n\023UNKNOWN_USER_ACTION\020\000\022\n\n\006CANCE" +
+      "L\020\001\022\022\n\016UPGRADE_STUDIO\020\002\022\024\n\020DO_NOT_ASK_AG" +
+      "AIN\020\003\"\313\004\n\016OomDialogEvent\022E\n\nevent_type\030\001" +
+      " \001(\01621.android_studio.OomDialogEvent.Oom" +
+      "DialogEventType\022\031\n\021initial_heap_size\030\002 \001" +
+      "(\005\022\036\n\026initial_metaspace_size\030\003 \001(\005\022\036\n\026in" +
+      "itial_codecache_size\030\004 \001(\005\022\027\n\017saved_heap" +
+      "_size\030\005 \001(\005\022\034\n\024saved_metaspace_size\030\006 \001(" +
+      "\005\022\034\n\024saved_codecache_size\030\007 \001(\005\022\027\n\017editi" +
+      "ng_enabled\030\010 \001(\010\022F\n\017selected_action\030\t \001(" +
+      "\0162-.android_studio.OomDialogEvent.Select" +
+      "edAction\"\201\001\n\022OomDialogEventType\022\026\n\022UNKNO" +
+      "WN_EVENT_TYPE\020\000\022\014\n\010OOM_HEAP\020\001\022\020\n\014OOM_PER" +
+      "M_GEN\020\002\022\021\n\rOOM_METASPACE\020\003\022\022\n\016OOM_CODE_C" +
+      "ACHE\020\004\022\014\n\010LOW_HEAP\020\005\"]\n\016SelectedAction\022\022" +
+      "\n\016UNKNOWN_ACTION\020\000\022\023\n\017CONTINUE_ACTION\020\001\022" +
+      "\017\n\013QUIT_ACTION\020\002\022\021\n\rCANCEL_ACTION\020\003\"\364\001\n\026" +
+      "WhatsNewAssistantEvent\022O\n\004type\030\001 \001(\0162A.a" +
+      "ndroid_studio.WhatsNewAssistantEvent.Wha" +
+      "tsNewAssistantEventType\"\204\001\n\032WhatsNewAssi" +
+      "stantEventType\022\026\n\022UNKNOWN_EVENT_TYPE\020\000\022\010" +
+      "\n\004OPEN\020\001\022\r\n\tAUTO_OPEN\020\002\022\025\n\021FIRST_INTERAC" +
+      "TION\020\003\022\n\n\006CLOSED\020\004\022\022\n\016BUTTON_CLICKED\020\005:\002" +
+      "\030\001\"\273\010\n\034WhatsNewAssistantUpdateEvent\022\023\n\013a" +
+      "uto_opened\030\001 \001(\010\022\023\n\013update_flow\030\002 \001(\010\022\032\n" +
+      "\022scrolled_to_bottom\030\003 \001(\010\022\"\n\032time_to_scr" +
+      "olled_to_bottom\030\007 \001(\003\022\021\n\tdismissed\030\004 \001(\010" +
+      "\022\031\n\021time_to_update_ms\030\005 \001(\003\022\030\n\020time_to_c" +
+      "lose_ms\030\006 \001(\003\022\\\n\024action_button_events\030\010 " +
+      "\003(\0132>.android_studio.WhatsNewAssistantUp" +
+      "dateEvent.ActionButtonEvent\032\212\006\n\021ActionBu" +
+      "ttonEvent\022k\n\022action_button_type\030\001 \001(\0162O." +
+      "android_studio.WhatsNewAssistantUpdateEv" +
+      "ent.ActionButtonEvent.ActionButtonType\022\\" +
+      "\n\nevent_type\030\002 \001(\0162H.android_studio.What" +
+      "sNewAssistantUpdateEvent.ActionButtonEve" +
+      "nt.EventType\022m\n\023action_button_state\030\003 \001(" +
+      "\0162P.android_studio.WhatsNewAssistantUpda" +
+      "teEvent.ActionButtonEvent.ActionButtonSt" +
+      "ate\022\032\n\022time_from_wna_open\030\004 \001(\003\"u\n\020Actio" +
+      "nButtonType\022\022\n\016UNKNOWN_BUTTON\020\000\022\027\n\023BUILD" +
+      "_ANALYZER_SHOW\020\001\022\027\n\023APP_INSPECTION_SHOW\020" +
+      "\002\022\033\n\027GET_STARTED_WITH_GEMINI\020\003\"\310\001\n\021Actio" +
+      "nButtonState\022\021\n\rUNKNOWN_STATE\020\000\022\"\n\036BUILD" +
+      "_ANALYZER_AGP_VERSION_LOW\020\001\022\032\n\026BUILD_ANA" +
+      "LYZER_NO_DATA\020\002\022 \n\034BUILD_ANALYZER_BUILD_" +
+      "RUNNING\020\003\022\037\n\033BUILD_ANALYZER_BUILD_FAILED" +
+      "\020\004\022\035\n\031BUILD_ANALYZER_DATA_READY\020\005\"]\n\tEve" +
+      "ntType\022\020\n\014UNKNOWN_TYPE\020\000\022\022\n\016BUTTON_CREAT" +
+      "ED\020\001\022\020\n\014BUTTON_CLICK\020\002\022\030\n\024BUTTON_STATE_U" +
+      "PDATED\020\003\"\264\003\n\032DesignEditorHelpPanelEvent\022" +
+      "J\n\006action\030\001 \001(\0162:.android_studio.DesignE" +
+      "ditorHelpPanelEvent.HelpPanelAction\022Q\n\017h" +
+      "elp_panel_type\030\002 \001(\01628.android_studio.De" +
+      "signEditorHelpPanelEvent.HelpPanelType\022\030" +
+      "\n\020time_to_close_ms\030\003 \001(\003\"_\n\017HelpPanelAct" +
+      "ion\022\022\n\016UNKNOWN_ACTION\020\000\022\010\n\004OPEN\020\001\022\022\n\016BUT" +
+      "TON_CLICKED\020\002\022\t\n\005CLOSE\020\003\022\017\n\013REACHED_END\020" +
+      "\004\"|\n\rHelpPanelType\022\026\n\022UNKNOWN_PANEL_TYPE" +
+      "\020\000\022\014\n\010FULL_ALL\020\001\022\025\n\021CONSTRAINT_LAYOUT\020\002\022" +
+      "\021\n\rMOTION_LAYOUT\020\003\022\016\n\nNAV_EDITOR\020\004\022\013\n\007CO" +
+      "MPOSE\020\005\"\223\004\n\013LintSession\022?\n\ranalysis_type" +
+      "\030\001 \001(\0162(.android_studio.LintSession.Anal" +
+      "ysisType\022=\n\020lint_performance\030\002 \001(\0132\037.and" +
+      "roid_studio.LintPerformanceB\002(\001\022.\n\tissue" +
+      "_ids\030\003 \003(\0132\033.android_studio.LintIssueId\022" +
+      "\022\n\nproject_id\030\004 \001(\t\022\030\n\020baseline_enabled\030" +
+      "\005 \001(\010\022\036\n\026including_test_sources\030\006 \001(\010\022#\n" +
+      "\033including_generated_sources\030\007 \001(\010\022\036\n\026in" +
+      "cluding_dependencies\030\010 \001(\010\022\026\n\016abort_on_e" +
+      "rror\030\t \001(\010\022\027\n\017ignore_warnings\030\n \001(\010\022\032\n\022w" +
+      "arnings_as_errors\030\013 \001(\010\"t\n\014AnalysisType\022" +
+      "\031\n\025UNKNOWN_ANALYSIS_TYPE\020\000\022\t\n\005BUILD\020\001\022\t\n" +
+      "\005VITAL\020\002\022\r\n\tIDE_BATCH\020\003\022\014\n\010IDE_FILE\020\004\022\026\n" +
+      "\022BUILD_ALL_VARIANTS\020\005\"\256\002\n\013LintIssueId\022\020\n" +
+      "\010issue_id\030\001 \001(\t\022\r\n\005count\030\002 \001(\003\022:\n\010severi" +
+      "ty\030\003 \001(\0162(.android_studio.LintIssueId.Li" +
+      "ntSeverity\"\301\001\n\014LintSeverity\022\024\n\020UNKNOWN_S" +
+      "EVERITY\020\000\022\024\n\020DEFAULT_SEVERITY\020\001\022\022\n\016FATAL" +
+      "_SEVERITY\020\002\022\022\n\016ERROR_SEVERITY\020\003\022\024\n\020WARNI" +
+      "NG_SEVERITY\020\004\022\032\n\026INFORMATIONAL_SEVERITY\020" +
+      "\005\022\023\n\017IGNORE_SEVERITY\020\006\022\026\n\022SUPPRESSED_LOC" +
+      "ALLY\020\007\"\331\003\n\017LintPerformance\022\030\n\020analysis_t" +
+      "ime_ms\030\001 \001(\003\022\022\n\nfile_count\030\002 \001(\003\022\024\n\014modu" +
+      "le_count\030\003 \001(\003\022\031\n\021java_source_count\030\004 \001(" +
+      "\003\022\033\n\023kotlin_source_count\030\005 \001(\003\022\033\n\023resour" +
+      "ce_file_count\030\006 \001(\003\022\031\n\021test_source_count" +
+      "\030\007 \001(\003\022\032\n\022initialize_time_ms\030\010 \001(\003\022)\n!re" +
+      "gister_custom_detectors_time_ms\030\t \001(\003\022!\n" +
+      "\031compute_detectors_time_ms\030\n \001(\003\022\035\n\025chec" +
+      "k_project_time_ms\030\013 \001(\003\022\034\n\024extra_phases_" +
+      "time_ms\030\014 \001(\003\022&\n\036report_baseline_issues_" +
+      "time_ms\030\r \001(\003\022 \n\030dispose_projects_time_m" +
+      "s\030\016 \001(\003\022!\n\031report_generation_time_ms\030\017 \001" +
+      "(\003\"\336\001\n\nLintAction\022\020\n\010issue_id\030\001 \001(\t\022\022\n\np" +
+      "roject_id\030\002 \001(\t\022\016\n\006fix_id\030\003 \001(\t\022>\n\rlint_" +
+      "feedback\030\004 \001(\0162\'.android_studio.LintActi" +
+      "on.LintFeedback\"Z\n\014LintFeedback\022\024\n\020UNKNO" +
+      "WN_FEEDBACK\020\000\022\022\n\016FALSE_POSITIVE\020\001\022\023\n\017UNC" +
+      "LEAR_MESSAGE\020\002\022\013\n\007LOVE_IT\020\003\"\265\t\n\010RunEvent" +
+      "\022/\n\006status\030\001 \001(\0162\037.android_studio.RunEve" +
+      "nt.Status\022\020\n\010executor\030\002 \001(\t\022\022\n\ndebuggabl" +
+      "e\030\003 \001(\010\022\033\n\023instant_run_enabled\030\004 \001(\010\022\025\n\r" +
+      "apply_changes\030\005 \001(\010\022\034\n\024user_selected_tar" +
+      "get\030\006 \001(\010\022\030\n\020launched_devices\030\007 \001(\010\022\024\n\014d" +
+      "evice_count\030\010 \001(\005\022\017\n\007partial\030\t \001(\010\022<\n\022la" +
+      "unch_task_detail\030\n \003(\0132 .android_studio." +
+      "LaunchTaskDetail\022\032\n\022begin_timestamp_ms\030\013" +
+      " \001(\003\022+\n#begin_before_run_tasks_timestamp" +
+      "_ms\030\014 \001(\003\022)\n!end_before_run_tasks_timest" +
+      "amp_ms\030\r \001(\003\022*\n\"begin_wait_for_device_ti" +
+      "mestamp_ms\030\016 \001(\003\022(\n end_wait_for_device_" +
+      "timestamp_ms\030\017 \001(\003\022\'\n\037begin_launch_tasks" +
+      "_timestamp_ms\030\020 \001(\003\022%\n\035end_launch_tasks_" +
+      "timestamp_ms\030\021 \001(\003\022\030\n\020end_timestamp_ms\030\022" +
+      " \001(\003\022\033\n\023deployed_as_instant\030\023 \001(\010\022\034\n\024dep" +
+      "loyed_from_bundle\030\024 \001(\010\022\031\n\021deploy_failur" +
+      "e_id\030\025 \001(\t\022%\n\035apply_changes_fallback_to_" +
+      "run\030\026 \001(\010\022*\n\"apply_code_changes_fallback" +
+      "_to_run\030\027 \001(\010\022\"\n\032run_always_install_with" +
+      "_pm\030\030 \001(\010\022\033\n\023use_assume_verified\030\034 \001(\010\022A" +
+      "\n\022app_component_type\030\031 \001(\0162%.android_stu" +
+      "dio.RunEvent.AppComponent\022\032\n\022is_compose_" +
+      "project\030\032 \001(\010\022\022\n\nproject_id\030\033 \001(\t\"k\n\006Sta" +
+      "tus\022\022\n\016UNKNOWN_STATUS\020\000\022\013\n\007SUCCESS\020\001\022\010\n\004" +
+      "FAIL\020\002\022\t\n\005ABORT\020\003\022\034\n\024BEFORE_RUN_TASK_FAI" +
+      "L\020\004\032\002\010\001\022\r\n\tABANDONED\020\005\"\202\001\n\014AppComponent\022" +
+      "\013\n\007UNKNOWN\020\000\022\014\n\010ACTIVITY\020\001\022\016\n\nWATCH_FACE" +
+      "\020\002\022\010\n\004TILE\020\003\022\020\n\014COMPLICATION\020\004\022\032\n\026DECLAR" +
+      "ATIVE_WATCH_FACE\020\005\022\017\n\013WEAR_WIDGET\020\006\"\243\001\n\020" +
+      "LaunchTaskDetail\022\n\n\002id\030\001 \001(\t\022\032\n\022start_ti" +
+      "mestamp_ms\030\002 \001(\003\022\030\n\020end_timestamp_ms\030\003 \001" +
+      "(\003\0220\n\010artifact\030\004 \003(\0132\036.android_studio.Ar" +
+      "tifactDetail\022\013\n\003tid\030\005 \001(\005\022\016\n\006status\030\006 \001(" +
+      "\t\"\333\001\n\tStopEvent\022/\n\006status\030\001 \001(\0162\037.androi" +
+      "d_studio.RunEvent.Status\022\020\n\010executor\030\002 \001" +
+      "(\t\022\022\n\ndebuggable\030\003 \001(\010\022\032\n\022begin_timestam" +
+      "p_ms\030\004 \001(\003\022\030\n\020end_timestamp_ms\030\005 \001(\003\022A\n\022" +
+      "app_component_type\030\006 \001(\0162%.android_studi" +
+      "o.RunEvent.AppComponent\"\206\t\n\016StudioRunEve" +
+      "nt\022\016\n\006run_id\030\001 \001(\t\0228\n\010run_type\030\002 \001(\0162&.a" +
+      "ndroid_studio.StudioRunEvent.RunType\022@\n\014" +
+      "section_type\030\003 \001(\0162*.android_studio.Stud" +
+      "ioRunEvent.SectionType\022<\n\nevent_type\030\004 \001" +
+      "(\0162(.android_studio.StudioRunEvent.Event" +
+      "Type\022\023\n\013duration_ms\030\005 \001(\r\022<\n\nbuild_mode\030" +
+      "\006 \001(\0162(.android_studio.StudioRunEvent.Bu" +
+      "ildMode\022\025\n\ris_successful\030\007 \001(\010\022\026\n\016artifa" +
+      "ct_count\030\010 \001(\r\022>\n\013deploy_task\030\t \001(\0162).an" +
+      "droid_studio.StudioRunEvent.DeployTask\022\'" +
+      "\n\037disabled_dynamic_features_count\030\013 \001(\r\022" +
+      "\023\n\013instant_run\030\014 \001(\010\022\023\n\013patch_build\030\r \001(" +
+      "\010\022\026\n\016do_not_restart\030\016 \001(\010\022\022\n\ndebuggable\030" +
+      "\017 \001(\010\022\034\n\024user_selected_target\030\020 \001(\010\0228\n\020a" +
+      "rtifact_details\030\021 \003(\0132\036.android_studio.A" +
+      "rtifactDetail\022\026\n\016force_coldswap\030\022 \001(\010\022\033\n" +
+      "\023instant_run_enabled\030\023 \001(\010\"7\n\007RunType\022\013\n" +
+      "\007UNKNOWN\020\000\022\007\n\003RUN\020\001\022\t\n\005DEBUG\020\002\022\013\n\007PROFIL" +
+      "E\020\003\"_\n\013SectionType\022\023\n\017UNKNOWN_SECTION\020\000\022" +
+      "\t\n\005TOTAL\020\001\022\n\n\006STUDIO\020\002\022\n\n\006GRADLE\020\003\022\014\n\010EM" +
+      "ULATOR\020\004\022\n\n\006DEPLOY\020\005\",\n\tEventType\022\010\n\004NON" +
+      "E\020\000\022\t\n\005START\020\001\022\n\n\006FINISH\020\002\"\244\001\n\tBuildMode" +
+      "\022\026\n\022UNKNOWN_BUILD_MODE\020\000\022\t\n\005CLEAN\020\001\022\014\n\010A" +
+      "SSEMBLE\020\002\022\013\n\007REBUILD\020\003\022\020\n\014COMPILE_JAVA\020\004" +
+      "\022\016\n\nSOURCE_GEN\020\005\022\026\n\022ASSEMBLE_TRANSLATE\020\006" +
+      "\022\n\n\006BUNDLE\020\007\022\023\n\017APK_FROM_BUNDLE\020\010\"i\n\nDep" +
+      "loyTask\022\020\n\014UNKNOWN_TASK\020\000\022\016\n\nDEPLOY_APK\020" +
+      "\001\022\026\n\022DEPLOY_INSTANT_APP\020\002\022\013\n\007HOTSWAP\020\003\022\024" +
+      "\n\020SPLIT_APK_DEPLOY\020\004:\002\030\001\"\225\001\n\016ArtifactDet" +
+      "ail\022\014\n\004size\030\001 \001(\004\0229\n\004type\030\002 \001(\0162+.androi" +
+      "d_studio.ArtifactDetail.ArtifactType\":\n\014" +
+      "ArtifactType\022\013\n\007UNKNOWN\020\000\022\007\n\003APK\020\001\022\024\n\020BA" +
+      "SELINE_PROFILE\020\002\"\305\002\n\030IntellijProjectSize" +
+      "Stats\022?\n\004type\030\001 \001(\01621.android_studio.Int" +
+      "ellijProjectSizeStats.FileType\022=\n\005scope\030" +
+      "\002 \001(\0162..android_studio.IntellijProjectSi" +
+      "zeStats.Scope\022\r\n\005count\030\003 \001(\005\"[\n\010FileType" +
+      "\022\025\n\021UNKNOWN_FILE_TYPE\020\000\022\010\n\004JAVA\020\001\022\007\n\003XML" +
+      "\020\002\022\r\n\tDOT_CLASS\020\003\022\n\n\006KOTLIN\020\004\022\n\n\006NATIVE\020" +
+      "\005\"=\n\005Scope\022\021\n\rUNKNOWN_SCOPE\020\000\022\007\n\003ALL\020\001\022\013" +
+      "\n\007LIBRARY\020\002\022\013\n\007PROJECT\020\003\"\354\003\n\033StudioToolW" +
+      "indowActionStats\022\026\n\016tool_window_id\030\001 \001(\t" +
+      "\022I\n\nevent_type\030\002 \001(\01625.android_studio.St" +
+      "udioToolWindowActionStats.EventType\022T\n\020t" +
+      "ool_window_type\030\003 \001(\0162:.android_studio.S" +
+      "tudioToolWindowActionStats.ToolWindowTyp" +
+      "e\"j\n\tEventType\022\026\n\022UNKNOWN_EVENT_TYPE\020\000\022\031" +
+      "\n\025REGISTERED_EVENT_TYPE\020\001\022\023\n\017OPEN_EVENT_" +
+      "TYPE\020\002\022\025\n\021CLOSED_EVENT_TYPE\020\003\"\247\001\n\016ToolWi" +
+      "ndowType\022\034\n\030UNKNOWN_TOOL_WINDOW_TYPE\020\000\022\033" +
+      "\n\027DOCKED_TOOL_WINDOW_TYPE\020\001\022\035\n\031FLOATING_" +
+      "TOOL_WINDOW_TYPE\020\002\022\034\n\030SLIDING_TOOL_WINDO" +
+      "W_TYPE\020\003\022\035\n\031WINDOWED_TOOL_WINDOW_TYPE\020\004\"" +
+      "\221E\n\010PSDEvent\022:\n\ngeneration\030\001 \001(\0162&.andro" +
+      "id_studio.PSDEvent.PSDGeneration\022G\n\021left" +
+      "_configurable\030\002 \001(\0162,.android_studio.PSD" +
+      "Event.PSDLeftConfigurable\0223\n\007top_tab\030\003 \001" +
+      "(\0162\".android_studio.PSDEvent.PSDTopTab\022\023" +
+      "\n\013duration_ms\030\004 \001(\004\022:\n\017modified_fields\030\005" +
+      " \003(\0162!.android_studio.PSDEvent.PSDField\022" +
+      "J\n\025repositories_searched\030\006 \003(\0132+.android" +
+      "_studio.PSDEvent.PSDRepositoryUsage\032\261\003\n\022" +
+      "PSDRepositoryUsage\022M\n\nrepository\030\001 \001(\01629" +
+      ".android_studio.PSDEvent.PSDRepositoryUs" +
+      "age.PSDRepository\022\023\n\013duration_ms\030\002 \001(\004\"\266" +
+      "\002\n\rPSDRepository\022/\n+PROJECT_STRUCTURE_DI" +
+      "ALOG_REPOSITORY_UNKNOWN\020\000\022.\n*PROJECT_STR" +
+      "UCTURE_DIALOG_REPOSITORY_GOOGLE\020\001\0225\n1PRO" +
+      "JECT_STRUCTURE_DIALOG_REPOSITORY_MAVEN_C" +
+      "ENTRAL\020\002\022/\n+PROJECT_STRUCTURE_DIALOG_REP" +
+      "OSITORY_JCENTER\020\003\022-\n)PROJECT_STRUCTURE_D" +
+      "IALOG_REPOSITORY_LOCAL\020\004\022-\n)PROJECT_STRU" +
+      "CTURE_DIALOG_REPOSITORY_OTHER\020\005\"\232\001\n\rPSDG" +
+      "eneration\022/\n+PROJECT_STRUCTURE_DIALOG_GE" +
+      "NERATION_UNKNOWN\020\000\022+\n\'PROJECT_STRUCTURE_" +
+      "DIALOG_GENERATION_001\020\001\022+\n\'PROJECT_STRUC" +
+      "TURE_DIALOG_GENERATION_002\020\002\"\322\004\n\023PSDLeft" +
+      "Configurable\0226\n2PROJECT_STRUCTURE_DIALOG" +
+      "_LEFT_CONFIGURABLE_UNKNOWN\020\000\0222\n.PROJECT_" +
+      "STRUCTURE_DIALOG_LEFT_CONFIGURABLE_SDK\020\001" +
+      "\0226\n2PROJECT_STRUCTURE_DIALOG_LEFT_CONFIG" +
+      "URABLE_PROJECT\020\002\0226\n2PROJECT_STRUCTURE_DI" +
+      "ALOG_LEFT_CONFIGURABLE_SERVICE\020\003\0225\n1PROJ" +
+      "ECT_STRUCTURE_DIALOG_LEFT_CONFIGURABLE_M" +
+      "ODULE\020\004\0228\n4PROJECT_STRUCTURE_DIALOG_LEFT" +
+      "_CONFIGURABLE_VARIABLES\020d\0226\n2PROJECT_STR" +
+      "UCTURE_DIALOG_LEFT_CONFIGURABLE_MODULES\020" +
+      "e\022;\n7PROJECT_STRUCTURE_DIALOG_LEFT_CONFI" +
+      "GURABLE_DEPENDENCIES\020f\022=\n9PROJECT_STRUCT" +
+      "URE_DIALOG_LEFT_CONFIGURABLE_BUILD_VARIA" +
+      "NTS\020g\022:\n6PROJECT_STRUCTURE_DIALOG_LEFT_C" +
+      "ONFIGURABLE_SUGGESTIONS\020h\"\310\003\n\tPSDTopTab\022" +
+      ",\n(PROJECT_STRUCTURE_DIALOG_TOP_TAB_UNKN" +
+      "OWN\020\000\0220\n,PROJECT_STRUCTURE_DIALOG_TOP_TA" +
+      "B_INFORMATION\020\001\022/\n+PROJECT_STRUCTURE_DIA" +
+      "LOG_TOP_TAB_PROPERTIES\020\002\022,\n(PROJECT_STRU" +
+      "CTURE_DIALOG_TOP_TAB_SIGNING\020\003\022,\n(PROJEC" +
+      "T_STRUCTURE_DIALOG_TOP_TAB_FLAVORS\020\004\0220\n," +
+      "PROJECT_STRUCTURE_DIALOG_TOP_TAB_BUILD_T" +
+      "YPES\020\005\0221\n-PROJECT_STRUCTURE_DIALOG_TOP_T" +
+      "AB_DEPENDENCIES\020\006\0223\n/PROJECT_STRUCTURE_D" +
+      "IALOG_TOP_TAB_DEFAULT_CONFIG\020d\0224\n0PROJEC" +
+      "T_STRUCTURE_DIALOG_TOP_TAB_SIGNING_CONFI" +
+      "GS\020e\"\2745\n\010PSDField\022*\n&PROJECT_STRUCTURE_D" +
+      "IALOG_FIELD_UNKNOWN\020\000\022D\n@PROJECT_STRUCTU" +
+      "RE_DIALOG_FIELD_SDK_LOCATION_ANDROID_SDK" +
+      "_LOCATION\020\024\022<\n8PROJECT_STRUCTURE_DIALOG_" +
+      "FIELD_SDK_LOCATION_JDK_LOCATION\020\025\022D\n@PRO" +
+      "JECT_STRUCTURE_DIALOG_FIELD_SDK_LOCATION" +
+      "_ANDROID_NDK_LOCATION\020\026\0229\n5PROJECT_STRUC" +
+      "TURE_DIALOG_FIELD_PROJECT_GRADLE_VERSION" +
+      "\020(\022A\n=PROJECT_STRUCTURE_DIALOG_FIELD_PRO" +
+      "JECT_ANDROID_PLUGIN_VERSION\020)\022D\n@PROJECT" +
+      "_STRUCTURE_DIALOG_FIELD_PROJECT_ANDROID_" +
+      "PLUGIN_REPOSITORY\020*\022E\nAPROJECT_STRUCTURE" +
+      "_DIALOG_FIELD_PROJECT_DEFAULT_LIBRARY_RE" +
+      "POSITORY\020+\022H\nDPROJECT_STRUCTURE_DIALOG_F" +
+      "IELD_MODULE_PROPERTIES_COMPILE_SDK_VERSI" +
+      "ON\020x\022G\nCPROJECT_STRUCTURE_DIALOG_FIELD_M" +
+      "ODULE_PROPERTIES_BUILD_TOLS_VERSION\020y\022G\n" +
+      "CPROJECT_STRUCTURE_DIALOG_FIELD_MODULE_P" +
+      "ROPERTIES_LIBRARY_REPOSITORY\020z\022J\nFPROJEC" +
+      "T_STRUCTURE_DIALOG_FIELD_MODULE_PROPERTI" +
+      "ES_IGNORE_ASSETS_PATTERN\020{\022D\n@PROJECT_ST" +
+      "RUCTURE_DIALOG_FIELD_MODULE_PROPERTIES_I" +
+      "NCREMENTAL_DEX\020|\022I\nEPROJECT_STRUCTURE_DI" +
+      "ALOG_FIELD_MODULE_PROPERTIES_SOURCE_COMP" +
+      "ATIBILITY\020}\022I\nEPROJECT_STRUCTURE_DIALOG_" +
+      "FIELD_MODULE_PROPERTIES_TARGET_COMPATIBI" +
+      "LITY\020~\0227\n2PROJECT_STRUCTURE_DIALOG_FIELD" +
+      "_MODULE_SIGNING_NAME\020\214\001\022<\n7PROJECT_STRUC" +
+      "TURE_DIALOG_FIELD_MODULE_SIGNING_KEY_ALI" +
+      "AS\020\215\001\022?\n:PROJECT_STRUCTURE_DIALOG_FIELD_" +
+      "MODULE_SIGNING_KEY_PASSWORD\020\216\001\022=\n8PROJEC" +
+      "T_STRUCTURE_DIALOG_FIELD_MODULE_SIGNING_" +
+      "STORE_FILE\020\217\001\022A\n<PROJECT_STRUCTURE_DIALO" +
+      "G_FIELD_MODULE_SIGNING_STORE_PASSWORD\020\220\001" +
+      "\0226\n1PROJECT_STRUCTURE_DIALOG_FIELD_MODUL" +
+      "E_FLAVOR_NAME\020\240\001\022@\n;PROJECT_STRUCTURE_DI" +
+      "ALOG_FIELD_MODULE_FLAVOR_APPLICATION_ID\020" +
+      "\241\001\022?\n:PROJECT_STRUCTURE_DIALOG_FIELD_MOD" +
+      "ULE_FLAVOR_PROGUARD_FILE\020\242\001\022@\n;PROJECT_S" +
+      "TRUCTURE_DIALOG_FIELD_MODULE_FLAVOR_SIGN" +
+      "ING_CONFIG\020\243\001\022D\n?PROJECT_STRUCTURE_DIALO" +
+      "G_FIELD_MODULE_FLAVOR_TARGET_SDK_VERSION" +
+      "\020\244\001\022M\nHPROJECT_STRUCTURE_DIALOG_FIELD_MO" +
+      "DULE_FLAVOR_TEST_INSTRUMENTATION_RUNNER\020" +
+      "\245\001\022E\n@PROJECT_STRUCTURE_DIALOG_FIELD_MOD" +
+      "ULE_FLAVOR_TEST_APPLICATION_ID\020\246\001\022>\n9PRO" +
+      "JECT_STRUCTURE_DIALOG_FIELD_MODULE_FLAVO" +
+      "R_VERSION_CODE\020\247\001\022>\n9PROJECT_STRUCTURE_D" +
+      "IALOG_FIELD_MODULE_FLAVOR_VERSION_NAME\020\250" +
+      "\001\022E\n@PROJECT_STRUCTURE_DIALOG_FIELD_MODU" +
+      "LE_FLAVOR_VERSION_NAME_SUFFIX\020\251\001\0229\n4PROJ" +
       "ECT_STRUCTURE_DIALOG_FIELD_MODULE_BUILDT" +
-      "YPE_PROGUARD_FILE\020\274\001\022J\nEPROJECT_STRUCTUR" +
-      "E_DIALOG_FIELD_MODULE_BUILDTYPE_APPLICAT" +
-      "ION_ID_SUFFIX\020\275\001\022H\nCPROJECT_STRUCTURE_DI" +
-      "ALOG_FIELD_MODULE_BUILDTYPE_VERSION_NAME" +
-      "_SUFFIX\020\276\001\022G\nBPROJECT_STRUCTURE_DIALOG_F" +
-      "IELD_MODULE_BUILDTYPE_ZIP_ALLIGN_ENABLED" +
-      "\020\277\001\022B\n=PROJECT_STRUCTURE_DIALOG_FIELD_MO" +
-      "DULE_DEPENDENCIES_DEPENDENCY\020\310\001\022=\n8PROJE" +
-      "CT_STRUCTURE_DIALOG_FIELD_MODULE_DEPENDE" +
-      "NCIES_SCOPE\020\311\001\0222\n-PROJECT_STRUCTURE_DIAL" +
-      "OG_FIELD_VARIABLES_NAME\020\254\002\0223\n.PROJECT_ST" +
-      "RUCTURE_DIALOG_FIELD_VARIABLES_VALUE\020\255\002\022" +
-      "H\nCPROJECT_STRUCTURE_DIALOG_FIELD_MODULE" +
-      "S_DEFAULTCONFIG_APPLICATION_ID\020\220\003\022L\nGPRO" +
-      "JECT_STRUCTURE_DIALOG_FIELD_MODULES_DEFA" +
-      "ULTCONFIG_TARGET_SDK_VERSION\020\221\003\022I\nDPROJE" +
-      "CT_STRUCTURE_DIALOG_FIELD_MODULES_DEFAUL" +
-      "TCONFIG_MIN_SDK_VERSION\020\222\003\022I\nDPROJECT_ST" +
-      "RUCTURE_DIALOG_FIELD_MODULES_DEFAULTCONF" +
-      "IG_MAX_SDK_VERSION\020\223\003\022H\nCPROJECT_STRUCTU" +
-      "RE_DIALOG_FIELD_MODULES_DEFAULTCONFIG_SI" +
-      "GNING_CONFIG\020\224\003\022H\nCPROJECT_STRUCTURE_DIA" +
-      "LOG_FIELD_MODULES_DEFAULTCONFIG_PROGUARD" +
-      "_FILES\020\225\003\022O\nJPROJECT_STRUCTURE_DIALOG_FI" +
-      "ELD_MODULES_DEFAULTCONFIG_MANIFEST_PLACE" +
-      "HOLDERS\020\226\003\022K\nFPROJECT_STRUCTURE_DIALOG_F" +
-      "IELD_MODULES_DEFAULTCONFIG_MULTI_DEX_ENA" +
-      "BLED\020\227\003\022`\n[PROJECT_STRUCTURE_DIALOG_FIEL",
-      "D_MODULES_DEFAULTCONFIG_TEST_INSTRUMENTA" +
-      "TION_RUNNER_CLASS_NAME\020\230\003\022c\n^PROJECT_STR" +
-      "UCTURE_DIALOG_FIELD_MODULES_DEFAULTCONFI" +
-      "G_TEST_INSTRUMENTATION_RUNNER_ARGUMENTS_" +
-      "KEY\020\231\003\022e\n`PROJECT_STRUCTURE_DIALOG_FIELD" +
-      "_MODULES_DEFAULTCONFIG_TEST_INSTRUMENTAT" +
-      "ION_RUNNER_ARGUMENTS_VALUE\020\232\003\022M\nHPROJECT" +
+      "YPE_NAME\020\264\001\022?\n:PROJECT_STRUCTURE_DIALOG_" +
+      "FIELD_MODULE_BUILDTYPE_DEBUGGABLE\020\265\001\022C\n>" +
+      "PROJECT_STRUCTURE_DIALOG_FIELD_MODULE_BU" +
+      "ILDTYPE_JNI_DEBUGGABLE\020\266\001\022C\n>PROJECT_STR" +
+      "UCTURE_DIALOG_FIELD_MODULE_BUILDTYPE_SIG" +
+      "NING_CONFIG\020\267\001\022L\nGPROJECT_STRUCTURE_DIAL" +
+      "OG_FIELD_MODULE_BUILDTYPE_RENDERSCRIPT_D" +
+      "EBUGGABLE\020\270\001\022M\nHPROJECT_STRUCTURE_DIALOG" +
+      "_FIELD_MODULE_BUILDTYPE_RENDERSCRIPT_OPT" +
+      "IM_LEVEL\020\271\001\022C\n>PROJECT_STRUCTURE_DIALOG_" +
+      "FIELD_MODULE_BUILDTYPE_MINIFY_ENABLED\020\272\001" +
+      "\022I\nDPROJECT_STRUCTURE_DIALOG_FIELD_MODUL" +
+      "E_BUILDTYPE_PSEUDO_LOCAL_ENABLED\020\273\001\022B\n=P" +
+      "ROJECT_STRUCTURE_DIALOG_FIELD_MODULE_BUI" +
+      "LDTYPE_PROGUARD_FILE\020\274\001\022J\nEPROJECT_STRUC" +
+      "TURE_DIALOG_FIELD_MODULE_BUILDTYPE_APPLI" +
+      "CATION_ID_SUFFIX\020\275\001\022H\nCPROJECT_STRUCTURE" +
+      "_DIALOG_FIELD_MODULE_BUILDTYPE_VERSION_N" +
+      "AME_SUFFIX\020\276\001\022G\nBPROJECT_STRUCTURE_DIALO" +
+      "G_FIELD_MODULE_BUILDTYPE_ZIP_ALLIGN_ENAB" +
+      "LED\020\277\001\022B\n=PROJECT_STRUCTURE_DIALOG_FIELD" +
+      "_MODULE_DEPENDENCIES_DEPENDENCY\020\310\001\022=\n8PR" +
+      "OJECT_STRUCTURE_DIALOG_FIELD_MODULE_DEPE" +
+      "NDENCIES_SCOPE\020\311\001\0222\n-PROJECT_STRUCTURE_D" +
+      "IALOG_FIELD_VARIABLES_NAME\020\254\002\0223\n.PROJECT" +
+      "_STRUCTURE_DIALOG_FIELD_VARIABLES_VALUE\020" +
+      "\255\002\022H\nCPROJECT_STRUCTURE_DIALOG_FIELD_MOD" +
+      "ULES_DEFAULTCONFIG_APPLICATION_ID\020\220\003\022L\nG" +
+      "PROJECT_STRUCTURE_DIALOG_FIELD_MODULES_D" +
+      "EFAULTCONFIG_TARGET_SDK_VERSION\020\221\003\022I\nDPR" +
+      "OJECT_STRUCTURE_DIALOG_FIELD_MODULES_DEF" +
+      "AULTCONFIG_MIN_SDK_VERSION\020\222\003\022I\nDPROJECT" +
       "_STRUCTURE_DIALOG_FIELD_MODULES_DEFAULTC" +
-      "ONFIG_TEST_APPLICATION_ID\020\233\003\022F\nAPROJECT_" +
+      "ONFIG_MAX_SDK_VERSION\020\223\003\022H\nCPROJECT_STRU" +
+      "CTURE_DIALOG_FIELD_MODULES_DEFAULTCONFIG",
+      "_SIGNING_CONFIG\020\224\003\022H\nCPROJECT_STRUCTURE_" +
+      "DIALOG_FIELD_MODULES_DEFAULTCONFIG_PROGU" +
+      "ARD_FILES\020\225\003\022O\nJPROJECT_STRUCTURE_DIALOG" +
+      "_FIELD_MODULES_DEFAULTCONFIG_MANIFEST_PL" +
+      "ACEHOLDERS\020\226\003\022K\nFPROJECT_STRUCTURE_DIALO" +
+      "G_FIELD_MODULES_DEFAULTCONFIG_MULTI_DEX_" +
+      "ENABLED\020\227\003\022`\n[PROJECT_STRUCTURE_DIALOG_F" +
+      "IELD_MODULES_DEFAULTCONFIG_TEST_INSTRUME" +
+      "NTATION_RUNNER_CLASS_NAME\020\230\003\022c\n^PROJECT_" +
       "STRUCTURE_DIALOG_FIELD_MODULES_DEFAULTCO" +
-      "NFIG_VERSION_CODE\020\234\003\022F\nAPROJECT_STRUCTUR" +
-      "E_DIALOG_FIELD_MODULES_DEFAULTCONFIG_VER" +
-      "SION_NAME\020\235\003\022?\n:PROJECT_STRUCTURE_DIALOG" +
-      "_FIELD_MODULES_SIGNINGCONFIGS_NAME\020\244\003\022E\n" +
-      "@PROJECT_STRUCTURE_DIALOG_FIELD_MODULES_" +
-      "SIGNINGCONFIGS_STORE_FILE\020\245\003\022I\nDPROJECT_" +
-      "STRUCTURE_DIALOG_FIELD_MODULES_SIGNINGCO" +
-      "NFIGS_STORE_PASSWORD\020\246\003\022D\n?PROJECT_STRUC" +
-      "TURE_DIALOG_FIELD_MODULES_SIGNINGCONFIGS" +
-      "_KEY_ALIAS\020\247\003\022G\nBPROJECT_STRUCTURE_DIALO" +
-      "G_FIELD_MODULES_SIGNINGCONFIGS_KEY_PASSW" +
-      "ORD\020\250\003\022B\n=PROJECT_STRUCTURE_DIALOG_FIELD" +
-      "_DEPENDENCIES_REQUESTED_VERSION\020\364\003\022G\nBPR" +
-      "OJECT_STRUCTURE_DIALOG_FIELD_BUILDVARIAN" +
-      "TS_BUILDTYPES_DEBUGGABLE\020\330\004\022K\nFPROJECT_S" +
-      "TRUCTURE_DIALOG_FIELD_BUILDVARIANTS_BUIL" +
-      "DTYPES_JNI_DEBUGGABLE\020\331\004\022T\nOPROJECT_STRU" +
-      "CTURE_DIALOG_FIELD_BUILDVARIANTS_BUILDTY" +
-      "PES_RENDERSCRIPT_DEBUGGABLE\020\332\004\022\\\nWPROJEC" +
+      "NFIG_TEST_INSTRUMENTATION_RUNNER_ARGUMEN" +
+      "TS_KEY\020\231\003\022e\n`PROJECT_STRUCTURE_DIALOG_FI" +
+      "ELD_MODULES_DEFAULTCONFIG_TEST_INSTRUMEN" +
+      "TATION_RUNNER_ARGUMENTS_VALUE\020\232\003\022M\nHPROJ" +
+      "ECT_STRUCTURE_DIALOG_FIELD_MODULES_DEFAU" +
+      "LTCONFIG_TEST_APPLICATION_ID\020\233\003\022F\nAPROJE" +
+      "CT_STRUCTURE_DIALOG_FIELD_MODULES_DEFAUL" +
+      "TCONFIG_VERSION_CODE\020\234\003\022F\nAPROJECT_STRUC" +
+      "TURE_DIALOG_FIELD_MODULES_DEFAULTCONFIG_" +
+      "VERSION_NAME\020\235\003\022?\n:PROJECT_STRUCTURE_DIA" +
+      "LOG_FIELD_MODULES_SIGNINGCONFIGS_NAME\020\244\003" +
+      "\022E\n@PROJECT_STRUCTURE_DIALOG_FIELD_MODUL" +
+      "ES_SIGNINGCONFIGS_STORE_FILE\020\245\003\022I\nDPROJE" +
+      "CT_STRUCTURE_DIALOG_FIELD_MODULES_SIGNIN" +
+      "GCONFIGS_STORE_PASSWORD\020\246\003\022D\n?PROJECT_ST" +
+      "RUCTURE_DIALOG_FIELD_MODULES_SIGNINGCONF" +
+      "IGS_KEY_ALIAS\020\247\003\022G\nBPROJECT_STRUCTURE_DI" +
+      "ALOG_FIELD_MODULES_SIGNINGCONFIGS_KEY_PA" +
+      "SSWORD\020\250\003\022B\n=PROJECT_STRUCTURE_DIALOG_FI" +
+      "ELD_DEPENDENCIES_REQUESTED_VERSION\020\364\003\022G\n" +
+      "BPROJECT_STRUCTURE_DIALOG_FIELD_BUILDVAR" +
+      "IANTS_BUILDTYPES_DEBUGGABLE\020\330\004\022K\nFPROJEC" +
       "T_STRUCTURE_DIALOG_FIELD_BUILDVARIANTS_B" +
-      "UILDTYPES_RENDERSCRIPT_OPTIMIZATION_LEVE" +
-      "L\020\333\004\022K\nFPROJECT_STRUCTURE_DIALOG_FIELD_B" +
-      "UILDVARIANTS_BUILDTYPES_SIGNING_CONFIG\020\334" +
-      "\004\022K\nFPROJECT_STRUCTURE_DIALOG_FIELD_BUIL" +
-      "DVARIANTS_BUILDTYPES_PROGUARD_FILES\020\335\004\022R" +
-      "\nMPROJECT_STRUCTURE_DIALOG_FIELD_BUILDVA" +
-      "RIANTS_BUILDTYPES_MANIFEST_PLACEHOLDERS\020" +
-      "\336\004\022K\nFPROJECT_STRUCTURE_DIALOG_FIELD_BUI" +
-      "LDVARIANTS_BUILDTYPES_MINIFY_ENABLED\020\337\004\022" +
-      "N\nIPROJECT_STRUCTURE_DIALOG_FIELD_BUILDV" +
-      "ARIANTS_BUILDTYPES_MULTI_DEX_ENABLED\020\340\004\022" +
-      "S\nNPROJECT_STRUCTURE_DIALOG_FIELD_BUILDV" +
-      "ARIANTS_BUILDTYPES_APPLICATIOND_ID_SUFFI" +
-      "X\020\341\004\022P\nKPROJECT_STRUCTURE_DIALOG_FIELD_B" +
-      "UILDVARIANTS_BUILDTYPES_VERSION_NAME_SUF" +
-      "FIX\020\342\004\022N\nIPROJECT_STRUCTURE_DIALOG_FIELD" +
-      "_BUILDVARIANTS_BUILDTYPES_ZIP_ALIGN_ENAB" +
-      "LED\020\343\004\022C\n>PROJECT_STRUCTURE_DIALOG_FIELD" +
-      "_BUILDVARIANTS_FLAVORS_DIMENSION\020\354\004\022H\nCP" +
-      "ROJECT_STRUCTURE_DIALOG_FIELD_BUILDVARIA" +
-      "NTS_FLAVORS_APPLICATION_ID\020\355\004\022L\nGPROJECT" +
-      "_STRUCTURE_DIALOG_FIELD_BUILDVARIANTS_FL" +
-      "AVORS_TARGET_SDK_VERSION\020\356\004\022I\nDPROJECT_S" +
-      "TRUCTURE_DIALOG_FIELD_BUILDVARIANTS_FLAV" +
-      "ORS_MIN_SDK_VERSION\020\357\004\022I\nDPROJECT_STRUCT" +
-      "URE_DIALOG_FIELD_BUILDVARIANTS_FLAVORS_M" +
-      "AX_SDK_VERSION\020\360\004\022H\nCPROJECT_STRUCTURE_D" +
-      "IALOG_FIELD_BUILDVARIANTS_FLAVORS_SIGNIN" +
-      "G_CONFIG\020\361\004\022H\nCPROJECT_STRUCTURE_DIALOG_" +
-      "FIELD_BUILDVARIANTS_FLAVORS_PROGUARD_FIL" +
-      "ES\020\362\004\022O\nJPROJECT_STRUCTURE_DIALOG_FIELD_" +
-      "BUILDVARIANTS_FLAVORS_MANIFEST_PLACEHOLD" +
-      "ERS\020\363\004\022K\nFPROJECT_STRUCTURE_DIALOG_FIELD" +
-      "_BUILDVARIANTS_FLAVORS_MULTI_DEX_ENABLED" +
-      "\020\364\004\022`\n[PROJECT_STRUCTURE_DIALOG_FIELD_BU" +
-      "ILDVARIANTS_FLAVORS_TEST_INSTRUMENTATION" +
-      "_RUNNER_CLASS_NAME\020\365\004\022c\n^PROJECT_STRUCTU" +
-      "RE_DIALOG_FIELD_BUILDVARIANTS_FLAVORS_TE" +
-      "ST_INSTRUMENTATION_RUNNER_ARGUMENTS_KEY\020" +
-      "\366\004\022e\n`PROJECT_STRUCTURE_DIALOG_FIELD_BUI" +
-      "LDVARIANTS_FLAVORS_TEST_INSTRUMENTATION_" +
-      "RUNNER_ARGUMENTS_VALUE\020\367\004\022M\nHPROJECT_STR" +
+      "UILDTYPES_JNI_DEBUGGABLE\020\331\004\022T\nOPROJECT_S" +
+      "TRUCTURE_DIALOG_FIELD_BUILDVARIANTS_BUIL" +
+      "DTYPES_RENDERSCRIPT_DEBUGGABLE\020\332\004\022\\\nWPRO" +
+      "JECT_STRUCTURE_DIALOG_FIELD_BUILDVARIANT" +
+      "S_BUILDTYPES_RENDERSCRIPT_OPTIMIZATION_L" +
+      "EVEL\020\333\004\022K\nFPROJECT_STRUCTURE_DIALOG_FIEL" +
+      "D_BUILDVARIANTS_BUILDTYPES_SIGNING_CONFI" +
+      "G\020\334\004\022K\nFPROJECT_STRUCTURE_DIALOG_FIELD_B" +
+      "UILDVARIANTS_BUILDTYPES_PROGUARD_FILES\020\335" +
+      "\004\022R\nMPROJECT_STRUCTURE_DIALOG_FIELD_BUIL" +
+      "DVARIANTS_BUILDTYPES_MANIFEST_PLACEHOLDE" +
+      "RS\020\336\004\022K\nFPROJECT_STRUCTURE_DIALOG_FIELD_" +
+      "BUILDVARIANTS_BUILDTYPES_MINIFY_ENABLED\020" +
+      "\337\004\022N\nIPROJECT_STRUCTURE_DIALOG_FIELD_BUI" +
+      "LDVARIANTS_BUILDTYPES_MULTI_DEX_ENABLED\020" +
+      "\340\004\022S\nNPROJECT_STRUCTURE_DIALOG_FIELD_BUI" +
+      "LDVARIANTS_BUILDTYPES_APPLICATIOND_ID_SU" +
+      "FFIX\020\341\004\022P\nKPROJECT_STRUCTURE_DIALOG_FIEL" +
+      "D_BUILDVARIANTS_BUILDTYPES_VERSION_NAME_" +
+      "SUFFIX\020\342\004\022N\nIPROJECT_STRUCTURE_DIALOG_FI" +
+      "ELD_BUILDVARIANTS_BUILDTYPES_ZIP_ALIGN_E" +
+      "NABLED\020\343\004\022C\n>PROJECT_STRUCTURE_DIALOG_FI" +
+      "ELD_BUILDVARIANTS_FLAVORS_DIMENSION\020\354\004\022H" +
+      "\nCPROJECT_STRUCTURE_DIALOG_FIELD_BUILDVA" +
+      "RIANTS_FLAVORS_APPLICATION_ID\020\355\004\022L\nGPROJ" +
+      "ECT_STRUCTURE_DIALOG_FIELD_BUILDVARIANTS" +
+      "_FLAVORS_TARGET_SDK_VERSION\020\356\004\022I\nDPROJEC" +
+      "T_STRUCTURE_DIALOG_FIELD_BUILDVARIANTS_F" +
+      "LAVORS_MIN_SDK_VERSION\020\357\004\022I\nDPROJECT_STR" +
       "UCTURE_DIALOG_FIELD_BUILDVARIANTS_FLAVOR" +
-      "S_TEST_APPLICATION_ID\020\370\004\022F\nAPROJECT_STRU" +
+      "S_MAX_SDK_VERSION\020\360\004\022H\nCPROJECT_STRUCTUR" +
+      "E_DIALOG_FIELD_BUILDVARIANTS_FLAVORS_SIG" +
+      "NING_CONFIG\020\361\004\022H\nCPROJECT_STRUCTURE_DIAL" +
+      "OG_FIELD_BUILDVARIANTS_FLAVORS_PROGUARD_" +
+      "FILES\020\362\004\022O\nJPROJECT_STRUCTURE_DIALOG_FIE" +
+      "LD_BUILDVARIANTS_FLAVORS_MANIFEST_PLACEH" +
+      "OLDERS\020\363\004\022K\nFPROJECT_STRUCTURE_DIALOG_FI" +
+      "ELD_BUILDVARIANTS_FLAVORS_MULTI_DEX_ENAB" +
+      "LED\020\364\004\022`\n[PROJECT_STRUCTURE_DIALOG_FIELD" +
+      "_BUILDVARIANTS_FLAVORS_TEST_INSTRUMENTAT" +
+      "ION_RUNNER_CLASS_NAME\020\365\004\022c\n^PROJECT_STRU" +
       "CTURE_DIALOG_FIELD_BUILDVARIANTS_FLAVORS" +
-      "_VERSION_CODE\020\371\004\022F\nAPROJECT_STRUCTURE_DI" +
-      "ALOG_FIELD_BUILDVARIANTS_FLAVORS_VERSION" +
-      "_NAME\020\372\004\"\210\003\n\rUserSentiment\022;\n\005state\030\001 \001(" +
-      "\0162,.android_studio.UserSentiment.Sentime" +
-      "ntState\022>\n\005level\030\002 \001(\0162/.android_studio." +
-      "UserSentiment.SatisfactionLevel\"k\n\016Senti" +
-      "mentState\022\033\n\027UNKNOWN_SENTIMENT_STATE\020\000\022\014" +
-      "\n\010POSITIVE\020\001\022\014\n\010NEGATIVE\020\002\022\014\n\010FILE_BUG\020\003" +
-      "\022\022\n\016POPUP_QUESTION\020\004\"\214\001\n\021SatisfactionLev" +
-      "el\022\036\n\032UNKNOWN_SATISFACTION_LEVEL\020\000\022\025\n\021VE" +
-      "RY_DISSATISFIED\020\001\022\020\n\014DISSATISFIED\020\002\022\013\n\007N" +
-      "EUTRAL\020\003\022\r\n\tSATISFIED\020\004\022\022\n\016VERY_SATISFIE" +
-      "D\020\005\"\260\001\n\020EmulatorBootInfo\022@\n\013boot_status\030" +
-      "\001 \001(\0162+.android_studio.EmulatorBootInfo." +
-      "BootStatus\022\023\n\013duration_ms\030\002 \001(\004\"E\n\nBootS" +
-      "tatus\022\022\n\016UNKNOWN_STATUS\020\000\022\022\n\016BOOT_COMPLE" +
-      "TED\020\001\022\017\n\013BOOT_FAILED\020\002\"\300\001\n\013DialogStats\022\031" +
-      "\n\021dialog_class_name\030\001 \001(\t\0226\n\005state\030\002 \001(\016" +
-      "2\'.android_studio.DialogStats.DialogStat" +
-      "e\"^\n\013DialogState\022\030\n\024UNKNOWN_DIALOG_STATE" +
-      "\020\000\022\010\n\004SHOW\020\001\022\n\n\006SELECT\020\002\022\t\n\005APPLY\020\003\022\t\n\005R" +
-      "ESET\020\004\022\t\n\005CLOSE\020\005\"\250\014\n\020DataBindingEvent\0228" +
-      "\n\004type\030\001 \001(\0162*.android_studio.DataBindin" +
-      "gEvent.EventType\022D\n\007context\030\002 \001(\01623.andr" +
-      "oid_studio.DataBindingEvent.DataBindingC" +
-      "ontext\022S\n\rpoll_metadata\030\003 \001(\01328.android_" +
-      "studio.DataBindingEvent.DataBindingPollM" +
-      "etadataB\002(\001\022[\n\025view_binding_metadata\030\004 \001" +
-      "(\01328.android_studio.DataBindingEvent.Vie" +
-      "wBindingPollMetadataB\002(\001\032\246\006\n\027DataBinding" +
-      "PollMetadata\022\034\n\024data_binding_enabled\030\001 \001" +
-      "(\010\022\030\n\020layout_xml_count\030\002 \001(\r\022\024\n\014import_c" +
-      "ount\030\003 \001(\r\022\026\n\016variable_count\030\004 \001(\r\022\030\n\020ex" +
-      "pression_count\030\005 \001(\r\022\023\n\013error_count\030\006 \001(" +
-      "\r\022\024\n\014module_count\030\007 \001(\r\022)\n!data_binding_" +
-      "enabled_module_count\030\010 \001(\r\022j\n\022observable" +
-      "_metrics\030e \001(\0132J.android_studio.DataBind" +
-      "ingEvent.DataBindingPollMetadata.Observa" +
-      "bleMetricsB\002(\001\022s\n\027binding_adapter_metric" +
-      "s\030f \001(\0132N.android_studio.DataBindingEven" +
-      "t.DataBindingPollMetadata.BindingAdapter" +
-      "MetricsB\002(\001\022g\n\021live_data_metrics\030g \001(\0132H" +
-      ".android_studio.DataBindingEvent.DataBin" +
-      "dingPollMetadata.LiveDataMetricsB\002(\001\032g\n\021" +
-      "ObservableMetrics\022\027\n\017primitive_count\030\001 \001" +
-      "(\r\022\030\n\020collection_count\030\002 \001(\r\022\037\n\027observab" +
-      "le_object_count\030\003 \001(\r\032O\n\025BindingAdapterM" +
-      "etrics\022\025\n\radapter_count\030\001 \001(\r\022\037\n\027adapter" +
-      "_reference_count\030\002 \001(\r\0321\n\017LiveDataMetric" +
-      "s\022\036\n\026live_data_object_count\030\001 \001(\r\032Q\n\027Vie" +
-      "wBindingPollMetadata\022\034\n\024view_binding_ena" +
-      "bled\030\001 \001(\010\022\030\n\020layout_xml_count\030\002 \001(\r\"\313\001\n" +
-      "\tEventType\022\020\n\014UNKNOWN_TYPE\020\000\022\033\n\027DATA_BIN" +
-      "DING_SYNC_EVENT\020\001\022\034\n\030DATA_BINDING_BUILD_" +
-      "EVENT\020\002\022%\n!DATA_BINDING_COMPLETION_SUGGE" +
-      "STED\020e\022$\n DATA_BINDING_COMPLETION_ACCEPT" +
-      "ED\020f\022$\n DATA_BINDING_COMPLETION_DECLINED" +
-      "\020g\"\227\001\n\022DataBindingContext\022\023\n\017UNKNOWN_CON" +
-      "TEXT\020\000\022\037\n\033DATA_BINDING_CONTEXT_LAMBDA\020\001\022" +
-      ")\n%DATA_BINDING_CONTEXT_METHOD_REFERENCE" +
-      "\020\002\022 \n\034DATA_BINDING_CONTEXT_XML_TAG\020\003\"\302\002\n" +
-      "\022TypingLatencyStats\022I\n\017latency_records\030\001" +
-      " \003(\01320.android_studio.TypingLatencyStats" +
-      ".LatencyRecord\022\036\n\026essential_highlighting" +
-      "\030\002 \001(\010\032\300\001\n\rLatencyRecord\0221\n\tfile_type\030\001 " +
-      "\001(\0162\036.android_studio.EditorFileType\022\030\n\020t" +
-      "otal_keys_typed\030\002 \001(\003\022\030\n\020total_latency_m" +
-      "s\030\003 \001(\003\022\026\n\016max_latency_ms\030\004 \001(\003\0220\n\thisto" +
-      "gram\030\005 \001(\0132\031.android_studio.HistogramB\002(" +
-      "\001\"\314\001\n\027EditorHighlightingStats\022C\n\014by_file" +
-      "_type\030\001 \003(\0132-.android_studio.EditorHighl" +
-      "ightingStats.Stats\032l\n\005Stats\0221\n\tfile_type" +
-      "\030\001 \001(\0162\036.android_studio.EditorFileType\0220" +
-      "\n\thistogram\030\002 \001(\0132\031.android_studio.Histo" +
-      "gramB\002(\001\"\307\002\n\025EditorCompletionStats\022A\n\014by" +
-      "_file_type\030\001 \003(\0132+.android_studio.Editor" +
-      "CompletionStats.Stats\032\352\001\n\005Stats\0221\n\tfile_" +
-      "type\030\001 \001(\0162\036.android_studio.EditorFileTy" +
-      "pe\0224\n\rpopup_latency\030\002 \001(\0132\031.android_stud" +
-      "io.HistogramB\002(\001\022>\n\027full_completion_late" +
-      "ncy\030\003 \001(\0132\031.android_studio.HistogramB\002(\001" +
-      "\0228\n\021insertion_latency\030\004 \001(\0132\031.android_st" +
-      "udio.HistogramB\002(\001\"\220\r\n\027StudioPatchUpdate" +
-      "rEvent\022:\n\004kind\030\001 \001(\0162,.android_studio.St" +
-      "udioPatchUpdaterEvent.Kind\022@\n\005patch\030\002 \001(" +
-      "\0132-.android_studio.StudioPatchUpdaterEve" +
-      "nt.PatchB\002(\001\022M\n\014issue_dialog\030\003 \001(\01323.and" +
-      "roid_studio.StudioPatchUpdaterEvent.Issu" +
-      "eDialogB\002(\001\022\\\n\024issue_dialog_choices\030\004 \001(" +
-      "\0132:.android_studio.StudioPatchUpdaterEve" +
-      "nt.IssueDialogChoicesB\002(\001\032?\n\005Patch\022\033\n\023st" +
-      "udio_version_from\030\001 \001(\t\022\031\n\021studio_versio" +
-      "n_to\030\002 \001(\t\032\361\003\n\013IssueDialog\022H\n\005issue\030\001 \003(" +
-      "\01329.android_studio.StudioPatchUpdaterEve" +
-      "nt.IssueDialog.Issue\032\227\003\n\005Issue\022L\n\004kind\030\001" +
-      " \001(\0162>.android_studio.StudioPatchUpdater" +
-      "Event.IssueDialog.Issue.Kind\022P\n\006action\030\002" +
-      " \001(\0162@.android_studio.StudioPatchUpdater" +
-      "Event.IssueDialog.Issue.Action\022R\n\020presen" +
-      "ted_option\030\003 \003(\01628.android_studio.Studio" +
-      "PatchUpdaterEvent.ValidationOption\";\n\004Ki" +
-      "nd\022\020\n\014UNKNOWN_KIND\020\000\022\010\n\004INFO\020\001\022\014\n\010CONFLI" +
-      "CT\020\002\022\t\n\005ERROR\020\003\"]\n\006Action\022\022\n\016UNKNOWN_ACT" +
-      "ION\020\000\022\n\n\006CREATE\020\001\022\n\n\006UPDATE\020\002\022\n\n\006DELETE\020" +
-      "\003\022\r\n\tNO_ACTION\020\004\022\014\n\010VALIDATE\020\005\032\302\001\n\022Issue" +
-      "DialogChoices\022Q\n\006choice\030\001 \003(\0132A.android_" +
-      "studio.StudioPatchUpdaterEvent.IssueDial" +
-      "ogChoices.Choice\032Y\n\006Choice\022O\n\rchosen_opt" +
-      "ion\030\001 \001(\01628.android_studio.StudioPatchUp" +
-      "daterEvent.ValidationOption\"\321\003\n\004Kind\022\026\n\022" +
-      "UNKNOWN_EVENT_KIND\020\000\022\t\n\005START\020\001\022\026\n\022PATCH" +
-      "_DETAILS_SHOW\020\002\022\037\n\033RETRYABLE_ERROR_DIALO" +
-      "G_SHOW\020\003\022\033\n\027FATAL_ERROR_DIALOG_SHOW\020\004\022#\n" +
-      "\037VALIDATION_PROBLEMS_DIALOG_SHOW\020\005\022$\n VA" +
-      "LIDATION_PROBLEMS_DIALOG_CLOSE\020\006\022\021\n\rPHAS" +
-      "E_UNKNOWN\020\007\022 \n\034PHASE_EXTRACTING_PATCH_FI" +
-      "LES\020\010\022!\n\035PHASE_VALIDATING_INSTALLATION\020\t" +
-      "\022\032\n\026PHASE_BACKING_UP_FILES\020\n\022\032\n\026PHASE_PR" +
-      "EPARING_UPDATE\020\013\022\030\n\024PHASE_APPLYING_PATCH" +
-      "\020\014\022\023\n\017PHASE_REVERTING\020\r\022\025\n\021PHASE_CLEANIN" +
-      "G_UP\020\016\022\013\n\007EXIT_OK\020\017\022\016\n\nEXIT_ABORT\020\020\022\022\n\016E" +
-      "XIT_EXCEPTION\020\021\"|\n\020ValidationOption\022\035\n\031U" +
-      "NKNOWN_VALIDATION_OPTION\020\000\022\010\n\004NONE\020\001\022\n\n\006" +
-      "IGNORE\020\002\022\010\n\004KEEP\020\003\022\013\n\007REPLACE\020\004\022\n\n\006DELET" +
-      "E\020\005\022\020\n\014KILL_PROCESS\020\006\"\367\007\n\024ResourceManage" +
-      "rEvent\0227\n\004kind\030\001 \001(\0162).android_studio.Re" +
-      "sourceManagerEvent.Kind\022H\n\rresource_type" +
-      "\030\002 \001(\01621.android_studio.ResourceManagerE" +
-      "vent.ResourceType\"\245\005\n\004Kind\022\026\n\022UNKNOWN_EV" +
-      "ENT_KIND\020\000\022\024\n\020TOOL_WINDOW_OPEN\020\001\022\037\n\033RESO" +
-      "URCE_PICKER_DIALOG_OPEN\020\021\022\032\n\026ASSET_ADDED" +
-      "_VIA_BUTTON\020\002\022\027\n\023ASSET_ADDED_VIA_DND\020\003\022\026" +
-      "\n\022DETAIL_VIEW_OPENED\020\004\022\020\n\014ASSET_OPENED\020\005" +
-      "\022\025\n\021LIST_MODE_CHANGED\020\006\022\033\n\027DEPENDENT_MOD" +
-      "ULES_SHOWN\020\022\022\034\n\030DEPENDENT_MODULES_HIDDEN" +
-      "\020\023\022\023\n\017LIBRARIES_SHOWN\020\007\022\024\n\020LIBRARIES_HID" +
-      "DEN\020\010\022\023\n\017FRAMEWORK_SHOWN\020\024\022\024\n\020FRAMEWORK_" +
-      "HIDDEN\020\025\022\024\n\020THEME_ATTR_SHOWN\020\026\022\025\n\021THEME_" +
-      "ATTR_HIDDEN\020\027\022\031\n\025ENABLE_FILTER_BY_TYPE\020\030" +
-      "\022\023\n\017DENSITY_INFERED\020\t\022\033\n\027DROP_ON_XML_BLA" +
-      "NK_SPACE\020\n\022\023\n\017DROP_ON_XML_TAG\020\013\022\031\n\025DROP_" +
-      "ON_XML_ATTRIBUTE\020\014\022\027\n\023DROP_ON_LAYOUT_VIE" +
-      "W\020\r\022\034\n\030DROP_ON_LAYOUT_VIEWGROUP\020\016\022\020\n\014DRO" +
-      "P_AS_TEXT\020\017\022\030\n\024IMPORT_LIMIT_REACHED\020\020\022\027\n" +
-      "\023REFRESH_RES_PREVIEW\020\031\022!\n\035REFRESH_ALL_RE" +
-      "S_TYPE_PREVIEWS\020\032\"\263\001\n\014ResourceType\022\013\n\007UN" +
-      "KNOWN\020\000\022\014\n\010DRAWABLE\020\001\022\t\n\005COLOR\020\002\022\n\n\006LAYO" +
-      "UT\020\003\022\n\n\006STRING\020\004\022\010\n\004FONT\020\005\022\007\n\003SVG\020\006\022\n\n\006R" +
-      "ASTER\020\007\022\016\n\nNAVIGATION\020\010\022\010\n\004MENU\020\t\022\r\n\tANI" +
-      "MATION\020\n\022\t\n\005STYLE\020\013\022\t\n\005VALUE\020\014\022\007\n\003XML\020\r\"" +
-      ";\n\rIdePluginInfo\022*\n\007plugins\030\001 \003(\0132\031.andr" +
-      "oid_studio.IdePlugin\"9\n\tIdePlugin\022\n\n\002id\030" +
-      "\001 \001(\t\022\017\n\007version\030\002 \001(\t\022\017\n\007bundled\030\003 \001(\010\"" +
-      "\246\002\n\025WindowsDefenderStatus\022<\n\006status\030\001 \001(" +
-      "\0162,.android_studio.WindowsDefenderStatus" +
-      ".Status\022\034\n\024project_dir_excluded\030\002 \001(\010\"\260\001" +
-      "\n\006Status\022\022\n\016UNKNOWN_STATUS\020\000\022\025\n\021SCANNING" +
-      "_DISABLED\020\001\022\024\n\014ALL_EXCLUDED\020\002\032\002\010\001\022\025\n\rSOM" +
-      "E_EXCLUDED\020\003\032\002\010\001\022\025\n\rNONE_EXCLUDED\020\004\032\002\010\001\022" +
-      "\021\n\rCHECK_IGNORED\020\005\022\020\n\014ENABLED_AUTO\020\006\022\022\n\016" +
-      "ENABLED_MANUAL\020\007\"\223\004\n\023MemorySettingsEvent" +
-      "\022;\n\004kind\030\001 \001(\0162-.android_studio.MemorySe" +
-      "ttingsEvent.EventKind\0223\n\007current\030\002 \001(\0132\036" +
-      ".android_studio.MemorySettingsB\002(\001\0227\n\013re" +
-      "commended\030\003 \001(\0132\036.android_studio.MemoryS" +
-      "ettingsB\002(\001\0223\n\007changed\030\004 \001(\0132\036.android_s" +
-      "tudio.MemorySettingsB\002(\001\"\233\002\n\tEventKind\022\013" +
-      "\n\007UNKNOWN\020\000\022\026\n\022SHOW_CONFIG_DIALOG\020\001\022\031\n\025S" +
-      "ETTINGS_CHANGE_SAVED\020\002\022\035\n\031SETTINGS_CHANG" +
-      "E_CANCELLED\020\003\022#\n\037NON_DEFAULT_RECOMMENDAT" +
-      "ION_USED\020\004\022\'\n#APPLY_RECOMMENDATION_BUTTO" +
-      "N_CLICKED\020\005\022\027\n\023SHOW_RECOMMENDATION\020\006\022\024\n\020" +
-      "SAVE_AND_RESTART\020\007\022\r\n\tCONFIGURE\020\010\022\023\n\017REM" +
-      "IND_ME_LATER\020\t\022\016\n\nDO_NOT_ASK\020\n\"W\n\016Memory" +
-      "Settings\022\017\n\007ide_xmx\030\001 \001(\005\022\031\n\021gradle_daem" +
-      "on_xmx\030\002 \001(\005\022\031\n\021kotlin_daemon_xmx\030\003 \001(\005\"" +
-      "\244\004\n\025StudioUpdateFlowEvent\022>\n\nevent_kind\030" +
-      "\001 \001(\0162*.android_studio.StudioUpdateFlowE" +
-      "vent.Kind\022\032\n\022studio_new_version\030\002 \001(\t\022K\n" +
-      "\016dialog_trigger\030\003 \001(\01623.android_studio.S" +
-      "tudioUpdateFlowEvent.DialogTrigger\022\023\n\013ac" +
-      "tion_name\030\004 \001(\t\"\202\002\n\004Kind\022\020\n\014UNKNOWN_KIND" +
-      "\020\000\022\026\n\022NOTIFICATION_SHOWN\020\001\022$\n NOTIFICATI" +
-      "ON_UPDATE_LINK_CLICKED\020\002\022\017\n\013DIALOG_OPEN\020" +
-      "\003\022\027\n\023DIALOG_CLICK_UPDATE\020\004\022\027\n\023DIALOG_CLI" +
-      "CK_IGNORE\020\005\022\026\n\022DIALOG_CLICK_LATER\020\006\022\027\n\023D" +
-      "IALOG_CLICK_ACTION\020\007\022\032\n\026PATCH_DOWNLOAD_S" +
-      "UCCESS\020\010\022\032\n\026PATCH_DOWNLOAD_FAILURE\020\t\"H\n\r" +
-      "DialogTrigger\022\031\n\025UNKNOWN_DIALOG_TRIGER\020\000" +
-      "\022\n\n\006MANUAL\020\001\022\020\n\014NOTIFICATION\020\002\"\224\005\n\021Build" +
-      "ErrorMessage\022E\n\020error_shown_type\030\001 \001(\0162+" +
-      ".android_studio.BuildErrorMessage.ErrorT" +
-      "ype\022\036\n\026file_location_included\030\002 \001(\010\022F\n\022f" +
-      "ile_included_type\030\003 \001(\0162*.android_studio" +
-      ".BuildErrorMessage.FileType\022\036\n\026line_loca" +
-      "tion_included\030\004 \001(\010\"\340\002\n\tErrorType\022\026\n\022UNK" +
-      "NOWN_ERROR_TYPE\020\000\022\021\n\rJAVA_COMPILER\020\001\022\023\n\017" +
-      "KOTLIN_COMPILER\020\002\022\t\n\005CLANG\020\003\022\t\n\005CMAKE\020\004\022" +
-      "\020\n\014DATA_BINDING\020\005\022\016\n\nXML_PARSER\020\006\022\010\n\004AAP" +
-      "T\020\007\022\006\n\002D8\020\010\022\006\n\002R8\020\t\022\035\n\031RESOURCE_AND_ASSE" +
-      "T_MERGER\020\n\022!\n\035GENERAL_ANDROID_GRADLE_PLU" +
-      "GIN\020\013\022\033\n\027INVALID_TOML_DEFINITION\020\014\022\027\n\023CO" +
-      "NFIGURATION_CACHE\020\r\022%\n!JAVA_NOT_SUPPORTE" +
-      "D_LANGUAGE_LEVEL\020\016\022\"\n\036INVALID_DECLARATIV" +
-      "E_DEFINITION\020\017\"M\n\010FileType\022\025\n\021UNKNOWN_FI" +
-      "LE_TYPE\020\000\022\030\n\024BUILD_GENERATED_FILE\020\001\022\020\n\014P" +
-      "ROJECT_FILE\020\002\"Y\n\026BuildOutputWindowStats\022" +
-      "?\n\024build_error_messages\030\001 \003(\0132!.android_" +
-      "studio.BuildErrorMessage\"\233\001\n\031GradlePlugi" +
-      "nDslUsageStats\022P\n\017dsl_element_use\030\001 \003(\0132" +
-      "7.android_studio.GradlePluginDslUsageSta" +
-      "ts.DslElementUse\032,\n\rDslElementUse\022\014\n\004typ" +
-      "e\030\001 \001(\005\022\r\n\005count\030\002 \001(\005\"\211\001\n\033DefaultActivi" +
-      "tyLocatorStats\022\030\n\020blocks_ui_thread\030\001 \001(\010" +
-      "\022\023\n\013index_based\030\002 \001(\010\022\'\n\037used_potentiall" +
-      "y_stale_manifest\030\003 \001(\010\022\022\n\nlatency_ms\030\004 \001" +
-      "(\004\"\252\005\n\027MotionLayoutEditorEvent\022Q\n\004type\030\001" +
-      " \001(\0162C.android_studio.MotionLayoutEditor" +
-      "Event.MotionLayoutEditorEventType\"\273\004\n\033Mo" +
-      "tionLayoutEditorEventType\022\026\n\022UNKNOWN_EVE" +
-      "NT_TYPE\020\000\022\025\n\021CREATE_CONSTRAINT\020\001\022\025\n\021CREA" +
-      "TE_TRANSITION\020\002\022\022\n\016CREATE_ONCLICK\020\003\022\021\n\rT" +
-      "OGGLE_LAYOUT\020\004\022\027\n\023CREATE_KEY_POSITION\020\005\022" +
-      "\031\n\025CREATE_KEY_ATTRIBUTES\020\006\022\024\n\020CREATE_KEY" +
-      "_CYCLE\020\007\022\026\n\022CREATE_KEY_TRIGGER\020\010\022\031\n\025CREA" +
-      "TE_KEY_TIME_CYCLE\020\t\022\031\n\025CONVERT_TO_CONSTR" +
-      "AINT\020\n\022#\n\037CONVERT_TO_SECTIONED_CONSTRAIN" +
-      "T\020\013\022\024\n\020CLEAR_CONSTRAINT\020\014\022\021\n\rSHOW_TIMELI" +
-      "NE\020\r\022\026\n\022SHOW_CONSTRAINTSET\020\016\022\017\n\013SHOW_LAY" +
-      "OUT\020\017\022\033\n\027CONSTRAINT_TABLE_SELECT\020\020\022\027\n\023LA" +
-      "YOUT_TABLE_SELECT\020\021\022\031\n\025TIMELINE_TABLE_SE" +
-      "LECT\020\022\022\017\n\013MOTION_PLAY\020\023\022\020\n\014MOTION_SPEED\020" +
-      "\024\022\020\n\014MOTION_PAUSE\020\025\022\032\n\026MOTION_DIRETION_T" +
-      "OGGLE\020\026\"\330\005\n\016MultiViewEvent\022?\n\004type\030\001 \001(\016" +
-      "21.android_studio.MultiViewEvent.MultiVi" +
-      "ewEventType\022^\n\034associated_split_editor_m" +
-      "ode\030\002 \001(\01628.android_studio.MultiViewEven" +
-      "t.AssociatedSplitEditorMode\022K\n\022toggle_is" +
-      "sue_panel\030\003 \001(\0162/.android_studio.MultiVi" +
-      "ewEvent.ToggleIssuePanel\"\240\002\n\022MultiViewEv" +
-      "entType\022\026\n\022UNKNOWN_EVENT_TYPE\020\000\022\026\n\022OPEN_" +
-      "PIXEL_DEVICES\020\001\022\030\n\024OPEN_PROJECT_LOCALES\020" +
-      "\002\022\"\n\036OPEN_CUSTOM_CONFIGURATION_SETS\020\003\022\031\n" +
-      "\025OPEN_COLOR_BLIND_MODE\020\004\022\023\n\017OPEN_LARGE_F" +
-      "ONT\020\005\022\026\n\022OPEN_LARGE_DISPLAY\020\006\022\025\n\021OPEN_WE" +
-      "AR_DEVICES\020\007\022\032\n\026OPEN_REFERENCE_DEVICES\020\010" +
-      "\022!\n\035OPEN_USER_DEFINED_CUSTOM_SETS\020\t\"]\n\031A" +
-      "ssociatedSplitEditorMode\022\020\n\014UNKNOWN_MODE" +
-      "\020\000\022\r\n\tTEXT_MODE\020\001\022\016\n\nSPLIT_MODE\020\002\022\017\n\013VIS" +
-      "UAL_MODE\020\003\"V\n\020ToggleIssuePanel\022\025\n\021UNKNOW" +
-      "N_OPERATION\020\000\022\024\n\020OPEN_ISSUE_PANEL\020\001\022\025\n\021C" +
-      "LOSE_ISSUE_PANEL\020\002\"\356\006\n\034ComposeAnimationT" +
-      "oolingEvent\022[\n\004type\030\001 \001(\0162M.android_stud" +
-      "io.ComposeAnimationToolingEvent.ComposeA" +
-      "nimationToolingEventType\022\"\n\032animation_sp" +
-      "eed_multiplier\030\002 \001(\002\"\314\005\n ComposeAnimatio" +
-      "nToolingEventType\022\026\n\022UNKNOWN_EVENT_TYPE\020" +
-      "\000\022\034\n\030OPEN_ANIMATION_INSPECTOR\020\001\022\035\n\031CLOSE" +
-      "_ANIMATION_INSPECTOR\020\002\022!\n\035ANIMATION_INSP" +
-      "ECTOR_AVAILABLE\020\003\022\027\n\023TRIGGER_PLAY_ACTION" +
-      "\020\004\022\030\n\024TRIGGER_PAUSE_ACTION\020\005\022\026\n\022ENABLE_L" +
-      "OOP_ACTION\020\006\022\027\n\023DISABLE_LOOP_ACTION\020\007\022\032\n" +
-      "\026CHANGE_ANIMATION_SPEED\020\010\022 \n\034TRIGGER_JUM" +
-      "P_TO_START_ACTION\020\t\022\036\n\032TRIGGER_JUMP_TO_E" +
-      "ND_ACTION\020\n\022\026\n\022CHANGE_START_STATE\020\013\022\024\n\020C" +
-      "HANGE_END_STATE\020\014\022\036\n\032TRIGGER_SWAP_STATES" +
-      "_ACTION\020\r\022&\n\"CLICK_ANIMATION_INSPECTOR_T" +
-      "IMELINE\020\016\022%\n!DRAG_ANIMATION_INSPECTOR_TI" +
-      "MELINE\020\017\022\031\n\025EXPAND_ANIMATION_CARD\020\020\022\033\n\027C" +
-      "OLLAPSE_ANIMATION_CARD\020\021\022\031\n\025OPEN_ANIMATI" +
-      "ON_IN_TAB\020\022\022\027\n\023CLOSE_ANIMATION_TAB\020\023\022\022\n\016" +
-      "LOCK_ANIMATION\020\024\022\024\n\020UNLOCK_ANIMATION\020\025\022\022" +
-      "\n\016RESET_TIMELINE\020\026\022\026\n\022DRAG_TIMELINE_LINE" +
-      "\020\027\022\017\n\013OPEN_PICKER\020\030\"\362\006\n\035WearTileAnimatio" +
-      "nToolingEvent\022]\n\004type\030\001 \001(\0162O.android_st" +
-      "udio.WearTileAnimationToolingEvent.WearT" +
-      "ileAnimationToolingEventType\022\"\n\032animatio" +
-      "n_speed_multiplier\030\002 \001(\002\"\315\005\n!WearTileAni" +
-      "mationToolingEventType\022\026\n\022UNKNOWN_EVENT_" +
-      "TYPE\020\000\022\034\n\030OPEN_ANIMATION_INSPECTOR\020\001\022\035\n\031" +
-      "CLOSE_ANIMATION_INSPECTOR\020\002\022!\n\035ANIMATION" +
-      "_INSPECTOR_AVAILABLE\020\003\022\027\n\023TRIGGER_PLAY_A" +
-      "CTION\020\004\022\030\n\024TRIGGER_PAUSE_ACTION\020\005\022\026\n\022ENA" +
-      "BLE_LOOP_ACTION\020\006\022\027\n\023DISABLE_LOOP_ACTION" +
-      "\020\007\022\032\n\026CHANGE_ANIMATION_SPEED\020\010\022 \n\034TRIGGE" +
-      "R_JUMP_TO_START_ACTION\020\t\022\036\n\032TRIGGER_JUMP" +
-      "_TO_END_ACTION\020\n\022\026\n\022CHANGE_START_STATE\020\013" +
-      "\022\024\n\020CHANGE_END_STATE\020\014\022\036\n\032TRIGGER_SWAP_S" +
-      "TATES_ACTION\020\r\022&\n\"CLICK_ANIMATION_INSPEC" +
-      "TOR_TIMELINE\020\016\022%\n!DRAG_ANIMATION_INSPECT" +
-      "OR_TIMELINE\020\017\022\031\n\025EXPAND_ANIMATION_CARD\020\020" +
-      "\022\033\n\027COLLAPSE_ANIMATION_CARD\020\021\022\031\n\025OPEN_AN" +
-      "IMATION_IN_TAB\020\022\022\027\n\023CLOSE_ANIMATION_TAB\020" +
-      "\023\022\022\n\016LOCK_ANIMATION\020\024\022\024\n\020UNLOCK_ANIMATIO" +
-      "N\020\025\022\022\n\016RESET_TIMELINE\020\026\022\026\n\022DRAG_TIMELINE" +
-      "_LINE\020\027\022\017\n\013OPEN_PICKER\020\030\"\370\004\n\030ComposeMult" +
-      "iPreviewEvent\022a\n\023multi_preview_nodes\030\001 \003" +
-      "(\0132D.android_studio.ComposeMultiPreviewE" +
-      "vent.ComposeMultiPreviewNodeInfo\022$\n\034is_c" +
-      "ompose_preview_lite_mode\030\002 \001(\010\032\322\003\n\033Compo" +
-      "seMultiPreviewNodeInfo\022`\n\tnode_type\030\001 \001(" +
-      "\0162M.android_studio.ComposeMultiPreviewEv" +
-      "ent.ComposeMultiPreviewNodeInfo.NodeType" +
-      "\022 \n\030anonymized_composable_id\030\002 \001(\003\022\034\n\024pr" +
-      "eview_childs_count\030\003 \001(\005\022\"\n\032multi_previe" +
-      "w_childs_count\030\004 \001(\005\022\036\n\026subtree_previews" +
-      "_count\030\005 \001(\005\022$\n\034subtree_multi_previews_c" +
-      "ount\030\006 \001(\005\022#\n\033subtree_useless_nodes_coun" +
-      "t\030\007 \001(\005\022\023\n\013depth_level\030\010 \001(\005\"m\n\010NodeType" +
-      "\022\025\n\021UNKNOWN_NODE_TYPE\020\000\022!\n\035ROOT_COMPOSAB" +
-      "LE_FUNCTION_NODE\020\001\022\025\n\021MULTIPREVIEW_NODE\020" +
-      "\002\022\020\n\014PREVIEW_NODE\020\003\"\260\002\n\033ComposePreviewLi" +
-      "teModeEvent\022Y\n\004type\030\001 \001(\0162K.android_stud" +
-      "io.ComposePreviewLiteModeEvent.ComposePr" +
-      "eviewLiteModeEventType\022$\n\034is_compose_pre" +
-      "view_lite_mode\030\002 \001(\010\"\217\001\n\037ComposePreviewL" +
-      "iteModeEventType\022\026\n\022UNKNOWN_EVENT_TYPE\020\000" +
-      "\022\023\n\017OPEN_AND_RENDER\020\001\022\034\n\030PREVIEW_LITE_MO" +
-      "DE_SWITCH\020\002\022!\n\035STUDIO_ESSENTIALS_MODE_SW" +
-      "ITCH\020\003\"\277\006\n\023PreviewRefreshEvent\022=\n\004type\030\001" +
-      " \001(\0162/.android_studio.PreviewRefreshEven" +
-      "t.PreviewType\022A\n\006result\030\002 \001(\01621.android_" +
-      "studio.PreviewRefreshEvent.RefreshResult" +
-      "\022\034\n\024in_queue_time_millis\030\003 \001(\005\022\033\n\023refres" +
-      "h_time_millis\030\004 \001(\005\022\026\n\016previews_count\030\005 ",
-      "\001(\005\022\033\n\023previews_to_refresh\030\006 \001(\005\022P\n\017prev" +
-      "iew_renders\030\007 \003(\01327.android_studio.Previ" +
-      "ewRefreshEvent.SinglePreviewRender\032\222\002\n\023S" +
-      "inglePreviewRender\022T\n\006result\030\001 \001(\0162D.and" +
-      "roid_studio.PreviewRefreshEvent.SinglePr" +
-      "eviewRender.RenderResult\022\017\n\007inflate\030\002 \001(" +
-      "\010\022\026\n\016render_quality\030\003 \001(\002\022\032\n\022render_time" +
-      "_millis\030\004 \001(\005\022$\n\034render_exception_simple" +
-      "_name\030\005 \001(\t\":\n\014RenderResult\022\022\n\016UNKNOWN_R" +
-      "ESULT\020\000\022\013\n\007SUCCESS\020\001\022\t\n\005ERROR\020\002\"S\n\013Previ" +
-      "ewType\022\020\n\014UNKNOWN_TYPE\020\000\022\013\n\007COMPOSE\020\001\022\010\n" +
-      "\004WEAR\020\002\022\n\n\006GLANCE\020\003\022\017\n\013CUSTOM_VIEW\020\004\"z\n\r" +
-      "RefreshResult\022\022\n\016UNKNOWN_RESULT\020\000\022\013\n\007SUC" +
-      "CESS\020\001\022\013\n\007SKIPPED\020\002\022\022\n\016USER_CANCELLED\020\003\022" +
-      "\033\n\027AUTOMATICALLY_CANCELLED\020\004\022\n\n\006FAILED\020\005" +
-      "\"\300\001\n\022ComposeDeployEvent\022G\n\004type\030\001 \001(\01629." +
-      "android_studio.ComposeDeployEvent.Compos" +
-      "eDeployEventType\"a\n\026ComposeDeployEventTy" +
-      "pe\022\026\n\022UNKNOWN_EVENT_TYPE\020\000\022\026\n\022DEPLOY_FRO" +
-      "M_GUTTER\020\001\022\027\n\023DEPLOY_FROM_TOOLBAR\020\002\"\231\001\n\022" +
-      "ComposeSampleEvent\022G\n\004type\030\001 \001(\01629.andro" +
-      "id_studio.ComposeSampleEvent.ComposeSamp" +
-      "leEventType\":\n\026ComposeSampleEventType\022\026\n" +
-      "\022UNKNOWN_EVENT_TYPE\020\000\022\010\n\004OPEN\020\001\"-\n\021Impor" +
-      "tSampleEvent\022\030\n\020import_sample_id\030\001 \001(\t\"\217" +
-      "\002\n BuildAttributionPluginIdentifier\022I\n\004t" +
-      "ype\030\001 \001(\0162;.android_studio.BuildAttribut" +
-      "ionPluginIdentifier.PluginType\022\033\n\023plugin" +
-      "_display_name\030\002 \001(\t\022\031\n\021plugin_class_name" +
-      "\030\003 \001(\t\"h\n\nPluginType\022\020\n\014UNKNOWN_TYPE\020\000\022\020" +
-      "\n\014BUILD_SCRIPT\020\001\022\025\n\rBINARY_PLUGIN\020\002\032\002\010\001\022" +
-      "\r\n\tBUILD_SRC\020\003\022\020\n\014OTHER_PLUGIN\020\004\"\207\001\n\037Bui" +
-      "ldAttribuitionTaskIdentifier\022\027\n\017task_cla" +
-      "ss_name\030\001 \001(\t\022K\n\rorigin_plugin\030\002 \001(\01320.a" +
-      "ndroid_studio.BuildAttributionPluginIden" +
-      "tifierB\002(\001\"\374\003\n\032AlwaysRunTasksAnalyzerDat" +
-      "a\022R\n\020always_run_tasks\030\001 \003(\01328.android_st" +
-      "udio.AlwaysRunTasksAnalyzerData.AlwaysRu" +
-      "nTask\032\211\003\n\rAlwaysRunTask\022X\n\006reason\030\001 \001(\0162" +
-      "H.android_studio.AlwaysRunTasksAnalyzerD" +
-      "ata.AlwaysRunTask.AlwaysRunReason\022Q\n\021plu" +
-      "gin_identifier\030\002 \001(\01320.android_studio.Bu" +
-      "ildAttributionPluginIdentifierB\004\030\001(\001\022L\n\017" +
-      "task_identifier\030\003 \001(\0132/.android_studio.B" +
-      "uildAttribuitionTaskIdentifierB\002(\001\"}\n\017Al" +
-      "waysRunReason\022\022\n\016UNKNOWN_REASON\020\000\022\036\n\032NO_" +
-      "OUTPUTS_WITHOUT_ACTIONS\020\001\022\033\n\027NO_OUTPUTS_" +
-      "WITH_ACTIONS\020\002\022\031\n\025UP_TO_DATE_WHEN_FALSE\020" +
-      "\003\"\225\002\n AnnotationProcessorsAnalyzerData\022\201" +
-      "\001\n%non_incremental_annotation_processors" +
-      "\030\001 \003(\0132R.android_studio.AnnotationProces" +
-      "sorsAnalyzerData.NonIncrementalAnnotatio" +
-      "nProcessor\032m\n!NonIncrementalAnnotationPr" +
-      "ocessor\022\037\n\027compilation_duration_ms\030\001 \001(\003" +
-      "\022\'\n\037annotation_processor_class_name\030\002 \001(" +
-      "\t\"\240\003\n\030CriticalPathAnalyzerData\022!\n\031critic" +
-      "al_path_duration_ms\030\001 \001(\003\022(\n number_of_t" +
-      "asks_on_critical_path\030\002 \001(\005\022W\n\025plugins_c" +
-      "ritical_path\030\003 \003(\01328.android_studio.Crit" +
-      "icalPathAnalyzerData.PluginBuildData\022+\n#" +
-      "tasks_determining_build_duration_ms\030\004 \001(" +
-      "\003\0222\n*number_of_tasks_determining_build_d" +
-      "uration\030\005 \001(\005\032}\n\017PluginBuildData\022\031\n\021buil" +
-      "d_duration_ms\030\001 \001(\003\022O\n\021plugin_identifier" +
-      "\030\002 \001(\01320.android_studio.BuildAttribution" +
-      "PluginIdentifierB\002(\001\"\327\007\n ProjectConfigur" +
-      "ationAnalyzerData\022m\n\032project_configurati" +
-      "on_data\030\001 \003(\0132I.android_studio.ProjectCo" +
+      "_TEST_INSTRUMENTATION_RUNNER_ARGUMENTS_K" +
+      "EY\020\366\004\022e\n`PROJECT_STRUCTURE_DIALOG_FIELD_" +
+      "BUILDVARIANTS_FLAVORS_TEST_INSTRUMENTATI" +
+      "ON_RUNNER_ARGUMENTS_VALUE\020\367\004\022M\nHPROJECT_" +
+      "STRUCTURE_DIALOG_FIELD_BUILDVARIANTS_FLA" +
+      "VORS_TEST_APPLICATION_ID\020\370\004\022F\nAPROJECT_S" +
+      "TRUCTURE_DIALOG_FIELD_BUILDVARIANTS_FLAV" +
+      "ORS_VERSION_CODE\020\371\004\022F\nAPROJECT_STRUCTURE" +
+      "_DIALOG_FIELD_BUILDVARIANTS_FLAVORS_VERS" +
+      "ION_NAME\020\372\004\"\210\003\n\rUserSentiment\022;\n\005state\030\001" +
+      " \001(\0162,.android_studio.UserSentiment.Sent" +
+      "imentState\022>\n\005level\030\002 \001(\0162/.android_stud" +
+      "io.UserSentiment.SatisfactionLevel\"k\n\016Se" +
+      "ntimentState\022\033\n\027UNKNOWN_SENTIMENT_STATE\020" +
+      "\000\022\014\n\010POSITIVE\020\001\022\014\n\010NEGATIVE\020\002\022\014\n\010FILE_BU" +
+      "G\020\003\022\022\n\016POPUP_QUESTION\020\004\"\214\001\n\021Satisfaction" +
+      "Level\022\036\n\032UNKNOWN_SATISFACTION_LEVEL\020\000\022\025\n" +
+      "\021VERY_DISSATISFIED\020\001\022\020\n\014DISSATISFIED\020\002\022\013" +
+      "\n\007NEUTRAL\020\003\022\r\n\tSATISFIED\020\004\022\022\n\016VERY_SATIS" +
+      "FIED\020\005\"\260\001\n\020EmulatorBootInfo\022@\n\013boot_stat" +
+      "us\030\001 \001(\0162+.android_studio.EmulatorBootIn" +
+      "fo.BootStatus\022\023\n\013duration_ms\030\002 \001(\004\"E\n\nBo" +
+      "otStatus\022\022\n\016UNKNOWN_STATUS\020\000\022\022\n\016BOOT_COM" +
+      "PLETED\020\001\022\017\n\013BOOT_FAILED\020\002\"\300\001\n\013DialogStat" +
+      "s\022\031\n\021dialog_class_name\030\001 \001(\t\0226\n\005state\030\002 " +
+      "\001(\0162\'.android_studio.DialogStats.DialogS" +
+      "tate\"^\n\013DialogState\022\030\n\024UNKNOWN_DIALOG_ST" +
+      "ATE\020\000\022\010\n\004SHOW\020\001\022\n\n\006SELECT\020\002\022\t\n\005APPLY\020\003\022\t" +
+      "\n\005RESET\020\004\022\t\n\005CLOSE\020\005\"\250\014\n\020DataBindingEven" +
+      "t\0228\n\004type\030\001 \001(\0162*.android_studio.DataBin" +
+      "dingEvent.EventType\022D\n\007context\030\002 \001(\01623.a" +
+      "ndroid_studio.DataBindingEvent.DataBindi" +
+      "ngContext\022S\n\rpoll_metadata\030\003 \001(\01328.andro" +
+      "id_studio.DataBindingEvent.DataBindingPo" +
+      "llMetadataB\002(\001\022[\n\025view_binding_metadata\030" +
+      "\004 \001(\01328.android_studio.DataBindingEvent." +
+      "ViewBindingPollMetadataB\002(\001\032\246\006\n\027DataBind" +
+      "ingPollMetadata\022\034\n\024data_binding_enabled\030" +
+      "\001 \001(\010\022\030\n\020layout_xml_count\030\002 \001(\r\022\024\n\014impor" +
+      "t_count\030\003 \001(\r\022\026\n\016variable_count\030\004 \001(\r\022\030\n" +
+      "\020expression_count\030\005 \001(\r\022\023\n\013error_count\030\006" +
+      " \001(\r\022\024\n\014module_count\030\007 \001(\r\022)\n!data_bindi" +
+      "ng_enabled_module_count\030\010 \001(\r\022j\n\022observa" +
+      "ble_metrics\030e \001(\0132J.android_studio.DataB" +
+      "indingEvent.DataBindingPollMetadata.Obse" +
+      "rvableMetricsB\002(\001\022s\n\027binding_adapter_met" +
+      "rics\030f \001(\0132N.android_studio.DataBindingE" +
+      "vent.DataBindingPollMetadata.BindingAdap" +
+      "terMetricsB\002(\001\022g\n\021live_data_metrics\030g \001(" +
+      "\0132H.android_studio.DataBindingEvent.Data" +
+      "BindingPollMetadata.LiveDataMetricsB\002(\001\032" +
+      "g\n\021ObservableMetrics\022\027\n\017primitive_count\030" +
+      "\001 \001(\r\022\030\n\020collection_count\030\002 \001(\r\022\037\n\027obser" +
+      "vable_object_count\030\003 \001(\r\032O\n\025BindingAdapt" +
+      "erMetrics\022\025\n\radapter_count\030\001 \001(\r\022\037\n\027adap" +
+      "ter_reference_count\030\002 \001(\r\0321\n\017LiveDataMet" +
+      "rics\022\036\n\026live_data_object_count\030\001 \001(\r\032Q\n\027" +
+      "ViewBindingPollMetadata\022\034\n\024view_binding_" +
+      "enabled\030\001 \001(\010\022\030\n\020layout_xml_count\030\002 \001(\r\"" +
+      "\313\001\n\tEventType\022\020\n\014UNKNOWN_TYPE\020\000\022\033\n\027DATA_" +
+      "BINDING_SYNC_EVENT\020\001\022\034\n\030DATA_BINDING_BUI" +
+      "LD_EVENT\020\002\022%\n!DATA_BINDING_COMPLETION_SU" +
+      "GGESTED\020e\022$\n DATA_BINDING_COMPLETION_ACC" +
+      "EPTED\020f\022$\n DATA_BINDING_COMPLETION_DECLI" +
+      "NED\020g\"\227\001\n\022DataBindingContext\022\023\n\017UNKNOWN_" +
+      "CONTEXT\020\000\022\037\n\033DATA_BINDING_CONTEXT_LAMBDA" +
+      "\020\001\022)\n%DATA_BINDING_CONTEXT_METHOD_REFERE" +
+      "NCE\020\002\022 \n\034DATA_BINDING_CONTEXT_XML_TAG\020\003\"" +
+      "\302\002\n\022TypingLatencyStats\022I\n\017latency_record" +
+      "s\030\001 \003(\01320.android_studio.TypingLatencySt" +
+      "ats.LatencyRecord\022\036\n\026essential_highlight" +
+      "ing\030\002 \001(\010\032\300\001\n\rLatencyRecord\0221\n\tfile_type" +
+      "\030\001 \001(\0162\036.android_studio.EditorFileType\022\030" +
+      "\n\020total_keys_typed\030\002 \001(\003\022\030\n\020total_latenc" +
+      "y_ms\030\003 \001(\003\022\026\n\016max_latency_ms\030\004 \001(\003\0220\n\thi" +
+      "stogram\030\005 \001(\0132\031.android_studio.Histogram" +
+      "B\002(\001\"\314\001\n\027EditorHighlightingStats\022C\n\014by_f" +
+      "ile_type\030\001 \003(\0132-.android_studio.EditorHi" +
+      "ghlightingStats.Stats\032l\n\005Stats\0221\n\tfile_t" +
+      "ype\030\001 \001(\0162\036.android_studio.EditorFileTyp" +
+      "e\0220\n\thistogram\030\002 \001(\0132\031.android_studio.Hi" +
+      "stogramB\002(\001\"\307\002\n\025EditorCompletionStats\022A\n" +
+      "\014by_file_type\030\001 \003(\0132+.android_studio.Edi" +
+      "torCompletionStats.Stats\032\352\001\n\005Stats\0221\n\tfi" +
+      "le_type\030\001 \001(\0162\036.android_studio.EditorFil" +
+      "eType\0224\n\rpopup_latency\030\002 \001(\0132\031.android_s" +
+      "tudio.HistogramB\002(\001\022>\n\027full_completion_l" +
+      "atency\030\003 \001(\0132\031.android_studio.HistogramB" +
+      "\002(\001\0228\n\021insertion_latency\030\004 \001(\0132\031.android" +
+      "_studio.HistogramB\002(\001\"\220\r\n\027StudioPatchUpd" +
+      "aterEvent\022:\n\004kind\030\001 \001(\0162,.android_studio" +
+      ".StudioPatchUpdaterEvent.Kind\022@\n\005patch\030\002" +
+      " \001(\0132-.android_studio.StudioPatchUpdater" +
+      "Event.PatchB\002(\001\022M\n\014issue_dialog\030\003 \001(\01323." +
+      "android_studio.StudioPatchUpdaterEvent.I" +
+      "ssueDialogB\002(\001\022\\\n\024issue_dialog_choices\030\004" +
+      " \001(\0132:.android_studio.StudioPatchUpdater" +
+      "Event.IssueDialogChoicesB\002(\001\032?\n\005Patch\022\033\n" +
+      "\023studio_version_from\030\001 \001(\t\022\031\n\021studio_ver" +
+      "sion_to\030\002 \001(\t\032\361\003\n\013IssueDialog\022H\n\005issue\030\001" +
+      " \003(\01329.android_studio.StudioPatchUpdater" +
+      "Event.IssueDialog.Issue\032\227\003\n\005Issue\022L\n\004kin" +
+      "d\030\001 \001(\0162>.android_studio.StudioPatchUpda" +
+      "terEvent.IssueDialog.Issue.Kind\022P\n\006actio" +
+      "n\030\002 \001(\0162@.android_studio.StudioPatchUpda" +
+      "terEvent.IssueDialog.Issue.Action\022R\n\020pre" +
+      "sented_option\030\003 \003(\01628.android_studio.Stu" +
+      "dioPatchUpdaterEvent.ValidationOption\";\n" +
+      "\004Kind\022\020\n\014UNKNOWN_KIND\020\000\022\010\n\004INFO\020\001\022\014\n\010CON" +
+      "FLICT\020\002\022\t\n\005ERROR\020\003\"]\n\006Action\022\022\n\016UNKNOWN_" +
+      "ACTION\020\000\022\n\n\006CREATE\020\001\022\n\n\006UPDATE\020\002\022\n\n\006DELE" +
+      "TE\020\003\022\r\n\tNO_ACTION\020\004\022\014\n\010VALIDATE\020\005\032\302\001\n\022Is" +
+      "sueDialogChoices\022Q\n\006choice\030\001 \003(\0132A.andro" +
+      "id_studio.StudioPatchUpdaterEvent.IssueD" +
+      "ialogChoices.Choice\032Y\n\006Choice\022O\n\rchosen_" +
+      "option\030\001 \001(\01628.android_studio.StudioPatc" +
+      "hUpdaterEvent.ValidationOption\"\321\003\n\004Kind\022" +
+      "\026\n\022UNKNOWN_EVENT_KIND\020\000\022\t\n\005START\020\001\022\026\n\022PA" +
+      "TCH_DETAILS_SHOW\020\002\022\037\n\033RETRYABLE_ERROR_DI" +
+      "ALOG_SHOW\020\003\022\033\n\027FATAL_ERROR_DIALOG_SHOW\020\004" +
+      "\022#\n\037VALIDATION_PROBLEMS_DIALOG_SHOW\020\005\022$\n" +
+      " VALIDATION_PROBLEMS_DIALOG_CLOSE\020\006\022\021\n\rP" +
+      "HASE_UNKNOWN\020\007\022 \n\034PHASE_EXTRACTING_PATCH" +
+      "_FILES\020\010\022!\n\035PHASE_VALIDATING_INSTALLATIO" +
+      "N\020\t\022\032\n\026PHASE_BACKING_UP_FILES\020\n\022\032\n\026PHASE" +
+      "_PREPARING_UPDATE\020\013\022\030\n\024PHASE_APPLYING_PA" +
+      "TCH\020\014\022\023\n\017PHASE_REVERTING\020\r\022\025\n\021PHASE_CLEA" +
+      "NING_UP\020\016\022\013\n\007EXIT_OK\020\017\022\016\n\nEXIT_ABORT\020\020\022\022" +
+      "\n\016EXIT_EXCEPTION\020\021\"|\n\020ValidationOption\022\035" +
+      "\n\031UNKNOWN_VALIDATION_OPTION\020\000\022\010\n\004NONE\020\001\022" +
+      "\n\n\006IGNORE\020\002\022\010\n\004KEEP\020\003\022\013\n\007REPLACE\020\004\022\n\n\006DE" +
+      "LETE\020\005\022\020\n\014KILL_PROCESS\020\006\"\367\007\n\024ResourceMan" +
+      "agerEvent\0227\n\004kind\030\001 \001(\0162).android_studio" +
+      ".ResourceManagerEvent.Kind\022H\n\rresource_t" +
+      "ype\030\002 \001(\01621.android_studio.ResourceManag" +
+      "erEvent.ResourceType\"\245\005\n\004Kind\022\026\n\022UNKNOWN" +
+      "_EVENT_KIND\020\000\022\024\n\020TOOL_WINDOW_OPEN\020\001\022\037\n\033R" +
+      "ESOURCE_PICKER_DIALOG_OPEN\020\021\022\032\n\026ASSET_AD" +
+      "DED_VIA_BUTTON\020\002\022\027\n\023ASSET_ADDED_VIA_DND\020" +
+      "\003\022\026\n\022DETAIL_VIEW_OPENED\020\004\022\020\n\014ASSET_OPENE" +
+      "D\020\005\022\025\n\021LIST_MODE_CHANGED\020\006\022\033\n\027DEPENDENT_" +
+      "MODULES_SHOWN\020\022\022\034\n\030DEPENDENT_MODULES_HID" +
+      "DEN\020\023\022\023\n\017LIBRARIES_SHOWN\020\007\022\024\n\020LIBRARIES_" +
+      "HIDDEN\020\010\022\023\n\017FRAMEWORK_SHOWN\020\024\022\024\n\020FRAMEWO" +
+      "RK_HIDDEN\020\025\022\024\n\020THEME_ATTR_SHOWN\020\026\022\025\n\021THE" +
+      "ME_ATTR_HIDDEN\020\027\022\031\n\025ENABLE_FILTER_BY_TYP" +
+      "E\020\030\022\023\n\017DENSITY_INFERED\020\t\022\033\n\027DROP_ON_XML_" +
+      "BLANK_SPACE\020\n\022\023\n\017DROP_ON_XML_TAG\020\013\022\031\n\025DR" +
+      "OP_ON_XML_ATTRIBUTE\020\014\022\027\n\023DROP_ON_LAYOUT_" +
+      "VIEW\020\r\022\034\n\030DROP_ON_LAYOUT_VIEWGROUP\020\016\022\020\n\014" +
+      "DROP_AS_TEXT\020\017\022\030\n\024IMPORT_LIMIT_REACHED\020\020" +
+      "\022\027\n\023REFRESH_RES_PREVIEW\020\031\022!\n\035REFRESH_ALL" +
+      "_RES_TYPE_PREVIEWS\020\032\"\263\001\n\014ResourceType\022\013\n" +
+      "\007UNKNOWN\020\000\022\014\n\010DRAWABLE\020\001\022\t\n\005COLOR\020\002\022\n\n\006L" +
+      "AYOUT\020\003\022\n\n\006STRING\020\004\022\010\n\004FONT\020\005\022\007\n\003SVG\020\006\022\n" +
+      "\n\006RASTER\020\007\022\016\n\nNAVIGATION\020\010\022\010\n\004MENU\020\t\022\r\n\t" +
+      "ANIMATION\020\n\022\t\n\005STYLE\020\013\022\t\n\005VALUE\020\014\022\007\n\003XML" +
+      "\020\r\";\n\rIdePluginInfo\022*\n\007plugins\030\001 \003(\0132\031.a" +
+      "ndroid_studio.IdePlugin\"9\n\tIdePlugin\022\n\n\002" +
+      "id\030\001 \001(\t\022\017\n\007version\030\002 \001(\t\022\017\n\007bundled\030\003 \001" +
+      "(\010\"\246\002\n\025WindowsDefenderStatus\022<\n\006status\030\001" +
+      " \001(\0162,.android_studio.WindowsDefenderSta" +
+      "tus.Status\022\034\n\024project_dir_excluded\030\002 \001(\010" +
+      "\"\260\001\n\006Status\022\022\n\016UNKNOWN_STATUS\020\000\022\025\n\021SCANN" +
+      "ING_DISABLED\020\001\022\024\n\014ALL_EXCLUDED\020\002\032\002\010\001\022\025\n\r" +
+      "SOME_EXCLUDED\020\003\032\002\010\001\022\025\n\rNONE_EXCLUDED\020\004\032\002" +
+      "\010\001\022\021\n\rCHECK_IGNORED\020\005\022\020\n\014ENABLED_AUTO\020\006\022" +
+      "\022\n\016ENABLED_MANUAL\020\007\"\223\004\n\023MemorySettingsEv" +
+      "ent\022;\n\004kind\030\001 \001(\0162-.android_studio.Memor" +
+      "ySettingsEvent.EventKind\0223\n\007current\030\002 \001(" +
+      "\0132\036.android_studio.MemorySettingsB\002(\001\0227\n" +
+      "\013recommended\030\003 \001(\0132\036.android_studio.Memo" +
+      "rySettingsB\002(\001\0223\n\007changed\030\004 \001(\0132\036.androi" +
+      "d_studio.MemorySettingsB\002(\001\"\233\002\n\tEventKin" +
+      "d\022\013\n\007UNKNOWN\020\000\022\026\n\022SHOW_CONFIG_DIALOG\020\001\022\031" +
+      "\n\025SETTINGS_CHANGE_SAVED\020\002\022\035\n\031SETTINGS_CH" +
+      "ANGE_CANCELLED\020\003\022#\n\037NON_DEFAULT_RECOMMEN" +
+      "DATION_USED\020\004\022\'\n#APPLY_RECOMMENDATION_BU" +
+      "TTON_CLICKED\020\005\022\027\n\023SHOW_RECOMMENDATION\020\006\022" +
+      "\024\n\020SAVE_AND_RESTART\020\007\022\r\n\tCONFIGURE\020\010\022\023\n\017" +
+      "REMIND_ME_LATER\020\t\022\016\n\nDO_NOT_ASK\020\n\"W\n\016Mem" +
+      "orySettings\022\017\n\007ide_xmx\030\001 \001(\005\022\031\n\021gradle_d" +
+      "aemon_xmx\030\002 \001(\005\022\031\n\021kotlin_daemon_xmx\030\003 \001" +
+      "(\005\"\244\004\n\025StudioUpdateFlowEvent\022>\n\nevent_ki" +
+      "nd\030\001 \001(\0162*.android_studio.StudioUpdateFl" +
+      "owEvent.Kind\022\032\n\022studio_new_version\030\002 \001(\t" +
+      "\022K\n\016dialog_trigger\030\003 \001(\01623.android_studi" +
+      "o.StudioUpdateFlowEvent.DialogTrigger\022\023\n" +
+      "\013action_name\030\004 \001(\t\"\202\002\n\004Kind\022\020\n\014UNKNOWN_K" +
+      "IND\020\000\022\026\n\022NOTIFICATION_SHOWN\020\001\022$\n NOTIFIC" +
+      "ATION_UPDATE_LINK_CLICKED\020\002\022\017\n\013DIALOG_OP" +
+      "EN\020\003\022\027\n\023DIALOG_CLICK_UPDATE\020\004\022\027\n\023DIALOG_" +
+      "CLICK_IGNORE\020\005\022\026\n\022DIALOG_CLICK_LATER\020\006\022\027" +
+      "\n\023DIALOG_CLICK_ACTION\020\007\022\032\n\026PATCH_DOWNLOA" +
+      "D_SUCCESS\020\010\022\032\n\026PATCH_DOWNLOAD_FAILURE\020\t\"" +
+      "H\n\rDialogTrigger\022\031\n\025UNKNOWN_DIALOG_TRIGE" +
+      "R\020\000\022\n\n\006MANUAL\020\001\022\020\n\014NOTIFICATION\020\002\"\224\005\n\021Bu" +
+      "ildErrorMessage\022E\n\020error_shown_type\030\001 \001(" +
+      "\0162+.android_studio.BuildErrorMessage.Err" +
+      "orType\022\036\n\026file_location_included\030\002 \001(\010\022F" +
+      "\n\022file_included_type\030\003 \001(\0162*.android_stu" +
+      "dio.BuildErrorMessage.FileType\022\036\n\026line_l" +
+      "ocation_included\030\004 \001(\010\"\340\002\n\tErrorType\022\026\n\022" +
+      "UNKNOWN_ERROR_TYPE\020\000\022\021\n\rJAVA_COMPILER\020\001\022" +
+      "\023\n\017KOTLIN_COMPILER\020\002\022\t\n\005CLANG\020\003\022\t\n\005CMAKE" +
+      "\020\004\022\020\n\014DATA_BINDING\020\005\022\016\n\nXML_PARSER\020\006\022\010\n\004" +
+      "AAPT\020\007\022\006\n\002D8\020\010\022\006\n\002R8\020\t\022\035\n\031RESOURCE_AND_A" +
+      "SSET_MERGER\020\n\022!\n\035GENERAL_ANDROID_GRADLE_" +
+      "PLUGIN\020\013\022\033\n\027INVALID_TOML_DEFINITION\020\014\022\027\n" +
+      "\023CONFIGURATION_CACHE\020\r\022%\n!JAVA_NOT_SUPPO" +
+      "RTED_LANGUAGE_LEVEL\020\016\022\"\n\036INVALID_DECLARA" +
+      "TIVE_DEFINITION\020\017\"M\n\010FileType\022\025\n\021UNKNOWN" +
+      "_FILE_TYPE\020\000\022\030\n\024BUILD_GENERATED_FILE\020\001\022\020" +
+      "\n\014PROJECT_FILE\020\002\"Y\n\026BuildOutputWindowSta" +
+      "ts\022?\n\024build_error_messages\030\001 \003(\0132!.andro" +
+      "id_studio.BuildErrorMessage\"\233\001\n\031GradlePl" +
+      "uginDslUsageStats\022P\n\017dsl_element_use\030\001 \003" +
+      "(\01327.android_studio.GradlePluginDslUsage" +
+      "Stats.DslElementUse\032,\n\rDslElementUse\022\014\n\004" +
+      "type\030\001 \001(\005\022\r\n\005count\030\002 \001(\005\"\211\001\n\033DefaultAct" +
+      "ivityLocatorStats\022\030\n\020blocks_ui_thread\030\001 " +
+      "\001(\010\022\023\n\013index_based\030\002 \001(\010\022\'\n\037used_potenti" +
+      "ally_stale_manifest\030\003 \001(\010\022\022\n\nlatency_ms\030" +
+      "\004 \001(\004\"\252\005\n\027MotionLayoutEditorEvent\022Q\n\004typ" +
+      "e\030\001 \001(\0162C.android_studio.MotionLayoutEdi" +
+      "torEvent.MotionLayoutEditorEventType\"\273\004\n" +
+      "\033MotionLayoutEditorEventType\022\026\n\022UNKNOWN_" +
+      "EVENT_TYPE\020\000\022\025\n\021CREATE_CONSTRAINT\020\001\022\025\n\021C" +
+      "REATE_TRANSITION\020\002\022\022\n\016CREATE_ONCLICK\020\003\022\021" +
+      "\n\rTOGGLE_LAYOUT\020\004\022\027\n\023CREATE_KEY_POSITION" +
+      "\020\005\022\031\n\025CREATE_KEY_ATTRIBUTES\020\006\022\024\n\020CREATE_" +
+      "KEY_CYCLE\020\007\022\026\n\022CREATE_KEY_TRIGGER\020\010\022\031\n\025C" +
+      "REATE_KEY_TIME_CYCLE\020\t\022\031\n\025CONVERT_TO_CON" +
+      "STRAINT\020\n\022#\n\037CONVERT_TO_SECTIONED_CONSTR" +
+      "AINT\020\013\022\024\n\020CLEAR_CONSTRAINT\020\014\022\021\n\rSHOW_TIM" +
+      "ELINE\020\r\022\026\n\022SHOW_CONSTRAINTSET\020\016\022\017\n\013SHOW_" +
+      "LAYOUT\020\017\022\033\n\027CONSTRAINT_TABLE_SELECT\020\020\022\027\n" +
+      "\023LAYOUT_TABLE_SELECT\020\021\022\031\n\025TIMELINE_TABLE" +
+      "_SELECT\020\022\022\017\n\013MOTION_PLAY\020\023\022\020\n\014MOTION_SPE" +
+      "ED\020\024\022\020\n\014MOTION_PAUSE\020\025\022\032\n\026MOTION_DIRETIO" +
+      "N_TOGGLE\020\026\"\330\005\n\016MultiViewEvent\022?\n\004type\030\001 " +
+      "\001(\01621.android_studio.MultiViewEvent.Mult" +
+      "iViewEventType\022^\n\034associated_split_edito" +
+      "r_mode\030\002 \001(\01628.android_studio.MultiViewE" +
+      "vent.AssociatedSplitEditorMode\022K\n\022toggle" +
+      "_issue_panel\030\003 \001(\0162/.android_studio.Mult" +
+      "iViewEvent.ToggleIssuePanel\"\240\002\n\022MultiVie" +
+      "wEventType\022\026\n\022UNKNOWN_EVENT_TYPE\020\000\022\026\n\022OP" +
+      "EN_PIXEL_DEVICES\020\001\022\030\n\024OPEN_PROJECT_LOCAL" +
+      "ES\020\002\022\"\n\036OPEN_CUSTOM_CONFIGURATION_SETS\020\003" +
+      "\022\031\n\025OPEN_COLOR_BLIND_MODE\020\004\022\023\n\017OPEN_LARG" +
+      "E_FONT\020\005\022\026\n\022OPEN_LARGE_DISPLAY\020\006\022\025\n\021OPEN" +
+      "_WEAR_DEVICES\020\007\022\032\n\026OPEN_REFERENCE_DEVICE" +
+      "S\020\010\022!\n\035OPEN_USER_DEFINED_CUSTOM_SETS\020\t\"]" +
+      "\n\031AssociatedSplitEditorMode\022\020\n\014UNKNOWN_M" +
+      "ODE\020\000\022\r\n\tTEXT_MODE\020\001\022\016\n\nSPLIT_MODE\020\002\022\017\n\013" +
+      "VISUAL_MODE\020\003\"V\n\020ToggleIssuePanel\022\025\n\021UNK" +
+      "NOWN_OPERATION\020\000\022\024\n\020OPEN_ISSUE_PANEL\020\001\022\025" +
+      "\n\021CLOSE_ISSUE_PANEL\020\002\"\356\006\n\034ComposeAnimati" +
+      "onToolingEvent\022[\n\004type\030\001 \001(\0162M.android_s" +
+      "tudio.ComposeAnimationToolingEvent.Compo" +
+      "seAnimationToolingEventType\022\"\n\032animation" +
+      "_speed_multiplier\030\002 \001(\002\"\314\005\n ComposeAnima" +
+      "tionToolingEventType\022\026\n\022UNKNOWN_EVENT_TY" +
+      "PE\020\000\022\034\n\030OPEN_ANIMATION_INSPECTOR\020\001\022\035\n\031CL" +
+      "OSE_ANIMATION_INSPECTOR\020\002\022!\n\035ANIMATION_I" +
+      "NSPECTOR_AVAILABLE\020\003\022\027\n\023TRIGGER_PLAY_ACT" +
+      "ION\020\004\022\030\n\024TRIGGER_PAUSE_ACTION\020\005\022\026\n\022ENABL" +
+      "E_LOOP_ACTION\020\006\022\027\n\023DISABLE_LOOP_ACTION\020\007" +
+      "\022\032\n\026CHANGE_ANIMATION_SPEED\020\010\022 \n\034TRIGGER_" +
+      "JUMP_TO_START_ACTION\020\t\022\036\n\032TRIGGER_JUMP_T" +
+      "O_END_ACTION\020\n\022\026\n\022CHANGE_START_STATE\020\013\022\024" +
+      "\n\020CHANGE_END_STATE\020\014\022\036\n\032TRIGGER_SWAP_STA" +
+      "TES_ACTION\020\r\022&\n\"CLICK_ANIMATION_INSPECTO" +
+      "R_TIMELINE\020\016\022%\n!DRAG_ANIMATION_INSPECTOR" +
+      "_TIMELINE\020\017\022\031\n\025EXPAND_ANIMATION_CARD\020\020\022\033" +
+      "\n\027COLLAPSE_ANIMATION_CARD\020\021\022\031\n\025OPEN_ANIM" +
+      "ATION_IN_TAB\020\022\022\027\n\023CLOSE_ANIMATION_TAB\020\023\022" +
+      "\022\n\016LOCK_ANIMATION\020\024\022\024\n\020UNLOCK_ANIMATION\020" +
+      "\025\022\022\n\016RESET_TIMELINE\020\026\022\026\n\022DRAG_TIMELINE_L" +
+      "INE\020\027\022\017\n\013OPEN_PICKER\020\030\"\362\006\n\035WearTileAnima" +
+      "tionToolingEvent\022]\n\004type\030\001 \001(\0162O.android" +
+      "_studio.WearTileAnimationToolingEvent.We" +
+      "arTileAnimationToolingEventType\022\"\n\032anima" +
+      "tion_speed_multiplier\030\002 \001(\002\"\315\005\n!WearTile" +
+      "AnimationToolingEventType\022\026\n\022UNKNOWN_EVE" +
+      "NT_TYPE\020\000\022\034\n\030OPEN_ANIMATION_INSPECTOR\020\001\022" +
+      "\035\n\031CLOSE_ANIMATION_INSPECTOR\020\002\022!\n\035ANIMAT" +
+      "ION_INSPECTOR_AVAILABLE\020\003\022\027\n\023TRIGGER_PLA" +
+      "Y_ACTION\020\004\022\030\n\024TRIGGER_PAUSE_ACTION\020\005\022\026\n\022" +
+      "ENABLE_LOOP_ACTION\020\006\022\027\n\023DISABLE_LOOP_ACT" +
+      "ION\020\007\022\032\n\026CHANGE_ANIMATION_SPEED\020\010\022 \n\034TRI" +
+      "GGER_JUMP_TO_START_ACTION\020\t\022\036\n\032TRIGGER_J" +
+      "UMP_TO_END_ACTION\020\n\022\026\n\022CHANGE_START_STAT" +
+      "E\020\013\022\024\n\020CHANGE_END_STATE\020\014\022\036\n\032TRIGGER_SWA" +
+      "P_STATES_ACTION\020\r\022&\n\"CLICK_ANIMATION_INS" +
+      "PECTOR_TIMELINE\020\016\022%\n!DRAG_ANIMATION_INSP" +
+      "ECTOR_TIMELINE\020\017\022\031\n\025EXPAND_ANIMATION_CAR" +
+      "D\020\020\022\033\n\027COLLAPSE_ANIMATION_CARD\020\021\022\031\n\025OPEN" +
+      "_ANIMATION_IN_TAB\020\022\022\027\n\023CLOSE_ANIMATION_T" +
+      "AB\020\023\022\022\n\016LOCK_ANIMATION\020\024\022\024\n\020UNLOCK_ANIMA" +
+      "TION\020\025\022\022\n\016RESET_TIMELINE\020\026\022\026\n\022DRAG_TIMEL" +
+      "INE_LINE\020\027\022\017\n\013OPEN_PICKER\020\030\"\370\004\n\030ComposeM" +
+      "ultiPreviewEvent\022a\n\023multi_preview_nodes\030" +
+      "\001 \003(\0132D.android_studio.ComposeMultiPrevi" +
+      "ewEvent.ComposeMultiPreviewNodeInfo\022$\n\034i" +
+      "s_compose_preview_lite_mode\030\002 \001(\010\032\322\003\n\033Co" +
+      "mposeMultiPreviewNodeInfo\022`\n\tnode_type\030\001" +
+      " \001(\0162M.android_studio.ComposeMultiPrevie" +
+      "wEvent.ComposeMultiPreviewNodeInfo.NodeT" +
+      "ype\022 \n\030anonymized_composable_id\030\002 \001(\003\022\034\n" +
+      "\024preview_childs_count\030\003 \001(\005\022\"\n\032multi_pre" +
+      "view_childs_count\030\004 \001(\005\022\036\n\026subtree_previ" +
+      "ews_count\030\005 \001(\005\022$\n\034subtree_multi_preview" +
+      "s_count\030\006 \001(\005\022#\n\033subtree_useless_nodes_c" +
+      "ount\030\007 \001(\005\022\023\n\013depth_level\030\010 \001(\005\"m\n\010NodeT" +
+      "ype\022\025\n\021UNKNOWN_NODE_TYPE\020\000\022!\n\035ROOT_COMPO" +
+      "SABLE_FUNCTION_NODE\020\001\022\025\n\021MULTIPREVIEW_NO" +
+      "DE\020\002\022\020\n\014PREVIEW_NODE\020\003\"\260\002\n\033ComposePrevie" +
+      "wLiteModeEvent\022Y\n\004type\030\001 \001(\0162K.android_s" +
+      "tudio.ComposePreviewLiteModeEvent.Compos" +
+      "ePreviewLiteModeEventType\022$\n\034is_compose_" +
+      "preview_lite_mode\030\002 \001(\010\"\217\001\n\037ComposePrevi" +
+      "ewLiteModeEventType\022\026\n\022UNKNOWN_EVENT_TYP" +
+      "E\020\000\022\023\n\017OPEN_AND_RENDER\020\001\022\034\n\030PREVIEW_LITE",
+      "_MODE_SWITCH\020\002\022!\n\035STUDIO_ESSENTIALS_MODE" +
+      "_SWITCH\020\003\"\235\013\n\023PreviewRefreshEvent\022=\n\004typ" +
+      "e\030\001 \001(\0162/.android_studio.PreviewRefreshE" +
+      "vent.PreviewType\022A\n\006result\030\002 \001(\01621.andro" +
+      "id_studio.PreviewRefreshEvent.RefreshRes" +
+      "ult\022\034\n\024in_queue_time_millis\030\003 \001(\005\022\033\n\023ref" +
+      "resh_time_millis\030\004 \001(\005\022\026\n\016previews_count" +
+      "\030\005 \001(\005\022\033\n\023previews_to_refresh\030\006 \001(\005\022P\n\017p" +
+      "review_renders\030\007 \003(\01327.android_studio.Pr" +
+      "eviewRefreshEvent.SinglePreviewRender\032\360\006" +
+      "\n\023SinglePreviewRender\022T\n\006result\030\001 \001(\0162D." +
+      "android_studio.PreviewRefreshEvent.Singl" +
+      "ePreviewRender.RenderResult\022\017\n\007inflate\030\002" +
+      " \001(\010\022\026\n\016render_quality\030\003 \001(\002\022\032\n\022render_t" +
+      "ime_millis\030\004 \001(\005\022$\n\034render_exception_sim" +
+      "ple_name\030\005 \001(\t\022m\n\027device_spec_render_inf" +
+      "o\030\006 \001(\0132L.android_studio.PreviewRefreshE" +
+      "vent.SinglePreviewRender.DeviceSpecRende" +
+      "rInfo\032\354\003\n\024DeviceSpecRenderInfo\022l\n\013expand" +
+      "_axis\030\001 \001(\0162W.android_studio.PreviewRefr" +
+      "eshEvent.SinglePreviewRender.DeviceSpecR" +
+      "enderInfo.ExpandAxis\022\033\n\023has_custom_max_s" +
+      "ize\030\002 \001(\010\022h\n\tscroll_to\030\003 \001(\0162U.android_s" +
+      "tudio.PreviewRefreshEvent.SinglePreviewR" +
+      "ender.DeviceSpecRenderInfo.ScrollTo\022\033\n\023h" +
+      "it_expand_size_cap\030\004 \001(\010\022 \n\030hit_max_imag" +
+      "e_size_limit\030\005 \001(\010\022\'\n\037unsupported_ui_too" +
+      "ling_fallback\030\006 \001(\010\"G\n\nExpandAxis\022\033\n\027EXP" +
+      "AND_AXIS_UNSPECIFIED\020\000\022\014\n\010VERTICAL\020\001\022\016\n\n" +
+      "HORIZONTAL\020\002\".\n\010ScrollTo\022\031\n\025SCROLL_TO_UN" +
+      "SPECIFIED\020\000\022\007\n\003END\020\001\":\n\014RenderResult\022\022\n\016" +
+      "UNKNOWN_RESULT\020\000\022\013\n\007SUCCESS\020\001\022\t\n\005ERROR\020\002" +
+      "\"S\n\013PreviewType\022\020\n\014UNKNOWN_TYPE\020\000\022\013\n\007COM" +
+      "POSE\020\001\022\010\n\004WEAR\020\002\022\n\n\006GLANCE\020\003\022\017\n\013CUSTOM_V" +
+      "IEW\020\004\"z\n\rRefreshResult\022\022\n\016UNKNOWN_RESULT" +
+      "\020\000\022\013\n\007SUCCESS\020\001\022\013\n\007SKIPPED\020\002\022\022\n\016USER_CAN" +
+      "CELLED\020\003\022\033\n\027AUTOMATICALLY_CANCELLED\020\004\022\n\n" +
+      "\006FAILED\020\005\"\300\001\n\022ComposeDeployEvent\022G\n\004type" +
+      "\030\001 \001(\01629.android_studio.ComposeDeployEve" +
+      "nt.ComposeDeployEventType\"a\n\026ComposeDepl" +
+      "oyEventType\022\026\n\022UNKNOWN_EVENT_TYPE\020\000\022\026\n\022D" +
+      "EPLOY_FROM_GUTTER\020\001\022\027\n\023DEPLOY_FROM_TOOLB" +
+      "AR\020\002\"\231\001\n\022ComposeSampleEvent\022G\n\004type\030\001 \001(" +
+      "\01629.android_studio.ComposeSampleEvent.Co" +
+      "mposeSampleEventType\":\n\026ComposeSampleEve" +
+      "ntType\022\026\n\022UNKNOWN_EVENT_TYPE\020\000\022\010\n\004OPEN\020\001" +
+      "\"-\n\021ImportSampleEvent\022\030\n\020import_sample_i" +
+      "d\030\001 \001(\t\"\217\002\n BuildAttributionPluginIdenti" +
+      "fier\022I\n\004type\030\001 \001(\0162;.android_studio.Buil" +
+      "dAttributionPluginIdentifier.PluginType\022" +
+      "\033\n\023plugin_display_name\030\002 \001(\t\022\031\n\021plugin_c" +
+      "lass_name\030\003 \001(\t\"h\n\nPluginType\022\020\n\014UNKNOWN" +
+      "_TYPE\020\000\022\020\n\014BUILD_SCRIPT\020\001\022\025\n\rBINARY_PLUG" +
+      "IN\020\002\032\002\010\001\022\r\n\tBUILD_SRC\020\003\022\020\n\014OTHER_PLUGIN\020" +
+      "\004\"\207\001\n\037BuildAttribuitionTaskIdentifier\022\027\n" +
+      "\017task_class_name\030\001 \001(\t\022K\n\rorigin_plugin\030" +
+      "\002 \001(\01320.android_studio.BuildAttributionP" +
+      "luginIdentifierB\002(\001\"\374\003\n\032AlwaysRunTasksAn" +
+      "alyzerData\022R\n\020always_run_tasks\030\001 \003(\01328.a" +
+      "ndroid_studio.AlwaysRunTasksAnalyzerData" +
+      ".AlwaysRunTask\032\211\003\n\rAlwaysRunTask\022X\n\006reas" +
+      "on\030\001 \001(\0162H.android_studio.AlwaysRunTasks" +
+      "AnalyzerData.AlwaysRunTask.AlwaysRunReas" +
+      "on\022Q\n\021plugin_identifier\030\002 \001(\01320.android_" +
+      "studio.BuildAttributionPluginIdentifierB" +
+      "\004\030\001(\001\022L\n\017task_identifier\030\003 \001(\0132/.android" +
+      "_studio.BuildAttribuitionTaskIdentifierB" +
+      "\002(\001\"}\n\017AlwaysRunReason\022\022\n\016UNKNOWN_REASON" +
+      "\020\000\022\036\n\032NO_OUTPUTS_WITHOUT_ACTIONS\020\001\022\033\n\027NO" +
+      "_OUTPUTS_WITH_ACTIONS\020\002\022\031\n\025UP_TO_DATE_WH" +
+      "EN_FALSE\020\003\"\225\002\n AnnotationProcessorsAnaly" +
+      "zerData\022\201\001\n%non_incremental_annotation_p" +
+      "rocessors\030\001 \003(\0132R.android_studio.Annotat" +
+      "ionProcessorsAnalyzerData.NonIncremental" +
+      "AnnotationProcessor\032m\n!NonIncrementalAnn" +
+      "otationProcessor\022\037\n\027compilation_duration" +
+      "_ms\030\001 \001(\003\022\'\n\037annotation_processor_class_" +
+      "name\030\002 \001(\t\"\240\003\n\030CriticalPathAnalyzerData\022" +
+      "!\n\031critical_path_duration_ms\030\001 \001(\003\022(\n nu" +
+      "mber_of_tasks_on_critical_path\030\002 \001(\005\022W\n\025" +
+      "plugins_critical_path\030\003 \003(\01328.android_st" +
+      "udio.CriticalPathAnalyzerData.PluginBuil" +
+      "dData\022+\n#tasks_determining_build_duratio" +
+      "n_ms\030\004 \001(\003\0222\n*number_of_tasks_determinin" +
+      "g_build_duration\030\005 \001(\005\032}\n\017PluginBuildDat" +
+      "a\022\031\n\021build_duration_ms\030\001 \001(\003\022O\n\021plugin_i" +
+      "dentifier\030\002 \001(\01320.android_studio.BuildAt" +
+      "tributionPluginIdentifierB\002(\001\"\327\007\n Projec" +
+      "tConfigurationAnalyzerData\022m\n\032project_co" +
+      "nfiguration_data\030\001 \003(\0132I.android_studio." +
+      "ProjectConfigurationAnalyzerData.Project" +
+      "ConfigurationData\022q\n\032overall_configurati" +
+      "on_data\030\002 \001(\0132I.android_studio.ProjectCo" +
       "nfigurationAnalyzerData.ProjectConfigura" +
-      "tionData\022q\n\032overall_configuration_data\030\002" +
-      " \001(\0132I.android_studio.ProjectConfigurati" +
-      "onAnalyzerData.ProjectConfigurationDataB" +
-      "\002(\001\032\220\001\n\027PluginConfigurationData\022$\n\034plugi" +
-      "n_configuration_time_ms\030\001 \001(\003\022O\n\021plugin_" +
-      "identifier\030\002 \001(\01320.android_studio.BuildA" +
-      "ttributionPluginIdentifierB\002(\001\032\262\002\n\021Confi" +
-      "gurationStep\022Y\n\004type\030\001 \001(\0162K.android_stu" +
-      "dio.ProjectConfigurationAnalyzerData.Con" +
-      "figurationStep.StepType\022\035\n\025configuration" +
-      "_time_ms\030\002 \001(\003\"\242\001\n\010StepType\022\020\n\014UNKNOWN_S" +
-      "TEP\020\000\022\035\n\031NOTIFYING_BUILD_LISTENERS\020\001\022\032\n\026" +
-      "RESOLVING_DEPENDENCIES\020\002\022\033\n\027COMPILING_BU" +
-      "ILD_SCRIPTS\020\003\022!\n\035EXECUTING_BUILD_SCRIPT_" +
-      "BLOCKS\020\004\022\t\n\005OTHER\020\005\032\210\002\n\030ProjectConfigura" +
-      "tionData\022\035\n\025configuration_time_ms\030\001 \001(\003\022" +
-      "l\n\032plugins_configuration_data\030\002 \003(\0132H.an" +
+      "tionDataB\002(\001\032\220\001\n\027PluginConfigurationData" +
+      "\022$\n\034plugin_configuration_time_ms\030\001 \001(\003\022O" +
+      "\n\021plugin_identifier\030\002 \001(\01320.android_stud" +
+      "io.BuildAttributionPluginIdentifierB\002(\001\032" +
+      "\262\002\n\021ConfigurationStep\022Y\n\004type\030\001 \001(\0162K.an" +
       "droid_studio.ProjectConfigurationAnalyze" +
-      "rData.PluginConfigurationData\022_\n\023configu" +
-      "ration_steps\030\003 \003(\0132B.android_studio.Proj" +
-      "ectConfigurationAnalyzerData.Configurati" +
-      "onStep\"\344\002\n$TasksConfigurationIssuesAnaly" +
-      "zerData\022n\n\031tasks_sharing_output_data\030\001 \003" +
-      "(\0132K.android_studio.TasksConfigurationIs" +
-      "suesAnalyzerData.TasksSharingOutputData\032" +
-      "\313\001\n\026TasksSharingOutputData\022b\n$plugins_cr" +
-      "eated_sharing_output_tasks\030\001 \003(\01320.andro" +
-      "id_studio.BuildAttributionPluginIdentifi" +
-      "erB\002\030\001\022M\n\024tasks_sharing_output\030\002 \003(\0132/.a" +
-      "ndroid_studio.BuildAttribuitionTaskIdent" +
-      "ifier\"\376\003\n#ConfigurationCacheCompatibilit" +
-      "yData\022c\n\023compatibility_state\030\001 \001(\0162F.and" +
-      "roid_studio.ConfigurationCacheCompatibil" +
-      "ityData.CompatibilityState\022N\n\024incompatib" +
-      "le_plugins\030\002 \003(\01320.android_studio.BuildA" +
-      "ttributionPluginIdentifier\"\241\002\n\022Compatibi" +
-      "lityState\022\021\n\rUNKNOWN_STATE\020\000\022\026\n\022AGP_NOT_" +
-      "COMPATIBLE\020\001\022%\n!AGP_DOES_NOT_PROVIDE_PLU" +
-      "GINS_DATA\020\002\022!\n\035INCOMPATIBLE_PLUGINS_DETE" +
-      "CTED\020\003\022%\n!INCOMPATIBLE_PLUGINS_NOT_DETEC" +
-      "TED\020\004\022!\n\035CONFIGURATION_CACHE_TURNED_ON\020\005" +
-      "\022(\n$CONFIGURATION_CACHE_TRIAL_FLOW_BUILD" +
-      "\020\006\022\"\n\036CONFIGURATION_CACHE_TURNED_OFF\020\007\"\335" +
-      "\002\n\021JetifierUsageData\022R\n\024jetifier_usage_s" +
-      "tate\030\001 \001(\01624.android_studio.JetifierUsag" +
-      "eData.JetifierUsageState\022,\n$number_of_li" +
-      "braries_require_jetifier\030\002 \001(\005\022!\n\031check_" +
-      "jetifier_task_build\030\003 \001(\010\"\242\001\n\022JetifierUs" +
-      "ageState\022\021\n\rUNKNOWN_STATE\020\000\022\025\n\021JETIFIER_" +
-      "NOT_USED\020\001\022 \n\034JETIFIER_USED_CHECK_REQUIR" +
-      "ED\020\002\022\033\n\027JETIFIER_CAN_BE_REMOVED\020\003\022#\n\037JET" +
-      "IFIER_REQUIRED_FOR_LIBRARIES\020\004\"\207\005\n\032Build" +
-      "DownloadsAnalysisData\022P\n\014repositories\030\001 " +
-      "\003(\0132:.android_studio.BuildDownloadsAnaly" +
-      "sisData.RepositoryStats\032\226\004\n\017RepositorySt" +
-      "ats\022b\n\017repository_type\030\001 \001(\0162I.android_s" +
-      "tudio.BuildDownloadsAnalysisData.Reposit" +
-      "oryStats.RepositoryType\022\036\n\026success_reque" +
-      "sts_count\030\002 \001(\005\022&\n\036success_requests_tota" +
-      "l_time_ms\030\003 \001(\003\022/\n\'success_requests_tota" +
-      "l_bytes_downloaded\030\004 \001(\003\022\035\n\025failed_reque" +
-      "sts_count\030\005 \001(\005\022%\n\035failed_requests_total" +
-      "_time_ms\030\006 \001(\003\022.\n&failed_requests_total_" +
-      "bytes_downloaded\030\007 \001(\003\022\035\n\025missed_request" +
-      "s_count\030\010 \001(\005\022%\n\035missed_requests_total_t" +
-      "ime_ms\030\t \001(\003\"j\n\016RepositoryType\022\026\n\022UNKNOW" +
-      "N_REPOSITORY\020\000\022\n\n\006GOOGLE\020\001\022\021\n\rMAVEN_CENT" +
-      "RAL\020\002\022\013\n\007JCENTER\020\003\022\024\n\020OTHER_REPOSITORY\020\004" +
-      "\"\247\002\n\026TaskCategoryIssuesData\022U\n\017reported_" +
-      "issues\030\001 \003(\01628.android_studio.TaskCatego" +
-      "ryIssuesData.TaskCategoryIssueB\002\020\001\"\265\001\n\021T" +
-      "askCategoryIssue\022\021\n\rUNKNOWN_ISSUE\020\000\022\036\n\032N" +
-      "ON_FINAL_RES_IDS_DISABLED\020\001\022#\n\037NON_TRANS" +
-      "ITIVE_R_CLASS_DISABLED\020\002\022\037\n\033RESOURCE_VAL" +
-      "IDATION_ENABLED\020\003\022\'\n#MINIFICATION_ENABLE" +
-      "D_IN_DEBUG_BUILD\020\004\"\346\006\n\035BuildAttributionA" +
-      "nalyzersData\022\033\n\023total_build_time_ms\030\001 \001(" +
-      "\003\022V\n\036always_run_tasks_analyzer_data\030\002 \001(" +
-      "\0132*.android_studio.AlwaysRunTasksAnalyze" +
-      "rDataB\002(\001\022a\n#annotation_processors_analy" +
-      "zer_data\030\003 \001(\01320.android_studio.Annotati" +
-      "onProcessorsAnalyzerDataB\002(\001\022Q\n\033critical" +
-      "_path_analyzer_data\030\004 \001(\0132(.android_stud" +
-      "io.CriticalPathAnalyzerDataB\002(\001\022a\n#proje" +
-      "ct_configuration_analyzer_data\030\005 \001(\01320.a" +
-      "ndroid_studio.ProjectConfigurationAnalyz" +
-      "erDataB\002(\001\022j\n(tasks_configuration_issues" +
-      "_analyzer_data\030\006 \001(\01324.android_studio.Ta" +
-      "sksConfigurationIssuesAnalyzerDataB\002(\001\022g" +
-      "\n&configuration_cache_compatibility_data" +
-      "\030\007 \001(\01323.android_studio.ConfigurationCac" +
-      "heCompatibilityDataB\002(\001\022B\n\023jetifier_usag" +
-      "e_data\030\010 \001(\0132!.android_studio.JetifierUs" +
-      "ageDataB\002(\001\022O\n\027downloads_analysis_data\030\t" +
-      " \001(\0132*.android_studio.BuildDownloadsAnal" +
-      "ysisDataB\002(\001\022M\n\031task_category_issues_dat" +
-      "a\030\n \001(\0132&.android_studio.TaskCategoryIss" +
-      "uesDataB\002(\001\"\316\001\n BuildAttributionPerforma" +
-      "nceStats\022\'\n\037post_build_analysis_duration" +
-      "_ms\030\001 \001(\003\022\037\n\027ui_creation_duration_ms\030\002 \001" +
-      "(\003\0223\n+tooling_api_build_finished_event_l" +
-      "atency_ms\030\003 \001(\003\022+\n#number_of_generated_p" +
-      "artial_results\030\004 \001(\005\"\227\005\n\025BuildAttributio" +
-      "nStats\022[\n build_attribution_analyzers_da" +
-      "ta\030\001 \001(\0132-.android_studio.BuildAttributi" +
-      "onAnalyzersDataB\002(\001\022a\n#build_attribution" +
-      "_performance_stats\030\002 \001(\01320.android_studi" +
-      "o.BuildAttributionPerformanceStatsB\002(\001\022+" +
-      "\n#build_attribution_report_session_id\030\003 " +
-      "\001(\t\022X\n\025build_analysis_status\030\004 \001(\01629.and" +
-      "roid_studio.BuildAttributionStats.BuildA" +
-      "nalysisStatus\022C\n\nbuild_type\030\005 \001(\0162/.andr" +
-      "oid_studio.BuildAttributionStats.BuildTy" +
-      "pe\"v\n\023BuildAnalysisStatus\022\022\n\016UNKNOWN_STA" +
-      "TUS\020\000\022\013\n\007SUCCESS\020\001\022\021\n\rBUILD_FAILURE\020\002\022\024\n" +
-      "\020ANALYSIS_FAILURE\020\003\022\025\n\021ANALYSIS_CANCELED" +
-      "\020\004\"z\n\tBuildType\022\026\n\022UNKNOWN_BUILD_TYPE\020\000\022" +
-      "\021\n\rREGULAR_BUILD\020\001\022(\n$CONFIGURATION_CACH" +
-      "E_TRIAL_FLOW_BUILD\020\002\022\030\n\024CHECK_JETIFIER_B" +
-      "UILD\020\003\"\330\036\n\027BuildAttributionUiEvent\022E\n\nev" +
-      "ent_type\030\001 \001(\01621.android_studio.BuildAtt" +
-      "ributionUiEvent.EventType\022F\n\014current_pag" +
-      "e\030\002 \001(\0132,.android_studio.BuildAttributio" +
-      "nUiEvent.PageB\002(\001\022E\n\013target_page\030\003 \001(\0132," +
-      ".android_studio.BuildAttributionUiEvent." +
-      "PageB\002(\001\022+\n#build_attribution_report_ses" +
-      "sion_id\030\004 \001(\t\022O\n\013link_target\030\005 \001(\0162:.and" +
-      "roid_studio.BuildAttributionUiEvent.Outg" +
-      "oingLinkTarget\022K\n\017applied_filters\030\006 \003(\0162" +
-      "2.android_studio.BuildAttributionUiEvent" +
-      ".FilterItem\022 \n\030event_processing_time_ms\030" +
-      "\007 \001(\003\022\r\n\005width\030\010 \001(\003\022\016\n\006height\030\t \001(\003\032\307\t\n" +
-      "\004Page\022H\n\tpage_type\030\001 \001(\01625.android_studi" +
-      "o.BuildAttributionUiEvent.Page.PageType\022" +
-      "\030\n\020page_entry_index\030\002 \001(\005\"\332\010\n\010PageType\022\020" +
-      "\n\014UNKNOWN_PAGE\020\000\022\021\n\rBUILD_SUMMARY\020\001\022\034\n\030C" +
-      "RITICAL_PATH_TASKS_ROOT\020\002\022\033\n\027CRITICAL_PA" +
-      "TH_TASK_PAGE\020\003\022\020\n\014PLUGINS_ROOT\020\004\022\017\n\013PLUG" +
-      "IN_PAGE\020\005\022#\n\037PLUGIN_CRITICAL_PATH_TASKS_" +
-      "ROOT\020\006\022\"\n\036PLUGIN_CRITICAL_PATH_TASK_PAGE" +
-      "\020\007\022 \n\034PLUGIN_TASK_SETUP_ISSUE_ROOT\020\010\022 \n\034" +
-      "PLUGIN_TASK_SETUP_ISSUE_PAGE\020\t\022 \n\034PLUGIN" +
-      "_ALWAYS_RUN_ISSUE_ROOT\020\n\022%\n!PLUGIN_ALWAY" +
-      "S_RUN_NO_OUTPUTS_PAGE\020\013\022.\n*PLUGIN_ALWAYS" +
-      "_RUN_UP_TO_DATE_OVERRIDE_PAGE\020\014\022\031\n\025TASK_" +
-      "SETUP_ISSUE_ROOT\020\r\022\031\n\025TASK_SETUP_ISSUE_P" +
-      "AGE\020\016\022\031\n\025ALWAYS_RUN_ISSUE_ROOT\020\017\022\036\n\032ALWA" +
-      "YS_RUN_NO_OUTPUTS_PAGE\020\020\022\'\n#ALWAYS_RUN_U" +
-      "P_TO_DATE_OVERRIDE_PAGE\020\021\022\036\n\032ANNOTATION_" +
-      "PROCESSORS_ROOT\020\022\022\035\n\031ANNOTATION_PROCESSO" +
-      "R_PAGE\020\023\022\033\n\027CONFIGURATION_TIME_ROOT\020\024\022\036\n" +
-      "\032CONFIGURATION_TIME_PROJECT\020\025\022\035\n\031CONFIGU" +
-      "RATION_TIME_PLUGIN\020\026\022\030\n\024PLUGIN_WARNINGS_" +
-      "ROOT\020\027\022\021\n\rWARNINGS_ROOT\020\030\022\030\n\024PLUGIN_TASK" +
-      "_WARNINGS\020\031\022\034\n\030CONFIGURATION_CACHE_ROOT\020" +
-      "\032\022&\n\"CONFIGURATION_CACHE_PLUGIN_WARNING\020" +
-      "\033\022\032\n\026JETIFIER_USAGE_WARNING\020\034\022\022\n\016DOWNLOA" +
-      "DS_INFO\020\035\022\026\n\022TASK_CATEGORY_PAGE\020\036\022*\n&TAS" +
-      "K_CATEGORY_CRITICAL_PATH_TASKS_ROOT\020\037\022)\n" +
-      "%TASK_CATEGORY_CRITICAL_PATH_TASK_PAGE\020 " +
-      "\022\036\n\032TASK_CATEGORY_WARNING_ROOT\020!\022!\n\035WIND" +
-      "OWS_DEFENDER_WARNING_PAGE\020\"\022!\n\035WINDOWS_D" +
-      "EFENDER_NOTIFICATION\020#\"\236\n\n\tEventType\022\020\n\014" +
-      "UNKNOWN_TYPE\020\000\022\017\n\013TAB_CREATED\020\001\022\035\n\031TAB_O" +
-      "PENED_WITH_TAB_CLICK\020\002\022%\n!TAB_OPENED_WIT" +
-      "H_BUILD_OUTPUT_LINK\020\003\022\016\n\nTAB_CLOSED\020\004\022\016\n" +
-      "\nTAB_HIDDEN\020\005\022\024\n\020CONTENT_REPLACED\020\006\022\025\n\021H" +
-      "ELP_LINK_CLICKED\020\007\022\032\n\026PAGE_CHANGE_TREE_C" +
-      "LICK\020\010\022\035\n\031PAGE_CHANGE_TREE_KEYBOARD\020\t\022\032\n" +
-      "\026PAGE_CHANGE_LINK_CLICK\020\n\022 \n\034GENERATE_RE" +
-      "PORT_LINK_CLICKED\020\013\022#\n\037REPORT_DIALOG_TEX" +
-      "T_COPY_CLICKED\020\014\022\030\n\024REPORT_DIALOG_CLOSED" +
-      "\020\r\022\026\n\022USAGE_SESSION_OVER\020\016\022\036\n\032TAB_OPENED" +
-      "_WITH_WNA_BUTTON\020\017\022\034\n\030DATA_VIEW_COMBO_SE" +
-      "LECTED\020\020\022\024\n\020GROUPING_CHANGED\020\021\022\'\n#OPEN_M" +
-      "EMORY_SETTINGS_BUTTON_CLICKED\020\022\022\022\n\016FILTE" +
-      "R_APPLIED\020\023\022(\n$CONFIGURE_GC_WARNING_SUSP" +
-      "END_CLICKED\020\024\022\036\n\032UPGRADE_AGP_BUTTON_CLIC" +
-      "KED\020\025\0220\n,RERUN_BUILD_WITH_CONFIGURATION_" +
-      "CACHE_CLICKED\020\026\022:\n6TURN_ON_CONFIGURATION" +
-      "_CACHE_IN_PROPERTIES_LINK_CLICKED\020\027\022 \n\034U" +
-      "PDATE_PLUGIN_BUTTON_CLICKED\020\030\022#\n\037RUN_CHE" +
-      "CK_JETIFIER_TASK_CLICKED\020\031\022$\n REMOVE_JET" +
-      "IFIER_PROPERTY_CLICKED\020\032\022$\n FIND_LIBRARY" +
-      "_DECLARATION_CLICKED\020\033\022\035\n\031TOOL_WINDOW_BA" +
-      "LLOON_SHOWN\020\034\022,\n(TOOL_WINDOW_BALLOON_DET" +
-      "AILS_LINK_CLICKED\020\035\0224\n0TOOL_WINDOW_BALLO" +
-      "ON_DONT_SHOW_AGAIN_LINK_CLICKED\020\036\0221\n-MIG" +
-      "RATE_NON_TRANSITIVE_R_CLASS_ACTION_CLICK" +
-      "ED\020\037\022\032\n\026TAB_OPENED_WITH_ACTION\020 \022%\n!DEFE" +
-      "NDER_WARNING_SUPPRESS_CLICKED\020!\022)\n%DEFEN" +
-      "DER_WARNING_AUTO_EXCLUDE_SUCCESS\020\"\022)\n%DE" +
-      "FENDER_WARNING_AUTO_EXCLUDE_FAILURE\020#\022.\n" +
-      "*DEFENDER_WARNING_SUPPRESS_GLOBALLY_CLIC" +
-      "KED\020$\0220\n,DEFENDER_WARNING_MANUAL_INSTRUC" +
-      "TIONS_CLICKED\020%\"\332\003\n\022OutgoingLinkTarget\022 " +
-      "\n\034UNKNOWN_OUTGOING_LINK_TARGET\020\000\022\026\n\022CRIT" +
-      "ICAL_PATH_HELP\020\001\022&\n\"DUPLICATE_OUTPUT_FOL" +
-      "DER_ISSUE_HELP\020\002\022\"\n\036NO_OUTPUTS_DECLARED_" +
-      "ISSUE_HELP\020\003\022&\n\"UP_TO_DATE_EQUALS_FALSE_" +
-      "ISSUE_HELP\020\004\022.\n*NON_INCREMENTAL_ANNOTATI" +
-      "ON_PROCESSORS_HELP\020\005\022%\n!OPTIMIZE_CONFIGU" +
-      "RATION_PHASE_HELP\020\006\022\020\n\014CONFIGURE_GC\020\007\022\031\n" +
-      "\025CONFIGURATION_CACHING\020\010\022\026\n\022JETIFIER_MIG" +
-      "RATION\020\t\022\022\n\016DOWNLOADS_INFO\020\n\022\030\n\024RENDERSC" +
-      "RIPT_MIGRATE\020\013\022\r\n\tAIDL_INFO\020\014\022\032\n\026NON_TRA" +
-      "NSITIVE_R_CLASS\020\r\022!\n\035WINDOWS_DEFENDER_IN" +
-      "STRUCTIONS\020\016\"\222\003\n\nFilterItem\022\027\n\023UNKNOWN_F" +
-      "ILTER_ITEM\020\000\022\035\n\031SHOW_ANDROID_PLUGIN_TASK" +
-      "S\020\001\022\032\n\026SHOW_THIRD_PARTY_TASKS\020\002\022$\n SHOW_" +
-      "PROJECT_CUSTOMIZATION_TASKS\020\003\022!\n\035SHOW_AL" +
-      "WAYS_RUN_TASK_WARNINGS\020\004\022\"\n\036SHOW_TASK_SE" +
-      "TUP_ISSUE_WARNINGS\020\005\022&\n\"SHOW_ANNOTATION_" +
-      "PROCESSOR_WARNINGS\020\006\022%\n!SHOW_CONFIGURATI" +
-      "ON_CACHE_WARNINGS\020\t\022 \n\034SHOW_JETIFIER_USA" +
-      "GE_WARNINGS\020\n\0221\n-SHOW_WARNINGS_FOR_TASK_" +
-      "NOT_FROM_CRITICAL_PATH\020\007\022\037\n\033SHOW_TASKS_W" +
-      "ITHOUT_WARNINGS\020\010\"\312\027\n\rVsPluginEvent\022=\n\004t" +
-      "ype\030\001 \001(\0162/.android_studio.VsPluginEvent" +
-      ".VsPluginEventType\022A\n\013build_event\030\002 \001(\0132" +
-      "(.android_studio.VsPluginEvent.BuildEven" +
-      "tB\002(\001\022A\n\013debug_event\030\003 \001(\0132(.android_stu" +
-      "dio.VsPluginEvent.DebugEventB\002(\001\032\344\020\n\nBui" +
-      "ldEvent\022\025\n\rbuild_session\030\001 \001(\t\022\027\n\017msbuil" +
-      "d_version\030\002 \001(\t\022G\n\010platform\030\003 \001(\01625.andr" +
-      "oid_studio.DeviceInfo.ApplicationBinaryI" +
-      "nterface\022\023\n\013ndk_version\030\004 \001(\t\022\026\n\016is_debu" +
-      "g_build\030\005 \001(\010\022\023\n\013duration_ms\030\006 \001(\003\022\035\n\025is" +
-      "_using_incredibuild\030\007 \001(\010\022\034\n\024msbuild_pro" +
-      "ject_path\030\014 \001(\t\022E\n\004type\030\010 \001(\01627.android_" +
-      "studio.VsPluginEvent.BuildEvent.BuildEve" +
-      "ntType\022[\n\023build_complete_info\030\t \001(\0132:.an" +
-      "droid_studio.VsPluginEvent.BuildEvent.Bu" +
-      "ildCompleteInfoB\002(\001\022_\n\025compile_complete_" +
-      "info\030\n \001(\0132<.android_studio.VsPluginEven" +
-      "t.BuildEvent.CompileCompleteInfoB\002(\001\022Y\n\022" +
-      "link_complete_info\030\013 \001(\01329.android_studi" +
-      "o.VsPluginEvent.BuildEvent.LinkCompleteI" +
-      "nfoB\002(\001\022Y\n\024native_build_backend\030\r \001(\0162;." +
-      "android_studio.VsPluginEvent.BuildEvent." +
-      "NativeBuildBackend\032b\n\021BuildCompleteInfo\022" +
-      "\021\n\tsucceeded\030\001 \001(\010\022\033\n\023c_source_file_coun" +
-      "t\030\003 \001(\005\022\035\n\025cpp_source_file_count\030\004 \001(\005\032\356" +
-      "\002\n\023CompileCompleteInfo\022N\n\016language_level" +
-      "\030\001 \001(\01626.android_studio.VsPluginEvent.Bu" +
-      "ildEvent.LanguageLevel\022\031\n\021source_file_co" +
-      "unt\030\002 \001(\005\022k\n\022all_languge_levels\030\003 \003(\0132O." +
-      "android_studio.VsPluginEvent.BuildEvent." +
-      "CompileCompleteInfo.LanguageLevelBatch\032\177" +
-      "\n\022LanguageLevelBatch\022N\n\016language_level\030\001" +
-      " \001(\01626.android_studio.VsPluginEvent.Buil" +
-      "dEvent.LanguageLevel\022\031\n\021source_file_coun" +
-      "t\030\002 \001(\005\032\324\003\n\020LinkCompleteInfo\022j\n\024library_" +
-      "dependencies\030\001 \003(\0162L.android_studio.VsPl" +
-      "uginEvent.BuildEvent.LinkCompleteInfo.We" +
-      "llKnownLibraries\"\323\002\n\022WellKnownLibraries\022" +
-      "$\n UNSPECIFIED_WELL_KNOWN_LIBRARIES\020\000\022\t\n" +
-      "\005ANGLE\020\001\022\r\n\tBORINGSSL\020\002\022\020\n\014CARTOGRAPHER\020" +
-      "\003\022\013\n\007COCOS2D\020\004\022\014\n\010DAYDREAM\020\005\022\016\n\nFLATBUFF" +
-      "ER\020\006\022\014\n\010FREEGLUT\020\007\022\013\n\007GAMESDK\020\010\022\017\n\013GAUSS" +
-      "IANLIB\020\t\022\010\n\004OGRE\020\n\022\n\n\006OPENCV\020\013\022\n\n\006OPENVR" +
-      "\020\014\022\013\n\007OPEN_GL\020\r\022\014\n\010OPEN_SSL\020\016\022\007\n\003QT5\020\017\022\010" +
-      "\n\004SDL2\020\020\022\010\n\004SDL3\020\021\022\013\n\007SHADERC\020\022\022\n\n\006SQLIT" +
-      "E\020\023\022\t\n\005UNITY\020\024\022\n\n\006UNREAL\020\025\022\n\n\006VULKAN\020\026\"\204" +
-      "\001\n\016BuildEventType\022 \n\034UNSPECIFIED_BUILD_E" +
-      "VENT_TYPE\020\000\022\022\n\016BUILD_COMPLETE\020\001\022\024\n\020COMPI" +
-      "LE_COMPLETE\020\002\022\021\n\rLINK_COMPLETE\020\003\022\023\n\017GRAD" +
-      "LE_COMPLETE\020\004\"\367\001\n\rLanguageLevel\022\036\n\032UNSPE" +
-      "CIFIED_LANGUAGE_LEVEL\020\000\022\007\n\003C89\020\001\022\t\n\005GNU8" +
-      "9\020\002\022\t\n\005CPP98\020\003\022\013\n\007GNUPP98\020\004\022\007\n\003C99\020\005\022\t\n\005" +
-      "GNU99\020\006\022\007\n\003C11\020\007\022\t\n\005GNU11\020\010\022\t\n\005CPP11\020\t\022\013" +
-      "\n\007GNUPP11\020\n\022\t\n\005CPP14\020\013\022\013\n\007GNUPP14\020\014\022\007\n\003C" +
-      "17\020\r\022\t\n\005GNU17\020\016\022\t\n\005CPP17\020\017\022\013\n\007GNUPP17\020\020\022" +
-      "\t\n\005CPP20\020\021\022\013\n\007GNUPP20\020\022\"v\n\022NativeBuildBa" +
-      "ckend\022$\n UNSPECIFIED_NATIVE_BUILD_BACKEN" +
-      "D\020\000\022\024\n\020ORIGINAL_MSBUILD\020\001\022\031\n\025MULTITOOLTA" +
-      "SK_MSBUILD\020\002\022\t\n\005NINJA\020\003\032\273\004\n\nDebugEvent\022\017" +
-      "\n\007session\030\001 \001(\t\022\022\n\nvs_version\030\002 \001(\t\022G\n\010p" +
-      "latform\030\003 \001(\01625.android_studio.DeviceInf" +
-      "o.ApplicationBinaryInterface\022\031\n\021is_using" +
-      "_emulator\030\004 \001(\010\022\026\n\016is_debug_build\030\005 \001(\010\022" +
-      "\023\n\013duration_ms\030\006 \001(\003\022E\n\004type\030\007 \001(\01627.and" +
-      "roid_studio.VsPluginEvent.DebugEvent.Deb" +
-      "ugEventType\"\257\002\n\016DebugEventType\022 \n\034UNSPEC" +
-      "IFIED_DEBUG_EVENT_TYPE\020\000\022\033\n\027START_WITHOU" +
-      "T_DEBUGGING\020\001\022\030\n\024START_WITH_DEBUGGING\020\002\022" +
-      "\n\n\006CANCEL\020\003\022\023\n\017DEVICE_ATTACHED\020\004\022\022\n\016ADD_" +
-      "BREAKPOINT\020\005\022\025\n\021REMOVE_BREAKPOINT\020\006\022\022\n\016H" +
-      "IT_BREAKPOINT\020\007\022\r\n\tSTEP_OVER\020\010\022\r\n\tSTEP_I" +
-      "NTO\020\t\022\014\n\010STEP_OUT\020\n\022\013\n\007SUSPEND\020\013\022\010\n\004STOP" +
-      "\020\014\022\014\n\010CONTINUE\020\r\022\023\n\017EXECUTE_COMMAND\020\016\"O\n" +
-      "\021VsPluginEventType\022$\n UNSPECIFIED_VS_PLU" +
-      "GIN_EVENT_TYPE\020\000\022\t\n\005BUILD\020\001\022\t\n\005DEBUG\020\002\"7" +
-      "\n\022McpEnablementEvent\022\020\n\010mcp_name\030\001 \001(\t\022\017" +
-      "\n\007enabled\030\002 \001(\010\"\324\002\n\025RollbackToolCallEven" +
-      "t\022F\n\007outcome\030\001 \001(\01625.android_studio.Roll" +
-      "backToolCallEvent.RollbackOutcome\022K\n\016fai" +
-      "lure_reason\030\003 \001(\01623.android_studio.Rollb" +
-      "ackToolCallEvent.FailureReason\"N\n\017Rollba" +
-      "ckOutcome\022\023\n\017UNKNOWN_OUTCOME\020\000\022\013\n\007SUCCES" +
-      "S\020\001\022\r\n\tCANCELLED\020\002\022\n\n\006FAILED\020\003\"V\n\rFailur" +
-      "eReason\022\032\n\026UNKNOWN_FAILURE_REASON\020\000\022\023\n\017L" +
-      "ABEL_NOT_FOUND\020\001\022\024\n\020REFLECTION_ERROR\020\002\"\211" +
-      "\007\n\017RenderToolEvent\022\022\n\nis_success\030\001 \001(\010\022A" +
-      "\n\014render_error\030\002 \001(\0162+.android_studio.Re" +
-      "nderToolEvent.RenderError\022 \n\030is_compilat" +
-      "ion_requested\030\003 \001(\010\022#\n\033is_layout_scanner" +
-      "_requested\030\004 \001(\010\022\030\n\020show_decorations\030\005 \001" +
-      "(\010\022\037\n\027compilation_duration_ms\030\006 \001(\003\022\030\n\020t" +
-      "otal_latency_ms\030\007 \001(\003\022\034\n\024has_previous_ve" +
-      "rsion\030\010 \001(\010\022\036\n\026pixel_delta_percentage\030\t " +
-      "\001(\002\022\037\n\027primary_exception_class\030\n \001(\t\022\035\n\025" +
-      "missing_classes_count\030\013 \001(\005\022\034\n\024broken_cl" +
-      "asses_count\030\014 \001(\005\022?\n\ttool_type\030\r \001(\0162(.a" +
-      "ndroid_studio.RenderToolEvent.ToolTypeB\002" +
-      "\030\001\"\302\002\n\013RenderError\022\030\n\024UNKNOWN_RENDER_ERR" +
-      "OR\020\000\022\030\n\024ERROR_FILE_NOT_FOUND\020\001\022\037\n\033ERROR_" +
-      "BLOCKED_BY_AI_EXCLUDE\020\002\022\032\n\026ERROR_MODULE_" +
-      "NOT_FOUND\020\003\022\035\n\031ERROR_COMPONENT_NOT_FOUND" +
-      "\020\004\022\034\n\030ERROR_COMPILATION_FAILED\020\005\022\027\n\023ERRO" +
-      "R_RENDER_FAILED\020\006\022\024\n\020ERROR_UNEXPECTED\020\007\022" +
-      "!\n\035ERROR_MISSING_COMPOSE_TOOLING\020\010\022\030\n\024ER" +
-      "ROR_BROKEN_CLASSES\020\t\022\031\n\025ERROR_MISSING_CL" +
-      "ASSES\020\n\"a\n\010ToolType\022\025\n\021UNKNOWN_TOOL_TYPE" +
-      "\020\000\022\032\n\026RENDER_COMPOSE_PREVIEW\020\001\022\"\n\036SHOW_I" +
-      "N_MEMORY_COMPOSE_PREVIEW\020\002\"\354\001\n\037InMemoryC" +
-      "omposePreviewToolEvent\022\022\n\nis_success\030\001 \001" +
-      "(\010\022A\n\014render_error\030\002 \001(\0162+.android_studi" +
-      "o.RenderToolEvent.RenderError\022\037\n\027compila" +
-      "tion_duration_ms\030\003 \001(\003\022\030\n\020total_latency_" +
-      "ms\030\004 \001(\003\0227\n\016preview_events\030\005 \003(\0132\037.andro",
-      "id_studio.RenderToolEvent\"\263\001\n\025RenderDiff" +
-      "ViewerEvent\022A\n\tview_mode\030\001 \001(\0162..android" +
-      "_studio.RenderDiffViewerEvent.ViewMode\"W" +
-      "\n\010ViewMode\022\025\n\021UNKNOWN_VIEW_MODE\020\000\022\007\n\003NEW" +
-      "\020\001\022\014\n\010PREVIOUS\020\002\022\016\n\nSPLIT_VIEW\020\003\022\r\n\tDIFF" +
-      "_VIEW\020\004\"\3205\n\022AppInspectionEvent\0225\n\004type\030\001" +
-      " \001(\0162\'.android_studio.AppInspectionEvent" +
-      ".Type\022a\n\030database_inspector_event\030\002 \001(\0132" +
-      "9.android_studio.AppInspectionEvent.Data" +
-      "baseInspectorEventB\002(\001H\000\022h\n\034work_manager" +
-      "_inspector_event\030\003 \001(\0132<.android_studio." +
-      "AppInspectionEvent.WorkManagerInspectorE" +
-      "ventB\002(\001H\000\022_\n\027network_inspector_event\030\004 " +
-      "\001(\01328.android_studio.AppInspectionEvent." +
-      "NetworkInspectorEventB\002(\001H\000\022n\n\037backgroun" +
-      "d_task_inspector_event\030\005 \001(\0132?.android_s" +
-      "tudio.AppInspectionEvent.BackgroundTaskI" +
-      "nspectorEventB\002(\001H\000\022@\n\nerror_kind\030e \001(\0162" +
-      ",.android_studio.AppInspectionEvent.Erro" +
-      "rKind\022X\n\024environment_metadata\030f \001(\01326.an" +
-      "droid_studio.AppInspectionEvent.Environm" +
-      "entMetadataB\002(\001\032A\n\023EnvironmentMetadata\022\025" +
-      "\n\rnum_processes\030\001 \001(\r\022\023\n\013num_devices\030\002 \001" +
-      "(\r\032\335\027\n\026DatabaseInspectorEvent\022L\n\004type\030\001 " +
-      "\001(\0162>.android_studio.AppInspectionEvent." +
-      "DatabaseInspectorEvent.Type\022W\n\nerror_kin" +
-      "d\030\002 \001(\0162C.android_studio.AppInspectionEv" +
-      "ent.DatabaseInspectorEvent.ErrorKind\022Y\n\013" +
-      "target_type\030\003 \001(\0162D.android_studio.AppIn" +
-      "spectionEvent.DatabaseInspectorEvent.Tar" +
-      "getType\022e\n\021statement_context\030\004 \001(\0162J.and" +
-      "roid_studio.AppInspectionEvent.DatabaseI" +
-      "nspectorEvent.StatementContext\022\035\n\025live_u" +
-      "pdating_enabled\030\005 \001(\010\022g\n\022connectivity_st" +
-      "ate\030\006 \001(\0162K.android_studio.AppInspection" +
-      "Event.DatabaseInspectorEvent.Connectivit" +
-      "yState\022p\n\025offline_mode_metadata\030\007 \001(\0132M." +
-      "android_studio.AppInspectionEvent.Databa" +
-      "seInspectorEvent.OfflineModeMetadataB\002(\001" +
-      "\022y\n\032export_dialog_opened_event\030\010 \001(\0132Q.a" +
-      "ndroid_studio.AppInspectionEvent.Databas" +
-      "eInspectorEvent.ExportDialogOpenedEventB" +
-      "\002(\001\022{\n\026export_completed_event\030\t \001(\0132W.an" +
-      "droid_studio.AppInspectionEvent.Database" +
-      "InspectorEvent.ExportOperationCompletedE" +
-      "ventB\002(\001\032X\n\023OfflineModeMetadata\022\036\n\026total" +
-      "_download_time_ms\030\001 \001(\005\022!\n\031total_downloa" +
-      "d_size_bytes\030\002 \001(\003\032\242\002\n\027ExportDialogOpene" +
-      "dEvent\022h\n\006origin\030\001 \001(\0162X.android_studio." +
-      "AppInspectionEvent.DatabaseInspectorEven" +
-      "t.ExportDialogOpenedEvent.Origin\"\234\001\n\006Ori" +
-      "gin\022\022\n\016UNKNOWN_ORIGIN\020\000\022\034\n\030SCHEMA_TREE_C" +
-      "ONTEXT_MENU\020\001\022\035\n\031SCHEMA_TREE_EXPORT_BUTT" +
-      "ON\020\002\022\037\n\033QUERY_RESULTS_EXPORT_BUTTON\020\003\022 \n" +
-      "\034TABLE_CONTENTS_EXPORT_BUTTON\020\004\032\326\007\n\035Expo" +
-      "rtOperationCompletedEvent\022n\n\006source\030\001 \001(" +
-      "\0162^.android_studio.AppInspectionEvent.Da" +
-      "tabaseInspectorEvent.ExportOperationComp" +
-      "letedEvent.Source\022{\n\rsource_format\030\002 \001(\016" +
-      "2d.android_studio.AppInspectionEvent.Dat" +
-      "abaseInspectorEvent.ExportOperationCompl" +
-      "etedEvent.SourceFormat\022x\n\013destination\030\003 " +
-      "\001(\0162c.android_studio.AppInspectionEvent." +
-      "DatabaseInspectorEvent.ExportOperationCo" +
-      "mpletedEvent.Destination\022\032\n\022export_durat" +
-      "ion_ms\030\004 \001(\005\022p\n\007outcome\030\005 \001(\0162_.android_" +
-      "studio.AppInspectionEvent.DatabaseInspec" +
-      "torEvent.ExportOperationCompletedEvent.O" +
-      "utcome\"U\n\006Source\022\022\n\016UNKNOWN_SOURCE\020\000\022\023\n\017" +
-      "DATABASE_SOURCE\020\001\022\020\n\014TABLE_SOURCE\020\002\022\020\n\014Q" +
-      "UERY_SOURCE\020\003\"P\n\014SourceFormat\022\031\n\025UNKNOWN" +
-      "_SOURCE_FORMAT\020\000\022\017\n\013FILE_FORMAT\020\001\022\024\n\020IN_" +
-      "MEMORY_FORMAT\020\002\"d\n\013Destination\022\027\n\023UNKNOW" +
-      "N_DESTINATION\020\000\022\022\n\016DB_DESTINATION\020\001\022\023\n\017S" +
-      "QL_DESTINATION\020\002\022\023\n\017CSV_DESTINATION\020\003\"\260\001" +
-      "\n\007Outcome\022\023\n\017UNKNOWN_OUTCOME\020\000\022\023\n\017SUCCES" +
-      "S_OUTCOME\020\001\022\035\n\031CANCELLED_BY_USER_OUTCOME" +
-      "\020\002\022,\n(CANCELLED_BY_OFFLINE_MODE_CHANGE_O" +
-      "UTCOME\020\003\022\033\n\027CANCELLED_OTHER_OUTCOME\020\004\022\021\n" +
-      "\rERROR_OUTCOME\020\005\"\323\002\n\004Type\022\026\n\022UNKNOWN_EVE" +
-      "NT_TYPE\020\000\022\022\n\016ERROR_OCCURRED\020\001\022\025\n\021TABLE_C" +
-      "ELL_EDITED\020\002\022\024\n\020TARGET_REFRESHED\020\003\022\026\n\022ST" +
-      "ATEMENT_EXECUTED\020\004\022 \n\034STATEMENT_EXECUTIO" +
-      "N_CANCELED\020\005\022\030\n\024LIVE_UPDATES_TOGGLED\020\010\022\030" +
-      "\n\024OFFLINE_MODE_ENTERED\020\t\022$\n ENTER_OFFLIN" +
-      "E_MODE_USER_CANCELED\020\n\022$\n OFFLINE_DATABA" +
-      "SE_DOWNLOAD_FAILED\020\013\022\030\n\024EXPORT_DIALOG_OP" +
-      "ENED\020\014\022\036\n\032EXPORT_OPERATION_COMPLETED\020\r\"r" +
-      "\n\tErrorKind\022\026\n\022UNKNOWN_ERROR_KIND\020\000\022\027\n\023I" +
-      "S_RECOVERABLE_TRUE\020\001\022\030\n\024IS_RECOVERABLE_F" +
-      "ALSE\020\002\022\032\n\026IS_RECOVERABLE_UNKNOWN\020\003\"J\n\nTa" +
-      "rgetType\022\027\n\023UNKNOWN_TARGET_TYPE\020\000\022\021\n\rSCH" +
-      "EMA_TARGET\020\001\022\020\n\014TABLE_TARGET\020\002\"\221\001\n\020State" +
-      "mentContext\022\035\n\031UNKNOWN_STATEMENT_CONTEXT" +
-      "\020\000\022\034\n\030SCHEMA_STATEMENT_CONTEXT\020\001\022\034\n\030GUTT" +
-      "ER_STATEMENT_CONTEXT\020\002\022\"\n\036USER_DEFINED_S" +
-      "TATEMENT_CONTEXT\020\003\"f\n\021ConnectivityState\022" +
-      "\036\n\032UNKNOWN_CONNECTIVITY_STATE\020\000\022\027\n\023CONNE" +
-      "CTIVITY_ONLINE\020\001\022\030\n\024CONNECTIVITY_OFFLINE" +
-      "\020\002\032\224\006\n\031WorkManagerInspectorEvent\022O\n\004type" +
-      "\030\001 \001(\0162A.android_studio.AppInspectionEve" +
-      "nt.WorkManagerInspectorEvent.Type\022U\n\007con" +
-      "text\030\002 \001(\0162D.android_studio.AppInspectio" +
-      "nEvent.WorkManagerInspectorEvent.Context" +
-      "\022O\n\004mode\030\003 \001(\0162A.android_studio.AppInspe" +
-      "ctionEvent.WorkManagerInspectorEvent.Mod" +
-      "e\022^\n\nchain_info\030\004 \001(\0132F.android_studio.A" +
-      "ppInspectionEvent.WorkManagerInspectorEv" +
+      "rData.ConfigurationStep.StepType\022\035\n\025conf" +
+      "iguration_time_ms\030\002 \001(\003\"\242\001\n\010StepType\022\020\n\014" +
+      "UNKNOWN_STEP\020\000\022\035\n\031NOTIFYING_BUILD_LISTEN" +
+      "ERS\020\001\022\032\n\026RESOLVING_DEPENDENCIES\020\002\022\033\n\027COM" +
+      "PILING_BUILD_SCRIPTS\020\003\022!\n\035EXECUTING_BUIL" +
+      "D_SCRIPT_BLOCKS\020\004\022\t\n\005OTHER\020\005\032\210\002\n\030Project" +
+      "ConfigurationData\022\035\n\025configuration_time_" +
+      "ms\030\001 \001(\003\022l\n\032plugins_configuration_data\030\002" +
+      " \003(\0132H.android_studio.ProjectConfigurati" +
+      "onAnalyzerData.PluginConfigurationData\022_" +
+      "\n\023configuration_steps\030\003 \003(\0132B.android_st" +
+      "udio.ProjectConfigurationAnalyzerData.Co" +
+      "nfigurationStep\"\344\002\n$TasksConfigurationIs" +
+      "suesAnalyzerData\022n\n\031tasks_sharing_output" +
+      "_data\030\001 \003(\0132K.android_studio.TasksConfig" +
+      "urationIssuesAnalyzerData.TasksSharingOu" +
+      "tputData\032\313\001\n\026TasksSharingOutputData\022b\n$p" +
+      "lugins_created_sharing_output_tasks\030\001 \003(" +
+      "\01320.android_studio.BuildAttributionPlugi" +
+      "nIdentifierB\002\030\001\022M\n\024tasks_sharing_output\030" +
+      "\002 \003(\0132/.android_studio.BuildAttribuition" +
+      "TaskIdentifier\"\376\003\n#ConfigurationCacheCom" +
+      "patibilityData\022c\n\023compatibility_state\030\001 " +
+      "\001(\0162F.android_studio.ConfigurationCacheC" +
+      "ompatibilityData.CompatibilityState\022N\n\024i" +
+      "ncompatible_plugins\030\002 \003(\01320.android_stud" +
+      "io.BuildAttributionPluginIdentifier\"\241\002\n\022" +
+      "CompatibilityState\022\021\n\rUNKNOWN_STATE\020\000\022\026\n" +
+      "\022AGP_NOT_COMPATIBLE\020\001\022%\n!AGP_DOES_NOT_PR" +
+      "OVIDE_PLUGINS_DATA\020\002\022!\n\035INCOMPATIBLE_PLU" +
+      "GINS_DETECTED\020\003\022%\n!INCOMPATIBLE_PLUGINS_" +
+      "NOT_DETECTED\020\004\022!\n\035CONFIGURATION_CACHE_TU" +
+      "RNED_ON\020\005\022(\n$CONFIGURATION_CACHE_TRIAL_F" +
+      "LOW_BUILD\020\006\022\"\n\036CONFIGURATION_CACHE_TURNE" +
+      "D_OFF\020\007\"\335\002\n\021JetifierUsageData\022R\n\024jetifie" +
+      "r_usage_state\030\001 \001(\01624.android_studio.Jet" +
+      "ifierUsageData.JetifierUsageState\022,\n$num" +
+      "ber_of_libraries_require_jetifier\030\002 \001(\005\022" +
+      "!\n\031check_jetifier_task_build\030\003 \001(\010\"\242\001\n\022J" +
+      "etifierUsageState\022\021\n\rUNKNOWN_STATE\020\000\022\025\n\021" +
+      "JETIFIER_NOT_USED\020\001\022 \n\034JETIFIER_USED_CHE" +
+      "CK_REQUIRED\020\002\022\033\n\027JETIFIER_CAN_BE_REMOVED" +
+      "\020\003\022#\n\037JETIFIER_REQUIRED_FOR_LIBRARIES\020\004\"" +
+      "\207\005\n\032BuildDownloadsAnalysisData\022P\n\014reposi" +
+      "tories\030\001 \003(\0132:.android_studio.BuildDownl" +
+      "oadsAnalysisData.RepositoryStats\032\226\004\n\017Rep" +
+      "ositoryStats\022b\n\017repository_type\030\001 \001(\0162I." +
+      "android_studio.BuildDownloadsAnalysisDat" +
+      "a.RepositoryStats.RepositoryType\022\036\n\026succ" +
+      "ess_requests_count\030\002 \001(\005\022&\n\036success_requ" +
+      "ests_total_time_ms\030\003 \001(\003\022/\n\'success_requ" +
+      "ests_total_bytes_downloaded\030\004 \001(\003\022\035\n\025fai" +
+      "led_requests_count\030\005 \001(\005\022%\n\035failed_reque" +
+      "sts_total_time_ms\030\006 \001(\003\022.\n&failed_reques" +
+      "ts_total_bytes_downloaded\030\007 \001(\003\022\035\n\025misse" +
+      "d_requests_count\030\010 \001(\005\022%\n\035missed_request" +
+      "s_total_time_ms\030\t \001(\003\"j\n\016RepositoryType\022" +
+      "\026\n\022UNKNOWN_REPOSITORY\020\000\022\n\n\006GOOGLE\020\001\022\021\n\rM" +
+      "AVEN_CENTRAL\020\002\022\013\n\007JCENTER\020\003\022\024\n\020OTHER_REP" +
+      "OSITORY\020\004\"\247\002\n\026TaskCategoryIssuesData\022U\n\017" +
+      "reported_issues\030\001 \003(\01628.android_studio.T" +
+      "askCategoryIssuesData.TaskCategoryIssueB" +
+      "\002\020\001\"\265\001\n\021TaskCategoryIssue\022\021\n\rUNKNOWN_ISS" +
+      "UE\020\000\022\036\n\032NON_FINAL_RES_IDS_DISABLED\020\001\022#\n\037" +
+      "NON_TRANSITIVE_R_CLASS_DISABLED\020\002\022\037\n\033RES" +
+      "OURCE_VALIDATION_ENABLED\020\003\022\'\n#MINIFICATI" +
+      "ON_ENABLED_IN_DEBUG_BUILD\020\004\"\346\006\n\035BuildAtt" +
+      "ributionAnalyzersData\022\033\n\023total_build_tim" +
+      "e_ms\030\001 \001(\003\022V\n\036always_run_tasks_analyzer_" +
+      "data\030\002 \001(\0132*.android_studio.AlwaysRunTas" +
+      "ksAnalyzerDataB\002(\001\022a\n#annotation_process" +
+      "ors_analyzer_data\030\003 \001(\01320.android_studio" +
+      ".AnnotationProcessorsAnalyzerDataB\002(\001\022Q\n" +
+      "\033critical_path_analyzer_data\030\004 \001(\0132(.and" +
+      "roid_studio.CriticalPathAnalyzerDataB\002(\001" +
+      "\022a\n#project_configuration_analyzer_data\030" +
+      "\005 \001(\01320.android_studio.ProjectConfigurat" +
+      "ionAnalyzerDataB\002(\001\022j\n(tasks_configurati" +
+      "on_issues_analyzer_data\030\006 \001(\01324.android_" +
+      "studio.TasksConfigurationIssuesAnalyzerD" +
+      "ataB\002(\001\022g\n&configuration_cache_compatibi" +
+      "lity_data\030\007 \001(\01323.android_studio.Configu" +
+      "rationCacheCompatibilityDataB\002(\001\022B\n\023jeti" +
+      "fier_usage_data\030\010 \001(\0132!.android_studio.J" +
+      "etifierUsageDataB\002(\001\022O\n\027downloads_analys" +
+      "is_data\030\t \001(\0132*.android_studio.BuildDown" +
+      "loadsAnalysisDataB\002(\001\022M\n\031task_category_i" +
+      "ssues_data\030\n \001(\0132&.android_studio.TaskCa" +
+      "tegoryIssuesDataB\002(\001\"\316\001\n BuildAttributio" +
+      "nPerformanceStats\022\'\n\037post_build_analysis" +
+      "_duration_ms\030\001 \001(\003\022\037\n\027ui_creation_durati" +
+      "on_ms\030\002 \001(\003\0223\n+tooling_api_build_finishe" +
+      "d_event_latency_ms\030\003 \001(\003\022+\n#number_of_ge" +
+      "nerated_partial_results\030\004 \001(\005\"\227\005\n\025BuildA" +
+      "ttributionStats\022[\n build_attribution_ana" +
+      "lyzers_data\030\001 \001(\0132-.android_studio.Build" +
+      "AttributionAnalyzersDataB\002(\001\022a\n#build_at" +
+      "tribution_performance_stats\030\002 \001(\01320.andr" +
+      "oid_studio.BuildAttributionPerformanceSt" +
+      "atsB\002(\001\022+\n#build_attribution_report_sess" +
+      "ion_id\030\003 \001(\t\022X\n\025build_analysis_status\030\004 " +
+      "\001(\01629.android_studio.BuildAttributionSta" +
+      "ts.BuildAnalysisStatus\022C\n\nbuild_type\030\005 \001" +
+      "(\0162/.android_studio.BuildAttributionStat" +
+      "s.BuildType\"v\n\023BuildAnalysisStatus\022\022\n\016UN" +
+      "KNOWN_STATUS\020\000\022\013\n\007SUCCESS\020\001\022\021\n\rBUILD_FAI" +
+      "LURE\020\002\022\024\n\020ANALYSIS_FAILURE\020\003\022\025\n\021ANALYSIS" +
+      "_CANCELED\020\004\"z\n\tBuildType\022\026\n\022UNKNOWN_BUIL" +
+      "D_TYPE\020\000\022\021\n\rREGULAR_BUILD\020\001\022(\n$CONFIGURA" +
+      "TION_CACHE_TRIAL_FLOW_BUILD\020\002\022\030\n\024CHECK_J" +
+      "ETIFIER_BUILD\020\003\"\330\036\n\027BuildAttributionUiEv" +
+      "ent\022E\n\nevent_type\030\001 \001(\01621.android_studio" +
+      ".BuildAttributionUiEvent.EventType\022F\n\014cu" +
+      "rrent_page\030\002 \001(\0132,.android_studio.BuildA" +
+      "ttributionUiEvent.PageB\002(\001\022E\n\013target_pag" +
+      "e\030\003 \001(\0132,.android_studio.BuildAttributio" +
+      "nUiEvent.PageB\002(\001\022+\n#build_attribution_r" +
+      "eport_session_id\030\004 \001(\t\022O\n\013link_target\030\005 " +
+      "\001(\0162:.android_studio.BuildAttributionUiE" +
+      "vent.OutgoingLinkTarget\022K\n\017applied_filte" +
+      "rs\030\006 \003(\01622.android_studio.BuildAttributi" +
+      "onUiEvent.FilterItem\022 \n\030event_processing" +
+      "_time_ms\030\007 \001(\003\022\r\n\005width\030\010 \001(\003\022\016\n\006height\030" +
+      "\t \001(\003\032\307\t\n\004Page\022H\n\tpage_type\030\001 \001(\01625.andr" +
+      "oid_studio.BuildAttributionUiEvent.Page." +
+      "PageType\022\030\n\020page_entry_index\030\002 \001(\005\"\332\010\n\010P" +
+      "ageType\022\020\n\014UNKNOWN_PAGE\020\000\022\021\n\rBUILD_SUMMA" +
+      "RY\020\001\022\034\n\030CRITICAL_PATH_TASKS_ROOT\020\002\022\033\n\027CR" +
+      "ITICAL_PATH_TASK_PAGE\020\003\022\020\n\014PLUGINS_ROOT\020" +
+      "\004\022\017\n\013PLUGIN_PAGE\020\005\022#\n\037PLUGIN_CRITICAL_PA" +
+      "TH_TASKS_ROOT\020\006\022\"\n\036PLUGIN_CRITICAL_PATH_" +
+      "TASK_PAGE\020\007\022 \n\034PLUGIN_TASK_SETUP_ISSUE_R" +
+      "OOT\020\010\022 \n\034PLUGIN_TASK_SETUP_ISSUE_PAGE\020\t\022" +
+      " \n\034PLUGIN_ALWAYS_RUN_ISSUE_ROOT\020\n\022%\n!PLU" +
+      "GIN_ALWAYS_RUN_NO_OUTPUTS_PAGE\020\013\022.\n*PLUG" +
+      "IN_ALWAYS_RUN_UP_TO_DATE_OVERRIDE_PAGE\020\014" +
+      "\022\031\n\025TASK_SETUP_ISSUE_ROOT\020\r\022\031\n\025TASK_SETU" +
+      "P_ISSUE_PAGE\020\016\022\031\n\025ALWAYS_RUN_ISSUE_ROOT\020" +
+      "\017\022\036\n\032ALWAYS_RUN_NO_OUTPUTS_PAGE\020\020\022\'\n#ALW" +
+      "AYS_RUN_UP_TO_DATE_OVERRIDE_PAGE\020\021\022\036\n\032AN" +
+      "NOTATION_PROCESSORS_ROOT\020\022\022\035\n\031ANNOTATION" +
+      "_PROCESSOR_PAGE\020\023\022\033\n\027CONFIGURATION_TIME_" +
+      "ROOT\020\024\022\036\n\032CONFIGURATION_TIME_PROJECT\020\025\022\035" +
+      "\n\031CONFIGURATION_TIME_PLUGIN\020\026\022\030\n\024PLUGIN_" +
+      "WARNINGS_ROOT\020\027\022\021\n\rWARNINGS_ROOT\020\030\022\030\n\024PL" +
+      "UGIN_TASK_WARNINGS\020\031\022\034\n\030CONFIGURATION_CA" +
+      "CHE_ROOT\020\032\022&\n\"CONFIGURATION_CACHE_PLUGIN" +
+      "_WARNING\020\033\022\032\n\026JETIFIER_USAGE_WARNING\020\034\022\022" +
+      "\n\016DOWNLOADS_INFO\020\035\022\026\n\022TASK_CATEGORY_PAGE" +
+      "\020\036\022*\n&TASK_CATEGORY_CRITICAL_PATH_TASKS_" +
+      "ROOT\020\037\022)\n%TASK_CATEGORY_CRITICAL_PATH_TA" +
+      "SK_PAGE\020 \022\036\n\032TASK_CATEGORY_WARNING_ROOT\020" +
+      "!\022!\n\035WINDOWS_DEFENDER_WARNING_PAGE\020\"\022!\n\035" +
+      "WINDOWS_DEFENDER_NOTIFICATION\020#\"\236\n\n\tEven" +
+      "tType\022\020\n\014UNKNOWN_TYPE\020\000\022\017\n\013TAB_CREATED\020\001" +
+      "\022\035\n\031TAB_OPENED_WITH_TAB_CLICK\020\002\022%\n!TAB_O" +
+      "PENED_WITH_BUILD_OUTPUT_LINK\020\003\022\016\n\nTAB_CL" +
+      "OSED\020\004\022\016\n\nTAB_HIDDEN\020\005\022\024\n\020CONTENT_REPLAC" +
+      "ED\020\006\022\025\n\021HELP_LINK_CLICKED\020\007\022\032\n\026PAGE_CHAN" +
+      "GE_TREE_CLICK\020\010\022\035\n\031PAGE_CHANGE_TREE_KEYB" +
+      "OARD\020\t\022\032\n\026PAGE_CHANGE_LINK_CLICK\020\n\022 \n\034GE" +
+      "NERATE_REPORT_LINK_CLICKED\020\013\022#\n\037REPORT_D" +
+      "IALOG_TEXT_COPY_CLICKED\020\014\022\030\n\024REPORT_DIAL" +
+      "OG_CLOSED\020\r\022\026\n\022USAGE_SESSION_OVER\020\016\022\036\n\032T" +
+      "AB_OPENED_WITH_WNA_BUTTON\020\017\022\034\n\030DATA_VIEW" +
+      "_COMBO_SELECTED\020\020\022\024\n\020GROUPING_CHANGED\020\021\022" +
+      "\'\n#OPEN_MEMORY_SETTINGS_BUTTON_CLICKED\020\022" +
+      "\022\022\n\016FILTER_APPLIED\020\023\022(\n$CONFIGURE_GC_WAR" +
+      "NING_SUSPEND_CLICKED\020\024\022\036\n\032UPGRADE_AGP_BU" +
+      "TTON_CLICKED\020\025\0220\n,RERUN_BUILD_WITH_CONFI" +
+      "GURATION_CACHE_CLICKED\020\026\022:\n6TURN_ON_CONF" +
+      "IGURATION_CACHE_IN_PROPERTIES_LINK_CLICK" +
+      "ED\020\027\022 \n\034UPDATE_PLUGIN_BUTTON_CLICKED\020\030\022#" +
+      "\n\037RUN_CHECK_JETIFIER_TASK_CLICKED\020\031\022$\n R" +
+      "EMOVE_JETIFIER_PROPERTY_CLICKED\020\032\022$\n FIN" +
+      "D_LIBRARY_DECLARATION_CLICKED\020\033\022\035\n\031TOOL_" +
+      "WINDOW_BALLOON_SHOWN\020\034\022,\n(TOOL_WINDOW_BA" +
+      "LLOON_DETAILS_LINK_CLICKED\020\035\0224\n0TOOL_WIN" +
+      "DOW_BALLOON_DONT_SHOW_AGAIN_LINK_CLICKED" +
+      "\020\036\0221\n-MIGRATE_NON_TRANSITIVE_R_CLASS_ACT" +
+      "ION_CLICKED\020\037\022\032\n\026TAB_OPENED_WITH_ACTION\020" +
+      " \022%\n!DEFENDER_WARNING_SUPPRESS_CLICKED\020!" +
+      "\022)\n%DEFENDER_WARNING_AUTO_EXCLUDE_SUCCES" +
+      "S\020\"\022)\n%DEFENDER_WARNING_AUTO_EXCLUDE_FAI" +
+      "LURE\020#\022.\n*DEFENDER_WARNING_SUPPRESS_GLOB" +
+      "ALLY_CLICKED\020$\0220\n,DEFENDER_WARNING_MANUA" +
+      "L_INSTRUCTIONS_CLICKED\020%\"\332\003\n\022OutgoingLin" +
+      "kTarget\022 \n\034UNKNOWN_OUTGOING_LINK_TARGET\020" +
+      "\000\022\026\n\022CRITICAL_PATH_HELP\020\001\022&\n\"DUPLICATE_O" +
+      "UTPUT_FOLDER_ISSUE_HELP\020\002\022\"\n\036NO_OUTPUTS_" +
+      "DECLARED_ISSUE_HELP\020\003\022&\n\"UP_TO_DATE_EQUA" +
+      "LS_FALSE_ISSUE_HELP\020\004\022.\n*NON_INCREMENTAL" +
+      "_ANNOTATION_PROCESSORS_HELP\020\005\022%\n!OPTIMIZ" +
+      "E_CONFIGURATION_PHASE_HELP\020\006\022\020\n\014CONFIGUR" +
+      "E_GC\020\007\022\031\n\025CONFIGURATION_CACHING\020\010\022\026\n\022JET" +
+      "IFIER_MIGRATION\020\t\022\022\n\016DOWNLOADS_INFO\020\n\022\030\n" +
+      "\024RENDERSCRIPT_MIGRATE\020\013\022\r\n\tAIDL_INFO\020\014\022\032" +
+      "\n\026NON_TRANSITIVE_R_CLASS\020\r\022!\n\035WINDOWS_DE" +
+      "FENDER_INSTRUCTIONS\020\016\"\222\003\n\nFilterItem\022\027\n\023" +
+      "UNKNOWN_FILTER_ITEM\020\000\022\035\n\031SHOW_ANDROID_PL" +
+      "UGIN_TASKS\020\001\022\032\n\026SHOW_THIRD_PARTY_TASKS\020\002" +
+      "\022$\n SHOW_PROJECT_CUSTOMIZATION_TASKS\020\003\022!" +
+      "\n\035SHOW_ALWAYS_RUN_TASK_WARNINGS\020\004\022\"\n\036SHO" +
+      "W_TASK_SETUP_ISSUE_WARNINGS\020\005\022&\n\"SHOW_AN" +
+      "NOTATION_PROCESSOR_WARNINGS\020\006\022%\n!SHOW_CO" +
+      "NFIGURATION_CACHE_WARNINGS\020\t\022 \n\034SHOW_JET" +
+      "IFIER_USAGE_WARNINGS\020\n\0221\n-SHOW_WARNINGS_" +
+      "FOR_TASK_NOT_FROM_CRITICAL_PATH\020\007\022\037\n\033SHO" +
+      "W_TASKS_WITHOUT_WARNINGS\020\010\"\312\027\n\rVsPluginE" +
+      "vent\022=\n\004type\030\001 \001(\0162/.android_studio.VsPl" +
+      "uginEvent.VsPluginEventType\022A\n\013build_eve" +
+      "nt\030\002 \001(\0132(.android_studio.VsPluginEvent." +
+      "BuildEventB\002(\001\022A\n\013debug_event\030\003 \001(\0132(.an" +
+      "droid_studio.VsPluginEvent.DebugEventB\002(" +
+      "\001\032\344\020\n\nBuildEvent\022\025\n\rbuild_session\030\001 \001(\t\022" +
+      "\027\n\017msbuild_version\030\002 \001(\t\022G\n\010platform\030\003 \001" +
+      "(\01625.android_studio.DeviceInfo.Applicati" +
+      "onBinaryInterface\022\023\n\013ndk_version\030\004 \001(\t\022\026" +
+      "\n\016is_debug_build\030\005 \001(\010\022\023\n\013duration_ms\030\006 " +
+      "\001(\003\022\035\n\025is_using_incredibuild\030\007 \001(\010\022\034\n\024ms" +
+      "build_project_path\030\014 \001(\t\022E\n\004type\030\010 \001(\01627" +
+      ".android_studio.VsPluginEvent.BuildEvent" +
+      ".BuildEventType\022[\n\023build_complete_info\030\t" +
+      " \001(\0132:.android_studio.VsPluginEvent.Buil" +
+      "dEvent.BuildCompleteInfoB\002(\001\022_\n\025compile_" +
+      "complete_info\030\n \001(\0132<.android_studio.VsP" +
+      "luginEvent.BuildEvent.CompileCompleteInf" +
+      "oB\002(\001\022Y\n\022link_complete_info\030\013 \001(\01329.andr" +
+      "oid_studio.VsPluginEvent.BuildEvent.Link" +
+      "CompleteInfoB\002(\001\022Y\n\024native_build_backend" +
+      "\030\r \001(\0162;.android_studio.VsPluginEvent.Bu" +
+      "ildEvent.NativeBuildBackend\032b\n\021BuildComp" +
+      "leteInfo\022\021\n\tsucceeded\030\001 \001(\010\022\033\n\023c_source_" +
+      "file_count\030\003 \001(\005\022\035\n\025cpp_source_file_coun" +
+      "t\030\004 \001(\005\032\356\002\n\023CompileCompleteInfo\022N\n\016langu" +
+      "age_level\030\001 \001(\01626.android_studio.VsPlugi" +
+      "nEvent.BuildEvent.LanguageLevel\022\031\n\021sourc" +
+      "e_file_count\030\002 \001(\005\022k\n\022all_languge_levels" +
+      "\030\003 \003(\0132O.android_studio.VsPluginEvent.Bu" +
+      "ildEvent.CompileCompleteInfo.LanguageLev" +
+      "elBatch\032\177\n\022LanguageLevelBatch\022N\n\016languag" +
+      "e_level\030\001 \001(\01626.android_studio.VsPluginE" +
+      "vent.BuildEvent.LanguageLevel\022\031\n\021source_" +
+      "file_count\030\002 \001(\005\032\324\003\n\020LinkCompleteInfo\022j\n" +
+      "\024library_dependencies\030\001 \003(\0162L.android_st" +
+      "udio.VsPluginEvent.BuildEvent.LinkComple" +
+      "teInfo.WellKnownLibraries\"\323\002\n\022WellKnownL" +
+      "ibraries\022$\n UNSPECIFIED_WELL_KNOWN_LIBRA" +
+      "RIES\020\000\022\t\n\005ANGLE\020\001\022\r\n\tBORINGSSL\020\002\022\020\n\014CART" +
+      "OGRAPHER\020\003\022\013\n\007COCOS2D\020\004\022\014\n\010DAYDREAM\020\005\022\016\n" +
+      "\nFLATBUFFER\020\006\022\014\n\010FREEGLUT\020\007\022\013\n\007GAMESDK\020\010" +
+      "\022\017\n\013GAUSSIANLIB\020\t\022\010\n\004OGRE\020\n\022\n\n\006OPENCV\020\013\022" +
+      "\n\n\006OPENVR\020\014\022\013\n\007OPEN_GL\020\r\022\014\n\010OPEN_SSL\020\016\022\007" +
+      "\n\003QT5\020\017\022\010\n\004SDL2\020\020\022\010\n\004SDL3\020\021\022\013\n\007SHADERC\020\022" +
+      "\022\n\n\006SQLITE\020\023\022\t\n\005UNITY\020\024\022\n\n\006UNREAL\020\025\022\n\n\006V" +
+      "ULKAN\020\026\"\204\001\n\016BuildEventType\022 \n\034UNSPECIFIE" +
+      "D_BUILD_EVENT_TYPE\020\000\022\022\n\016BUILD_COMPLETE\020\001" +
+      "\022\024\n\020COMPILE_COMPLETE\020\002\022\021\n\rLINK_COMPLETE\020" +
+      "\003\022\023\n\017GRADLE_COMPLETE\020\004\"\367\001\n\rLanguageLevel" +
+      "\022\036\n\032UNSPECIFIED_LANGUAGE_LEVEL\020\000\022\007\n\003C89\020" +
+      "\001\022\t\n\005GNU89\020\002\022\t\n\005CPP98\020\003\022\013\n\007GNUPP98\020\004\022\007\n\003" +
+      "C99\020\005\022\t\n\005GNU99\020\006\022\007\n\003C11\020\007\022\t\n\005GNU11\020\010\022\t\n\005" +
+      "CPP11\020\t\022\013\n\007GNUPP11\020\n\022\t\n\005CPP14\020\013\022\013\n\007GNUPP" +
+      "14\020\014\022\007\n\003C17\020\r\022\t\n\005GNU17\020\016\022\t\n\005CPP17\020\017\022\013\n\007G" +
+      "NUPP17\020\020\022\t\n\005CPP20\020\021\022\013\n\007GNUPP20\020\022\"v\n\022Nati" +
+      "veBuildBackend\022$\n UNSPECIFIED_NATIVE_BUI" +
+      "LD_BACKEND\020\000\022\024\n\020ORIGINAL_MSBUILD\020\001\022\031\n\025MU" +
+      "LTITOOLTASK_MSBUILD\020\002\022\t\n\005NINJA\020\003\032\273\004\n\nDeb" +
+      "ugEvent\022\017\n\007session\030\001 \001(\t\022\022\n\nvs_version\030\002" +
+      " \001(\t\022G\n\010platform\030\003 \001(\01625.android_studio." +
+      "DeviceInfo.ApplicationBinaryInterface\022\031\n" +
+      "\021is_using_emulator\030\004 \001(\010\022\026\n\016is_debug_bui" +
+      "ld\030\005 \001(\010\022\023\n\013duration_ms\030\006 \001(\003\022E\n\004type\030\007 " +
+      "\001(\01627.android_studio.VsPluginEvent.Debug" +
+      "Event.DebugEventType\"\257\002\n\016DebugEventType\022" +
+      " \n\034UNSPECIFIED_DEBUG_EVENT_TYPE\020\000\022\033\n\027STA" +
+      "RT_WITHOUT_DEBUGGING\020\001\022\030\n\024START_WITH_DEB" +
+      "UGGING\020\002\022\n\n\006CANCEL\020\003\022\023\n\017DEVICE_ATTACHED\020" +
+      "\004\022\022\n\016ADD_BREAKPOINT\020\005\022\025\n\021REMOVE_BREAKPOI" +
+      "NT\020\006\022\022\n\016HIT_BREAKPOINT\020\007\022\r\n\tSTEP_OVER\020\010\022" +
+      "\r\n\tSTEP_INTO\020\t\022\014\n\010STEP_OUT\020\n\022\013\n\007SUSPEND\020" +
+      "\013\022\010\n\004STOP\020\014\022\014\n\010CONTINUE\020\r\022\023\n\017EXECUTE_COM" +
+      "MAND\020\016\"O\n\021VsPluginEventType\022$\n UNSPECIFI" +
+      "ED_VS_PLUGIN_EVENT_TYPE\020\000\022\t\n\005BUILD\020\001\022\t\n\005" +
+      "DEBUG\020\002\"7\n\022McpEnablementEvent\022\020\n\010mcp_nam" +
+      "e\030\001 \001(\t\022\017\n\007enabled\030\002 \001(\010\"\324\002\n\025RollbackToo" +
+      "lCallEvent\022F\n\007outcome\030\001 \001(\01625.android_st" +
+      "udio.RollbackToolCallEvent.RollbackOutco" +
+      "me\022K\n\016failure_reason\030\003 \001(\01623.android_stu" +
+      "dio.RollbackToolCallEvent.FailureReason\"" +
+      "N\n\017RollbackOutcome\022\023\n\017UNKNOWN_OUTCOME\020\000\022" +
+      "\013\n\007SUCCESS\020\001\022\r\n\tCANCELLED\020\002\022\n\n\006FAILED\020\003\"" +
+      "V\n\rFailureReason\022\032\n\026UNKNOWN_FAILURE_REAS" +
+      "ON\020\000\022\023\n\017LABEL_NOT_FOUND\020\001\022\024\n\020REFLECTION_" +
+      "ERROR\020\002\"\211\007\n\017RenderToolEvent\022\022\n\nis_succes" +
+      "s\030\001 \001(\010\022A\n\014render_error\030\002 \001(\0162+.android_" +
+      "studio.RenderToolEvent.RenderError\022 \n\030is" +
+      "_compilation_requested\030\003 \001(\010\022#\n\033is_layou" +
+      "t_scanner_requested\030\004 \001(\010\022\030\n\020show_decora" +
+      "tions\030\005 \001(\010\022\037\n\027compilation_duration_ms\030\006",
+      " \001(\003\022\030\n\020total_latency_ms\030\007 \001(\003\022\034\n\024has_pr" +
+      "evious_version\030\010 \001(\010\022\036\n\026pixel_delta_perc" +
+      "entage\030\t \001(\002\022\037\n\027primary_exception_class\030" +
+      "\n \001(\t\022\035\n\025missing_classes_count\030\013 \001(\005\022\034\n\024" +
+      "broken_classes_count\030\014 \001(\005\022?\n\ttool_type\030" +
+      "\r \001(\0162(.android_studio.RenderToolEvent.T" +
+      "oolTypeB\002\030\001\"\302\002\n\013RenderError\022\030\n\024UNKNOWN_R" +
+      "ENDER_ERROR\020\000\022\030\n\024ERROR_FILE_NOT_FOUND\020\001\022" +
+      "\037\n\033ERROR_BLOCKED_BY_AI_EXCLUDE\020\002\022\032\n\026ERRO" +
+      "R_MODULE_NOT_FOUND\020\003\022\035\n\031ERROR_COMPONENT_" +
+      "NOT_FOUND\020\004\022\034\n\030ERROR_COMPILATION_FAILED\020" +
+      "\005\022\027\n\023ERROR_RENDER_FAILED\020\006\022\024\n\020ERROR_UNEX" +
+      "PECTED\020\007\022!\n\035ERROR_MISSING_COMPOSE_TOOLIN" +
+      "G\020\010\022\030\n\024ERROR_BROKEN_CLASSES\020\t\022\031\n\025ERROR_M" +
+      "ISSING_CLASSES\020\n\"a\n\010ToolType\022\025\n\021UNKNOWN_" +
+      "TOOL_TYPE\020\000\022\032\n\026RENDER_COMPOSE_PREVIEW\020\001\022" +
+      "\"\n\036SHOW_IN_MEMORY_COMPOSE_PREVIEW\020\002\"\354\001\n\037" +
+      "InMemoryComposePreviewToolEvent\022\022\n\nis_su" +
+      "ccess\030\001 \001(\010\022A\n\014render_error\030\002 \001(\0162+.andr" +
+      "oid_studio.RenderToolEvent.RenderError\022\037" +
+      "\n\027compilation_duration_ms\030\003 \001(\003\022\030\n\020total" +
+      "_latency_ms\030\004 \001(\003\0227\n\016preview_events\030\005 \003(" +
+      "\0132\037.android_studio.RenderToolEvent\"\263\001\n\025R" +
+      "enderDiffViewerEvent\022A\n\tview_mode\030\001 \001(\0162" +
+      "..android_studio.RenderDiffViewerEvent.V" +
+      "iewMode\"W\n\010ViewMode\022\025\n\021UNKNOWN_VIEW_MODE" +
+      "\020\000\022\007\n\003NEW\020\001\022\014\n\010PREVIOUS\020\002\022\016\n\nSPLIT_VIEW\020" +
+      "\003\022\r\n\tDIFF_VIEW\020\004\"\3205\n\022AppInspectionEvent\022" +
+      "5\n\004type\030\001 \001(\0162\'.android_studio.AppInspec" +
+      "tionEvent.Type\022a\n\030database_inspector_eve" +
+      "nt\030\002 \001(\01329.android_studio.AppInspectionE" +
+      "vent.DatabaseInspectorEventB\002(\001H\000\022h\n\034wor" +
+      "k_manager_inspector_event\030\003 \001(\0132<.androi" +
+      "d_studio.AppInspectionEvent.WorkManagerI" +
+      "nspectorEventB\002(\001H\000\022_\n\027network_inspector" +
+      "_event\030\004 \001(\01328.android_studio.AppInspect" +
+      "ionEvent.NetworkInspectorEventB\002(\001H\000\022n\n\037" +
+      "background_task_inspector_event\030\005 \001(\0132?." +
+      "android_studio.AppInspectionEvent.Backgr" +
+      "oundTaskInspectorEventB\002(\001H\000\022@\n\nerror_ki" +
+      "nd\030e \001(\0162,.android_studio.AppInspectionE" +
+      "vent.ErrorKind\022X\n\024environment_metadata\030f" +
+      " \001(\01326.android_studio.AppInspectionEvent" +
+      ".EnvironmentMetadataB\002(\001\032A\n\023EnvironmentM" +
+      "etadata\022\025\n\rnum_processes\030\001 \001(\r\022\023\n\013num_de" +
+      "vices\030\002 \001(\r\032\335\027\n\026DatabaseInspectorEvent\022L" +
+      "\n\004type\030\001 \001(\0162>.android_studio.AppInspect" +
+      "ionEvent.DatabaseInspectorEvent.Type\022W\n\n" +
+      "error_kind\030\002 \001(\0162C.android_studio.AppIns" +
+      "pectionEvent.DatabaseInspectorEvent.Erro" +
+      "rKind\022Y\n\013target_type\030\003 \001(\0162D.android_stu" +
+      "dio.AppInspectionEvent.DatabaseInspector" +
+      "Event.TargetType\022e\n\021statement_context\030\004 " +
+      "\001(\0162J.android_studio.AppInspectionEvent." +
+      "DatabaseInspectorEvent.StatementContext\022" +
+      "\035\n\025live_updating_enabled\030\005 \001(\010\022g\n\022connec" +
+      "tivity_state\030\006 \001(\0162K.android_studio.AppI" +
+      "nspectionEvent.DatabaseInspectorEvent.Co" +
+      "nnectivityState\022p\n\025offline_mode_metadata" +
+      "\030\007 \001(\0132M.android_studio.AppInspectionEve" +
+      "nt.DatabaseInspectorEvent.OfflineModeMet" +
+      "adataB\002(\001\022y\n\032export_dialog_opened_event\030" +
+      "\010 \001(\0132Q.android_studio.AppInspectionEven" +
+      "t.DatabaseInspectorEvent.ExportDialogOpe" +
+      "nedEventB\002(\001\022{\n\026export_completed_event\030\t" +
+      " \001(\0132W.android_studio.AppInspectionEvent" +
+      ".DatabaseInspectorEvent.ExportOperationC" +
+      "ompletedEventB\002(\001\032X\n\023OfflineModeMetadata" +
+      "\022\036\n\026total_download_time_ms\030\001 \001(\005\022!\n\031tota" +
+      "l_download_size_bytes\030\002 \001(\003\032\242\002\n\027ExportDi" +
+      "alogOpenedEvent\022h\n\006origin\030\001 \001(\0162X.androi" +
+      "d_studio.AppInspectionEvent.DatabaseInsp" +
+      "ectorEvent.ExportDialogOpenedEvent.Origi" +
+      "n\"\234\001\n\006Origin\022\022\n\016UNKNOWN_ORIGIN\020\000\022\034\n\030SCHE" +
+      "MA_TREE_CONTEXT_MENU\020\001\022\035\n\031SCHEMA_TREE_EX" +
+      "PORT_BUTTON\020\002\022\037\n\033QUERY_RESULTS_EXPORT_BU" +
+      "TTON\020\003\022 \n\034TABLE_CONTENTS_EXPORT_BUTTON\020\004" +
+      "\032\326\007\n\035ExportOperationCompletedEvent\022n\n\006so" +
+      "urce\030\001 \001(\0162^.android_studio.AppInspectio" +
+      "nEvent.DatabaseInspectorEvent.ExportOper" +
+      "ationCompletedEvent.Source\022{\n\rsource_for" +
+      "mat\030\002 \001(\0162d.android_studio.AppInspection" +
+      "Event.DatabaseInspectorEvent.ExportOpera" +
+      "tionCompletedEvent.SourceFormat\022x\n\013desti" +
+      "nation\030\003 \001(\0162c.android_studio.AppInspect" +
+      "ionEvent.DatabaseInspectorEvent.ExportOp" +
+      "erationCompletedEvent.Destination\022\032\n\022exp" +
+      "ort_duration_ms\030\004 \001(\005\022p\n\007outcome\030\005 \001(\0162_" +
+      ".android_studio.AppInspectionEvent.Datab" +
+      "aseInspectorEvent.ExportOperationComplet" +
+      "edEvent.Outcome\"U\n\006Source\022\022\n\016UNKNOWN_SOU" +
+      "RCE\020\000\022\023\n\017DATABASE_SOURCE\020\001\022\020\n\014TABLE_SOUR" +
+      "CE\020\002\022\020\n\014QUERY_SOURCE\020\003\"P\n\014SourceFormat\022\031" +
+      "\n\025UNKNOWN_SOURCE_FORMAT\020\000\022\017\n\013FILE_FORMAT" +
+      "\020\001\022\024\n\020IN_MEMORY_FORMAT\020\002\"d\n\013Destination\022" +
+      "\027\n\023UNKNOWN_DESTINATION\020\000\022\022\n\016DB_DESTINATI" +
+      "ON\020\001\022\023\n\017SQL_DESTINATION\020\002\022\023\n\017CSV_DESTINA" +
+      "TION\020\003\"\260\001\n\007Outcome\022\023\n\017UNKNOWN_OUTCOME\020\000\022" +
+      "\023\n\017SUCCESS_OUTCOME\020\001\022\035\n\031CANCELLED_BY_USE" +
+      "R_OUTCOME\020\002\022,\n(CANCELLED_BY_OFFLINE_MODE" +
+      "_CHANGE_OUTCOME\020\003\022\033\n\027CANCELLED_OTHER_OUT" +
+      "COME\020\004\022\021\n\rERROR_OUTCOME\020\005\"\323\002\n\004Type\022\026\n\022UN" +
+      "KNOWN_EVENT_TYPE\020\000\022\022\n\016ERROR_OCCURRED\020\001\022\025" +
+      "\n\021TABLE_CELL_EDITED\020\002\022\024\n\020TARGET_REFRESHE" +
+      "D\020\003\022\026\n\022STATEMENT_EXECUTED\020\004\022 \n\034STATEMENT" +
+      "_EXECUTION_CANCELED\020\005\022\030\n\024LIVE_UPDATES_TO" +
+      "GGLED\020\010\022\030\n\024OFFLINE_MODE_ENTERED\020\t\022$\n ENT" +
+      "ER_OFFLINE_MODE_USER_CANCELED\020\n\022$\n OFFLI" +
+      "NE_DATABASE_DOWNLOAD_FAILED\020\013\022\030\n\024EXPORT_" +
+      "DIALOG_OPENED\020\014\022\036\n\032EXPORT_OPERATION_COMP" +
+      "LETED\020\r\"r\n\tErrorKind\022\026\n\022UNKNOWN_ERROR_KI" +
+      "ND\020\000\022\027\n\023IS_RECOVERABLE_TRUE\020\001\022\030\n\024IS_RECO" +
+      "VERABLE_FALSE\020\002\022\032\n\026IS_RECOVERABLE_UNKNOW" +
+      "N\020\003\"J\n\nTargetType\022\027\n\023UNKNOWN_TARGET_TYPE" +
+      "\020\000\022\021\n\rSCHEMA_TARGET\020\001\022\020\n\014TABLE_TARGET\020\002\"" +
+      "\221\001\n\020StatementContext\022\035\n\031UNKNOWN_STATEMEN" +
+      "T_CONTEXT\020\000\022\034\n\030SCHEMA_STATEMENT_CONTEXT\020" +
+      "\001\022\034\n\030GUTTER_STATEMENT_CONTEXT\020\002\022\"\n\036USER_" +
+      "DEFINED_STATEMENT_CONTEXT\020\003\"f\n\021Connectiv" +
+      "ityState\022\036\n\032UNKNOWN_CONNECTIVITY_STATE\020\000" +
+      "\022\027\n\023CONNECTIVITY_ONLINE\020\001\022\030\n\024CONNECTIVIT" +
+      "Y_OFFLINE\020\002\032\224\006\n\031WorkManagerInspectorEven" +
+      "t\022O\n\004type\030\001 \001(\0162A.android_studio.AppInsp" +
+      "ectionEvent.WorkManagerInspectorEvent.Ty" +
+      "pe\022U\n\007context\030\002 \001(\0162D.android_studio.App" +
+      "InspectionEvent.WorkManagerInspectorEven" +
+      "t.Context\022O\n\004mode\030\003 \001(\0162A.android_studio" +
+      ".AppInspectionEvent.WorkManagerInspector" +
+      "Event.Mode\022^\n\nchain_info\030\004 \001(\0132F.android" +
+      "_studio.AppInspectionEvent.WorkManagerIn" +
+      "spectorEvent.ChainInfoB\002(\001\032a\n\tChainInfo\022" +
+      "\024\n\014worker_count\030\001 \001(\005\022\030\n\020dependency_coun" +
+      "t\030\002 \001(\005\022\021\n\tmax_depth\030\003 \001(\005\022\021\n\tmax_width\030" +
+      "\004 \001(\005\"\214\001\n\004Type\022\026\n\022UNKNOWN_EVENT_TYPE\020\000\022\027" +
+      "\n\023TABLE_MODE_SELECTED\020\001\022\027\n\023GRAPH_MODE_SE" +
+      "LECTED\020\002\022\021\n\rWORK_SELECTED\020e\022\024\n\020JUMPED_TO" +
+      "_SOURCE\020f\022\021\n\rWORK_CANCELED\020g\"r\n\007Context\022" +
+      "\023\n\017UNKNOWN_CONTEXT\020\000\022\021\n\rTABLE_CONTEXT\020\001\022" +
+      "\021\n\rGRAPH_CONTEXT\020\002\022\023\n\017DETAILS_CONTEXT\020\003\022" +
+      "\027\n\023TOOL_BUTTON_CONTEXT\020\004\"8\n\004Mode\022\020\n\014UNKN" +
+      "OWN_MODE\020\000\022\016\n\nTABLE_MODE\020\001\022\016\n\nGRAPH_MODE" +
+      "\020\002\032\246\010\n\025NetworkInspectorEvent\022K\n\004type\030\001 \001" +
+      "(\0162=.android_studio.AppInspectionEvent.N" +
+      "etworkInspectorEvent.Type\022j\n\023rule_detail" +
+      "_updated\030\002 \001(\0132I.android_studio.AppInspe" +
+      "ctionEvent.NetworkInspectorEvent.RuleUpd" +
+      "atedEventB\002(\001\022s\n\024response_intercepted\030\003 " +
+      "\001(\0132Q.android_studio.AppInspectionEvent." +
+      "NetworkInspectorEvent.ResponseIntercepte" +
+      "dEventB\002(\001\032\342\002\n\020RuleUpdatedEvent\022f\n\tcompo" +
+      "nent\030\001 \001(\0162S.android_studio.AppInspectio" +
+      "nEvent.NetworkInspectorEvent.RuleUpdated" +
+      "Event.Component\"\345\001\n\tComponent\022\025\n\021UNKNOWN" +
+      "_COMPONENT\020\000\022\020\n\014URL_PROTOCOL\020\001\022\014\n\010URL_HO" +
+      "ST\020\002\022\014\n\010URL_PORT\020\003\022\014\n\010URL_PATH\020\004\022\r\n\tURL_" +
+      "QUERY\020\005\022\r\n\tFIND_CODE\020\006\022\025\n\021FIND_REPLACE_C" +
+      "ODE\020\007\022\016\n\nADD_HEADER\020\010\022\027\n\023FIND_REPLACE_HE" +
+      "ADER\020\t\022\025\n\021FIND_REPLACE_BODY\020\n\022\020\n\014REPLACE" +
+      "_BODY\020\013\032\214\001\n\030ResponseInterceptedEvent\022\023\n\013" +
+      "status_code\030\001 \001(\010\022\024\n\014header_added\030\002 \001(\010\022" +
+      "\027\n\017header_replaced\030\003 \001(\010\022\025\n\rbody_replace" +
+      "d\030\004 \001(\010\022\025\n\rbody_modified\030\005 \001(\010\"\352\001\n\004Type\022" +
+      "\026\n\022UNKNOWN_EVENT_TYPE\020\000\022\033\n\027MIGRATION_LIN" +
+      "K_SELECTED\020\001\022\036\n\032CONNECTION_DETAIL_SELECT" +
+      "ED\020\002\022\030\n\024REQUEST_TAB_SELECTED\020\003\022\031\n\025RESPON" +
+      "SE_TAB_SELECTED\020\004\022\032\n\026CALLSTACK_TAB_SELEC" +
+      "TED\020\005\022\020\n\014RULE_CREATED\020\006\022\020\n\014RULE_UPDATED\020" +
+      "\007\022\030\n\024RESPONSE_INTERCEPTED\020\010\032\276\007\n\034Backgrou" +
+      "ndTaskInspectorEvent\022R\n\004type\030\001 \001(\0162D.and" +
+      "roid_studio.AppInspectionEvent.Backgroun" +
+      "dTaskInspectorEvent.Type\022X\n\007context\030\002 \001(" +
+      "\0162G.android_studio.AppInspectionEvent.Ba" +
+      "ckgroundTaskInspectorEvent.Context\022R\n\004mo" +
+      "de\030\003 \001(\0162D.android_studio.AppInspectionE" +
+      "vent.BackgroundTaskInspectorEvent.Mode\022a" +
+      "\n\nchain_info\030\004 \001(\0132I.android_studio.AppI" +
+      "nspectionEvent.BackgroundTaskInspectorEv" +
       "ent.ChainInfoB\002(\001\032a\n\tChainInfo\022\024\n\014worker" +
       "_count\030\001 \001(\005\022\030\n\020dependency_count\030\002 \001(\005\022\021" +
-      "\n\tmax_depth\030\003 \001(\005\022\021\n\tmax_width\030\004 \001(\005\"\214\001\n" +
-      "\004Type\022\026\n\022UNKNOWN_EVENT_TYPE\020\000\022\027\n\023TABLE_M" +
-      "ODE_SELECTED\020\001\022\027\n\023GRAPH_MODE_SELECTED\020\002\022" +
-      "\021\n\rWORK_SELECTED\020e\022\024\n\020JUMPED_TO_SOURCE\020f" +
-      "\022\021\n\rWORK_CANCELED\020g\"r\n\007Context\022\023\n\017UNKNOW" +
-      "N_CONTEXT\020\000\022\021\n\rTABLE_CONTEXT\020\001\022\021\n\rGRAPH_" +
-      "CONTEXT\020\002\022\023\n\017DETAILS_CONTEXT\020\003\022\027\n\023TOOL_B" +
-      "UTTON_CONTEXT\020\004\"8\n\004Mode\022\020\n\014UNKNOWN_MODE\020" +
-      "\000\022\016\n\nTABLE_MODE\020\001\022\016\n\nGRAPH_MODE\020\002\032\246\010\n\025Ne" +
-      "tworkInspectorEvent\022K\n\004type\030\001 \001(\0162=.andr" +
-      "oid_studio.AppInspectionEvent.NetworkIns" +
-      "pectorEvent.Type\022j\n\023rule_detail_updated\030" +
-      "\002 \001(\0132I.android_studio.AppInspectionEven" +
-      "t.NetworkInspectorEvent.RuleUpdatedEvent" +
-      "B\002(\001\022s\n\024response_intercepted\030\003 \001(\0132Q.and" +
-      "roid_studio.AppInspectionEvent.NetworkIn" +
-      "spectorEvent.ResponseInterceptedEventB\002(" +
-      "\001\032\342\002\n\020RuleUpdatedEvent\022f\n\tcomponent\030\001 \001(" +
-      "\0162S.android_studio.AppInspectionEvent.Ne" +
-      "tworkInspectorEvent.RuleUpdatedEvent.Com" +
-      "ponent\"\345\001\n\tComponent\022\025\n\021UNKNOWN_COMPONEN" +
-      "T\020\000\022\020\n\014URL_PROTOCOL\020\001\022\014\n\010URL_HOST\020\002\022\014\n\010U" +
-      "RL_PORT\020\003\022\014\n\010URL_PATH\020\004\022\r\n\tURL_QUERY\020\005\022\r" +
-      "\n\tFIND_CODE\020\006\022\025\n\021FIND_REPLACE_CODE\020\007\022\016\n\n" +
-      "ADD_HEADER\020\010\022\027\n\023FIND_REPLACE_HEADER\020\t\022\025\n" +
-      "\021FIND_REPLACE_BODY\020\n\022\020\n\014REPLACE_BODY\020\013\032\214" +
-      "\001\n\030ResponseInterceptedEvent\022\023\n\013status_co" +
-      "de\030\001 \001(\010\022\024\n\014header_added\030\002 \001(\010\022\027\n\017header" +
-      "_replaced\030\003 \001(\010\022\025\n\rbody_replaced\030\004 \001(\010\022\025" +
-      "\n\rbody_modified\030\005 \001(\010\"\352\001\n\004Type\022\026\n\022UNKNOW" +
-      "N_EVENT_TYPE\020\000\022\033\n\027MIGRATION_LINK_SELECTE" +
-      "D\020\001\022\036\n\032CONNECTION_DETAIL_SELECTED\020\002\022\030\n\024R" +
-      "EQUEST_TAB_SELECTED\020\003\022\031\n\025RESPONSE_TAB_SE" +
-      "LECTED\020\004\022\032\n\026CALLSTACK_TAB_SELECTED\020\005\022\020\n\014" +
-      "RULE_CREATED\020\006\022\020\n\014RULE_UPDATED\020\007\022\030\n\024RESP" +
-      "ONSE_INTERCEPTED\020\010\032\276\007\n\034BackgroundTaskIns" +
-      "pectorEvent\022R\n\004type\030\001 \001(\0162D.android_stud" +
-      "io.AppInspectionEvent.BackgroundTaskInsp" +
-      "ectorEvent.Type\022X\n\007context\030\002 \001(\0162G.andro" +
-      "id_studio.AppInspectionEvent.BackgroundT" +
-      "askInspectorEvent.Context\022R\n\004mode\030\003 \001(\0162" +
-      "D.android_studio.AppInspectionEvent.Back" +
-      "groundTaskInspectorEvent.Mode\022a\n\nchain_i" +
-      "nfo\030\004 \001(\0132I.android_studio.AppInspection" +
-      "Event.BackgroundTaskInspectorEvent.Chain" +
-      "InfoB\002(\001\032a\n\tChainInfo\022\024\n\014worker_count\030\001 " +
-      "\001(\005\022\030\n\020dependency_count\030\002 \001(\005\022\021\n\tmax_dep" +
-      "th\030\003 \001(\005\022\021\n\tmax_width\030\004 \001(\005\"\247\002\n\004Type\022\026\n\022" +
-      "UNKNOWN_EVENT_TYPE\020\000\022\033\n\027MIGRATION_LINK_S" +
-      "ELECTED\020\001\022\027\n\023TABLE_MODE_SELECTED\020\002\022\027\n\023GR" +
-      "APH_MODE_SELECTED\020\003\022\024\n\020JUMPED_TO_SOURCE\020" +
-      "\004\022\020\n\014JOB_SELECTED\020e\022\033\n\027JOB_UNDER_WORK_SE" +
-      "LECTED\020f\022\022\n\016ALARM_SELECTED\020g\022\026\n\022WAKE_LOC" +
-      "K_SELECTED\020h\022 \n\034WAKE_LOCK_UNDER_JOB_SELE" +
-      "CTED\020i\022\021\n\rWORK_SELECTED\020j\022\022\n\rWORK_CANCEL" +
-      "ED\020\311\001\"r\n\007Context\022\023\n\017UNKNOWN_CONTEXT\020\000\022\021\n" +
-      "\rTABLE_CONTEXT\020\001\022\021\n\rGRAPH_CONTEXT\020\002\022\023\n\017D" +
-      "ETAILS_CONTEXT\020\003\022\027\n\023TOOL_BUTTON_CONTEXT\020" +
-      "\004\"8\n\004Mode\022\020\n\014UNKNOWN_MODE\020\000\022\016\n\nTABLE_MOD" +
-      "E\020\001\022\016\n\nGRAPH_MODE\020\002\"\277\001\n\004Type\022\026\n\022UNKNOWN_" +
-      "EVENT_TYPE\020\000\022\023\n\017INSPECTOR_EVENT\020\001\022\022\n\016ERR" +
-      "OR_OCCURRED\020\002\022\026\n\022TOOL_WINDOW_OPENED\020\003\022\026\n" +
-      "\022TOOL_WINDOW_HIDDEN\020\004\022\024\n\020PROCESS_SELECTE" +
-      "D\020\005\022\026\n\022INSPECTION_STOPPED\020\006\022\030\n\024INSPECTIO" +
-      "N_RESTARTED\020\007\"P\n\tErrorKind\022\026\n\022UNKNOWN_ER" +
-      "ROR_KIND\020\000\022\025\n\021INSPECTOR_CRASHED\020\001\022\024\n\020APP" +
-      "_DISCONNECTED\020\002B\021\n\017inspector_event\"\303\002\n\016A" +
-      "vdLaunchEvent\022>\n\013launch_type\030\001 \001(\0162).and" +
-      "roid_studio.AvdLaunchEvent.LaunchType\022:\n" +
-      "\tavd_class\030\002 \001(\0162\'.android_studio.AvdLau" +
-      "nchEvent.AvdClass\"I\n\nLaunchType\022\027\n\023UNKNO" +
-      "WN_LAUNCH_TYPE\020\000\022\016\n\nSTANDALONE\020\001\022\022\n\016IN_T" +
-      "OOL_WINDOW\020\002\"j\n\010AvdClass\022\025\n\021UNKNOWN_AVD_" +
-      "CLASS\020\000\022\013\n\007GENERIC\020\001\022\014\n\010FOLDABLE\020\002\022\006\n\002TV" +
-      "\020\003\022\016\n\nAUTOMOTIVE\020\004\022\014\n\010WEARABLE\020\005\022\006\n\002XR\020\006" +
-      "\"\217\010\n\021DaggerEditorEvent\0224\n\004type\030\001 \001(\0162&.a" +
-      "ndroid_studio.DaggerEditorEvent.Type\022U\n\023" +
-      "navigation_metadata\030\002 \001(\01324.android_stud" +
-      "io.DaggerEditorEvent.NavigationMetadataB" +
-      "\002(\001\022I\n\022owner_element_type\030\003 \001(\0162-.androi" +
-      "d_studio.DaggerEditorEvent.ElementType\022\033" +
-      "\n\023calculation_time_ms\030\004 \001(\003\022(\n using_bui" +
-      "lt_in_annotation_search\030\005 \001(\010\032\307\002\n\022Naviga" +
-      "tionMetadata\022W\n\007context\030\001 \001(\0162F.android_" +
-      "studio.DaggerEditorEvent.NavigationMetad" +
-      "ata.NavigationContext\022C\n\014from_element\030\002 " +
-      "\001(\0162-.android_studio.DaggerEditorEvent.E" +
-      "lementType\022A\n\nto_element\030\003 \001(\0162-.android" +
-      "_studio.DaggerEditorEvent.ElementType\"P\n" +
-      "\021NavigationContext\022\023\n\017UNKNOWN_CONTEXT\020\000\022" +
-      "\022\n\016CONTEXT_GUTTER\020\001\022\022\n\016CONTEXT_USAGES\020\002\"" +
-      "\236\001\n\004Type\022\026\n\022UNKNOWN_EVENT_TYPE\020\000\022\r\n\tNAVI" +
-      "GATED\020\001\022\032\n\026OPENED_LINK_FROM_ERROR\020\002\022\"\n\036F" +
-      "IND_USAGES_NODE_WAS_DISPLAYED\020\003\022\025\n\021CLICK" +
-      "ED_ON_GUTTER\020\004\022\030\n\024GUTTER_WAS_DISPLAYED\020\005" +
-      "\"\357\001\n\013ElementType\022\030\n\024UNKNOWN_ELEMENT_TYPE" +
-      "\020\000\022\014\n\010PROVIDER\020\001\022\014\n\010CONSUMER\020\002\022\r\n\tCOMPON" +
-      "ENT\020\003\022\020\n\014SUBCOMPONENT\020\004\022\n\n\006MODULE\020\005\022\017\n\013E" +
-      "NTRY_POINT\020\006\022\024\n\020COMPONENT_METHOD\020\007\022\026\n\022EN" +
-      "TRY_POINT_METHOD\020\010\022!\n\035ASSISTED_INJECTED_" +
-      "CONSTRUCTOR\020\t\022\033\n\027ASSISTED_FACTORY_METHOD" +
-      "\020\n\"\370\003\n\031AndroidTestRetentionEvent\022c\n\026snap" +
-      "shot_compatibility\030\001 \001(\0132?.android_studi" +
+      "\n\tmax_depth\030\003 \001(\005\022\021\n\tmax_width\030\004 \001(\005\"\247\002\n" +
+      "\004Type\022\026\n\022UNKNOWN_EVENT_TYPE\020\000\022\033\n\027MIGRATI" +
+      "ON_LINK_SELECTED\020\001\022\027\n\023TABLE_MODE_SELECTE" +
+      "D\020\002\022\027\n\023GRAPH_MODE_SELECTED\020\003\022\024\n\020JUMPED_T" +
+      "O_SOURCE\020\004\022\020\n\014JOB_SELECTED\020e\022\033\n\027JOB_UNDE" +
+      "R_WORK_SELECTED\020f\022\022\n\016ALARM_SELECTED\020g\022\026\n" +
+      "\022WAKE_LOCK_SELECTED\020h\022 \n\034WAKE_LOCK_UNDER" +
+      "_JOB_SELECTED\020i\022\021\n\rWORK_SELECTED\020j\022\022\n\rWO" +
+      "RK_CANCELED\020\311\001\"r\n\007Context\022\023\n\017UNKNOWN_CON" +
+      "TEXT\020\000\022\021\n\rTABLE_CONTEXT\020\001\022\021\n\rGRAPH_CONTE" +
+      "XT\020\002\022\023\n\017DETAILS_CONTEXT\020\003\022\027\n\023TOOL_BUTTON" +
+      "_CONTEXT\020\004\"8\n\004Mode\022\020\n\014UNKNOWN_MODE\020\000\022\016\n\n" +
+      "TABLE_MODE\020\001\022\016\n\nGRAPH_MODE\020\002\"\277\001\n\004Type\022\026\n" +
+      "\022UNKNOWN_EVENT_TYPE\020\000\022\023\n\017INSPECTOR_EVENT" +
+      "\020\001\022\022\n\016ERROR_OCCURRED\020\002\022\026\n\022TOOL_WINDOW_OP" +
+      "ENED\020\003\022\026\n\022TOOL_WINDOW_HIDDEN\020\004\022\024\n\020PROCES" +
+      "S_SELECTED\020\005\022\026\n\022INSPECTION_STOPPED\020\006\022\030\n\024" +
+      "INSPECTION_RESTARTED\020\007\"P\n\tErrorKind\022\026\n\022U" +
+      "NKNOWN_ERROR_KIND\020\000\022\025\n\021INSPECTOR_CRASHED" +
+      "\020\001\022\024\n\020APP_DISCONNECTED\020\002B\021\n\017inspector_ev" +
+      "ent\"\303\002\n\016AvdLaunchEvent\022>\n\013launch_type\030\001 " +
+      "\001(\0162).android_studio.AvdLaunchEvent.Laun" +
+      "chType\022:\n\tavd_class\030\002 \001(\0162\'.android_stud" +
+      "io.AvdLaunchEvent.AvdClass\"I\n\nLaunchType" +
+      "\022\027\n\023UNKNOWN_LAUNCH_TYPE\020\000\022\016\n\nSTANDALONE\020" +
+      "\001\022\022\n\016IN_TOOL_WINDOW\020\002\"j\n\010AvdClass\022\025\n\021UNK" +
+      "NOWN_AVD_CLASS\020\000\022\013\n\007GENERIC\020\001\022\014\n\010FOLDABL" +
+      "E\020\002\022\006\n\002TV\020\003\022\016\n\nAUTOMOTIVE\020\004\022\014\n\010WEARABLE\020" +
+      "\005\022\006\n\002XR\020\006\"\217\010\n\021DaggerEditorEvent\0224\n\004type\030" +
+      "\001 \001(\0162&.android_studio.DaggerEditorEvent" +
+      ".Type\022U\n\023navigation_metadata\030\002 \001(\01324.and" +
+      "roid_studio.DaggerEditorEvent.Navigation" +
+      "MetadataB\002(\001\022I\n\022owner_element_type\030\003 \001(\016" +
+      "2-.android_studio.DaggerEditorEvent.Elem" +
+      "entType\022\033\n\023calculation_time_ms\030\004 \001(\003\022(\n " +
+      "using_built_in_annotation_search\030\005 \001(\010\032\307" +
+      "\002\n\022NavigationMetadata\022W\n\007context\030\001 \001(\0162F" +
+      ".android_studio.DaggerEditorEvent.Naviga" +
+      "tionMetadata.NavigationContext\022C\n\014from_e" +
+      "lement\030\002 \001(\0162-.android_studio.DaggerEdit" +
+      "orEvent.ElementType\022A\n\nto_element\030\003 \001(\0162" +
+      "-.android_studio.DaggerEditorEvent.Eleme" +
+      "ntType\"P\n\021NavigationContext\022\023\n\017UNKNOWN_C" +
+      "ONTEXT\020\000\022\022\n\016CONTEXT_GUTTER\020\001\022\022\n\016CONTEXT_" +
+      "USAGES\020\002\"\236\001\n\004Type\022\026\n\022UNKNOWN_EVENT_TYPE\020" +
+      "\000\022\r\n\tNAVIGATED\020\001\022\032\n\026OPENED_LINK_FROM_ERR" +
+      "OR\020\002\022\"\n\036FIND_USAGES_NODE_WAS_DISPLAYED\020\003" +
+      "\022\025\n\021CLICKED_ON_GUTTER\020\004\022\030\n\024GUTTER_WAS_DI" +
+      "SPLAYED\020\005\"\357\001\n\013ElementType\022\030\n\024UNKNOWN_ELE" +
+      "MENT_TYPE\020\000\022\014\n\010PROVIDER\020\001\022\014\n\010CONSUMER\020\002\022" +
+      "\r\n\tCOMPONENT\020\003\022\020\n\014SUBCOMPONENT\020\004\022\n\n\006MODU" +
+      "LE\020\005\022\017\n\013ENTRY_POINT\020\006\022\024\n\020COMPONENT_METHO" +
+      "D\020\007\022\026\n\022ENTRY_POINT_METHOD\020\010\022!\n\035ASSISTED_" +
+      "INJECTED_CONSTRUCTOR\020\t\022\033\n\027ASSISTED_FACTO" +
+      "RY_METHOD\020\n\"\370\003\n\031AndroidTestRetentionEven" +
+      "t\022c\n\026snapshot_compatibility\030\001 \001(\0132?.andr" +
+      "oid_studio.AndroidTestRetentionEvent.Sna" +
+      "pshotCompatibilityB\002(\001\032\365\002\n\025SnapshotCompa" +
+      "tibility\022V\n\006result\030\001 \001(\0162F.android_studi" +
       "o.AndroidTestRetentionEvent.SnapshotComp" +
-      "atibilityB\002(\001\032\365\002\n\025SnapshotCompatibility\022" +
-      "V\n\006result\030\001 \001(\0162F.android_studio.Android" +
-      "TestRetentionEvent.SnapshotCompatibility" +
-      ".Result\022T\n\035emulator_check_failure_reason" +
-      "\030\002 \001(\0162-.android_studio.EmulatorSnapshot" +
-      "FailureReason\"\255\001\n\006Result\022\023\n\017UNKNOWN_FAIL" +
-      "URE\020\000\022\014\n\010LOADABLE\020\001\022\033\n\027SNAPSHOT_FILE_NOT" +
-      "_FOUND\020\002\022\033\n\027EMULATOR_EXEC_NOT_FOUND\020\003\022!\n" +
-      "\035SNAPSHOT_PROTO_FILE_NOT_FOUND\020\004\022#\n\037EMUL" +
-      "ATOR_LOADABLE_CHECK_FAILURE\020\005\"\343\007\n Parall" +
-      "elAndroidTestReportUiEvent\022O\n\013impression" +
-      "s\030\001 \003(\0162:.android_studio.ParallelAndroid" +
-      "TestReportUiEvent.UiElement\022V\n\014interacti" +
-      "ons\030\002 \003(\0132@.android_studio.ParallelAndro" +
-      "idTestReportUiEvent.UserInteraction\032\310\003\n\017" +
-      "UserInteraction\022b\n\004type\030\001 \001(\0162T.android_" +
-      "studio.ParallelAndroidTestReportUiEvent." +
-      "UserInteraction.UserInteractionType\022N\n\nu" +
-      "i_element\030\002 \001(\0162:.android_studio.Paralle" +
-      "lAndroidTestReportUiEvent.UiElement\022j\n\006r" +
-      "esult\030\003 \001(\0162Z.android_studio.ParallelAnd" +
-      "roidTestReportUiEvent.UserInteraction.Us" +
-      "erInteractionResultType\"<\n\023UserInteracti" +
-      "onType\022\032\n\026UNKNOWN_UI_INTERACTION\020\000\022\t\n\005CL" +
-      "ICK\020\001\"W\n\031UserInteractionResultType\022!\n\035UN" +
-      "KNOWN_UI_INTERACTION_RESULT\020\000\022\n\n\006ACCEPT\020" +
-      "\001\022\013\n\007DISMISS\020\002\"\312\002\n\tUiElement\022\026\n\022UNKNOWN_" +
-      "UI_ELEMENT\020\000\022\023\n\017TEST_SUITE_VIEW\020\001\022\035\n\031TES" +
-      "T_SUITE_VIEW_TABLE_ROW\020\002\022&\n\"TEST_SUITE_D" +
-      "ETAILS_HORIZONTAL_VIEW\020\003\022$\n TEST_SUITE_D" +
-      "ETAILS_VERTICAL_VIEW\020\004\022\027\n\023TEST_SUITE_LOG" +
-      "_VIEW\020\005\022\037\n\033TEST_SUITE_DEVICE_INFO_VIEW\020\006" +
-      "\022\034\n\030TEST_SUITE_OPT_IN_BANNER\020\007\022\035\n\031TEST_S" +
-      "UITE_RETENTION_VIEW\020\010\022,\n(GRADLE_ANDROID_" +
-      "TEST_RUNNER_OPT_IN_DIALOG\020\t\"\364\003\n\026ApplyCha" +
-      "ngesAgentError\022\034\n\024agent_attach_time_ms\030\001" +
-      " \001(\003\022\032\n\022agent_attach_count\030\002 \001(\005\022\025\n\reven" +
-      "t_time_ms\030\003 \001(\003\022J\n\ragent_purpose\030\004 \001(\01623" +
-      ".android_studio.ApplyChangesAgentError.A" +
-      "gentPurpose\022J\n\016target_classes\030\005 \003(\01622.an" +
-      "droid_studio.ApplyChangesAgentError.Targ" +
-      "etClass\"a\n\014AgentPurpose\022\023\n\017UNKNOWN_PURPO" +
-      "SE\020\000\022\021\n\rSTARTUP_AGENT\020\001\022\021\n\rAPPLY_CHANGES" +
-      "\020\002\022\026\n\022APPLY_CODE_CHANGES\020\003\"\215\001\n\013TargetCla" +
-      "ss\022\030\n\024UNKNOWN_TARGET_CLASS\020\000\022\023\n\017ACTIVITY" +
-      "_THREAD\020\001\022\031\n\025DEX_PATH_LIST_ELEMENT\020\002\022\021\n\r" +
-      "DEX_PATH_LIST\020\003\022\025\n\021RESOURCES_MANAGER\020\004\022\n" +
-      "\n\006THREAD\020\005\"\315\001\n\017VariantApiUsage\0225\n\016varian" +
-      "t_access\030\001 \003(\0132\035.android_studio.VariantA" +
-      "ccess\022J\n\031variant_properties_access\030\002 \003(\013" +
-      "2\'.android_studio.VariantPropertiesAcces" +
-      "s\0227\n\017artifact_access\030\003 \003(\0132\036.android_stu" +
-      "dio.ArtifactAccess\"\374\001\n\016ArtifactAccess\0227\n" +
-      "\004type\030\001 \001(\0162).android_studio.ArtifactAcc" +
-      "ess.AccessType\022\033\n\023input_artifact_type\030\002 " +
-      "\001(\005\022\034\n\024output_artifact_type\030\003 \001(\005\"v\n\nAcc" +
-      "essType\022\027\n\023UNKNOWN_ACCESS_TYPE\020\000\022\007\n\003GET\020" +
-      "\001\022\013\n\007GET_ALL\020\002\022\n\n\006CREATE\020\003\022\n\n\006APPEND\020\004\022\r" +
-      "\n\tTRANSFORM\020\005\022\022\n\016TRANSFORM_MANY\020\006\"\035\n\rVar" +
-      "iantAccess\022\014\n\004type\030\001 \001(\005\"\'\n\027VariantPrope" +
-      "rtiesAccess\022\014\n\004type\030\001 \001(\005\"\357\031\n\035UpgradeAss" +
-      "istantComponentInfo\022Y\n\004kind\030\001 \001(\0162K.andr" +
-      "oid_studio.UpgradeAssistantComponentInfo" +
-      ".UpgradeAssistantComponentKind\022\022\n\nis_ena" +
-      "bled\030\002 \001(\010\022o\n\026java8_default_settings\030\003 \001" +
-      "(\0132K.android_studio.UpgradeAssistantComp" +
-      "onentInfo.Java8DefaultProcessorSettingsB" +
-      "\002(\001\022{\n\035r8_full_mode_default_settings\030\004 \001" +
-      "(\0132P.android_studio.UpgradeAssistantComp" +
-      "onentInfo.R8FullModeDefaultProcessorSett" +
-      "ingsB\002(\001\032\224\002\n\035Java8DefaultProcessorSettin" +
-      "gs\022\203\001\n\030no_language_level_action\030\001 \001(\0162a." +
-      "android_studio.UpgradeAssistantComponent" +
-      "Info.Java8DefaultProcessorSettings.NoLan" +
-      "guageLevelAction\"m\n\025NoLanguageLevelActio" +
-      "n\022$\n UNKNOWN_NO_LANGUAGE_LEVEL_ACTION\020\000\022" +
-      "\026\n\022ACCEPT_NEW_DEFAULT\020\001\022\026\n\022INSERT_OLD_DE" +
-      "FAULT\020\002\032\246\002\n\"R8FullModeDefaultProcessorSe" +
-      "ttings\022\214\001\n\032no_property_present_action\030\001 " +
-      "\001(\0162h.android_studio.UpgradeAssistantCom" +
-      "ponentInfo.R8FullModeDefaultProcessorSet" +
-      "tings.NoPropertyPresentAction\"q\n\027NoPrope" +
-      "rtyPresentAction\022&\n\"UNKNOWN_NO_PROPERTY_" +
-      "PRESENT_ACTION\020\000\022\026\n\022ACCEPT_NEW_DEFAULT\020\001" +
-      "\022\026\n\022INSERT_OLD_DEFAULT\020\002\"\260\022\n\035UpgradeAssi" +
-      "stantComponentKind\022$\n UNKNOWN_ASSISTANT_" +
-      "COMPONENT_KIND\020\000\022\034\n\030AGP_CLASSPATH_DEPEND" +
-      "ENCY\020\001\022\025\n\021GMAVEN_REPOSITORY\020\002\022\022\n\016GRADLE_" +
-      "VERSION\020\003\022\021\n\rJAVA8_DEFAULT\020\004\022!\n\035COMPILE_" +
-      "RUNTIME_CONFIGURATION\020\005\022\026\n\022FABRIC_CRASHL" +
-      "YTICS\020\006\022\035\n\031MIGRATE_TO_BUILD_FEATURES\020\007\022\031" +
-      "\n\025REMOVE_SOURCE_SET_JNI\020\010\022 \n\034MIGRATE_TO_" +
-      "ANDROID_RESOURCES\020\t\022\"\n\036REMOVE_BUILD_TYPE" +
-      "_USE_PROGUARD\020\n\022$\n REMOVE_IMPLEMENTATION" +
-      "_PROPERTIES\020\013\022\022\n\016GRADLE_PLUGINS\020\014\022\033\n\027MIG" +
-      "RATE_TO_INSTALLATION\020\r\022%\n\035MIGRATE_TO_EMU" +
-      "LATOR_SNAPSHOTS\020\016\032\002\010\001\022\034\n\030MIGRATE_TO_TEST" +
-      "_COVERAGE\020\017\022\035\n\031MIGRATE_PACKAGING_OPTIONS" +
-      "\020\020\022\023\n\017MIGRATE_TO_LINT\020\021\022 \n\034REWRITE_DEPRE" +
-      "CATED_OPERATORS\020\022\022\030\n\024REDUNDANT_PROPERTIE" +
-      "S\020\023\022\034\n\030ANDROID_MANIFEST_PACKAGE\020\024\022\030\n\024R8_" +
-      "FULL_MODE_DEFAULT\020\025\022\031\n\025RENDER_SCRIPT_DEF" +
-      "AULT\020\026\022\"\n\036NON_TRANSITIVE_R_CLASS_DEFAULT" +
-      "\020\027\022\020\n\014AIDL_DEFAULT\020\030\022\030\n\024BUILD_CONFIG_DEF" +
-      "AULT\020\031\022\017\n\013PROJECT_JDK\020\032\022 \n\034NON_CONSTANT_" +
-      "R_CLASS_DEFAULT\020\033\022(\n$ANDROID_MANIFEST_EX" +
-      "TRACT_NATIVE_LIBS\020\034\022%\n!ANDROID_MANIFEST_" +
-      "USE_EMBEDDED_DEX\020\035\022\023\n\017SHADERS_DEFAULT\020\036\022" +
-      "!\n\035MIGRATE_TEST_COVERAGE_ENABLED\020\037\022\030\n\024US" +
-      "E_ANDROIDX_DEFAULT\020 \022;\n3EXCLUDE_LIBRARY_" +
-      "COMPONENTS_FROM_CONSTRAINTS_DEFAULT\020!\032\002\010" +
-      "\001\022\026\n\022RES_VALUES_DEFAULT\020\"\022\037\n\033BLOCK_AIDL_" +
-      "PROPERTY_PRESENT\020#\022(\n$BLOCK_RENDER_SCRIP" +
-      "T_PROPERTY_PRESENT\020$\022(\n$BLOCK_RESOURCE_O" +
-      "PTIMIZATIONS_PRESENT\020%\022\"\n\036BLOCK_EMULATOR" +
-      "_CONTROL_PRESENT\020&\022\'\n#BLOCK_UNIFIED_TEST" +
-      "_PLATFORM_PRESENT\020\'\022#\n\037BLOCK_PRECISE_SHR" +
-      "INKING_PRESENT\020(\0223\n/BLOCK_MINIFY_LOCAL_D" +
-      "EPENDENCIES_LIBRARY_PRESENT\020)\022-\n)BLOCK_L" +
-      "INT_ANALYSIS_PER_COMPONENT_PRESENT\020*\0222\n." +
-      "USE_R8_STRICT_FULL_MODE_FOR_KEEP_RULES_D" +
-      "EFAULT\020+\0224\n0BLOCK_R8_STRICT_FULL_MODE_FO" +
-      "R_KEEP_RULES_PRESENT\020,\0222\n.BLOCK_R8_INTEG" +
-      "RATED_RESOURCE_SHRINKING_PRESENT\020-\022,\n$BL" +
-      "OCK_R8_OPTIMIZED_SHRINKING_PRESENT\020.\032\002\010\001" +
-      "\022*\n\"USE_R8_OPTIMIZED_SHRINKING_DEFAULT\020/" +
-      "\032\002\010\001\022.\n*DEFAULT_TARGET_SDK_TO_COMPILE_SD" +
-      "K_IF_UNSET\0200\022#\n\037ENABLE_APP_COMPILE_TIME_" +
-      "R_CLASS\0201\0221\n-BLOCK_R8_OPTIMIZED_RESOURCE" +
-      "_SHRINKING_PRESENT\0202\022/\n+USE_R8_OPTIMIZED" +
-      "_RESOURCE_SHRINKING_DEFAULT\0203\022\027\n\023DAEMON_" +
-      "JVM_CRITERIA\0204\022+\n\'USES_SDK_IN_MANIFEST_D" +
-      "ISALLOWED_DEFAULT\0205\022,\n(BLOCK_BUILD_FEATU" +
-      "RE_BUILD_CONFIG_PRESENT\0206\022>\n:ONLY_ENABLE" +
-      "_UNIT_TEST_BY_DEFAULT_FOR_THE_TESTED_BUI" +
-      "LD_TYPE\0207\022/\n+BLOCK_DISALLOW_USES_SDK_IN_" +
-      "MANIFEST_PRESENT\0208\022\034\n\030JCENTER_TO_MAVEN_C" +
-      "ENTRAL\0209\022(\n$REMOVE_DEPRECATED_LIBRARY_TA" +
-      "RGET_SDK\020:\022\030\n\024UNIQUE_PACKAGE_NAMES\020;\022\"\n\036" +
-      "DEPENDENCY_CONSTRAINTS_DEFAULT\020<\022\033\n\027BUIL" +
-      "T_IN_KOTLIN_DEFAULT\020=\022\022\n\016NEWDSL_DEFAULT\020" +
-      ">\022\024\n\020KOTLIN20_COMPOSE\020?\022\035\n\031REMOVE_EMULAT" +
-      "OR_SNAPSHOTS\020@\022+\n\'DYNAMIC_FEATURE_CONSUM" +
-      "ER_PROGUARD_FILES\020A\"\373\002\n\031UpgradeAssistant" +
-      "EventInfo\022Q\n\004kind\030\001 \001(\0162C.android_studio" +
-      ".UpgradeAssistantEventInfo.UpgradeAssist" +
-      "antEventKind\022\016\n\006usages\030\002 \001(\005\022\r\n\005files\030\003 " +
-      "\001(\005\"\353\001\n\031UpgradeAssistantEventKind\022(\n$UNK" +
-      "NOWN_UPGRADE_ASSISTANT_EVENT_KIND\020\000\022\017\n\013F" +
-      "IND_USAGES\020\001\022\027\n\023PREVIEW_REFACTORING\020\002\022\013\n" +
-      "\007EXECUTE\020\003\022\025\n\021FAILURE_PREDICTED\020\004\022\020\n\014SYN" +
-      "C_SKIPPED\020\005\022\017\n\013SYNC_FAILED\020\006\022\022\n\016SYNC_SUC" +
-      "CEEDED\020\007\022\022\n\016INTERNAL_ERROR\020\010\022\013\n\007BLOCKED\020" +
-      "\t\"\266\002\n\036UpgradeAssistantComponentEvent\022\024\n\014" +
-      "upgrade_uuid\030\001 \001(\t\022\033\n\023current_agp_versio" +
-      "n\030\002 \001(\t\022\027\n\017new_agp_version\030\003 \001(\t\022\036\n\026curr" +
-      "ent_gradle_version\030\004 \001(\t\022\032\n\022new_gradle_v" +
-      "ersion\030\005 \001(\t\022I\n\016component_info\030\006 \001(\0132-.a" +
-      "ndroid_studio.UpgradeAssistantComponentI" +
-      "nfoB\002(\001\022A\n\nevent_info\030\007 \001(\0132).android_st" +
-      "udio.UpgradeAssistantEventInfoB\002(\001\"\262\002\n\036U" +
-      "pgradeAssistantProcessorEvent\022\024\n\014upgrade" +
-      "_uuid\030\001 \001(\t\022\033\n\023current_agp_version\030\002 \001(\t" +
-      "\022\027\n\017new_agp_version\030\003 \001(\t\022\036\n\026current_gra" +
-      "dle_version\030\004 \001(\t\022\032\n\022new_gradle_version\030" +
-      "\005 \001(\t\022E\n\016component_info\030\006 \003(\0132-.android_" +
-      "studio.UpgradeAssistantComponentInfo\022A\n\n" +
-      "event_info\030\007 \001(\0132).android_studio.Upgrad" +
-      "eAssistantEventInfoB\002(\001\"\215\004\n\027InteractiveP" +
-      "reviewEvent\022Q\n\004type\030\001 \001(\0162C.android_stud" +
-      "io.InteractivePreviewEvent.InteractivePr" +
-      "eviewEventType\022\013\n\003fps\030\002 \001(\005\022\023\n\013duration_" +
-      "ms\030\003 \001(\005\022\017\n\007actions\030\004 \001(\005\022\027\n\017startup_tim" +
-      "e_ms\030\005 \001(\005\022\025\n\rpeer_previews\030\006 \001(\005\022\036\n\026nav" +
-      "igation_panel_shown\030\007 \001(\010\"\233\002\n\033Interactiv" +
-      "ePreviewEventType\022\026\n\022UNKNOWN_EVENT_TYPE\020" +
-      "\000\022\016\n\nREPORT_FPS\020\001\022\027\n\023REPORT_STARTUP_TIME" +
-      "\020\002\022\037\n\033NAVIGATION_PANEL_BACK_PRESS\020\003\022#\n\037N" +
-      "AVIGATION_PANEL_PROGRESS_PRESS\020\004\022&\n\"NAVI" +
-      "GATION_PANEL_VISIBILITY_CHANGE\020\005\022(\n$NAVI" +
-      "GATION_PANEL_EDGE_DROPDOWN_PRESS\020\006\022#\n\037NA" +
-      "VIGATION_PANEL_NAVIGATE_PRESS\020\007\"1\n\016Surve" +
-      "yResponse\022\014\n\004name\030\001 \001(\t\022\021\n\tresponses\030\002 \003" +
-      "(\005\"\303\001\n\037AsmClassesTransformRegistration\022(" +
-      "\n class_visitor_factory_class_name\030\001 \001(\t" +
-      "\022D\n\005scope\030\002 \001(\01625.android_studio.AsmClas",
-      "sesTransformRegistration.Scope\"0\n\005Scope\022" +
-      "\021\n\rUNKNOWN_SCOPE\020\000\022\013\n\007PROJECT\020\001\022\007\n\003ALL\020\002" +
-      "\"\215\002\n\036AsmFramesComputationModeUpdate\022A\n\004m" +
-      "ode\030\001 \001(\01623.android_studio.AsmFramesComp" +
-      "utationModeUpdate.Mode\"\247\001\n\004Mode\022\020\n\014UNKNO" +
-      "WN_MODE\020\000\022\017\n\013COPY_FRAMES\020\001\022+\n\'COMPUTE_FR" +
-      "AMES_FOR_INSTRUMENTED_METHODS\020\002\022+\n\'COMPU" +
-      "TE_FRAMES_FOR_INSTRUMENTED_CLASSES\020\003\022\"\n\036" +
-      "COMPUTE_FRAMES_FOR_ALL_CLASSES\020\004\"*\n\017Auto" +
-      "ImportEvent\022\023\n\013artifact_id\030\001 \001(\t:\002\030\001\"\341\001\n" +
-      "\tFileUsage\022\021\n\tfile_path\030\001 \001(\t\022\021\n\tfile_ty" +
-      "pe\030\002 \001(\t\022\023\n\013plugin_type\030\003 \001(\t\022\026\n\016plugin_" +
-      "version\030\004 \001(\t\0227\n\nevent_type\030\005 \001(\0162#.andr" +
-      "oid_studio.FileUsage.EventType\"H\n\tEventT" +
-      "ype\022\020\n\014UNKNOWN_TYPE\020\000\022\n\n\006SELECT\020\001\022\010\n\004EDI" +
-      "T\020\002\022\010\n\004OPEN\020\003\022\t\n\005CLOSE\020\004\"\237\006\n\021LiveLiteral" +
-      "sEvent\022K\n\nevent_type\030\001 \001(\01627.android_stu" +
-      "dio.LiveLiteralsEvent.LiveLiteralsEventT" +
-      "ype\022M\n\013device_type\030\002 \001(\01628.android_studi" +
-      "o.LiveLiteralsEvent.LiveLiteralsDeviceTy" +
-      "pe\022O\n\014deploy_stats\030\003 \003(\01329.android_studi" +
-      "o.LiveLiteralsEvent.LiveLiteralsDeploySt" +
-      "ats\032\305\002\n\027LiveLiteralsDeployStats\022M\n\013devic" +
-      "e_type\030\001 \001(\01628.android_studio.LiveLitera" +
-      "lsEvent.LiveLiteralsDeviceType\022\025\n\rdevice" +
-      "s_count\030\002 \001(\r\022\036\n\026successful_deployments\030" +
-      "\003 \001(\r\022\032\n\022failed_deployments\030\004 \001(\r\022C\n\022num" +
-      "ber_of_problems\030\005 \001(\0132#.android_studio.P" +
-      "ercentileEstimatorB\002(\001\022C\n\022deployment_tim" +
-      "e_ms\030\006 \001(\0132#.android_studio.PercentileEs" +
-      "timatorB\002(\001\"y\n\025LiveLiteralsEventType\022\026\n\022" +
-      "UNKNOWN_EVENT_TYPE\020\000\022\017\n\013USER_ENABLE\020\001\022\020\n" +
-      "\014USER_DISABLE\020\002\022\t\n\005START\020\003\022\010\n\004STOP\020\004\022\020\n\014" +
-      "DEPLOY_STATS\020\005\"Z\n\026LiveLiteralsDeviceType" +
-      "\022\027\n\023UNKNOWN_DEVICE_TYPE\020\000\022\014\n\010PHYSICAL\020\001\022" +
-      "\014\n\010EMULATOR\020\002\022\013\n\007PREVIEW\020\003\"\354\002\n!NonTransi" +
-      "tiveRClassMigrationEvent\022\026\n\016migration_uu" +
-      "id\030\001 \001(\t\022e\n\004kind\030\002 \001(\0162W.android_studio." +
-      "NonTransitiveRClassMigrationEvent.NonTra" +
-      "nsitiveRClassMigrationEventKind\022\016\n\006usage" +
-      "s\030\003 \001(\005\"\267\001\n%NonTransitiveRClassMigration" +
-      "EventKind\022 \n\034UNKNOWN_MIGRATION_EVENT_KIN" +
-      "D\020\000\022\017\n\013FIND_USAGES\020\001\022\027\n\023PREVIEW_REFACTOR" +
-      "ING\020\002\022\013\n\007EXECUTE\020\003\022\020\n\014SYNC_SKIPPED\020\004\022\017\n\013" +
-      "SYNC_FAILED\020\005\022\022\n\016SYNC_SUCCEEDED\020\006\"+\n\024Sug" +
-      "gestedImportEvent\022\023\n\013artifact_id\030\001 \001(\t\"!" +
-      "\n\nVfsRefresh\022\023\n\013duration_ms\030\001 \001(\004\"\347\005\n\022Si" +
-      "gningWizardEvent\022S\n\rfailure_cause\030\001 \001(\0162" +
-      "<.android_studio.SigningWizardEvent.Sign" +
-      "ingWizardFailureCause\022I\n\013target_type\030\002 \001" +
-      "(\01624.android_studio.SigningWizardEvent.S" +
-      "igningTargetType\022\031\n\021number_of_modules\030\003 " +
-      "\001(\r\022\032\n\022number_of_variants\030\004 \001(\r\022\037\n\027is_pr" +
-      "ivate_key_exported\030\005 \001(\010\"\375\002\n\031SigningWiza" +
-      "rdFailureCause\022\031\n\025FAILURE_CAUSE_UNKNOWN\020" +
-      "\000\022!\n\035FAILURE_CAUSE_NO_MODULE_FACET\020\001\022%\n!" +
-      "FAILURE_CAUSE_NO_MODULE_ROOT_PATH\020\002\022\"\n\036F" +
-      "AILURE_CAUSE_NO_ANDROID_MODEL\020\003\022&\n\"FAILU" +
-      "RE_CAUSE_NO_VARIANTS_SELECTED\020\004\022\"\n\036FAILU" +
-      "RE_CAUSE_ENCRYPTION_ERROR\020\005\022!\n\035FAILURE_C" +
-      "AUSE_COMPILE_ABORTED\020\006\022 \n\034FAILURE_CAUSE_" +
-      "COMPILE_ERRORS\020\007\022#\n\037FAILURE_CAUSE_CANNOT" +
-      "_CREATE_APK\020\010\022!\n\035FAILURE_CAUSE_ZIP_ALIGN" +
-      "_ERROR\020\t\"Y\n\021SigningTargetType\022\027\n\023TARGET_" +
-      "TYPE_UNKNOWN\020\000\022\023\n\017TARGET_TYPE_APK\020\001\022\026\n\022T" +
-      "ARGET_TYPE_BUNDLE\020\002\"K\n\010FileType\022\021\n\tfile_" +
-      "type\030\001 \001(\t\022\023\n\013plugin_type\030\002 \001(\t\022\027\n\017numbe" +
-      "r_of_files\030\003 \001(\r\"\236\002\n\032KotlinProjectConfig" +
-      "uration\022\016\n\006system\030\001 \001(\t\022\026\n\016plugin_versio" +
-      "n\030\002 \001(\t\022\016\n\006plugin\030\003 \001(\t\022\023\n\013plugin_type\030\004" +
-      " \001(\t\022\020\n\010platform\030\005 \001(\t\022\030\n\020is_multiplatfo" +
-      "rm\030\006 \001(\010\022H\n\nevent_type\030\007 \001(\01624.android_s" +
-      "tudio.KotlinProjectConfiguration.EventTy" +
-      "pe\022\023\n\013event_flags\030\010 \001(\004\"(\n\tEventType\022\020\n\014" +
-      "TYPE_UNKNOWN\020\000\022\t\n\005BUILD\020\001\"T\n\014RunStartDat" +
-      "a\022\027\n\017ide_activity_id\030\001 \001(\005\022\020\n\010executor\030\002" +
-      " \001(\t\022\031\n\021run_configuration\030\003 \001(\t\":\n\rRunFi" +
-      "nishData\022\023\n\013duration_ms\030\001 \001(\003\022\024\n\014ide_act" +
-      "ivity\030\002 \001(\005\"\303\005\n\022DeviceManagerEvent\022:\n\004ki" +
-      "nd\030\001 \001(\0162,.android_studio.DeviceManagerE" +
-      "vent.EventKind\022\034\n\024virtual_device_count\030\002" +
-      " \001(\005\"\322\004\n\tEventKind\022\017\n\013UNSPECIFIED\020\000\022\030\n\024V" +
-      "IRTUAL_DEVICE_COUNT\020\001\022\031\n\025VIRTUAL_LAUNCH_" +
-      "ACTION\020\002\022\'\n#VIRTUAL_DEVICE_FILE_EXPLORER" +
-      "_ACTION\020\003\022\027\n\023VIRTUAL_EDIT_ACTION\020\004\022\036\n\032VI" +
-      "RTUAL_PAIR_DEVICE_ACTION\020\005\022\034\n\030VIRTUAL_DU" +
-      "PLICATE_ACTION\020\006\022\034\n\030VIRTUAL_WIPE_DATA_AC" +
-      "TION\020\007\022 \n\034VIRTUAL_COLD_BOOT_NOW_ACTION\020\010" +
-      "\022\037\n\033VIRTUAL_SHOW_ON_DISK_ACTION\020\t\022\031\n\025VIR" +
-      "TUAL_DELETE_ACTION\020\n\022\027\n\023VIRTUAL_STOP_ACT" +
-      "ION\020\013\022(\n$PHYSICAL_DEVICE_FILE_EXPLORER_A" +
-      "CTION\020\014\022\037\n\033PHYSICAL_PAIR_DEVICE_ACTION\020\r" +
-      "\022\032\n\026PHYSICAL_DELETE_ACTION\020\016\022 \n\034VIRTUAL_" +
-      "UNPAIR_DEVICE_ACTION\020\017\022!\n\035PHYSICAL_UNPAI" +
-      "R_DEVICE_ACTION\020\020\022\031\n\025VIRTUAL_CREATE_ACTI" +
-      "ON\020\021\022#\n\037DIRECT_ACCESS_ADD_DEVICE_ACTION\020" +
-      "\022\"\232#\n\023GlassesPairingEvent\022;\n\004kind\030\001 \001(\0162" +
-      "-.android_studio.GlassesPairingEvent.Eve" +
-      "ntKind\022\032\n\022pairing_attempt_id\030\002 \001(\t\022I\n\016la" +
-      "unch_trigger\030\003 \001(\01621.android_studio.Glas" +
-      "sesPairingEvent.LaunchTrigger\022M\n\020selecti" +
-      "on_source\030\004 \001(\01623.android_studio.Glasses" +
-      "PairingEvent.SelectionSource\022P\n\022failure_" +
-      "sub_reason\030\005 \001(\01624.android_studio.Glasse" +
-      "sPairingEvent.FailureSubReason\022d\n\034asymme" +
-      "tric_resolution_reason\030\006 \001(\0162>.android_s" +
-      "tudio.GlassesPairingEvent.AsymmetricReso" +
-      "lutionReason\022G\n\runpair_source\030\007 \001(\01620.an" +
-      "droid_studio.GlassesPairingEvent.UnpairS" +
-      "ource\022!\n\031focus_tap_workaround_used\030\010 \001(\010" +
-      "\"\323\013\n\tEventKind\022\017\n\013UNSPECIFIED\020\000\022\036\n\032PAIRI" +
-      "NG_ASSISTANT_LAUNCHED\020\001\022\027\n\023SHOW_FAILED_P" +
-      "AIRING\020\002\022\033\n\027SHOW_SUCCESSFUL_PAIRING\020\003\022\033\n" +
-      "\027PAIRING_DEVICE_SELECTED\020\004\022\025\n\021PAIRING_IN" +
-      "ITIATED\020\005\022\032\n\026PAIRING_LAUNCH_STARTED\020\006\022\"\n" +
-      "\036PAIRING_AWAITING_AUTHORIZATION\020\007\022#\n\037PAI" +
-      "RING_GLASSES_CORE_CONNECTING\020\026\022\"\n\036PAIRIN" +
-      "G_GLASSES_CORE_CONNECTED\020\027\022\031\n\025PAIRING_ER" +
-      "ROR_TIMEOUT\020\010\022\037\n\033PAIRING_ERROR_LAUNCH_FA" +
-      "ILED\020\t\022 \n\034PAIRING_ERROR_ALREADY_PAIRED\020\n" +
-      "\022\"\n\036PAIRING_ERROR_NO_COMPANION_APP\020\013\022#\n\037" +
-      "PAIRING_ERROR_BLUETOOTH_ADDRESS\020\014\022\035\n\031PAI" +
-      "RING_ERROR_BOND_FAILED\020\r\022#\n\037PAIRING_ERRO" +
-      "R_CONNECTION_FAILED\020\016\022(\n$PAIRING_WARNING" +
-      "_PHONE_ALREADY_PAIRED\020\017\022\"\n\036PAIRING_ERROR" +
-      "_WORKER_CANCELLED\020\020\022 \n\034PAIRING_ERROR_POL" +
-      "LING_FAILED\020\021\022&\n\"PAIRING_ERROR_COMPANION" +
-      "_CDM_FAILED\020\022\022\037\n\033PAIRING_ERROR_SHELL_COM" +
-      "MAND\020\023\022\033\n\027PAIRING_ERROR_IO_FAILED\020\024\022\031\n\025P" +
-      "AIRING_ERROR_GENERIC\020\025\022\"\n\036RECONCILIATION" +
-      "_BOND_DISCOVERED\020\030\022\037\n\033RECONCILIATION_BON" +
-      "D_REMOVED\020\031\022,\n(RECONCILIATION_ASYMMETRIC" +
-      "_STATE_RESOLVED\020\032\022\031\n\025UNPAIR_ACTION_CLICK" +
-      "ED\020\033\022\025\n\021UNPAIR_SUCCESSFUL\020\034\022\021\n\rUNPAIR_FA" +
-      "ILED\020\035\022\034\n\030CASCADING_WIPE_INITIATED\020\036\022\033\n\027" +
-      "ORPHANED_PAIRING_PURGED\020\037\022\033\n\027PAIRING_EMU" +
-      "LATORS_READY\020 \022)\n%PAIRING_AWAITING_COMPA" +
-      "NION_FOREGROUND\020!\022\033\n\027PAIRING_BONDING_STA" +
-      "RTED\020\"\022#\n\037PAIRING_STREAMING_ROLE_REQUIRE" +
-      "D\020#\022$\n PAIRING_WIZARD_CANCELLED_BY_USER\020" +
-      "$\022&\n\"PAIRING_NO_COMPATIBLE_DEVICE_SHOWN\020" +
-      "%\022\"\n\036PAIRING_SILENT_RETRY_TRIGGERED\020&\0220\n" +
-      ",PAIRING_ERROR_GLASSES_CORE_CONNECTION_F" +
-      "AILED\020\'\022\034\n\030HOST_CONFIG_WRITE_FAILED\020(\022 \n" +
-      "\034RECONCILIATION_PROBE_TIMEOUT\020)\022\036\n\032RECON" +
-      "CILIATION_CYCLE_ERROR\020*\022 \n\034PAIRING_CDM_P" +
-      "ROMPT_DISMISSED\020+\022#\n\037PAIRING_REPAIR_WARN" +
-      "ING_DECLINED\020,\"\205\001\n\rLaunchTrigger\022\036\n\032LAUN" +
-      "CH_TRIGGER_UNSPECIFIED\020\000\022\036\n\032LAUNCH_TRIGG" +
-      "ER_AUTO_LAUNCH\020\001\022\031\n\025LAUNCH_TRIGGER_MANUA" +
-      "L\020\002\022\031\n\025LAUNCH_TRIGGER_REPAIR\020\003\"\236\001\n\017Selec" +
-      "tionSource\022 \n\034SELECTION_SOURCE_UNSPECIFI" +
-      "ED\020\000\022 \n\034SELECTION_SOURCE_USER_PICKED\020\001\022%" +
-      "\n!SELECTION_SOURCE_DEFAULT_ACCEPTED\020\002\022 \n" +
-      "\034SELECTION_SOURCE_PRESELECTED\020\003\"\362\014\n\020Fail" +
-      "ureSubReason\022\"\n\036FAILURE_SUB_REASON_UNSPE" +
-      "CIFIED\020\000\022)\n%FAILURE_SUB_REASON_FOREGROUN" +
-      "D_TIMEOUT\020\001\022\'\n#FAILURE_SUB_REASON_STATE_" +
-      "UNREADABLE\020\002\022#\n\037FAILURE_SUB_REASON_IDLE_" +
-      "TIMEOUT\020\003\022(\n$FAILURE_SUB_REASON_CDM_USER" +
-      "_REJECTED\020\004\022#\n\037FAILURE_SUB_REASON_CDM_CA" +
-      "NCELED\020\005\022+\n\'FAILURE_SUB_REASON_CDM_POLL_" +
-      "CAP_REACHED\020\006\022(\n$FAILURE_SUB_REASON_COMP" +
-      "ANION_TIMEOUT\020\007\022\'\n#FAILURE_SUB_REASON_UN" +
-      "EXPECTED_ERROR\020\010\022*\n&FAILURE_SUB_REASON_G" +
-      "C_REMOTE_EXCEPTION\020\t\022-\n)FAILURE_SUB_REAS" +
-      "ON_GC_MISSING_PERMISSIONS\020\n\022+\n\'FAILURE_S" +
-      "UB_REASON_GC_ALREADY_CONNECTED\020\013\022(\n$FAIL" +
-      "URE_SUB_REASON_GC_UNKNOWN_DEVICE\020\014\022!\n\035FA" +
-      "ILURE_SUB_REASON_GC_TIMEOUT\020\r\022:\n6FAILURE" +
-      "_SUB_REASON_GC_FAILED_TO_CREATE_CDM_ASSO" +
-      "CIATION\020\016\022)\n%FAILURE_SUB_REASON_GC_PAIRI" +
-      "NG_REFUSED\020\017\022D\n@FAILURE_SUB_REASON_GC_GL" +
-      "ASSES_VERIFICATION_FAILED_BYPASS_ALLOWED" +
-      "\020\020\022H\nDFAILURE_SUB_REASON_GC_GLASSES_VERI" +
-      "FICATION_FAILED_BYPASS_NOT_ALLOWED\020\021\022-\n)" +
-      "FAILURE_SUB_REASON_GC_UPDATE_GLASSES_COR" +
-      "E\020\022\022+\n\'FAILURE_SUB_REASON_GC_CANCELLED_B" +
-      "Y_USER\020\023\0222\n.FAILURE_SUB_REASON_GC_INVALI" +
-      "D_PAIRING_RESPONSE\020\024\022!\n\035FAILURE_SUB_REAS" +
-      "ON_GC_UNKNOWN\020\025\022\'\n#FAILURE_SUB_REASON_GC" +
-      "_BLUETOOTH_OFF\020\026\0228\n4FAILURE_SUB_REASON_G" +
-      "C_ALREADY_CONNECTING_SAME_DEVICE\020\027\022=\n9FA" +
-      "ILURE_SUB_REASON_GC_ALREADY_CONNECTING_D" +
-      "IFFERENT_DEVICE\020\030\022,\n(FAILURE_SUB_REASON_" +
-      "GC_GLASSES_HIBERNATED\020\031\022:\n6FAILURE_SUB_R" +
-      "EASON_GC_DISPLAYLESS_DEVICE_A2DP_DISABLE" +
-      "D\020\032\0229\n5FAILURE_SUB_REASON_GC_DISPLAYLESS" +
-      "_DEVICE_HFP_DISABLED\020\033\022:\n6FAILURE_SUB_RE" +
-      "ASON_GC_CANCELLED_BY_NEW_PAIRING_REQUEST" +
-      "\020\034\0226\n2FAILURE_SUB_REASON_GC_INTERNET_CON" +
-      "NECTION_REQUIRED\020\035\0225\n1FAILURE_SUB_REASON" +
-      "_GC_DISCONNECTED_DURING_PAIRING\020\036\022&\n\"FAI" +
-      "LURE_SUB_REASON_STOP_AVD_FAILED\020\037\022\'\n#FAI" +
-      "LURE_SUB_REASON_WIPE_DATA_FAILED\020 \0220\n,FA" +
-      "ILURE_SUB_REASON_HOST_CONFIG_UPDATE_FAIL" +
-      "ED\020!\"\255\002\n\032AsymmetricResolutionReason\022,\n(A" +
-      "SYMMETRIC_RESOLUTION_REASON_UNSPECIFIED\020" +
-      "\000\022:\n6ASYMMETRIC_RESOLUTION_REASON_GLASSE" +
-      "S_ZERO_BONDS_PRUNED\020\001\0223\n/ASYMMETRIC_RESO" +
-      "LUTION_REASON_MISSING_MAC_PRUNED\020\002\0227\n3AS" +
-      "YMMETRIC_RESOLUTION_REASON_MISSING_MAC_B" +
-      "ACKFILLED\020\003\0227\n3ASYMMETRIC_RESOLUTION_REA" +
-      "SON_STALE_PHONE_REF_PRUNED\020\004\"\307\001\n\014UnpairS" +
-      "ource\022\035\n\031UNPAIR_SOURCE_UNSPECIFIED\020\000\022\033\n\027" +
-      "UNPAIR_SOURCE_USER_MENU\020\001\022\037\n\033UNPAIR_SOUR" +
-      "CE_WIZARD_REPAIR\020\002\022\032\n\026UNPAIR_SOURCE_AVD_" +
-      "WIPE\020\003\022\034\n\030UNPAIR_SOURCE_AVD_DELETE\020\004\022 \n\034" +
-      "UNPAIR_SOURCE_CASCADING_WIPE\020\005\"\212\002\n\020WearP" +
-      "airingEvent\0228\n\004kind\030\001 \001(\0162*.android_stud" +
-      "io.WearPairingEvent.EventKind\"\273\001\n\tEventK" +
-      "ind\022\017\n\013UNSPECIFIED\020\000\022!\n\035SHOW_ASSISTANT_F" +
-      "ULL_SELECTION\020\001\022 \n\034SHOW_ASSISTANT_PRE_SE" +
-      "LECTION\020\002\022\033\n\027SHOW_SUCCESSFUL_PAIRING\020\003\022\"" +
-      "\n\036SHOW_INSTALL_WEAR_OS_COMPANION\020\004\022\027\n\023AU" +
-      "TOMATIC_RECONNECT\020\005\"\265\002\n\027WearHealthServic" +
-      "esEvent\022?\n\004kind\030\001 \001(\01621.android_studio.W" +
-      "earHealthServicesEvent.EventKind\"\330\001\n\tEve" +
-      "ntKind\022\017\n\013UNSPECIFIED\020\000\022\022\n\016EMULATOR_BOUN" +
-      "D\020\001\022\024\n\020CONNECTION_ERROR\020\002\022\031\n\025APPLY_CHANG" +
-      "ES_SUCCESS\020\003\022\031\n\025APPLY_CHANGES_FAILURE\020\004\022" +
-      "\021\n\rRESET_SUCCESS\020\005\022\021\n\rRESET_FAILURE\020\006\022\031\n" +
-      "\025TRIGGER_EVENT_SUCCESS\020\007\022\031\n\025TRIGGER_EVEN" +
-      "T_FAILURE\020\010\"\237\002\n\025UiDeviceSettingsEvent\022F\n" +
-      "\toperation\030\001 \001(\01623.android_studio.UiDevi" +
-      "ceSettingsEvent.OperationKind\"\275\001\n\rOperat" +
-      "ionKind\022\017\n\013UNSPECIFIED\020\000\022\016\n\nDARK_THEME\020\001" +
-      "\022\020\n\014APP_LANGUAGE\020\002\022\014\n\010TALKBACK\020\003\022\023\n\017SELE" +
-      "CT_TO_SPEAK\020\004\022\r\n\tFONT_SIZE\020\005\022\022\n\016SCREEN_D" +
-      "ENSITY\020\006\022\t\n\005RESET\020\007\022\026\n\022GESTURE_NAVIGATIO" +
-      "N\020\010\022\020\n\014DEBUG_LAYOUT\020\t\"\201\003\n!GradleDaemonJv" +
-      "mCriteriaErrorEvent\022F\n\005error\030\001 \001(\01627.and" +
-      "roid_studio.GradleDaemonJvmCriteriaError" +
-      "Event.Error\"\223\002\n\005Error\022\021\n\rUNKNOWN_ERROR\020\000" +
-      "\022\037\n\033INVALID_DAEMON_JVM_CRITERIA\020\001\022!\n\035UND" +
-      "EFINED_DAEMON_JVM_CRITERIA\020\002\022/\n+MISMATCH" +
-      "_DOWNLOADED_TOOLCHAIN_WITH_CRITERIA\020\003\022 \n" +
-      "\034FAILED_TO_DOWNLOAD_TOOLCHAIN\020\004\0223\n/NOT_F" +
-      "OUND_INSTALLED_TOOLCHAIN_MATCHING_CRITER" +
-      "IA\020\005\022+\n\'UNDEFINED_TOOLCHAIN_REPOSITORIES" +
-      "_PLUGIN\020\006\"\277\007\n\025GradleJdkInvalidEvent\022F\n\006r" +
-      "eason\030\001 \001(\01626.android_studio.GradleJdkIn" +
-      "validEvent.InvalidJdkReason\"\335\006\n\020InvalidJ" +
-      "dkReason\022\"\n\036INVALID_JDK_UNSPECIFIED_REAS" +
-      "ON\020\000\022\035\n\031INVALID_JDK_UNDEFINED_JDK\020\001\022%\n!I" +
-      "NVALID_JDK_PROJECT_JDK_UNDEFINED\020\002\022!\n\035IN" +
-      "VALID_JDK_JAVA_HOME_INVALID\020\003\022%\n!INVALID" +
-      "_JDK_INTERNAL_JAVA_INVALID\020\004\022!\n\035INVALID_" +
-      "JDK_NAME_NOT_IN_TABLE\020\005\022%\n!INVALID_JDK_H" +
-      "OME_PATH_NOT_DEFINED\020\006\022\030\n\024INVALID_JDK_NO" +
-      "_JAVAC\020\007\022\035\n\031INVALID_JDK_MISSING_FILES\020\010\022" +
-      "$\n UNDEFINED_GRADLE_LOCAL_JAVA_HOME\020\t\022\"\n" +
-      "\036INVALID_GRADLE_LOCAL_JAVA_HOME\020\n\022)\n%UND" +
-      "EFINED_GRADLE_PROPERTIES_JAVA_HOME\020\013\022\'\n#" +
-      "INVALID_GRADLE_PROPERTIES_JAVA_HOME\020\014\022,\n" +
-      "(UNDEFINED_ENVIRONMENT_VARIABLE_JAVA_HOM" +
-      "E\020\r\022*\n&INVALID_ENVIRONMENT_VARIABLE_JAVA" +
-      "_HOME\020\016\0224\n0UNDEFINED_ENVIRONMENT_VARIABL" +
-      "E_STUDIO_GRADLE_JDK\020\017\0222\n.INVALID_ENVIRON" +
-      "MENT_VARIABLE_STUDIO_GRADLE_JDK\020\020\022$\n UND" +
-      "EFINED_GRADLE_JVM_TABLE_ENTRY\020\021\022.\n*UNDEF" +
-      "INED_GRADLE_JVM_TABLE_ENTRY_JAVA_HOME\020\022\022" +
-      ",\n(INVALID_GRADLE_JVM_TABLE_ENTRY_JAVA_H" +
-      "OME\020\023\022,\n(UNSUPPORTED_GRADLE_LOCAL_JAVA_H" +
-      "OME_MACRO\020\024\"\324\002\n\033GradleJdkConfigurationEv" +
-      "ent\022Y\n\rconfiguration\030\001 \001(\0162B.android_stu" +
-      "dio.GradleJdkConfigurationEvent.GradleJd" +
-      "kConfiguration\"\331\001\n\026GradleJdkConfiguratio" +
-      "n\022\037\n\033UNDEFINED_JDK_CONFIGURATION\020\000\022\021\n\rJA" +
-      "VA_INTERNAL\020\001\022\r\n\tJAVA_HOME\020\002\022\024\n\020GRADLE_J" +
-      "AVA_HOME\020\003\022\032\n\026GRADLE_LOCAL_JAVA_HOME\020\004\022\025" +
-      "\n\021STUDIO_GRADLE_JDK\020\005\022\023\n\017JDK_TABLE_ENTRY" +
-      "\020\006\022\036\n\032GRADLE_DAEMON_JVM_CRITERIA\020\007\"\252\005\n\023D" +
-      "eviceExplorerEvent\022:\n\006action\030\001 \001(\0162*.and" +
-      "roid_studio.DeviceExplorerEvent.Action\022\033" +
-      "\n\023transfer_file_count\030\002 \001(\005\022\033\n\023transfer_" +
-      "total_size\030\003 \001(\005\022\030\n\020transfer_time_ms\030\004 \001" +
-      "(\005\"\202\004\n\006Action\022\017\n\013UNSPECIFIED\020\000\022\021\n\rDEVICE" +
-      "_CHANGE\020\001\022\014\n\010NEW_FILE\020\002\022\021\n\rNEW_DIRECTORY" +
-      "\020\003\022\013\n\007SAVE_AS\020\004\022\n\n\006UPLOAD\020\005\022\010\n\004DROP\020\006\022\n\n" +
-      "\006DELETE\020\007\022\010\n\004SYNC\020\010\022\r\n\tCOPY_PATH\020\t\022\023\n\017EX" +
-      "PAND_APP_DATA\020\n\022\016\n\nFORCE_STOP\020\013\022\010\n\004KILL\020" +
-      "\014\022\023\n\017ATTACH_DEBUGGER\020\r\022\025\n\021REFRESH_PROCES" +
-      "SES\020\016\022!\n\035APPLICATION_ID_FILTER_TOGGLED\020\017" +
-      "\022\025\n\021FILES_TAB_CLICKED\020\020\022\027\n\023PROCESS_TAB_C" +
-      "LICKED\020\021\022$\n APPLICATION_ID_FILTER_TOGGLE" +
-      "D_ON\020\022\022%\n!APPLICATION_ID_FILTER_TOGGLED_" +
-      "OFF\020\023\022\033\n\027BACKUP_APP_DATA_CLICKED\020\024\022\034\n\030RE" +
-      "STORE_APP_DATA_CLICKED\020\025\022\032\n\026CLEAR_APP_DA" +
-      "TA_CLICKED\020\026\022\031\n\025UNINSTALL_APP_CLICKED\020\027\"" +
-      "\020\n\016OptInToMetrics\"\021\n\017OptOutOfMetrics\"\336\001\n" +
-      "!GradleVersionCatalogDetectorEvent\022F\n\005st" +
-      "ate\030\001 \001(\01627.android_studio.GradleVersion" +
-      "CatalogDetectorEvent.State\"q\n\005State\0221\n-U" +
-      "NKNOWN_GRADLE_VERSION_CATALOG_DETECTOR_S" +
-      "TATE\020\000\022\017\n\013UNSUPPORTED\020\001\022\010\n\004NONE\020\002\022\014\n\010EXP" +
-      "LICIT\020\003\022\014\n\010IMPLICIT\020\004\"\243\001\n\026CoroutineDebug" +
-      "gerEvent\0229\n\004type\030\001 \001(\0162+.android_studio." +
-      "CoroutineDebuggerEvent.Type\022\034\n\024disabled_" +
-      "in_settings\030\002 \001(\010\"0\n\004Type\022\026\n\022UNKNOWN_EVE" +
-      "NT_TYPE\020\000\022\020\n\014LAUNCH_EVENT\020\001\"\372\005\n\027Splittin" +
-      "gTabsUsageEvent\022P\n\020tool_window_type\030\001 \001(" +
-      "\01626.android_studio.SplittingTabsUsageEve" +
-      "nt.ToolWindowType\022E\n\nevent_type\030\002 \001(\01621." +
-      "android_studio.SplittingTabsUsageEvent.E" +
-      "ventType\022I\n\nsplit_type\030\003 \001(\01321.android_s" +
-      "tudio.SplittingTabsUsageEvent.SplitTypeB" +
-      "\002(\001\032\241\002\n\tSplitType\022R\n\013orientation\030\001 \001(\0162=" +
-      ".android_studio.SplittingTabsUsageEvent." +
-      "SplitType.Orientation\022H\n\006source\030\002 \001(\01628." +
+      "atibility.Result\022T\n\035emulator_check_failu" +
+      "re_reason\030\002 \001(\0162-.android_studio.Emulato" +
+      "rSnapshotFailureReason\"\255\001\n\006Result\022\023\n\017UNK" +
+      "NOWN_FAILURE\020\000\022\014\n\010LOADABLE\020\001\022\033\n\027SNAPSHOT" +
+      "_FILE_NOT_FOUND\020\002\022\033\n\027EMULATOR_EXEC_NOT_F" +
+      "OUND\020\003\022!\n\035SNAPSHOT_PROTO_FILE_NOT_FOUND\020" +
+      "\004\022#\n\037EMULATOR_LOADABLE_CHECK_FAILURE\020\005\"\343" +
+      "\007\n ParallelAndroidTestReportUiEvent\022O\n\013i" +
+      "mpressions\030\001 \003(\0162:.android_studio.Parall" +
+      "elAndroidTestReportUiEvent.UiElement\022V\n\014" +
+      "interactions\030\002 \003(\0132@.android_studio.Para" +
+      "llelAndroidTestReportUiEvent.UserInterac" +
+      "tion\032\310\003\n\017UserInteraction\022b\n\004type\030\001 \001(\0162T" +
+      ".android_studio.ParallelAndroidTestRepor" +
+      "tUiEvent.UserInteraction.UserInteraction" +
+      "Type\022N\n\nui_element\030\002 \001(\0162:.android_studi" +
+      "o.ParallelAndroidTestReportUiEvent.UiEle" +
+      "ment\022j\n\006result\030\003 \001(\0162Z.android_studio.Pa" +
+      "rallelAndroidTestReportUiEvent.UserInter" +
+      "action.UserInteractionResultType\"<\n\023User" +
+      "InteractionType\022\032\n\026UNKNOWN_UI_INTERACTIO" +
+      "N\020\000\022\t\n\005CLICK\020\001\"W\n\031UserInteractionResultT" +
+      "ype\022!\n\035UNKNOWN_UI_INTERACTION_RESULT\020\000\022\n" +
+      "\n\006ACCEPT\020\001\022\013\n\007DISMISS\020\002\"\312\002\n\tUiElement\022\026\n" +
+      "\022UNKNOWN_UI_ELEMENT\020\000\022\023\n\017TEST_SUITE_VIEW" +
+      "\020\001\022\035\n\031TEST_SUITE_VIEW_TABLE_ROW\020\002\022&\n\"TES" +
+      "T_SUITE_DETAILS_HORIZONTAL_VIEW\020\003\022$\n TES" +
+      "T_SUITE_DETAILS_VERTICAL_VIEW\020\004\022\027\n\023TEST_" +
+      "SUITE_LOG_VIEW\020\005\022\037\n\033TEST_SUITE_DEVICE_IN" +
+      "FO_VIEW\020\006\022\034\n\030TEST_SUITE_OPT_IN_BANNER\020\007\022" +
+      "\035\n\031TEST_SUITE_RETENTION_VIEW\020\010\022,\n(GRADLE" +
+      "_ANDROID_TEST_RUNNER_OPT_IN_DIALOG\020\t\"\364\003\n" +
+      "\026ApplyChangesAgentError\022\034\n\024agent_attach_" +
+      "time_ms\030\001 \001(\003\022\032\n\022agent_attach_count\030\002 \001(" +
+      "\005\022\025\n\revent_time_ms\030\003 \001(\003\022J\n\ragent_purpos" +
+      "e\030\004 \001(\01623.android_studio.ApplyChangesAge" +
+      "ntError.AgentPurpose\022J\n\016target_classes\030\005" +
+      " \003(\01622.android_studio.ApplyChangesAgentE" +
+      "rror.TargetClass\"a\n\014AgentPurpose\022\023\n\017UNKN" +
+      "OWN_PURPOSE\020\000\022\021\n\rSTARTUP_AGENT\020\001\022\021\n\rAPPL" +
+      "Y_CHANGES\020\002\022\026\n\022APPLY_CODE_CHANGES\020\003\"\215\001\n\013" +
+      "TargetClass\022\030\n\024UNKNOWN_TARGET_CLASS\020\000\022\023\n" +
+      "\017ACTIVITY_THREAD\020\001\022\031\n\025DEX_PATH_LIST_ELEM" +
+      "ENT\020\002\022\021\n\rDEX_PATH_LIST\020\003\022\025\n\021RESOURCES_MA" +
+      "NAGER\020\004\022\n\n\006THREAD\020\005\"\315\001\n\017VariantApiUsage\022" +
+      "5\n\016variant_access\030\001 \003(\0132\035.android_studio" +
+      ".VariantAccess\022J\n\031variant_properties_acc" +
+      "ess\030\002 \003(\0132\'.android_studio.VariantProper" +
+      "tiesAccess\0227\n\017artifact_access\030\003 \003(\0132\036.an" +
+      "droid_studio.ArtifactAccess\"\374\001\n\016Artifact" +
+      "Access\0227\n\004type\030\001 \001(\0162).android_studio.Ar" +
+      "tifactAccess.AccessType\022\033\n\023input_artifac" +
+      "t_type\030\002 \001(\005\022\034\n\024output_artifact_type\030\003 \001" +
+      "(\005\"v\n\nAccessType\022\027\n\023UNKNOWN_ACCESS_TYPE\020" +
+      "\000\022\007\n\003GET\020\001\022\013\n\007GET_ALL\020\002\022\n\n\006CREATE\020\003\022\n\n\006A" +
+      "PPEND\020\004\022\r\n\tTRANSFORM\020\005\022\022\n\016TRANSFORM_MANY" +
+      "\020\006\"\035\n\rVariantAccess\022\014\n\004type\030\001 \001(\005\"\'\n\027Var" +
+      "iantPropertiesAccess\022\014\n\004type\030\001 \001(\005\"\357\031\n\035U" +
+      "pgradeAssistantComponentInfo\022Y\n\004kind\030\001 \001" +
+      "(\0162K.android_studio.UpgradeAssistantComp" +
+      "onentInfo.UpgradeAssistantComponentKind\022" +
+      "\022\n\nis_enabled\030\002 \001(\010\022o\n\026java8_default_set" +
+      "tings\030\003 \001(\0132K.android_studio.UpgradeAssi" +
+      "stantComponentInfo.Java8DefaultProcessor" +
+      "SettingsB\002(\001\022{\n\035r8_full_mode_default_set" +
+      "tings\030\004 \001(\0132P.android_studio.UpgradeAssi" +
+      "stantComponentInfo.R8FullModeDefaultProc" +
+      "essorSettingsB\002(\001\032\224\002\n\035Java8DefaultProces" +
+      "sorSettings\022\203\001\n\030no_language_level_action" +
+      "\030\001 \001(\0162a.android_studio.UpgradeAssistant" +
+      "ComponentInfo.Java8DefaultProcessorSetti" +
+      "ngs.NoLanguageLevelAction\"m\n\025NoLanguageL" +
+      "evelAction\022$\n UNKNOWN_NO_LANGUAGE_LEVEL_" +
+      "ACTION\020\000\022\026\n\022ACCEPT_NEW_DEFAULT\020\001\022\026\n\022INSE" +
+      "RT_OLD_DEFAULT\020\002\032\246\002\n\"R8FullModeDefaultPr" +
+      "ocessorSettings\022\214\001\n\032no_property_present_" +
+      "action\030\001 \001(\0162h.android_studio.UpgradeAss" +
+      "istantComponentInfo.R8FullModeDefaultPro" +
+      "cessorSettings.NoPropertyPresentAction\"q" +
+      "\n\027NoPropertyPresentAction\022&\n\"UNKNOWN_NO_" +
+      "PROPERTY_PRESENT_ACTION\020\000\022\026\n\022ACCEPT_NEW_" +
+      "DEFAULT\020\001\022\026\n\022INSERT_OLD_DEFAULT\020\002\"\260\022\n\035Up" +
+      "gradeAssistantComponentKind\022$\n UNKNOWN_A" +
+      "SSISTANT_COMPONENT_KIND\020\000\022\034\n\030AGP_CLASSPA" +
+      "TH_DEPENDENCY\020\001\022\025\n\021GMAVEN_REPOSITORY\020\002\022\022" +
+      "\n\016GRADLE_VERSION\020\003\022\021\n\rJAVA8_DEFAULT\020\004\022!\n" +
+      "\035COMPILE_RUNTIME_CONFIGURATION\020\005\022\026\n\022FABR" +
+      "IC_CRASHLYTICS\020\006\022\035\n\031MIGRATE_TO_BUILD_FEA" +
+      "TURES\020\007\022\031\n\025REMOVE_SOURCE_SET_JNI\020\010\022 \n\034MI" +
+      "GRATE_TO_ANDROID_RESOURCES\020\t\022\"\n\036REMOVE_B" +
+      "UILD_TYPE_USE_PROGUARD\020\n\022$\n REMOVE_IMPLE" +
+      "MENTATION_PROPERTIES\020\013\022\022\n\016GRADLE_PLUGINS" +
+      "\020\014\022\033\n\027MIGRATE_TO_INSTALLATION\020\r\022%\n\035MIGRA" +
+      "TE_TO_EMULATOR_SNAPSHOTS\020\016\032\002\010\001\022\034\n\030MIGRAT" +
+      "E_TO_TEST_COVERAGE\020\017\022\035\n\031MIGRATE_PACKAGIN" +
+      "G_OPTIONS\020\020\022\023\n\017MIGRATE_TO_LINT\020\021\022 \n\034REWR" +
+      "ITE_DEPRECATED_OPERATORS\020\022\022\030\n\024REDUNDANT_" +
+      "PROPERTIES\020\023\022\034\n\030ANDROID_MANIFEST_PACKAGE" +
+      "\020\024\022\030\n\024R8_FULL_MODE_DEFAULT\020\025\022\031\n\025RENDER_S" +
+      "CRIPT_DEFAULT\020\026\022\"\n\036NON_TRANSITIVE_R_CLAS" +
+      "S_DEFAULT\020\027\022\020\n\014AIDL_DEFAULT\020\030\022\030\n\024BUILD_C" +
+      "ONFIG_DEFAULT\020\031\022\017\n\013PROJECT_JDK\020\032\022 \n\034NON_" +
+      "CONSTANT_R_CLASS_DEFAULT\020\033\022(\n$ANDROID_MA" +
+      "NIFEST_EXTRACT_NATIVE_LIBS\020\034\022%\n!ANDROID_" +
+      "MANIFEST_USE_EMBEDDED_DEX\020\035\022\023\n\017SHADERS_D" +
+      "EFAULT\020\036\022!\n\035MIGRATE_TEST_COVERAGE_ENABLE" +
+      "D\020\037\022\030\n\024USE_ANDROIDX_DEFAULT\020 \022;\n3EXCLUDE" +
+      "_LIBRARY_COMPONENTS_FROM_CONSTRAINTS_DEF" +
+      "AULT\020!\032\002\010\001\022\026\n\022RES_VALUES_DEFAULT\020\"\022\037\n\033BL" +
+      "OCK_AIDL_PROPERTY_PRESENT\020#\022(\n$BLOCK_REN" +
+      "DER_SCRIPT_PROPERTY_PRESENT\020$\022(\n$BLOCK_R" +
+      "ESOURCE_OPTIMIZATIONS_PRESENT\020%\022\"\n\036BLOCK" +
+      "_EMULATOR_CONTROL_PRESENT\020&\022\'\n#BLOCK_UNI" +
+      "FIED_TEST_PLATFORM_PRESENT\020\'\022#\n\037BLOCK_PR" +
+      "ECISE_SHRINKING_PRESENT\020(\0223\n/BLOCK_MINIF" +
+      "Y_LOCAL_DEPENDENCIES_LIBRARY_PRESENT\020)\022-" +
+      "\n)BLOCK_LINT_ANALYSIS_PER_COMPONENT_PRES" +
+      "ENT\020*\0222\n.USE_R8_STRICT_FULL_MODE_FOR_KEE" +
+      "P_RULES_DEFAULT\020+\0224\n0BLOCK_R8_STRICT_FUL" +
+      "L_MODE_FOR_KEEP_RULES_PRESENT\020,\0222\n.BLOCK" +
+      "_R8_INTEGRATED_RESOURCE_SHRINKING_PRESEN" +
+      "T\020-\022,\n$BLOCK_R8_OPTIMIZED_SHRINKING_PRES" +
+      "ENT\020.\032\002\010\001\022*\n\"USE_R8_OPTIMIZED_SHRINKING_" +
+      "DEFAULT\020/\032\002\010\001\022.\n*DEFAULT_TARGET_SDK_TO_C" +
+      "OMPILE_SDK_IF_UNSET\0200\022#\n\037ENABLE_APP_COMP" +
+      "ILE_TIME_R_CLASS\0201\0221\n-BLOCK_R8_OPTIMIZED" +
+      "_RESOURCE_SHRINKING_PRESENT\0202\022/\n+USE_R8_" +
+      "OPTIMIZED_RESOURCE_SHRINKING_DEFAULT\0203\022\027" +
+      "\n\023DAEMON_JVM_CRITERIA\0204\022+\n\'USES_SDK_IN_M" +
+      "ANIFEST_DISALLOWED_DEFAULT\0205\022,\n(BLOCK_BU" +
+      "ILD_FEATURE_BUILD_CONFIG_PRESENT\0206\022>\n:ON" +
+      "LY_ENABLE_UNIT_TEST_BY_DEFAULT_FOR_THE_T" +
+      "ESTED_BUILD_TYPE\0207\022/\n+BLOCK_DISALLOW_USE" +
+      "S_SDK_IN_MANIFEST_PRESENT\0208\022\034\n\030JCENTER_T" +
+      "O_MAVEN_CENTRAL\0209\022(\n$REMOVE_DEPRECATED_L" +
+      "IBRARY_TARGET_SDK\020:\022\030\n\024UNIQUE_PACKAGE_NA" +
+      "MES\020;\022\"\n\036DEPENDENCY_CONSTRAINTS_DEFAULT\020" +
+      "<\022\033\n\027BUILT_IN_KOTLIN_DEFAULT\020=\022\022\n\016NEWDSL" +
+      "_DEFAULT\020>\022\024\n\020KOTLIN20_COMPOSE\020?\022\035\n\031REMO" +
+      "VE_EMULATOR_SNAPSHOTS\020@\022+\n\'DYNAMIC_FEATU" +
+      "RE_CONSUMER_PROGUARD_FILES\020A\"\373\002\n\031Upgrade" +
+      "AssistantEventInfo\022Q\n\004kind\030\001 \001(\0162C.andro" +
+      "id_studio.UpgradeAssistantEventInfo.Upgr" +
+      "adeAssistantEventKind\022\016\n\006usages\030\002 \001(\005\022\r\n" +
+      "\005files\030\003 \001(\005\"\353\001\n\031UpgradeAssistantEventKi" +
+      "nd\022(\n$UNKNOWN_UPGRADE_ASSISTANT_EVENT_KI" +
+      "ND\020\000\022\017\n\013FIND_USAGES\020\001\022\027\n\023PREVIEW_REFACTO" +
+      "RING\020\002\022\013\n\007EXECUTE\020\003\022\025\n\021FAILURE_PREDICTED" +
+      "\020\004\022\020\n\014SYNC_SKIPPED\020\005\022\017\n\013SYNC_FAILED\020\006\022\022\n" +
+      "\016SYNC_SUCCEEDED\020\007\022\022\n\016INTERNAL_ERROR\020\010\022\013\n" +
+      "\007BLOCKED\020\t\"\266\002\n\036UpgradeAssistantComponent" +
+      "Event\022\024\n\014upgrade_uuid\030\001 \001(\t\022\033\n\023current_a" +
+      "gp_version\030\002 \001(\t\022\027\n\017new_agp_version\030\003 \001(" +
+      "\t\022\036\n\026current_gradle_version\030\004 \001(\t\022\032\n\022new" +
+      "_gradle_version\030\005 \001(\t\022I\n\016component_info\030" +
+      "\006 \001(\0132-.android_studio.UpgradeAssistantC" +
+      "omponentInfoB\002(\001\022A\n\nevent_info\030\007 \001(\0132).a" +
+      "ndroid_studio.UpgradeAssistantEventInfoB" +
+      "\002(\001\"\262\002\n\036UpgradeAssistantProcessorEvent\022\024" +
+      "\n\014upgrade_uuid\030\001 \001(\t\022\033\n\023current_agp_vers" +
+      "ion\030\002 \001(\t\022\027\n\017new_agp_version\030\003 \001(\t\022\036\n\026cu",
+      "rrent_gradle_version\030\004 \001(\t\022\032\n\022new_gradle" +
+      "_version\030\005 \001(\t\022E\n\016component_info\030\006 \003(\0132-" +
+      ".android_studio.UpgradeAssistantComponen" +
+      "tInfo\022A\n\nevent_info\030\007 \001(\0132).android_stud" +
+      "io.UpgradeAssistantEventInfoB\002(\001\"\215\004\n\027Int" +
+      "eractivePreviewEvent\022Q\n\004type\030\001 \001(\0162C.and" +
+      "roid_studio.InteractivePreviewEvent.Inte" +
+      "ractivePreviewEventType\022\013\n\003fps\030\002 \001(\005\022\023\n\013" +
+      "duration_ms\030\003 \001(\005\022\017\n\007actions\030\004 \001(\005\022\027\n\017st" +
+      "artup_time_ms\030\005 \001(\005\022\025\n\rpeer_previews\030\006 \001" +
+      "(\005\022\036\n\026navigation_panel_shown\030\007 \001(\010\"\233\002\n\033I" +
+      "nteractivePreviewEventType\022\026\n\022UNKNOWN_EV" +
+      "ENT_TYPE\020\000\022\016\n\nREPORT_FPS\020\001\022\027\n\023REPORT_STA" +
+      "RTUP_TIME\020\002\022\037\n\033NAVIGATION_PANEL_BACK_PRE" +
+      "SS\020\003\022#\n\037NAVIGATION_PANEL_PROGRESS_PRESS\020" +
+      "\004\022&\n\"NAVIGATION_PANEL_VISIBILITY_CHANGE\020" +
+      "\005\022(\n$NAVIGATION_PANEL_EDGE_DROPDOWN_PRES" +
+      "S\020\006\022#\n\037NAVIGATION_PANEL_NAVIGATE_PRESS\020\007" +
+      "\"1\n\016SurveyResponse\022\014\n\004name\030\001 \001(\t\022\021\n\tresp" +
+      "onses\030\002 \003(\005\"\303\001\n\037AsmClassesTransformRegis" +
+      "tration\022(\n class_visitor_factory_class_n" +
+      "ame\030\001 \001(\t\022D\n\005scope\030\002 \001(\01625.android_studi" +
+      "o.AsmClassesTransformRegistration.Scope\"" +
+      "0\n\005Scope\022\021\n\rUNKNOWN_SCOPE\020\000\022\013\n\007PROJECT\020\001" +
+      "\022\007\n\003ALL\020\002\"\215\002\n\036AsmFramesComputationModeUp" +
+      "date\022A\n\004mode\030\001 \001(\01623.android_studio.AsmF" +
+      "ramesComputationModeUpdate.Mode\"\247\001\n\004Mode" +
+      "\022\020\n\014UNKNOWN_MODE\020\000\022\017\n\013COPY_FRAMES\020\001\022+\n\'C" +
+      "OMPUTE_FRAMES_FOR_INSTRUMENTED_METHODS\020\002" +
+      "\022+\n\'COMPUTE_FRAMES_FOR_INSTRUMENTED_CLAS" +
+      "SES\020\003\022\"\n\036COMPUTE_FRAMES_FOR_ALL_CLASSES\020" +
+      "\004\"*\n\017AutoImportEvent\022\023\n\013artifact_id\030\001 \001(" +
+      "\t:\002\030\001\"\341\001\n\tFileUsage\022\021\n\tfile_path\030\001 \001(\t\022\021" +
+      "\n\tfile_type\030\002 \001(\t\022\023\n\013plugin_type\030\003 \001(\t\022\026" +
+      "\n\016plugin_version\030\004 \001(\t\0227\n\nevent_type\030\005 \001" +
+      "(\0162#.android_studio.FileUsage.EventType\"" +
+      "H\n\tEventType\022\020\n\014UNKNOWN_TYPE\020\000\022\n\n\006SELECT" +
+      "\020\001\022\010\n\004EDIT\020\002\022\010\n\004OPEN\020\003\022\t\n\005CLOSE\020\004\"\237\006\n\021Li" +
+      "veLiteralsEvent\022K\n\nevent_type\030\001 \001(\01627.an" +
+      "droid_studio.LiveLiteralsEvent.LiveLiter" +
+      "alsEventType\022M\n\013device_type\030\002 \001(\01628.andr" +
+      "oid_studio.LiveLiteralsEvent.LiveLiteral" +
+      "sDeviceType\022O\n\014deploy_stats\030\003 \003(\01329.andr" +
+      "oid_studio.LiveLiteralsEvent.LiveLiteral" +
+      "sDeployStats\032\305\002\n\027LiveLiteralsDeployStats" +
+      "\022M\n\013device_type\030\001 \001(\01628.android_studio.L" +
+      "iveLiteralsEvent.LiveLiteralsDeviceType\022" +
+      "\025\n\rdevices_count\030\002 \001(\r\022\036\n\026successful_dep" +
+      "loyments\030\003 \001(\r\022\032\n\022failed_deployments\030\004 \001" +
+      "(\r\022C\n\022number_of_problems\030\005 \001(\0132#.android" +
+      "_studio.PercentileEstimatorB\002(\001\022C\n\022deplo" +
+      "yment_time_ms\030\006 \001(\0132#.android_studio.Per" +
+      "centileEstimatorB\002(\001\"y\n\025LiveLiteralsEven" +
+      "tType\022\026\n\022UNKNOWN_EVENT_TYPE\020\000\022\017\n\013USER_EN" +
+      "ABLE\020\001\022\020\n\014USER_DISABLE\020\002\022\t\n\005START\020\003\022\010\n\004S" +
+      "TOP\020\004\022\020\n\014DEPLOY_STATS\020\005\"Z\n\026LiveLiteralsD" +
+      "eviceType\022\027\n\023UNKNOWN_DEVICE_TYPE\020\000\022\014\n\010PH" +
+      "YSICAL\020\001\022\014\n\010EMULATOR\020\002\022\013\n\007PREVIEW\020\003\"\354\002\n!" +
+      "NonTransitiveRClassMigrationEvent\022\026\n\016mig" +
+      "ration_uuid\030\001 \001(\t\022e\n\004kind\030\002 \001(\0162W.androi" +
+      "d_studio.NonTransitiveRClassMigrationEve" +
+      "nt.NonTransitiveRClassMigrationEventKind" +
+      "\022\016\n\006usages\030\003 \001(\005\"\267\001\n%NonTransitiveRClass" +
+      "MigrationEventKind\022 \n\034UNKNOWN_MIGRATION_" +
+      "EVENT_KIND\020\000\022\017\n\013FIND_USAGES\020\001\022\027\n\023PREVIEW" +
+      "_REFACTORING\020\002\022\013\n\007EXECUTE\020\003\022\020\n\014SYNC_SKIP" +
+      "PED\020\004\022\017\n\013SYNC_FAILED\020\005\022\022\n\016SYNC_SUCCEEDED" +
+      "\020\006\"+\n\024SuggestedImportEvent\022\023\n\013artifact_i" +
+      "d\030\001 \001(\t\"!\n\nVfsRefresh\022\023\n\013duration_ms\030\001 \001" +
+      "(\004\"\347\005\n\022SigningWizardEvent\022S\n\rfailure_cau" +
+      "se\030\001 \001(\0162<.android_studio.SigningWizardE" +
+      "vent.SigningWizardFailureCause\022I\n\013target" +
+      "_type\030\002 \001(\01624.android_studio.SigningWiza" +
+      "rdEvent.SigningTargetType\022\031\n\021number_of_m" +
+      "odules\030\003 \001(\r\022\032\n\022number_of_variants\030\004 \001(\r" +
+      "\022\037\n\027is_private_key_exported\030\005 \001(\010\"\375\002\n\031Si" +
+      "gningWizardFailureCause\022\031\n\025FAILURE_CAUSE" +
+      "_UNKNOWN\020\000\022!\n\035FAILURE_CAUSE_NO_MODULE_FA" +
+      "CET\020\001\022%\n!FAILURE_CAUSE_NO_MODULE_ROOT_PA" +
+      "TH\020\002\022\"\n\036FAILURE_CAUSE_NO_ANDROID_MODEL\020\003" +
+      "\022&\n\"FAILURE_CAUSE_NO_VARIANTS_SELECTED\020\004" +
+      "\022\"\n\036FAILURE_CAUSE_ENCRYPTION_ERROR\020\005\022!\n\035" +
+      "FAILURE_CAUSE_COMPILE_ABORTED\020\006\022 \n\034FAILU" +
+      "RE_CAUSE_COMPILE_ERRORS\020\007\022#\n\037FAILURE_CAU" +
+      "SE_CANNOT_CREATE_APK\020\010\022!\n\035FAILURE_CAUSE_" +
+      "ZIP_ALIGN_ERROR\020\t\"Y\n\021SigningTargetType\022\027" +
+      "\n\023TARGET_TYPE_UNKNOWN\020\000\022\023\n\017TARGET_TYPE_A" +
+      "PK\020\001\022\026\n\022TARGET_TYPE_BUNDLE\020\002\"K\n\010FileType" +
+      "\022\021\n\tfile_type\030\001 \001(\t\022\023\n\013plugin_type\030\002 \001(\t" +
+      "\022\027\n\017number_of_files\030\003 \001(\r\"\236\002\n\032KotlinProj" +
+      "ectConfiguration\022\016\n\006system\030\001 \001(\t\022\026\n\016plug" +
+      "in_version\030\002 \001(\t\022\016\n\006plugin\030\003 \001(\t\022\023\n\013plug" +
+      "in_type\030\004 \001(\t\022\020\n\010platform\030\005 \001(\t\022\030\n\020is_mu" +
+      "ltiplatform\030\006 \001(\010\022H\n\nevent_type\030\007 \001(\01624." +
+      "android_studio.KotlinProjectConfiguratio" +
+      "n.EventType\022\023\n\013event_flags\030\010 \001(\004\"(\n\tEven" +
+      "tType\022\020\n\014TYPE_UNKNOWN\020\000\022\t\n\005BUILD\020\001\"T\n\014Ru" +
+      "nStartData\022\027\n\017ide_activity_id\030\001 \001(\005\022\020\n\010e" +
+      "xecutor\030\002 \001(\t\022\031\n\021run_configuration\030\003 \001(\t" +
+      "\":\n\rRunFinishData\022\023\n\013duration_ms\030\001 \001(\003\022\024" +
+      "\n\014ide_activity\030\002 \001(\005\"\303\005\n\022DeviceManagerEv" +
+      "ent\022:\n\004kind\030\001 \001(\0162,.android_studio.Devic" +
+      "eManagerEvent.EventKind\022\034\n\024virtual_devic" +
+      "e_count\030\002 \001(\005\"\322\004\n\tEventKind\022\017\n\013UNSPECIFI" +
+      "ED\020\000\022\030\n\024VIRTUAL_DEVICE_COUNT\020\001\022\031\n\025VIRTUA" +
+      "L_LAUNCH_ACTION\020\002\022\'\n#VIRTUAL_DEVICE_FILE" +
+      "_EXPLORER_ACTION\020\003\022\027\n\023VIRTUAL_EDIT_ACTIO" +
+      "N\020\004\022\036\n\032VIRTUAL_PAIR_DEVICE_ACTION\020\005\022\034\n\030V" +
+      "IRTUAL_DUPLICATE_ACTION\020\006\022\034\n\030VIRTUAL_WIP" +
+      "E_DATA_ACTION\020\007\022 \n\034VIRTUAL_COLD_BOOT_NOW" +
+      "_ACTION\020\010\022\037\n\033VIRTUAL_SHOW_ON_DISK_ACTION" +
+      "\020\t\022\031\n\025VIRTUAL_DELETE_ACTION\020\n\022\027\n\023VIRTUAL" +
+      "_STOP_ACTION\020\013\022(\n$PHYSICAL_DEVICE_FILE_E" +
+      "XPLORER_ACTION\020\014\022\037\n\033PHYSICAL_PAIR_DEVICE" +
+      "_ACTION\020\r\022\032\n\026PHYSICAL_DELETE_ACTION\020\016\022 \n" +
+      "\034VIRTUAL_UNPAIR_DEVICE_ACTION\020\017\022!\n\035PHYSI" +
+      "CAL_UNPAIR_DEVICE_ACTION\020\020\022\031\n\025VIRTUAL_CR" +
+      "EATE_ACTION\020\021\022#\n\037DIRECT_ACCESS_ADD_DEVIC" +
+      "E_ACTION\020\022\"\232#\n\023GlassesPairingEvent\022;\n\004ki" +
+      "nd\030\001 \001(\0162-.android_studio.GlassesPairing" +
+      "Event.EventKind\022\032\n\022pairing_attempt_id\030\002 " +
+      "\001(\t\022I\n\016launch_trigger\030\003 \001(\01621.android_st" +
+      "udio.GlassesPairingEvent.LaunchTrigger\022M" +
+      "\n\020selection_source\030\004 \001(\01623.android_studi" +
+      "o.GlassesPairingEvent.SelectionSource\022P\n" +
+      "\022failure_sub_reason\030\005 \001(\01624.android_stud" +
+      "io.GlassesPairingEvent.FailureSubReason\022" +
+      "d\n\034asymmetric_resolution_reason\030\006 \001(\0162>." +
+      "android_studio.GlassesPairingEvent.Asymm" +
+      "etricResolutionReason\022G\n\runpair_source\030\007" +
+      " \001(\01620.android_studio.GlassesPairingEven" +
+      "t.UnpairSource\022!\n\031focus_tap_workaround_u" +
+      "sed\030\010 \001(\010\"\323\013\n\tEventKind\022\017\n\013UNSPECIFIED\020\000" +
+      "\022\036\n\032PAIRING_ASSISTANT_LAUNCHED\020\001\022\027\n\023SHOW" +
+      "_FAILED_PAIRING\020\002\022\033\n\027SHOW_SUCCESSFUL_PAI" +
+      "RING\020\003\022\033\n\027PAIRING_DEVICE_SELECTED\020\004\022\025\n\021P" +
+      "AIRING_INITIATED\020\005\022\032\n\026PAIRING_LAUNCH_STA" +
+      "RTED\020\006\022\"\n\036PAIRING_AWAITING_AUTHORIZATION" +
+      "\020\007\022#\n\037PAIRING_GLASSES_CORE_CONNECTING\020\026\022" +
+      "\"\n\036PAIRING_GLASSES_CORE_CONNECTED\020\027\022\031\n\025P" +
+      "AIRING_ERROR_TIMEOUT\020\010\022\037\n\033PAIRING_ERROR_" +
+      "LAUNCH_FAILED\020\t\022 \n\034PAIRING_ERROR_ALREADY" +
+      "_PAIRED\020\n\022\"\n\036PAIRING_ERROR_NO_COMPANION_" +
+      "APP\020\013\022#\n\037PAIRING_ERROR_BLUETOOTH_ADDRESS" +
+      "\020\014\022\035\n\031PAIRING_ERROR_BOND_FAILED\020\r\022#\n\037PAI" +
+      "RING_ERROR_CONNECTION_FAILED\020\016\022(\n$PAIRIN" +
+      "G_WARNING_PHONE_ALREADY_PAIRED\020\017\022\"\n\036PAIR" +
+      "ING_ERROR_WORKER_CANCELLED\020\020\022 \n\034PAIRING_" +
+      "ERROR_POLLING_FAILED\020\021\022&\n\"PAIRING_ERROR_" +
+      "COMPANION_CDM_FAILED\020\022\022\037\n\033PAIRING_ERROR_" +
+      "SHELL_COMMAND\020\023\022\033\n\027PAIRING_ERROR_IO_FAIL" +
+      "ED\020\024\022\031\n\025PAIRING_ERROR_GENERIC\020\025\022\"\n\036RECON" +
+      "CILIATION_BOND_DISCOVERED\020\030\022\037\n\033RECONCILI" +
+      "ATION_BOND_REMOVED\020\031\022,\n(RECONCILIATION_A" +
+      "SYMMETRIC_STATE_RESOLVED\020\032\022\031\n\025UNPAIR_ACT" +
+      "ION_CLICKED\020\033\022\025\n\021UNPAIR_SUCCESSFUL\020\034\022\021\n\r" +
+      "UNPAIR_FAILED\020\035\022\034\n\030CASCADING_WIPE_INITIA" +
+      "TED\020\036\022\033\n\027ORPHANED_PAIRING_PURGED\020\037\022\033\n\027PA" +
+      "IRING_EMULATORS_READY\020 \022)\n%PAIRING_AWAIT" +
+      "ING_COMPANION_FOREGROUND\020!\022\033\n\027PAIRING_BO" +
+      "NDING_STARTED\020\"\022#\n\037PAIRING_STREAMING_ROL" +
+      "E_REQUIRED\020#\022$\n PAIRING_WIZARD_CANCELLED" +
+      "_BY_USER\020$\022&\n\"PAIRING_NO_COMPATIBLE_DEVI" +
+      "CE_SHOWN\020%\022\"\n\036PAIRING_SILENT_RETRY_TRIGG" +
+      "ERED\020&\0220\n,PAIRING_ERROR_GLASSES_CORE_CON" +
+      "NECTION_FAILED\020\'\022\034\n\030HOST_CONFIG_WRITE_FA" +
+      "ILED\020(\022 \n\034RECONCILIATION_PROBE_TIMEOUT\020)" +
+      "\022\036\n\032RECONCILIATION_CYCLE_ERROR\020*\022 \n\034PAIR" +
+      "ING_CDM_PROMPT_DISMISSED\020+\022#\n\037PAIRING_RE" +
+      "PAIR_WARNING_DECLINED\020,\"\205\001\n\rLaunchTrigge" +
+      "r\022\036\n\032LAUNCH_TRIGGER_UNSPECIFIED\020\000\022\036\n\032LAU" +
+      "NCH_TRIGGER_AUTO_LAUNCH\020\001\022\031\n\025LAUNCH_TRIG" +
+      "GER_MANUAL\020\002\022\031\n\025LAUNCH_TRIGGER_REPAIR\020\003\"" +
+      "\236\001\n\017SelectionSource\022 \n\034SELECTION_SOURCE_" +
+      "UNSPECIFIED\020\000\022 \n\034SELECTION_SOURCE_USER_P" +
+      "ICKED\020\001\022%\n!SELECTION_SOURCE_DEFAULT_ACCE" +
+      "PTED\020\002\022 \n\034SELECTION_SOURCE_PRESELECTED\020\003" +
+      "\"\362\014\n\020FailureSubReason\022\"\n\036FAILURE_SUB_REA" +
+      "SON_UNSPECIFIED\020\000\022)\n%FAILURE_SUB_REASON_" +
+      "FOREGROUND_TIMEOUT\020\001\022\'\n#FAILURE_SUB_REAS" +
+      "ON_STATE_UNREADABLE\020\002\022#\n\037FAILURE_SUB_REA" +
+      "SON_IDLE_TIMEOUT\020\003\022(\n$FAILURE_SUB_REASON" +
+      "_CDM_USER_REJECTED\020\004\022#\n\037FAILURE_SUB_REAS" +
+      "ON_CDM_CANCELED\020\005\022+\n\'FAILURE_SUB_REASON_" +
+      "CDM_POLL_CAP_REACHED\020\006\022(\n$FAILURE_SUB_RE" +
+      "ASON_COMPANION_TIMEOUT\020\007\022\'\n#FAILURE_SUB_" +
+      "REASON_UNEXPECTED_ERROR\020\010\022*\n&FAILURE_SUB" +
+      "_REASON_GC_REMOTE_EXCEPTION\020\t\022-\n)FAILURE" +
+      "_SUB_REASON_GC_MISSING_PERMISSIONS\020\n\022+\n\'" +
+      "FAILURE_SUB_REASON_GC_ALREADY_CONNECTED\020" +
+      "\013\022(\n$FAILURE_SUB_REASON_GC_UNKNOWN_DEVIC" +
+      "E\020\014\022!\n\035FAILURE_SUB_REASON_GC_TIMEOUT\020\r\022:" +
+      "\n6FAILURE_SUB_REASON_GC_FAILED_TO_CREATE" +
+      "_CDM_ASSOCIATION\020\016\022)\n%FAILURE_SUB_REASON" +
+      "_GC_PAIRING_REFUSED\020\017\022D\n@FAILURE_SUB_REA" +
+      "SON_GC_GLASSES_VERIFICATION_FAILED_BYPAS" +
+      "S_ALLOWED\020\020\022H\nDFAILURE_SUB_REASON_GC_GLA" +
+      "SSES_VERIFICATION_FAILED_BYPASS_NOT_ALLO" +
+      "WED\020\021\022-\n)FAILURE_SUB_REASON_GC_UPDATE_GL" +
+      "ASSES_CORE\020\022\022+\n\'FAILURE_SUB_REASON_GC_CA" +
+      "NCELLED_BY_USER\020\023\0222\n.FAILURE_SUB_REASON_" +
+      "GC_INVALID_PAIRING_RESPONSE\020\024\022!\n\035FAILURE" +
+      "_SUB_REASON_GC_UNKNOWN\020\025\022\'\n#FAILURE_SUB_" +
+      "REASON_GC_BLUETOOTH_OFF\020\026\0228\n4FAILURE_SUB" +
+      "_REASON_GC_ALREADY_CONNECTING_SAME_DEVIC" +
+      "E\020\027\022=\n9FAILURE_SUB_REASON_GC_ALREADY_CON" +
+      "NECTING_DIFFERENT_DEVICE\020\030\022,\n(FAILURE_SU" +
+      "B_REASON_GC_GLASSES_HIBERNATED\020\031\022:\n6FAIL" +
+      "URE_SUB_REASON_GC_DISPLAYLESS_DEVICE_A2D" +
+      "P_DISABLED\020\032\0229\n5FAILURE_SUB_REASON_GC_DI" +
+      "SPLAYLESS_DEVICE_HFP_DISABLED\020\033\022:\n6FAILU" +
+      "RE_SUB_REASON_GC_CANCELLED_BY_NEW_PAIRIN" +
+      "G_REQUEST\020\034\0226\n2FAILURE_SUB_REASON_GC_INT" +
+      "ERNET_CONNECTION_REQUIRED\020\035\0225\n1FAILURE_S" +
+      "UB_REASON_GC_DISCONNECTED_DURING_PAIRING" +
+      "\020\036\022&\n\"FAILURE_SUB_REASON_STOP_AVD_FAILED" +
+      "\020\037\022\'\n#FAILURE_SUB_REASON_WIPE_DATA_FAILE" +
+      "D\020 \0220\n,FAILURE_SUB_REASON_HOST_CONFIG_UP" +
+      "DATE_FAILED\020!\"\255\002\n\032AsymmetricResolutionRe" +
+      "ason\022,\n(ASYMMETRIC_RESOLUTION_REASON_UNS" +
+      "PECIFIED\020\000\022:\n6ASYMMETRIC_RESOLUTION_REAS" +
+      "ON_GLASSES_ZERO_BONDS_PRUNED\020\001\0223\n/ASYMME" +
+      "TRIC_RESOLUTION_REASON_MISSING_MAC_PRUNE" +
+      "D\020\002\0227\n3ASYMMETRIC_RESOLUTION_REASON_MISS" +
+      "ING_MAC_BACKFILLED\020\003\0227\n3ASYMMETRIC_RESOL" +
+      "UTION_REASON_STALE_PHONE_REF_PRUNED\020\004\"\307\001" +
+      "\n\014UnpairSource\022\035\n\031UNPAIR_SOURCE_UNSPECIF" +
+      "IED\020\000\022\033\n\027UNPAIR_SOURCE_USER_MENU\020\001\022\037\n\033UN" +
+      "PAIR_SOURCE_WIZARD_REPAIR\020\002\022\032\n\026UNPAIR_SO" +
+      "URCE_AVD_WIPE\020\003\022\034\n\030UNPAIR_SOURCE_AVD_DEL" +
+      "ETE\020\004\022 \n\034UNPAIR_SOURCE_CASCADING_WIPE\020\005\"" +
+      "\212\002\n\020WearPairingEvent\0228\n\004kind\030\001 \001(\0162*.and" +
+      "roid_studio.WearPairingEvent.EventKind\"\273" +
+      "\001\n\tEventKind\022\017\n\013UNSPECIFIED\020\000\022!\n\035SHOW_AS" +
+      "SISTANT_FULL_SELECTION\020\001\022 \n\034SHOW_ASSISTA" +
+      "NT_PRE_SELECTION\020\002\022\033\n\027SHOW_SUCCESSFUL_PA" +
+      "IRING\020\003\022\"\n\036SHOW_INSTALL_WEAR_OS_COMPANIO" +
+      "N\020\004\022\027\n\023AUTOMATIC_RECONNECT\020\005\"\265\002\n\027WearHea" +
+      "lthServicesEvent\022?\n\004kind\030\001 \001(\01621.android" +
+      "_studio.WearHealthServicesEvent.EventKin" +
+      "d\"\330\001\n\tEventKind\022\017\n\013UNSPECIFIED\020\000\022\022\n\016EMUL" +
+      "ATOR_BOUND\020\001\022\024\n\020CONNECTION_ERROR\020\002\022\031\n\025AP" +
+      "PLY_CHANGES_SUCCESS\020\003\022\031\n\025APPLY_CHANGES_F" +
+      "AILURE\020\004\022\021\n\rRESET_SUCCESS\020\005\022\021\n\rRESET_FAI" +
+      "LURE\020\006\022\031\n\025TRIGGER_EVENT_SUCCESS\020\007\022\031\n\025TRI" +
+      "GGER_EVENT_FAILURE\020\010\"\237\002\n\025UiDeviceSetting" +
+      "sEvent\022F\n\toperation\030\001 \001(\01623.android_stud" +
+      "io.UiDeviceSettingsEvent.OperationKind\"\275" +
+      "\001\n\rOperationKind\022\017\n\013UNSPECIFIED\020\000\022\016\n\nDAR" +
+      "K_THEME\020\001\022\020\n\014APP_LANGUAGE\020\002\022\014\n\010TALKBACK\020" +
+      "\003\022\023\n\017SELECT_TO_SPEAK\020\004\022\r\n\tFONT_SIZE\020\005\022\022\n" +
+      "\016SCREEN_DENSITY\020\006\022\t\n\005RESET\020\007\022\026\n\022GESTURE_" +
+      "NAVIGATION\020\010\022\020\n\014DEBUG_LAYOUT\020\t\"\201\003\n!Gradl" +
+      "eDaemonJvmCriteriaErrorEvent\022F\n\005error\030\001 " +
+      "\001(\01627.android_studio.GradleDaemonJvmCrit" +
+      "eriaErrorEvent.Error\"\223\002\n\005Error\022\021\n\rUNKNOW" +
+      "N_ERROR\020\000\022\037\n\033INVALID_DAEMON_JVM_CRITERIA" +
+      "\020\001\022!\n\035UNDEFINED_DAEMON_JVM_CRITERIA\020\002\022/\n" +
+      "+MISMATCH_DOWNLOADED_TOOLCHAIN_WITH_CRIT" +
+      "ERIA\020\003\022 \n\034FAILED_TO_DOWNLOAD_TOOLCHAIN\020\004" +
+      "\0223\n/NOT_FOUND_INSTALLED_TOOLCHAIN_MATCHI" +
+      "NG_CRITERIA\020\005\022+\n\'UNDEFINED_TOOLCHAIN_REP" +
+      "OSITORIES_PLUGIN\020\006\"\277\007\n\025GradleJdkInvalidE" +
+      "vent\022F\n\006reason\030\001 \001(\01626.android_studio.Gr" +
+      "adleJdkInvalidEvent.InvalidJdkReason\"\335\006\n" +
+      "\020InvalidJdkReason\022\"\n\036INVALID_JDK_UNSPECI" +
+      "FIED_REASON\020\000\022\035\n\031INVALID_JDK_UNDEFINED_J" +
+      "DK\020\001\022%\n!INVALID_JDK_PROJECT_JDK_UNDEFINE" +
+      "D\020\002\022!\n\035INVALID_JDK_JAVA_HOME_INVALID\020\003\022%" +
+      "\n!INVALID_JDK_INTERNAL_JAVA_INVALID\020\004\022!\n" +
+      "\035INVALID_JDK_NAME_NOT_IN_TABLE\020\005\022%\n!INVA" +
+      "LID_JDK_HOME_PATH_NOT_DEFINED\020\006\022\030\n\024INVAL" +
+      "ID_JDK_NO_JAVAC\020\007\022\035\n\031INVALID_JDK_MISSING" +
+      "_FILES\020\010\022$\n UNDEFINED_GRADLE_LOCAL_JAVA_" +
+      "HOME\020\t\022\"\n\036INVALID_GRADLE_LOCAL_JAVA_HOME" +
+      "\020\n\022)\n%UNDEFINED_GRADLE_PROPERTIES_JAVA_H" +
+      "OME\020\013\022\'\n#INVALID_GRADLE_PROPERTIES_JAVA_" +
+      "HOME\020\014\022,\n(UNDEFINED_ENVIRONMENT_VARIABLE" +
+      "_JAVA_HOME\020\r\022*\n&INVALID_ENVIRONMENT_VARI" +
+      "ABLE_JAVA_HOME\020\016\0224\n0UNDEFINED_ENVIRONMEN" +
+      "T_VARIABLE_STUDIO_GRADLE_JDK\020\017\0222\n.INVALI" +
+      "D_ENVIRONMENT_VARIABLE_STUDIO_GRADLE_JDK" +
+      "\020\020\022$\n UNDEFINED_GRADLE_JVM_TABLE_ENTRY\020\021" +
+      "\022.\n*UNDEFINED_GRADLE_JVM_TABLE_ENTRY_JAV" +
+      "A_HOME\020\022\022,\n(INVALID_GRADLE_JVM_TABLE_ENT" +
+      "RY_JAVA_HOME\020\023\022,\n(UNSUPPORTED_GRADLE_LOC" +
+      "AL_JAVA_HOME_MACRO\020\024\"\324\002\n\033GradleJdkConfig" +
+      "urationEvent\022Y\n\rconfiguration\030\001 \001(\0162B.an" +
+      "droid_studio.GradleJdkConfigurationEvent" +
+      ".GradleJdkConfiguration\"\331\001\n\026GradleJdkCon" +
+      "figuration\022\037\n\033UNDEFINED_JDK_CONFIGURATIO" +
+      "N\020\000\022\021\n\rJAVA_INTERNAL\020\001\022\r\n\tJAVA_HOME\020\002\022\024\n" +
+      "\020GRADLE_JAVA_HOME\020\003\022\032\n\026GRADLE_LOCAL_JAVA" +
+      "_HOME\020\004\022\025\n\021STUDIO_GRADLE_JDK\020\005\022\023\n\017JDK_TA" +
+      "BLE_ENTRY\020\006\022\036\n\032GRADLE_DAEMON_JVM_CRITERI" +
+      "A\020\007\"\252\005\n\023DeviceExplorerEvent\022:\n\006action\030\001 " +
+      "\001(\0162*.android_studio.DeviceExplorerEvent" +
+      ".Action\022\033\n\023transfer_file_count\030\002 \001(\005\022\033\n\023" +
+      "transfer_total_size\030\003 \001(\005\022\030\n\020transfer_ti" +
+      "me_ms\030\004 \001(\005\"\202\004\n\006Action\022\017\n\013UNSPECIFIED\020\000\022" +
+      "\021\n\rDEVICE_CHANGE\020\001\022\014\n\010NEW_FILE\020\002\022\021\n\rNEW_" +
+      "DIRECTORY\020\003\022\013\n\007SAVE_AS\020\004\022\n\n\006UPLOAD\020\005\022\010\n\004" +
+      "DROP\020\006\022\n\n\006DELETE\020\007\022\010\n\004SYNC\020\010\022\r\n\tCOPY_PAT" +
+      "H\020\t\022\023\n\017EXPAND_APP_DATA\020\n\022\016\n\nFORCE_STOP\020\013" +
+      "\022\010\n\004KILL\020\014\022\023\n\017ATTACH_DEBUGGER\020\r\022\025\n\021REFRE" +
+      "SH_PROCESSES\020\016\022!\n\035APPLICATION_ID_FILTER_" +
+      "TOGGLED\020\017\022\025\n\021FILES_TAB_CLICKED\020\020\022\027\n\023PROC" +
+      "ESS_TAB_CLICKED\020\021\022$\n APPLICATION_ID_FILT" +
+      "ER_TOGGLED_ON\020\022\022%\n!APPLICATION_ID_FILTER" +
+      "_TOGGLED_OFF\020\023\022\033\n\027BACKUP_APP_DATA_CLICKE" +
+      "D\020\024\022\034\n\030RESTORE_APP_DATA_CLICKED\020\025\022\032\n\026CLE" +
+      "AR_APP_DATA_CLICKED\020\026\022\031\n\025UNINSTALL_APP_C" +
+      "LICKED\020\027\"\020\n\016OptInToMetrics\"\021\n\017OptOutOfMe" +
+      "trics\"\336\001\n!GradleVersionCatalogDetectorEv" +
+      "ent\022F\n\005state\030\001 \001(\01627.android_studio.Grad" +
+      "leVersionCatalogDetectorEvent.State\"q\n\005S" +
+      "tate\0221\n-UNKNOWN_GRADLE_VERSION_CATALOG_D" +
+      "ETECTOR_STATE\020\000\022\017\n\013UNSUPPORTED\020\001\022\010\n\004NONE" +
+      "\020\002\022\014\n\010EXPLICIT\020\003\022\014\n\010IMPLICIT\020\004\"\243\001\n\026Corou" +
+      "tineDebuggerEvent\0229\n\004type\030\001 \001(\0162+.androi" +
+      "d_studio.CoroutineDebuggerEvent.Type\022\034\n\024" +
+      "disabled_in_settings\030\002 \001(\010\"0\n\004Type\022\026\n\022UN" +
+      "KNOWN_EVENT_TYPE\020\000\022\020\n\014LAUNCH_EVENT\020\001\"\372\005\n" +
+      "\027SplittingTabsUsageEvent\022P\n\020tool_window_" +
+      "type\030\001 \001(\01626.android_studio.SplittingTab" +
+      "sUsageEvent.ToolWindowType\022E\n\nevent_type" +
+      "\030\002 \001(\01621.android_studio.SplittingTabsUsa" +
+      "geEvent.EventType\022I\n\nsplit_type\030\003 \001(\01321." +
       "android_studio.SplittingTabsUsageEvent.S" +
-      "plitType.Source\"D\n\013Orientation\022\027\n\023UNKNOW" +
-      "N_ORIENTATION\020\000\022\016\n\nHORIZONTAL\020\001\022\014\n\010VERTI" +
-      "CAL\020\002\"0\n\006Source\022\022\n\016UNKNOWN_SOURCE\020\000\022\007\n\003T" +
-      "AB\020\001\022\t\n\005PANEL\020\002\"F\n\016ToolWindowType\022\034\n\030UNK" +
-      "NOWN_TOOL_WINDOW_TYPE\020\000\022\026\n\022LOGCAT_TOOL_W" +
-      "INDOW\020\001\"\216\001\n\tEventType\022\026\n\022UNKNOWN_EVENT_T" +
-      "YPE\020\000\022\021\n\rPANEL_CREATED\020\001\022\017\n\013TAB_CREATED\020" +
-      "\002\022\017\n\013PANEL_SPLIT\020\003\022\017\n\013PANEL_MOVED\020\004\022\021\n\rP" +
-      "ANEL_RENAMED\020\005\022\020\n\014PANEL_CLOSED\020\006\"\256\024\n\020Log" +
-      "catUsageEvent\0223\n\004type\030\001 \001(\0162%.android_st" +
-      "udio.LogcatUsageEvent.Type\022W\n\rformat_dia" +
-      "log\030\002 \001(\0132:.android_studio.LogcatUsageEv" +
-      "ent.LogcatFormatConfigurationB\004\030\001(\001\022M\n\rl" +
-      "ogcat_filter\030\003 \001(\01322.android_studio.Logc" +
-      "atUsageEvent.LogcatFilterEventB\002(\001\022V\n\025fo" +
-      "rmat_dialog_applied\030\004 \001(\01323.android_stud" +
-      "io.LogcatUsageEvent.LogcatFormatDialogB\002" +
-      "(\001\022J\n\013panel_added\030\005 \001(\01321.android_studio" +
-      ".LogcatUsageEvent.LogcatPanelEventB\002(\001\022M" +
-      "\n\rstack_retrace\030\006 \001(\01322.android_studio.L" +
-      "ogcatUsageEvent.StackRetraceEventB\002(\001\032\244\001" +
-      "\n\022LogcatFormatDialog\022U\n\rconfiguration\030\001 " +
-      "\001(\0132:.android_studio.LogcatUsageEvent.Lo" +
-      "gcatFormatConfigurationB\002(\001\022\031\n\021is_defaul" +
-      "t_preset\030\002 \001(\010\022\034\n\024is_apply_button_used\030\003" +
-      " \001(\010\032\354\003\n\031LogcatFormatConfiguration\022\031\n\021is" +
-      "_show_timestamp\030\001 \001(\010\022\024\n\014is_show_date\030\002 " +
-      "\001(\010\022\032\n\022is_show_process_id\030\003 \001(\010\022\031\n\021is_sh" +
-      "ow_thread_id\030\004 \001(\010\022\024\n\014is_show_tags\030\005 \001(\010" +
-      "\022\035\n\025is_show_repeated_tags\030\006 \001(\010\022\021\n\ttag_w" +
-      "idth\030\007 \001(\005\022\030\n\020is_show_packages\030\010 \001(\010\022!\n\031" +
-      "is_show_repeated_packages\030\t \001(\010\022\025\n\rpacka" +
-      "ge_width\030\n \001(\005\022Q\n\006preset\030\013 \001(\0162A.android" +
-      "_studio.LogcatUsageEvent.LogcatFormatCon" +
-      "figuration.Preset\022\035\n\021is_default_preset\030\014" +
-      " \001(\010B\002\030\001\022 \n\024is_apply_button_used\030\r \001(\010B\002" +
-      "\030\001\"7\n\006Preset\022\022\n\016UNKNOWN_PRESET\020\000\022\014\n\010STAN" +
-      "DARD\020\001\022\013\n\007COMPACT\020\002\032\303\006\n\021LogcatFilterEven" +
-      "t\022V\n\ttag_terms\030\001 \001(\0132?.android_studio.Lo" +
-      "gcatUsageEvent.LogcatFilterEvent.TermVar" +
-      "iantsB\002(\001\022Z\n\rpackage_terms\030\002 \001(\0132?.andro" +
-      "id_studio.LogcatUsageEvent.LogcatFilterE" +
-      "vent.TermVariantsB\002(\001\022Z\n\rmessage_terms\030\003" +
-      " \001(\0132?.android_studio.LogcatUsageEvent.L" +
-      "ogcatFilterEvent.TermVariantsB\002(\001\022W\n\nlin" +
-      "e_terms\030\004 \001(\0132?.android_studio.LogcatUsa" +
+      "plitTypeB\002(\001\032\241\002\n\tSplitType\022R\n\013orientatio" +
+      "n\030\001 \001(\0162=.android_studio.SplittingTabsUs" +
+      "ageEvent.SplitType.Orientation\022H\n\006source" +
+      "\030\002 \001(\01628.android_studio.SplittingTabsUsa" +
+      "geEvent.SplitType.Source\"D\n\013Orientation\022" +
+      "\027\n\023UNKNOWN_ORIENTATION\020\000\022\016\n\nHORIZONTAL\020\001" +
+      "\022\014\n\010VERTICAL\020\002\"0\n\006Source\022\022\n\016UNKNOWN_SOUR" +
+      "CE\020\000\022\007\n\003TAB\020\001\022\t\n\005PANEL\020\002\"F\n\016ToolWindowTy" +
+      "pe\022\034\n\030UNKNOWN_TOOL_WINDOW_TYPE\020\000\022\026\n\022LOGC" +
+      "AT_TOOL_WINDOW\020\001\"\216\001\n\tEventType\022\026\n\022UNKNOW" +
+      "N_EVENT_TYPE\020\000\022\021\n\rPANEL_CREATED\020\001\022\017\n\013TAB" +
+      "_CREATED\020\002\022\017\n\013PANEL_SPLIT\020\003\022\017\n\013PANEL_MOV" +
+      "ED\020\004\022\021\n\rPANEL_RENAMED\020\005\022\020\n\014PANEL_CLOSED\020" +
+      "\006\"\256\024\n\020LogcatUsageEvent\0223\n\004type\030\001 \001(\0162%.a" +
+      "ndroid_studio.LogcatUsageEvent.Type\022W\n\rf" +
+      "ormat_dialog\030\002 \001(\0132:.android_studio.Logc" +
+      "atUsageEvent.LogcatFormatConfigurationB\004" +
+      "\030\001(\001\022M\n\rlogcat_filter\030\003 \001(\01322.android_st" +
+      "udio.LogcatUsageEvent.LogcatFilterEventB" +
+      "\002(\001\022V\n\025format_dialog_applied\030\004 \001(\01323.and" +
+      "roid_studio.LogcatUsageEvent.LogcatForma" +
+      "tDialogB\002(\001\022J\n\013panel_added\030\005 \001(\01321.andro" +
+      "id_studio.LogcatUsageEvent.LogcatPanelEv" +
+      "entB\002(\001\022M\n\rstack_retrace\030\006 \001(\01322.android" +
+      "_studio.LogcatUsageEvent.StackRetraceEve" +
+      "ntB\002(\001\032\244\001\n\022LogcatFormatDialog\022U\n\rconfigu" +
+      "ration\030\001 \001(\0132:.android_studio.LogcatUsag" +
+      "eEvent.LogcatFormatConfigurationB\002(\001\022\031\n\021" +
+      "is_default_preset\030\002 \001(\010\022\034\n\024is_apply_butt" +
+      "on_used\030\003 \001(\010\032\354\003\n\031LogcatFormatConfigurat" +
+      "ion\022\031\n\021is_show_timestamp\030\001 \001(\010\022\024\n\014is_sho" +
+      "w_date\030\002 \001(\010\022\032\n\022is_show_process_id\030\003 \001(\010" +
+      "\022\031\n\021is_show_thread_id\030\004 \001(\010\022\024\n\014is_show_t" +
+      "ags\030\005 \001(\010\022\035\n\025is_show_repeated_tags\030\006 \001(\010" +
+      "\022\021\n\ttag_width\030\007 \001(\005\022\030\n\020is_show_packages\030" +
+      "\010 \001(\010\022!\n\031is_show_repeated_packages\030\t \001(\010" +
+      "\022\025\n\rpackage_width\030\n \001(\005\022Q\n\006preset\030\013 \001(\0162" +
+      "A.android_studio.LogcatUsageEvent.Logcat" +
+      "FormatConfiguration.Preset\022\035\n\021is_default" +
+      "_preset\030\014 \001(\010B\002\030\001\022 \n\024is_apply_button_use" +
+      "d\030\r \001(\010B\002\030\001\"7\n\006Preset\022\022\n\016UNKNOWN_PRESET\020" +
+      "\000\022\014\n\010STANDARD\020\001\022\013\n\007COMPACT\020\002\032\303\006\n\021LogcatF" +
+      "ilterEvent\022V\n\ttag_terms\030\001 \001(\0132?.android_" +
+      "studio.LogcatUsageEvent.LogcatFilterEven" +
+      "t.TermVariantsB\002(\001\022Z\n\rpackage_terms\030\002 \001(" +
+      "\0132?.android_studio.LogcatUsageEvent.Logc" +
+      "atFilterEvent.TermVariantsB\002(\001\022Z\n\rmessag" +
+      "e_terms\030\003 \001(\0132?.android_studio.LogcatUsa" +
       "geEvent.LogcatFilterEvent.TermVariantsB\002" +
-      "(\001\022\033\n\023implicit_line_terms\030\005 \001(\005\022\023\n\013level" +
-      "_terms\030\006 \001(\005\022\021\n\tage_terms\030\007 \001(\005\022\035\n\025packa" +
-      "ge_project_terms\030\010 \001(\005\022\024\n\014or_operators\030\t" +
-      " \001(\005\022\025\n\rand_operators\030\n \001(\005\022\023\n\013parenthes" +
-      "es\030\013 \001(\005\022\027\n\017contains_errors\030\014 \001(\010\022\023\n\013is_" +
-      "favorite\030\r \001(\010\022\023\n\013crash_terms\030\016 \001(\005\022\030\n\020s" +
-      "tacktrace_terms\030\017 \001(\005\022Z\n\rprocess_terms\030\020" +
-      " \001(\0132?.android_studio.LogcatUsageEvent.L" +
-      "ogcatFilterEvent.TermVariantsB\002(\001\032f\n\014Ter" +
-      "mVariants\022\r\n\005count\030\001 \001(\005\022\025\n\rcount_negate" +
-      "d\030\002 \001(\005\022\023\n\013count_regex\030\003 \001(\005\022\033\n\023count_ne" +
-      "gated_regex\030\004 \001(\005\032\342\001\n\020LogcatPanelEvent\022\023" +
-      "\n\013is_restored\030\001 \001(\010\022\\\n\024format_configurat" +
-      "ion\030\002 \001(\0132:.android_studio.LogcatUsageEv" +
-      "ent.LogcatFormatConfigurationB\002(\001\022F\n\006fil" +
-      "ter\030\003 \001(\01322.android_studio.LogcatUsageEv" +
-      "ent.LogcatFilterEventB\002(\001\022\023\n\013buffer_size" +
-      "\030\004 \001(\005\032\223\002\n\021StackRetraceEvent\022\025\n\rresult_s" +
-      "tring\030\001 \001(\t\022\027\n\017retrace_time_ms\030\002 \001(\003\022\031\n\021" +
-      "mapping_file_size\030\003 \001(\003\022\031\n\021is_mapping_ca" +
-      "ched\030\004 \001(\010\022T\n\014mapping_type\030\005 \001(\0162>.andro" +
-      "id_studio.LogcatUsageEvent.StackRetraceE" +
-      "vent.MappingType\"B\n\013MappingType\022\030\n\024UNKNO" +
-      "WN_MAPPING_TYPE\020\000\022\010\n\004TEXT\020\001\022\017\n\013PARTITION" +
-      "ED\020\002\"s\n\004Type\022\026\n\022UNKNOWN_EVENT_TYPE\020\000\022\021\n\r" +
-      "FORMAT_DIALOG\020\001\022\033\n\027FILTER_ADDED_TO_HISTO" +
-      "RY\020\002\022\017\n\013PANEL_ADDED\020\003\022\022\n\016STACK_RETRACED\020" +
-      "\004\"\202\004\n\tOSMetrics\0224\n\tprocesses\030\001 \003(\0132!.and" +
-      "roid_studio.OSMetrics.Process\032\251\002\n\007Proces" +
-      "s\022\013\n\003pid\030\001 \001(\005\022\022\n\nparent_pid\030\002 \001(\005\022\032\n\022st" +
-      "art_timestamp_ms\030\003 \001(\003\022\"\n\032total_cpu_use_" +
-      "milliseconds\030\004 \001(\003\0223\n\004type\030\005 \001(\0162%.andro" +
-      "id_studio.OSMetrics.ProcessType\022E\n\026last_" +
-      "known_parent_type\030\006 \001(\0162%.android_studio" +
-      ".OSMetrics.ProcessType\022\013\n\003rss\030\007 \001(\003\022\030\n\020w" +
-      "orking_set_size\030\010 \001(\003\022\032\n\022private_page_co" +
-      "unt\030\t \001(\003\"\222\001\n\013ProcessType\022\030\n\024UNKNOWN_PRO" +
-      "CESS_TYPE\020\000\022\022\n\016ANDROID_STUDIO\020\001\022\017\n\013FS_NO" +
-      "TIFIER\020\002\022\021\n\rGRADLE_DAEMON\020\003\022\014\n\010EMULATOR\020" +
-      "\004\022\021\n\rKOTLIN_DAEMON\020\005\022\020\n\014CONSOLE_HOST\020\006\"\214" +
-      "\001\n\026SdkIndexLibraryDetails\022\020\n\010group_id\030\001 " +
-      "\001(\t\022\023\n\013artifact_id\030\002 \001(\t\022\026\n\016version_stri",
-      "ng\030\003 \001(\t\022\023\n\013is_blocking\030\004 \001(\010\022\036\n\026updated" +
-      "_version_string\030\005 \001(\t\"\312\004\n\026SdkIndexLoadin" +
-      "gDetails\022F\n\013source_type\030\001 \001(\01621.android_" +
-      "studio.SdkIndexLoadingDetails.SourceType" +
-      "\022M\n\017read_error_type\030\002 \001(\01624.android_stud" +
-      "io.SdkIndexLoadingDetails.ReadErrorType\"" +
-      "\362\001\n\nSourceType\022\022\n\016UNKNOWN_SOURCE\020\000\022\r\n\tTE" +
-      "ST_DATA\020\001\022!\n\035CACHE_FILE_EXPIRED_NO_NETWO" +
-      "RK\020\002\022$\n CACHE_FILE_EXPIRED_NETWORK_ERROR" +
-      "\020\003\022\036\n\032CACHE_FILE_EXPIRED_UNKNOWN\020\004\022\025\n\021CA" +
-      "CHE_FILE_RECENT\020\005\022\022\n\016CACHE_FILE_NEW\020\006\022\020\n" +
-      "\014DEFAULT_DATA\020\007\022\033\n\027CACHE_FILE_NOT_MODIFI" +
-      "ED\020\010\"\243\001\n\rReadErrorType\022\014\n\010NO_ERROR\020\000\022\033\n\027" +
-      "DATA_FUNCTION_EXCEPTION\020\001\022\034\n\030DATA_FUNCTI" +
-      "ON_NULL_ERROR\020\002\022\022\n\016GZIP_EXCEPTION\020\003\022\031\n\025I" +
-      "NDEX_PARSE_EXCEPTION\020\004\022\032\n\026INDEX_PARSE_NU" +
-      "LL_ERROR\020\005\"\253\017\n\rLiveEditEvent\0224\n\006status\030\001" +
-      " \001(\0162$.android_studio.LiveEditEvent.Stat" +
-      "us\022\027\n\017has_non_compose\030\002 \001(\010\022\033\n\023compile_d" +
-      "uration_ms\030\003 \001(\003\022\030\n\020push_duration_ms\030\004 \001" +
-      "(\003\0220\n\004mode\030\005 \001(\0162\".android_studio.LiveEd" +
-      "itEvent.Mode\022\022\n\nproject_id\030\006 \001(\t\022;\n\rtarg" +
-      "et_device\030\007 \001(\0162$.android_studio.LiveEdi" +
-      "tEvent.Device\"\375\013\n\006Status\022\013\n\007UNKNOWN\020\000\022\013\n" +
-      "\007SUCCESS\020\001\022\017\n\013PUSH_FAILED\020\002\022\034\n\030UNSUPPORT" +
-      "ED_ADDED_METHOD\020\003\022\036\n\032UNSUPPORTED_REMOVED" +
-      "_METHOD\020\004\022\033\n\027UNSUPPORTED_ADDED_CLASS\020\005\022\033" +
-      "\n\027UNSUPPORTED_ADDED_FIELD\020\006\022\035\n\031UNSUPPORT" +
-      "ED_REMOVED_FIELD\020\007\022\035\n\031UNSUPPORTED_MODIFY" +
-      "_INLINE\020\010\022&\n\036UNSUPPORTED_MODIFY_INHERITA" +
-      "NCE\020\t\032\002\010\001\022\022\n\016ANALYSIS_ERROR\020\n\022\025\n\021COMPILA" +
-      "TION_ERROR\020\013\022\016\n\nNON_KOTLIN\020\014\022\037\n\033NON_PRIV" +
-      "ATE_INLINE_FUNCTION\020\r\022\024\n\020UNABLE_TO_INLIN" +
-      "E\020\016\022\"\n\036UNABLE_TO_LOCATE_COMPOSE_GROUP\020\017\022" +
-      " \n\034UNSUPPORTED_BUILD_SRC_CHANGE\020\020\022*\n\"UNS" +
-      "UPPORTED_SRC_CHANGE_RECOVERABLE\020\021\032\002\010\001\022,\n" +
-      "$UNSUPPORTED_SRC_CHANGE_UNRECOVERABLE\020\022\032" +
-      "\002\010\001\022\037\n\033UNSUPPORTED_TEST_SRC_CHANGE\020\023\022\025\n\021" +
-      "UNABLE_TO_DESUGAR\020\024\022\022\n\016INTERNAL_ERROR\020\025\022" +
-      "\017\n\013KNOWN_ISSUE\020\026\022+\n\'PENDING_ERROR_IN_ANO" +
-      "THER_FILE_AUTO_MODE\020\027\022%\n!UNSUPPORTED_BUI" +
-      "LD_LIBRARY_DESUGAR\020\030\022\017\n\013BAD_MIN_API\020\031\022\'\n" +
-      "#UNSUPPORTED_COMPOSE_RUNTIME_VERSION\020\032\022&" +
-      "\n\"UNKNOWN_LIVE_UPDATE_DEPLOYER_ERROR\020\033\022\034" +
-      "\n\030UNSUPPORTED_ADDED_ACCESS\020\034\022\036\n\032UNSUPPOR" +
-      "TED_REMOVED_ACCESS\020\035\022\036\n\032UNSUPPORTED_MODI" +
-      "FIED_FIELD\020\036\022\033\n\027UNSUPPORTED_CONSTRUCTOR\020" +
-      "\037\022\026\n\022UNSUPPORTED_CLINIT\020 \022\024\n\020UNSUPPORTED" +
-      "_INIT\020!\022 \n\034UNSUPPORTED_ENCLOSING_METHOD\020" +
-      "\"\022\031\n\025UNSUPPORTED_INTERFACE\020#\022\033\n\027UNSUPPOR" +
-      "TED_SUPER_CLASS\020$\022\031\n\025UNSUPPORTED_SIGNATU" +
-      "RE\020%\022 \n\034UNSUPPORTED_USER_CLASS_ADDED\020&\022\036" +
-      "\n\032UNSUPPORTED_WHEN_ENUM_PATH\020\'\022\016\n\nKOTLIN" +
-      "_EAP\020(\022\032\n\026VIRTUAL_FILE_NOT_EXIST\020)\022%\n!IN" +
-      "TERNAL_ERROR_NO_BINDING_CONTEXT\020*\022%\n!INT" +
-      "ERNAL_ERROR_NO_COMPILER_OUTPUT\020+\022&\n\"INTE" +
-      "RNAL_ERROR_FILE_OUTSIDE_MODULE\020,\022 \n\034INTE" +
-      "RNAL_ERROR_FILE_CODE_GEN\020-\0221\n-INTERNAL_E" +
-      "RROR_FILE_COMPILE_COMMAND_EXCEPTION\020.\022$\n" +
-      " INTERNAL_ERROR_FILE_MULTI_MODULE\020/\022\025\n\021N" +
-      "O_COMPOSE_PLUGIN\0200\022\n\n\006NO_IWI\0201\022\023\n\017MODULE" +
-      "_DISPOSED\0202\022\020\n\014INVALID_FILE\0203\"V\n\004Mode\022\020\n" +
-      "\014UNKNOWN_MODE\020\000\022\010\n\004AUTO\020\001\022\n\n\006MANUAL\020\002\022\013\n" +
-      "\007ON_SAVE\020\003\022\t\n\005AGENT\020\004\022\016\n\nAGENT_VIBE\020\005\"9\n" +
-      "\006Device\022\010\n\004NONE\020\000\022\014\n\010PHYSICAL\020\001\022\014\n\010EMULA" +
-      "TOR\020\002\022\t\n\005MULTI\020\003\"\215\005\n\026GoogleLoginPluginEv" +
-      "ent\022?\n\005event\030\001 \001(\01620.android_studio.Goog" +
-      "leLoginPluginEvent.EventKind\022J\n\010features" +
-      "\030\002 \001(\01324.android_studio.GoogleLoginPlugi" +
-      "nEvent.LoginFeaturesB\002(\001\022D\n\nlogin_type\030\003" +
-      " \001(\01620.android_studio.GoogleLoginPluginE" +
-      "vent.LoginType\022\030\n\020total_user_count\030\004 \001(\005" +
-      "\032!\n\rLoginFeatures\022\020\n\010features\030\001 \003(\t\"\327\001\n\t" +
-      "EventKind\022\026\n\022UNKNOWN_EVENT_TYPE\020\000\022\026\n\022LOG" +
-      "IN_WITH_SUCCESS\020\001\022\026\n\022LOGIN_WITH_FAILURE\020" +
-      "\002\022\020\n\014FORCE_LOGOUT\020\003\022\027\n\023LOGOUT_WITH_SUCCE" +
-      "SS\020\005\022\027\n\023LOGOUT_WITH_FAILURE\020\006\022\035\n\031LOGGED_" +
-      "IN_ON_STUDIO_START\020\007\022\037\n\033STARTUP_SIGNIN_D" +
-      "IALOG_SHOWN\020\010\"\210\001\n\tLoginType\022\020\n\014UNKNOWN_T" +
-      "YPE\020\000\022\022\n\016COMBINED_LOGIN\020\001\022\021\n\rFEATURE_LOG" +
-      "IN\020\002\022!\n\035AUTH_ERROR_NOTIFICATION_LOGIN\020\003\022" +
-      "\037\n\033STARTUP_SIGNIN_DIALOG_LOGIN\020\004\"\372\001\n\026Dev" +
-      "iceMirroringSession\022F\n\013device_kind\030\001 \001(\016" +
-      "21.android_studio.DeviceMirroringSession" +
-      ".DeviceKind\022\024\n\014duration_sec\030\002 \001(\003\022\036\n\026age" +
-      "nt_push_time_millis\030\003 \001(\003\022 \n\030first_frame" +
-      "_delay_millis\030\004 \001(\003\"@\n\nDeviceKind\022\027\n\023UNK" +
-      "NOWN_DEVICE_KIND\020\000\022\014\n\010PHYSICAL\020\001\022\013\n\007VIRT" +
-      "UAL\020\002\"Y\n\'DeviceMirroringAbnormalAgentTer" +
-      "mination\022\021\n\texit_code\030\001 \001(\005\022\033\n\023run_durat" +
-      "ion_millis\030\002 \001(\003\"\214\n\n\021SystemHealthEvent\022K" +
-      "\n\nevent_type\030\001 \001(\01627.android_studio.Syst" +
-      "emHealthEvent.SystemHealthEventType\022A\n\tu" +
-      "i_freeze\030\002 \001(\0132*.android_studio.SystemHe" +
-      "althEvent.UIFreezeB\002(\001\0228\n\004exit\030\003 \001(\0132&.a" +
-      "ndroid_studio.SystemHealthEvent.ExitB\002(\001" +
-      "\022<\n\006memory\030\004 \001(\0132(.android_studio.System" +
-      "HealthEvent.MemoryB\002(\001\022B\n\texception\030\005 \001(" +
-      "\0132+.android_studio.SystemHealthEvent.Exc" +
-      "eptionB\002(\001\022\027\n\017essentials_mode\030\006 \001(\010\032v\n\010U" +
-      "IFreeze\022\021\n\tfreeze_id\030\001 \001(\003\022\023\n\013duration_m" +
-      "s\030\002 \001(\003\022B\n\010deadlock\030\003 \001(\01620.android_stud" +
-      "io.SystemHealthEvent.DeadlockStatus\032<\n\004E" +
-      "xit\022\031\n\021studio_session_id\030\001 \001(\t\022\031\n\021jvm_si" +
-      "gnal_number\030\002 \001(\005\032\243\001\n\006Memory\022W\n\027low_memo" +
-      "ry_warning_type\030\001 \001(\01626.android_studio.S" +
-      "ystemHealthEvent.LowMemoryWarningType\022$\n" +
-      "\034period_cumulative_gc_time_ms\030\002 \001(\003\022\032\n\022p" +
-      "eriod_duration_ms\030\003 \001(\003\032\223\001\n\tException\022\030\n" +
-      "\020stable_signature\030\001 \001(\t\022\027\n\017crash_report_" +
-      "id\030\002 \001(\t\022\027\n\017exception_index\030\003 \001(\003\022\027\n\017sig" +
-      "nature_index\030\004 \001(\003\022!\n\031signature_reports_" +
-      "skipped\030\005 \001(\003\"\212\002\n\025SystemHealthEventType\022" +
-      "\021\n\rUNKNOWN_EVENT\020\000\022\025\n\021UI_FREEZE_STARTED\020" +
-      "\001\022\024\n\020UI_FREEZE_UPDATE\020\002\022\026\n\022UI_FREEZE_FIN" +
-      "ISHED\020\003\022\022\n\016EXIT_JVM_CRASH\020\004\022\021\n\rEXIT_GRAC" +
-      "EFUL\020\005\022\024\n\020EXIT_NONGRACEFUL\020\006\022\035\n\031MEMORY_L" +
-      "OW_MEMORY_WARNING\020\007\022\030\n\024MEMORY_LONG_GC_PA" +
-      "USE\020\010\022\024\n\020MEMORY_OOM_ERROR\020\t\022\r\n\tEXCEPTION" +
-      "\020\n\"L\n\016DeadlockStatus\022\013\n\007UNKNOWN\020\000\022\017\n\013NO_" +
-      "DEADLOCK\020\001\022\r\n\tSUSPECTED\020\002\022\r\n\tCONFIRMED\020\003" +
-      "\"E\n\024LowMemoryWarningType\022\020\n\014UNKNOWN_TYPE" +
-      "\020\000\022\r\n\tBEFORE_GC\020\001\022\014\n\010AFTER_GC\020\002\"\202\003\n\031Comp" +
-      "osePreviewCanvasEvent\022G\n\nevent_type\030\001 \001(" +
-      "\01623.android_studio.ComposePreviewCanvasE" +
-      "vent.EventType\022I\n\013layout_name\030\002 \001(\01624.an" +
-      "droid_studio.ComposePreviewCanvasEvent.L" +
-      "ayoutName\"6\n\tEventType\022\026\n\022UNKNOWN_EVENT_" +
-      "TYPE\020\000\022\021\n\rSELECT_LAYOUT\020\001\"\230\001\n\nLayoutName" +
-      "\022\027\n\023UNKNOWN_LAYOUT_NAME\020\000\022\010\n\004LIST\020\001\022\010\n\004G" +
-      "RID\020\002\022\020\n\014GROUPED_LIST\020\003\022\020\n\014GROUPED_GRID\020" +
-      "\004\022\013\n\007GALLERY\020\005\022\025\n\021ORGANIZATION_LIST\020\006\022\025\n" +
-      "\021ORGANIZATION_GRID\020\007\"\364\004\n\034PlayPolicyInsig" +
-      "htsUsageEvent\022[\n\004type\030\001 \001(\0162M.android_st" +
-      "udio.PlayPolicyInsightsUsageEvent.PlayPo" +
-      "licyInsightsUsageEventType\022i\n\030service_de" +
-      "precation_info\030\002 \001(\0132C.android_studio.Pl" +
-      "ayPolicyInsightsUsageEvent.ServiceDeprec" +
-      "ationInfoB\002(\001\022i\n\030batch_inspection_detail" +
-      "s\030\003 \001(\0132C.android_studio.PlayPolicyInsig" +
-      "htsUsageEvent.BatchInspectionDetailsB\002(\001" +
-      "\032i\n\026ServiceDeprecationInfo\022O\n\034dev_servic" +
-      "e_deprecation_info\030\001 \001(\0132).android_studi" +
-      "o.DevServiceDeprecationInfo\032P\n\026BatchInsp" +
-      "ectionDetails\022\033\n\023enabled_issue_count\030\001 \001" +
-      "(\005\022\031\n\021total_issue_count\030\002 \001(\005\"d\n PlayPol" +
-      "icyInsightsUsageEventType\022\021\n\rUNKNOWN_EVE" +
-      "NT\020\000\022\027\n\023SERVICE_DEPRECATION\020\001\022\024\n\020BATCH_I" +
-      "NSPECTION\020\002\"\204L\n\034AppQualityInsightsUsageE" +
-      "vent\022\016\n\006app_id\030\001 \001(\t\022[\n\004type\030\002 \001(\0162M.and" +
-      "roid_studio.AppQualityInsightsUsageEvent" +
-      ".AppQualityInsightsUsageEventType\022o\n\022zer" +
-      "o_state_details\030\003 \001(\0132O.android_studio.A" +
-      "ppQualityInsightsUsageEvent.AppQualityIn" +
-      "sightsZeroStateDetailsB\002(\001\022f\n\rfetch_deta" +
-      "ils\030\004 \001(\0132K.android_studio.AppQualityIns" +
-      "ightsUsageEvent.AppQualityInsightsFetchD" +
-      "etailsB\002(\001\022o\n\022crash_open_details\030\005 \001(\0132O" +
-      ".android_studio.AppQualityInsightsUsageE" +
-      "vent.AppQualityInsightsCrashOpenDetailsB" +
-      "\002(\001\022p\n\022stacktrace_details\030\006 \001(\0132P.androi" +
-      "d_studio.AppQualityInsightsUsageEvent.Ap" +
-      "pQualityInsightsStacktraceDetailsB\002(\001\022s\n" +
-      "\024console_link_details\030\007 \001(\0132Q.android_st" +
-      "udio.AppQualityInsightsUsageEvent.AppQua" +
-      "lityInsightsConsoleLinkDetailsB\002(\001\022j\n\017ma" +
-      "tcher_details\030\010 \001(\0132M.android_studio.App" +
-      "QualityInsightsUsageEvent.AppQualityInsi" +
-      "ghtsMatcherDetailsB\002(\001\022f\n\rerror_details\030" +
-      "\t \001(\0132K.android_studio.AppQualityInsight" +
-      "sUsageEvent.AppQualityInsightsErrorDetai" +
-      "lsB\002(\001\022u\n\025issue_changed_details\030\n \001(\0132R." +
-      "android_studio.AppQualityInsightsUsageEv" +
-      "ent.AppQualityInsightsIssueChangedDetail" +
-      "sB\002(\001\022f\n\rnotes_details\030\013 \001(\0132K.android_s" +
-      "tudio.AppQualityInsightsUsageEvent.AppQu" +
-      "alityInsightsNotesDetailsB\002(\001\022\022\n\nis_offl" +
-      "ine\030\014 \001(\010\022u\n\027mode_transition_details\030\r \001" +
-      "(\0162T.android_studio.AppQualityInsightsUs" +
-      "ageEvent.AppQualityInsightsModeTransitio" +
-      "nDetails\022`\n\014product_type\030\016 \001(\0162J.android" +
+      "(\001\022W\n\nline_terms\030\004 \001(\0132?.android_studio." +
+      "LogcatUsageEvent.LogcatFilterEvent.TermV" +
+      "ariantsB\002(\001\022\033\n\023implicit_line_terms\030\005 \001(\005" +
+      "\022\023\n\013level_terms\030\006 \001(\005\022\021\n\tage_terms\030\007 \001(\005" +
+      "\022\035\n\025package_project_terms\030\010 \001(\005\022\024\n\014or_op" +
+      "erators\030\t \001(\005\022\025\n\rand_operators\030\n \001(\005\022\023\n\013" +
+      "parentheses\030\013 \001(\005\022\027\n\017contains_errors\030\014 \001" +
+      "(\010\022\023\n\013is_favorite\030\r \001(\010\022\023\n\013crash_terms\030\016" +
+      " \001(\005\022\030\n\020stacktrace_terms\030\017 \001(\005\022Z\n\rproces" +
+      "s_terms\030\020 \001(\0132?.android_studio.LogcatUsa" +
+      "geEvent.LogcatFilterEvent.TermVariantsB\002" +
+      "(\001\032f\n\014TermVariants\022\r\n\005count\030\001 \001(\005\022\025\n\rcou" +
+      "nt_negated\030\002 \001(\005\022\023\n\013count_regex\030\003 \001(\005\022\033\n" +
+      "\023count_negated_regex\030\004 \001(\005\032\342\001\n\020LogcatPan" +
+      "elEvent\022\023\n\013is_restored\030\001 \001(\010\022\\\n\024format_c" +
+      "onfiguration\030\002 \001(\0132:.android_studio.Logc" +
+      "atUsageEvent.LogcatFormatConfigurationB\002" +
+      "(\001\022F\n\006filter\030\003 \001(\01322.android_studio.Logc" +
+      "atUsageEvent.LogcatFilterEventB\002(\001\022\023\n\013bu" +
+      "ffer_size\030\004 \001(\005\032\223\002\n\021StackRetraceEvent\022\025\n" +
+      "\rresult_string\030\001 \001(\t\022\027\n\017retrace_time_ms\030" +
+      "\002 \001(\003\022\031\n\021mapping_file_size\030\003 \001(\003\022\031\n\021is_m",
+      "apping_cached\030\004 \001(\010\022T\n\014mapping_type\030\005 \001(" +
+      "\0162>.android_studio.LogcatUsageEvent.Stac" +
+      "kRetraceEvent.MappingType\"B\n\013MappingType" +
+      "\022\030\n\024UNKNOWN_MAPPING_TYPE\020\000\022\010\n\004TEXT\020\001\022\017\n\013" +
+      "PARTITIONED\020\002\"s\n\004Type\022\026\n\022UNKNOWN_EVENT_T" +
+      "YPE\020\000\022\021\n\rFORMAT_DIALOG\020\001\022\033\n\027FILTER_ADDED" +
+      "_TO_HISTORY\020\002\022\017\n\013PANEL_ADDED\020\003\022\022\n\016STACK_" +
+      "RETRACED\020\004\"\202\004\n\tOSMetrics\0224\n\tprocesses\030\001 " +
+      "\003(\0132!.android_studio.OSMetrics.Process\032\251" +
+      "\002\n\007Process\022\013\n\003pid\030\001 \001(\005\022\022\n\nparent_pid\030\002 " +
+      "\001(\005\022\032\n\022start_timestamp_ms\030\003 \001(\003\022\"\n\032total" +
+      "_cpu_use_milliseconds\030\004 \001(\003\0223\n\004type\030\005 \001(" +
+      "\0162%.android_studio.OSMetrics.ProcessType" +
+      "\022E\n\026last_known_parent_type\030\006 \001(\0162%.andro" +
+      "id_studio.OSMetrics.ProcessType\022\013\n\003rss\030\007" +
+      " \001(\003\022\030\n\020working_set_size\030\010 \001(\003\022\032\n\022privat" +
+      "e_page_count\030\t \001(\003\"\222\001\n\013ProcessType\022\030\n\024UN" +
+      "KNOWN_PROCESS_TYPE\020\000\022\022\n\016ANDROID_STUDIO\020\001" +
+      "\022\017\n\013FS_NOTIFIER\020\002\022\021\n\rGRADLE_DAEMON\020\003\022\014\n\010" +
+      "EMULATOR\020\004\022\021\n\rKOTLIN_DAEMON\020\005\022\020\n\014CONSOLE" +
+      "_HOST\020\006\"\214\001\n\026SdkIndexLibraryDetails\022\020\n\010gr" +
+      "oup_id\030\001 \001(\t\022\023\n\013artifact_id\030\002 \001(\t\022\026\n\016ver" +
+      "sion_string\030\003 \001(\t\022\023\n\013is_blocking\030\004 \001(\010\022\036" +
+      "\n\026updated_version_string\030\005 \001(\t\"\312\004\n\026SdkIn" +
+      "dexLoadingDetails\022F\n\013source_type\030\001 \001(\01621" +
+      ".android_studio.SdkIndexLoadingDetails.S" +
+      "ourceType\022M\n\017read_error_type\030\002 \001(\01624.and" +
+      "roid_studio.SdkIndexLoadingDetails.ReadE" +
+      "rrorType\"\362\001\n\nSourceType\022\022\n\016UNKNOWN_SOURC" +
+      "E\020\000\022\r\n\tTEST_DATA\020\001\022!\n\035CACHE_FILE_EXPIRED" +
+      "_NO_NETWORK\020\002\022$\n CACHE_FILE_EXPIRED_NETW" +
+      "ORK_ERROR\020\003\022\036\n\032CACHE_FILE_EXPIRED_UNKNOW" +
+      "N\020\004\022\025\n\021CACHE_FILE_RECENT\020\005\022\022\n\016CACHE_FILE" +
+      "_NEW\020\006\022\020\n\014DEFAULT_DATA\020\007\022\033\n\027CACHE_FILE_N" +
+      "OT_MODIFIED\020\010\"\243\001\n\rReadErrorType\022\014\n\010NO_ER" +
+      "ROR\020\000\022\033\n\027DATA_FUNCTION_EXCEPTION\020\001\022\034\n\030DA" +
+      "TA_FUNCTION_NULL_ERROR\020\002\022\022\n\016GZIP_EXCEPTI" +
+      "ON\020\003\022\031\n\025INDEX_PARSE_EXCEPTION\020\004\022\032\n\026INDEX" +
+      "_PARSE_NULL_ERROR\020\005\"\253\017\n\rLiveEditEvent\0224\n" +
+      "\006status\030\001 \001(\0162$.android_studio.LiveEditE" +
+      "vent.Status\022\027\n\017has_non_compose\030\002 \001(\010\022\033\n\023" +
+      "compile_duration_ms\030\003 \001(\003\022\030\n\020push_durati" +
+      "on_ms\030\004 \001(\003\0220\n\004mode\030\005 \001(\0162\".android_stud" +
+      "io.LiveEditEvent.Mode\022\022\n\nproject_id\030\006 \001(" +
+      "\t\022;\n\rtarget_device\030\007 \001(\0162$.android_studi" +
+      "o.LiveEditEvent.Device\"\375\013\n\006Status\022\013\n\007UNK" +
+      "NOWN\020\000\022\013\n\007SUCCESS\020\001\022\017\n\013PUSH_FAILED\020\002\022\034\n\030" +
+      "UNSUPPORTED_ADDED_METHOD\020\003\022\036\n\032UNSUPPORTE" +
+      "D_REMOVED_METHOD\020\004\022\033\n\027UNSUPPORTED_ADDED_" +
+      "CLASS\020\005\022\033\n\027UNSUPPORTED_ADDED_FIELD\020\006\022\035\n\031" +
+      "UNSUPPORTED_REMOVED_FIELD\020\007\022\035\n\031UNSUPPORT" +
+      "ED_MODIFY_INLINE\020\010\022&\n\036UNSUPPORTED_MODIFY" +
+      "_INHERITANCE\020\t\032\002\010\001\022\022\n\016ANALYSIS_ERROR\020\n\022\025" +
+      "\n\021COMPILATION_ERROR\020\013\022\016\n\nNON_KOTLIN\020\014\022\037\n" +
+      "\033NON_PRIVATE_INLINE_FUNCTION\020\r\022\024\n\020UNABLE" +
+      "_TO_INLINE\020\016\022\"\n\036UNABLE_TO_LOCATE_COMPOSE" +
+      "_GROUP\020\017\022 \n\034UNSUPPORTED_BUILD_SRC_CHANGE" +
+      "\020\020\022*\n\"UNSUPPORTED_SRC_CHANGE_RECOVERABLE" +
+      "\020\021\032\002\010\001\022,\n$UNSUPPORTED_SRC_CHANGE_UNRECOV" +
+      "ERABLE\020\022\032\002\010\001\022\037\n\033UNSUPPORTED_TEST_SRC_CHA" +
+      "NGE\020\023\022\025\n\021UNABLE_TO_DESUGAR\020\024\022\022\n\016INTERNAL" +
+      "_ERROR\020\025\022\017\n\013KNOWN_ISSUE\020\026\022+\n\'PENDING_ERR" +
+      "OR_IN_ANOTHER_FILE_AUTO_MODE\020\027\022%\n!UNSUPP" +
+      "ORTED_BUILD_LIBRARY_DESUGAR\020\030\022\017\n\013BAD_MIN" +
+      "_API\020\031\022\'\n#UNSUPPORTED_COMPOSE_RUNTIME_VE" +
+      "RSION\020\032\022&\n\"UNKNOWN_LIVE_UPDATE_DEPLOYER_" +
+      "ERROR\020\033\022\034\n\030UNSUPPORTED_ADDED_ACCESS\020\034\022\036\n" +
+      "\032UNSUPPORTED_REMOVED_ACCESS\020\035\022\036\n\032UNSUPPO" +
+      "RTED_MODIFIED_FIELD\020\036\022\033\n\027UNSUPPORTED_CON" +
+      "STRUCTOR\020\037\022\026\n\022UNSUPPORTED_CLINIT\020 \022\024\n\020UN" +
+      "SUPPORTED_INIT\020!\022 \n\034UNSUPPORTED_ENCLOSIN" +
+      "G_METHOD\020\"\022\031\n\025UNSUPPORTED_INTERFACE\020#\022\033\n" +
+      "\027UNSUPPORTED_SUPER_CLASS\020$\022\031\n\025UNSUPPORTE" +
+      "D_SIGNATURE\020%\022 \n\034UNSUPPORTED_USER_CLASS_" +
+      "ADDED\020&\022\036\n\032UNSUPPORTED_WHEN_ENUM_PATH\020\'\022" +
+      "\016\n\nKOTLIN_EAP\020(\022\032\n\026VIRTUAL_FILE_NOT_EXIS" +
+      "T\020)\022%\n!INTERNAL_ERROR_NO_BINDING_CONTEXT" +
+      "\020*\022%\n!INTERNAL_ERROR_NO_COMPILER_OUTPUT\020" +
+      "+\022&\n\"INTERNAL_ERROR_FILE_OUTSIDE_MODULE\020" +
+      ",\022 \n\034INTERNAL_ERROR_FILE_CODE_GEN\020-\0221\n-I" +
+      "NTERNAL_ERROR_FILE_COMPILE_COMMAND_EXCEP" +
+      "TION\020.\022$\n INTERNAL_ERROR_FILE_MULTI_MODU" +
+      "LE\020/\022\025\n\021NO_COMPOSE_PLUGIN\0200\022\n\n\006NO_IWI\0201\022" +
+      "\023\n\017MODULE_DISPOSED\0202\022\020\n\014INVALID_FILE\0203\"V" +
+      "\n\004Mode\022\020\n\014UNKNOWN_MODE\020\000\022\010\n\004AUTO\020\001\022\n\n\006MA" +
+      "NUAL\020\002\022\013\n\007ON_SAVE\020\003\022\t\n\005AGENT\020\004\022\016\n\nAGENT_" +
+      "VIBE\020\005\"9\n\006Device\022\010\n\004NONE\020\000\022\014\n\010PHYSICAL\020\001" +
+      "\022\014\n\010EMULATOR\020\002\022\t\n\005MULTI\020\003\"\215\005\n\026GoogleLogi" +
+      "nPluginEvent\022?\n\005event\030\001 \001(\01620.android_st" +
+      "udio.GoogleLoginPluginEvent.EventKind\022J\n" +
+      "\010features\030\002 \001(\01324.android_studio.GoogleL" +
+      "oginPluginEvent.LoginFeaturesB\002(\001\022D\n\nlog" +
+      "in_type\030\003 \001(\01620.android_studio.GoogleLog" +
+      "inPluginEvent.LoginType\022\030\n\020total_user_co" +
+      "unt\030\004 \001(\005\032!\n\rLoginFeatures\022\020\n\010features\030\001" +
+      " \003(\t\"\327\001\n\tEventKind\022\026\n\022UNKNOWN_EVENT_TYPE" +
+      "\020\000\022\026\n\022LOGIN_WITH_SUCCESS\020\001\022\026\n\022LOGIN_WITH" +
+      "_FAILURE\020\002\022\020\n\014FORCE_LOGOUT\020\003\022\027\n\023LOGOUT_W" +
+      "ITH_SUCCESS\020\005\022\027\n\023LOGOUT_WITH_FAILURE\020\006\022\035" +
+      "\n\031LOGGED_IN_ON_STUDIO_START\020\007\022\037\n\033STARTUP" +
+      "_SIGNIN_DIALOG_SHOWN\020\010\"\210\001\n\tLoginType\022\020\n\014" +
+      "UNKNOWN_TYPE\020\000\022\022\n\016COMBINED_LOGIN\020\001\022\021\n\rFE" +
+      "ATURE_LOGIN\020\002\022!\n\035AUTH_ERROR_NOTIFICATION" +
+      "_LOGIN\020\003\022\037\n\033STARTUP_SIGNIN_DIALOG_LOGIN\020" +
+      "\004\"\372\001\n\026DeviceMirroringSession\022F\n\013device_k" +
+      "ind\030\001 \001(\01621.android_studio.DeviceMirrori" +
+      "ngSession.DeviceKind\022\024\n\014duration_sec\030\002 \001" +
+      "(\003\022\036\n\026agent_push_time_millis\030\003 \001(\003\022 \n\030fi" +
+      "rst_frame_delay_millis\030\004 \001(\003\"@\n\nDeviceKi" +
+      "nd\022\027\n\023UNKNOWN_DEVICE_KIND\020\000\022\014\n\010PHYSICAL\020" +
+      "\001\022\013\n\007VIRTUAL\020\002\"Y\n\'DeviceMirroringAbnorma" +
+      "lAgentTermination\022\021\n\texit_code\030\001 \001(\005\022\033\n\023" +
+      "run_duration_millis\030\002 \001(\003\"\214\n\n\021SystemHeal" +
+      "thEvent\022K\n\nevent_type\030\001 \001(\01627.android_st" +
+      "udio.SystemHealthEvent.SystemHealthEvent" +
+      "Type\022A\n\tui_freeze\030\002 \001(\0132*.android_studio" +
+      ".SystemHealthEvent.UIFreezeB\002(\001\0228\n\004exit\030" +
+      "\003 \001(\0132&.android_studio.SystemHealthEvent" +
+      ".ExitB\002(\001\022<\n\006memory\030\004 \001(\0132(.android_stud" +
+      "io.SystemHealthEvent.MemoryB\002(\001\022B\n\texcep" +
+      "tion\030\005 \001(\0132+.android_studio.SystemHealth" +
+      "Event.ExceptionB\002(\001\022\027\n\017essentials_mode\030\006" +
+      " \001(\010\032v\n\010UIFreeze\022\021\n\tfreeze_id\030\001 \001(\003\022\023\n\013d" +
+      "uration_ms\030\002 \001(\003\022B\n\010deadlock\030\003 \001(\01620.and" +
+      "roid_studio.SystemHealthEvent.DeadlockSt" +
+      "atus\032<\n\004Exit\022\031\n\021studio_session_id\030\001 \001(\t\022" +
+      "\031\n\021jvm_signal_number\030\002 \001(\005\032\243\001\n\006Memory\022W\n" +
+      "\027low_memory_warning_type\030\001 \001(\01626.android" +
+      "_studio.SystemHealthEvent.LowMemoryWarni" +
+      "ngType\022$\n\034period_cumulative_gc_time_ms\030\002" +
+      " \001(\003\022\032\n\022period_duration_ms\030\003 \001(\003\032\223\001\n\tExc" +
+      "eption\022\030\n\020stable_signature\030\001 \001(\t\022\027\n\017cras" +
+      "h_report_id\030\002 \001(\t\022\027\n\017exception_index\030\003 \001" +
+      "(\003\022\027\n\017signature_index\030\004 \001(\003\022!\n\031signature" +
+      "_reports_skipped\030\005 \001(\003\"\212\002\n\025SystemHealthE" +
+      "ventType\022\021\n\rUNKNOWN_EVENT\020\000\022\025\n\021UI_FREEZE" +
+      "_STARTED\020\001\022\024\n\020UI_FREEZE_UPDATE\020\002\022\026\n\022UI_F" +
+      "REEZE_FINISHED\020\003\022\022\n\016EXIT_JVM_CRASH\020\004\022\021\n\r" +
+      "EXIT_GRACEFUL\020\005\022\024\n\020EXIT_NONGRACEFUL\020\006\022\035\n" +
+      "\031MEMORY_LOW_MEMORY_WARNING\020\007\022\030\n\024MEMORY_L" +
+      "ONG_GC_PAUSE\020\010\022\024\n\020MEMORY_OOM_ERROR\020\t\022\r\n\t" +
+      "EXCEPTION\020\n\"L\n\016DeadlockStatus\022\013\n\007UNKNOWN" +
+      "\020\000\022\017\n\013NO_DEADLOCK\020\001\022\r\n\tSUSPECTED\020\002\022\r\n\tCO" +
+      "NFIRMED\020\003\"E\n\024LowMemoryWarningType\022\020\n\014UNK" +
+      "NOWN_TYPE\020\000\022\r\n\tBEFORE_GC\020\001\022\014\n\010AFTER_GC\020\002" +
+      "\"\202\003\n\031ComposePreviewCanvasEvent\022G\n\nevent_" +
+      "type\030\001 \001(\01623.android_studio.ComposePrevi" +
+      "ewCanvasEvent.EventType\022I\n\013layout_name\030\002" +
+      " \001(\01624.android_studio.ComposePreviewCanv" +
+      "asEvent.LayoutName\"6\n\tEventType\022\026\n\022UNKNO" +
+      "WN_EVENT_TYPE\020\000\022\021\n\rSELECT_LAYOUT\020\001\"\230\001\n\nL" +
+      "ayoutName\022\027\n\023UNKNOWN_LAYOUT_NAME\020\000\022\010\n\004LI" +
+      "ST\020\001\022\010\n\004GRID\020\002\022\020\n\014GROUPED_LIST\020\003\022\020\n\014GROU" +
+      "PED_GRID\020\004\022\013\n\007GALLERY\020\005\022\025\n\021ORGANIZATION_" +
+      "LIST\020\006\022\025\n\021ORGANIZATION_GRID\020\007\"\364\004\n\034PlayPo" +
+      "licyInsightsUsageEvent\022[\n\004type\030\001 \001(\0162M.a" +
+      "ndroid_studio.PlayPolicyInsightsUsageEve" +
+      "nt.PlayPolicyInsightsUsageEventType\022i\n\030s" +
+      "ervice_deprecation_info\030\002 \001(\0132C.android_" +
+      "studio.PlayPolicyInsightsUsageEvent.Serv" +
+      "iceDeprecationInfoB\002(\001\022i\n\030batch_inspecti" +
+      "on_details\030\003 \001(\0132C.android_studio.PlayPo" +
+      "licyInsightsUsageEvent.BatchInspectionDe" +
+      "tailsB\002(\001\032i\n\026ServiceDeprecationInfo\022O\n\034d" +
+      "ev_service_deprecation_info\030\001 \001(\0132).andr" +
+      "oid_studio.DevServiceDeprecationInfo\032P\n\026" +
+      "BatchInspectionDetails\022\033\n\023enabled_issue_" +
+      "count\030\001 \001(\005\022\031\n\021total_issue_count\030\002 \001(\005\"d" +
+      "\n PlayPolicyInsightsUsageEventType\022\021\n\rUN" +
+      "KNOWN_EVENT\020\000\022\027\n\023SERVICE_DEPRECATION\020\001\022\024" +
+      "\n\020BATCH_INSPECTION\020\002\"\204L\n\034AppQualityInsig" +
+      "htsUsageEvent\022\016\n\006app_id\030\001 \001(\t\022[\n\004type\030\002 " +
+      "\001(\0162M.android_studio.AppQualityInsightsU" +
+      "sageEvent.AppQualityInsightsUsageEventTy" +
+      "pe\022o\n\022zero_state_details\030\003 \001(\0132O.android" +
       "_studio.AppQualityInsightsUsageEvent.App" +
-      "QualityInsightsProductType\022\\\n\021performanc" +
-      "e_stats\030\017 \001(\0132=.android_studio.AppQualit" +
-      "yInsightsUsageEvent.PerformanceStatsB\002(\001" +
-      "\022T\n\revent_details\030\020 \001(\01329.android_studio" +
-      ".AppQualityInsightsUsageEvent.EventDetai" +
-      "lsB\002(\001\022\\\n\021insight_sentiment\030\021 \001(\0132=.andr" +
-      "oid_studio.AppQualityInsightsUsageEvent." +
-      "InsightSentimentB\002(\001\022c\n\025insight_fetch_de" +
-      "tails\030\022 \001(\0132@.android_studio.AppQualityI" +
-      "nsightsUsageEvent.InsightFetchDetailsB\002(" +
-      "\001\022V\n\016events_fetched\030\023 \001(\0132:.android_stud" +
-      "io.AppQualityInsightsUsageEvent.EventsFe" +
-      "tchedB\002(\001\022i\n\030service_deprecation_info\030\024 " +
-      "\001(\0132C.android_studio.AppQualityInsightsU" +
-      "sageEvent.ServiceDeprecationInfoB\002(\001\022a\n\024" +
-      "agent_action_details\030\025 \001(\0132?.android_stu" +
-      "dio.AppQualityInsightsUsageEvent.AgentAc" +
-      "tionDetailsB\002(\001\022i\n\030generate_insights_act" +
-      "ion\030\026 \001(\0132C.android_studio.AppQualityIns" +
-      "ightsUsageEvent.GenerateInsightsActionB\002" +
-      "(\001\032\350\001\n\"AppQualityInsightsZeroStateDetail" +
-      "s\022o\n\013empty_state\030\001 \001(\0162Z.android_studio." +
-      "AppQualityInsightsUsageEvent.AppQualityI" +
-      "nsightsZeroStateDetails.EmptyState\"Q\n\nEm" +
-      "ptyState\022\021\n\rUNKNOWN_STATE\020\000\022\014\n\010NO_LOGIN\020" +
-      "\001\022\023\n\013NO_FIREBASE\020\002\032\002\010\001\022\r\n\tNO_ACCESS\020\003\032\210\r" +
-      "\n\036AppQualityInsightsFetchDetails\022k\n\013time" +
-      "_filter\030\001 \001(\0162V.android_studio.AppQualit" +
-      "yInsightsUsageEvent.AppQualityInsightsFe" +
-      "tchDetails.TimeFilter\022\026\n\016version_filter\030" +
-      "\002 \001(\010\022s\n\017severity_filter\030\003 \001(\0162Z.android" +
-      "_studio.AppQualityInsightsUsageEvent.App" +
-      "QualityInsightsFetchDetails.SeverityFilt" +
-      "er\022\027\n\017default_project\030\004 \001(\010\022m\n\014fetch_sou" +
-      "rce\030\005 \001(\0162W.android_studio.AppQualityIns" +
-      "ightsUsageEvent.AppQualityInsightsFetchD" +
-      "etails.FetchSource\022\023\n\013num_retries\030\006 \001(\005\022" +
-      "\r\n\005cache\030\007 \001(\010\022o\n\rsignal_filter\030\010 \001(\0162X." +
-      "android_studio.AppQualityInsightsUsageEv" +
-      "ent.AppQualityInsightsFetchDetails.Signa" +
-      "lFilter\022\021\n\tos_filter\030\t \001(\010\022\025\n\rdevice_fil" +
-      "ter\030\n \001(\010\022w\n\021visibility_filter\030\013 \001(\0162\\.a" +
+      "QualityInsightsZeroStateDetailsB\002(\001\022f\n\rf" +
+      "etch_details\030\004 \001(\0132K.android_studio.AppQ" +
+      "ualityInsightsUsageEvent.AppQualityInsig" +
+      "htsFetchDetailsB\002(\001\022o\n\022crash_open_detail" +
+      "s\030\005 \001(\0132O.android_studio.AppQualityInsig" +
+      "htsUsageEvent.AppQualityInsightsCrashOpe" +
+      "nDetailsB\002(\001\022p\n\022stacktrace_details\030\006 \001(\013" +
+      "2P.android_studio.AppQualityInsightsUsag" +
+      "eEvent.AppQualityInsightsStacktraceDetai" +
+      "lsB\002(\001\022s\n\024console_link_details\030\007 \001(\0132Q.a" +
       "ndroid_studio.AppQualityInsightsUsageEve" +
-      "nt.AppQualityInsightsFetchDetails.Visibi" +
-      "lityFilter\022\206\001\n\027vcs_integration_details\030\014" +
-      " \001(\0132a.android_studio.AppQualityInsights" +
-      "UsageEvent.AppQualityInsightsFetchDetail" +
-      "s.VcsIntegrationDetailsB\002(\001\022\204\001\n\031ai_insig" +
-      "hts_opt_in_status\030\r \001(\0162a.android_studio" +
-      ".AppQualityInsightsUsageEvent.AppQuality" +
-      "InsightsFetchDetails.AiInsightsOptInStat" +
-      "us\0321\n\025VcsIntegrationDetails\022\030\n\020has_app_v" +
-      "cs_info\030\001 \001(\010\"x\n\nTimeFilter\022\022\n\016UNKNOWN_F" +
-      "ILTER\020\000\022\017\n\013THIRTY_DAYS\020\001\022\016\n\nSIXTY_DAYS\020\002" +
-      "\022\017\n\013NINETY_DAYS\020\003\022\016\n\nSEVEN_DAYS\020\004\022\024\n\020TWE" +
-      "NTYFOUR_HOURS\020\005\"a\n\013FetchSource\022\022\n\016UNKNOW" +
-      "N_SOURCE\020\000\022\016\n\nBACKGROUND\020\001\022\013\n\007REFRESH\020\002\022" +
-      "\n\n\006FILTER\020\003\022\025\n\021PROJECT_SELECTION\020\004\"R\n\016Se" +
-      "verityFilter\022\024\n\020UNKNOWN_SEVERITY\020\000\022\t\n\005FA" +
-      "TAL\020\001\022\r\n\tNON_FATAL\020\002\022\007\n\003ALL\020\003\022\007\n\003ANR\020\004\"\204" +
-      "\001\n\014SignalFilter\022\022\n\016UNKNOWN_SIGNAL\020\000\022\016\n\nA" +
-      "LL_SIGNAL\020\001\022\020\n\014EARLY_SIGNAL\020\002\022\020\n\014FRESH_S" +
-      "IGNAL\020\003\022\025\n\021REGRESSIVE_SIGNAL\020\004\022\025\n\021REPETI" +
-      "TIVE_SIGNAL\020\005\"R\n\020VisibilityFilter\022\026\n\022UNK" +
-      "NOWN_VISIBILITY\020\000\022\022\n\016ALL_VISIBILITY\020\001\022\022\n" +
-      "\016USER_PERCEIVED\020\002\"]\n\025AiInsightsOptInStat" +
-      "us\022\022\n\016UNKNOWN_STATUS\020\000\022\014\n\010OPTED_IN\020\001\022\r\n\t" +
-      "OPTED_OUT\020\002\022\023\n\017GEMINI_DISABLED\020\003\032\242\002\n\"App" +
-      "QualityInsightsCrashOpenDetails\022J\n\ncrash" +
-      "_type\030\001 \001(\01626.android_studio.AppQualityI" +
-      "nsightsUsageEvent.CrashType\022o\n\006source\030\002 " +
-      "\001(\0162_.android_studio.AppQualityInsightsU" +
-      "sageEvent.AppQualityInsightsCrashOpenDet" +
-      "ails.CrashOpenSource\"?\n\017CrashOpenSource\022" +
-      "\022\n\016UNKNOWN_SOURCE\020\000\022\010\n\004LIST\020\001\022\016\n\nINSPECT" +
-      "ION\020\002\032\352\003\n#AppQualityInsightsStacktraceDe" +
-      "tails\022J\n\ncrash_type\030\001 \001(\01626.android_stud" +
-      "io.AppQualityInsightsUsageEvent.CrashTyp" +
-      "e\022\022\n\nlocal_file\030\002 \001(\010\022K\n\nconfidence\030\003 \001(" +
+      "nt.AppQualityInsightsConsoleLinkDetailsB" +
+      "\002(\001\022j\n\017matcher_details\030\010 \001(\0132M.android_s" +
+      "tudio.AppQualityInsightsUsageEvent.AppQu" +
+      "alityInsightsMatcherDetailsB\002(\001\022f\n\rerror" +
+      "_details\030\t \001(\0132K.android_studio.AppQuali" +
+      "tyInsightsUsageEvent.AppQualityInsightsE" +
+      "rrorDetailsB\002(\001\022u\n\025issue_changed_details" +
+      "\030\n \001(\0132R.android_studio.AppQualityInsigh" +
+      "tsUsageEvent.AppQualityInsightsIssueChan" +
+      "gedDetailsB\002(\001\022f\n\rnotes_details\030\013 \001(\0132K." +
+      "android_studio.AppQualityInsightsUsageEv" +
+      "ent.AppQualityInsightsNotesDetailsB\002(\001\022\022" +
+      "\n\nis_offline\030\014 \001(\010\022u\n\027mode_transition_de" +
+      "tails\030\r \001(\0162T.android_studio.AppQualityI" +
+      "nsightsUsageEvent.AppQualityInsightsMode" +
+      "TransitionDetails\022`\n\014product_type\030\016 \001(\0162" +
+      "J.android_studio.AppQualityInsightsUsage" +
+      "Event.AppQualityInsightsProductType\022\\\n\021p" +
+      "erformance_stats\030\017 \001(\0132=.android_studio." +
+      "AppQualityInsightsUsageEvent.Performance" +
+      "StatsB\002(\001\022T\n\revent_details\030\020 \001(\01329.andro" +
+      "id_studio.AppQualityInsightsUsageEvent.E" +
+      "ventDetailsB\002(\001\022\\\n\021insight_sentiment\030\021 \001" +
+      "(\0132=.android_studio.AppQualityInsightsUs" +
+      "ageEvent.InsightSentimentB\002(\001\022c\n\025insight" +
+      "_fetch_details\030\022 \001(\0132@.android_studio.Ap" +
+      "pQualityInsightsUsageEvent.InsightFetchD" +
+      "etailsB\002(\001\022V\n\016events_fetched\030\023 \001(\0132:.and" +
+      "roid_studio.AppQualityInsightsUsageEvent" +
+      ".EventsFetchedB\002(\001\022i\n\030service_deprecatio" +
+      "n_info\030\024 \001(\0132C.android_studio.AppQuality" +
+      "InsightsUsageEvent.ServiceDeprecationInf" +
+      "oB\002(\001\022a\n\024agent_action_details\030\025 \001(\0132?.an" +
+      "droid_studio.AppQualityInsightsUsageEven" +
+      "t.AgentActionDetailsB\002(\001\022i\n\030generate_ins" +
+      "ights_action\030\026 \001(\0132C.android_studio.AppQ" +
+      "ualityInsightsUsageEvent.GenerateInsight" +
+      "sActionB\002(\001\032\350\001\n\"AppQualityInsightsZeroSt" +
+      "ateDetails\022o\n\013empty_state\030\001 \001(\0162Z.androi" +
+      "d_studio.AppQualityInsightsUsageEvent.Ap" +
+      "pQualityInsightsZeroStateDetails.EmptySt" +
+      "ate\"Q\n\nEmptyState\022\021\n\rUNKNOWN_STATE\020\000\022\014\n\010" +
+      "NO_LOGIN\020\001\022\023\n\013NO_FIREBASE\020\002\032\002\010\001\022\r\n\tNO_AC" +
+      "CESS\020\003\032\210\r\n\036AppQualityInsightsFetchDetail" +
+      "s\022k\n\013time_filter\030\001 \001(\0162V.android_studio." +
+      "AppQualityInsightsUsageEvent.AppQualityI" +
+      "nsightsFetchDetails.TimeFilter\022\026\n\016versio" +
+      "n_filter\030\002 \001(\010\022s\n\017severity_filter\030\003 \001(\0162" +
+      "Z.android_studio.AppQualityInsightsUsage" +
+      "Event.AppQualityInsightsFetchDetails.Sev" +
+      "erityFilter\022\027\n\017default_project\030\004 \001(\010\022m\n\014" +
+      "fetch_source\030\005 \001(\0162W.android_studio.AppQ" +
+      "ualityInsightsUsageEvent.AppQualityInsig" +
+      "htsFetchDetails.FetchSource\022\023\n\013num_retri" +
+      "es\030\006 \001(\005\022\r\n\005cache\030\007 \001(\010\022o\n\rsignal_filter" +
+      "\030\010 \001(\0162X.android_studio.AppQualityInsigh" +
+      "tsUsageEvent.AppQualityInsightsFetchDeta" +
+      "ils.SignalFilter\022\021\n\tos_filter\030\t \001(\010\022\025\n\rd" +
+      "evice_filter\030\n \001(\010\022w\n\021visibility_filter\030" +
+      "\013 \001(\0162\\.android_studio.AppQualityInsight" +
+      "sUsageEvent.AppQualityInsightsFetchDetai" +
+      "ls.VisibilityFilter\022\206\001\n\027vcs_integration_" +
+      "details\030\014 \001(\0132a.android_studio.AppQualit" +
+      "yInsightsUsageEvent.AppQualityInsightsFe" +
+      "tchDetails.VcsIntegrationDetailsB\002(\001\022\204\001\n" +
+      "\031ai_insights_opt_in_status\030\r \001(\0162a.andro" +
+      "id_studio.AppQualityInsightsUsageEvent.A" +
+      "ppQualityInsightsFetchDetails.AiInsights" +
+      "OptInStatus\0321\n\025VcsIntegrationDetails\022\030\n\020" +
+      "has_app_vcs_info\030\001 \001(\010\"x\n\nTimeFilter\022\022\n\016" +
+      "UNKNOWN_FILTER\020\000\022\017\n\013THIRTY_DAYS\020\001\022\016\n\nSIX" +
+      "TY_DAYS\020\002\022\017\n\013NINETY_DAYS\020\003\022\016\n\nSEVEN_DAYS" +
+      "\020\004\022\024\n\020TWENTYFOUR_HOURS\020\005\"a\n\013FetchSource\022" +
+      "\022\n\016UNKNOWN_SOURCE\020\000\022\016\n\nBACKGROUND\020\001\022\013\n\007R" +
+      "EFRESH\020\002\022\n\n\006FILTER\020\003\022\025\n\021PROJECT_SELECTIO" +
+      "N\020\004\"R\n\016SeverityFilter\022\024\n\020UNKNOWN_SEVERIT" +
+      "Y\020\000\022\t\n\005FATAL\020\001\022\r\n\tNON_FATAL\020\002\022\007\n\003ALL\020\003\022\007" +
+      "\n\003ANR\020\004\"\204\001\n\014SignalFilter\022\022\n\016UNKNOWN_SIGN" +
+      "AL\020\000\022\016\n\nALL_SIGNAL\020\001\022\020\n\014EARLY_SIGNAL\020\002\022\020" +
+      "\n\014FRESH_SIGNAL\020\003\022\025\n\021REGRESSIVE_SIGNAL\020\004\022" +
+      "\025\n\021REPETITIVE_SIGNAL\020\005\"R\n\020VisibilityFilt" +
+      "er\022\026\n\022UNKNOWN_VISIBILITY\020\000\022\022\n\016ALL_VISIBI" +
+      "LITY\020\001\022\022\n\016USER_PERCEIVED\020\002\"]\n\025AiInsights" +
+      "OptInStatus\022\022\n\016UNKNOWN_STATUS\020\000\022\014\n\010OPTED" +
+      "_IN\020\001\022\r\n\tOPTED_OUT\020\002\022\023\n\017GEMINI_DISABLED\020" +
+      "\003\032\242\002\n\"AppQualityInsightsCrashOpenDetails" +
+      "\022J\n\ncrash_type\030\001 \001(\01626.android_studio.Ap" +
+      "pQualityInsightsUsageEvent.CrashType\022o\n\006" +
+      "source\030\002 \001(\0162_.android_studio.AppQuality" +
+      "InsightsUsageEvent.AppQualityInsightsCra" +
+      "shOpenDetails.CrashOpenSource\"?\n\017CrashOp" +
+      "enSource\022\022\n\016UNKNOWN_SOURCE\020\000\022\010\n\004LIST\020\001\022\016" +
+      "\n\nINSPECTION\020\002\032\352\003\n#AppQualityInsightsSta" +
+      "cktraceDetails\022J\n\ncrash_type\030\001 \001(\01626.and" +
+      "roid_studio.AppQualityInsightsUsageEvent" +
+      ".CrashType\022\022\n\nlocal_file\030\002 \001(\010\022K\n\nconfid" +
+      "ence\030\003 \001(\01627.android_studio.AppQualityIn" +
+      "sightsUsageEvent.Confidence\022K\n\nresolutio" +
+      "n\030\004 \001(\01627.android_studio.AppQualityInsig" +
+      "htsUsageEvent.Resolution\022v\n\016click_locati" +
+      "on\030\005 \001(\0162^.android_studio.AppQualityInsi" +
+      "ghtsUsageEvent.AppQualityInsightsStacktr" +
+      "aceDetails.ClickLocation\"Q\n\rClickLocatio" +
+      "n\022\024\n\020UNKNOWN_LOCATION\020\000\022\032\n\026TARGET_FILE_H" +
+      "YPER_LINK\020\001\022\016\n\nDIFF_INLAY\020\002\032\307\003\n$AppQuali" +
+      "tyInsightsConsoleLinkDetails\022J\n\ncrash_ty" +
+      "pe\030\001 \001(\01626.android_studio.AppQualityInsi" +
+      "ghtsUsageEvent.CrashType\022s\n\006source\030\002 \001(\016" +
+      "2c.android_studio.AppQualityInsightsUsag" +
+      "eEvent.AppQualityInsightsConsoleLinkDeta" +
+      "ils.ConsoleOpenSource\022K\n\nconfidence\030\003 \001(" +
       "\01627.android_studio.AppQualityInsightsUsa" +
       "geEvent.Confidence\022K\n\nresolution\030\004 \001(\01627" +
       ".android_studio.AppQualityInsightsUsageE" +
-      "vent.Resolution\022v\n\016click_location\030\005 \001(\0162" +
-      "^.android_studio.AppQualityInsightsUsage" +
-      "Event.AppQualityInsightsStacktraceDetail" +
-      "s.ClickLocation\"Q\n\rClickLocation\022\024\n\020UNKN" +
-      "OWN_LOCATION\020\000\022\032\n\026TARGET_FILE_HYPER_LINK" +
-      "\020\001\022\016\n\nDIFF_INLAY\020\002\032\307\003\n$AppQualityInsight" +
-      "sConsoleLinkDetails\022J\n\ncrash_type\030\001 \001(\0162" +
-      "6.android_studio.AppQualityInsightsUsage" +
-      "Event.CrashType\022s\n\006source\030\002 \001(\0162c.androi" +
-      "d_studio.AppQualityInsightsUsageEvent.Ap" +
-      "pQualityInsightsConsoleLinkDetails.Conso" +
-      "leOpenSource\022K\n\nconfidence\030\003 \001(\01627.andro" +
-      "id_studio.AppQualityInsightsUsageEvent.C" +
-      "onfidence\022K\n\nresolution\030\004 \001(\01627.android_" +
-      "studio.AppQualityInsightsUsageEvent.Reso" +
-      "lution\"D\n\021ConsoleOpenSource\022\022\n\016UNKNOWN_S" +
-      "OURCE\020\000\022\013\n\007DETAILS\020\001\022\016\n\nINSPECTION\020\002\032\267\003\n" +
-      " AppQualityInsightsMatcherDetails\022K\n\ncon" +
-      "fidence\030\001 \001(\01627.android_studio.AppQualit" +
-      "yInsightsUsageEvent.Confidence\022K\n\nresolu" +
-      "tion\030\002 \001(\01627.android_studio.AppQualityIn" +
-      "sightsUsageEvent.Resolution\022k\n\006source\030\003 " +
-      "\001(\0162[.android_studio.AppQualityInsightsU" +
-      "sageEvent.AppQualityInsightsMatcherDetai" +
-      "ls.MatcherSource\022J\n\ncrash_type\030\004 \001(\01626.a" +
-      "ndroid_studio.AppQualityInsightsUsageEve" +
-      "nt.CrashType\"@\n\rMatcherSource\022\022\n\016UNKNOWN" +
-      "_SOURCE\020\000\022\013\n\007DETAILS\020\001\022\016\n\nINSPECTION\020\002\032\200" +
-      "\002\n\036AppQualityInsightsErrorDetails\022g\n\006sou" +
-      "rce\030\001 \001(\0162W.android_studio.AppQualityIns" +
-      "ightsUsageEvent.AppQualityInsightsErrorD" +
-      "etails.ErrorSource\022\026\n\016api_error_code\030\002 \001" +
-      "(\005\"]\n\013ErrorSource\022\022\n\016UNKNOWN_SOURCE\020\000\022\017\n" +
-      "\013CONFIG_SCAN\020\001\022\007\n\003RPC\020\002\022\014\n\010MATCHERS\020\003\022\022\n" +
-      "\016AUTHENTICATION\020\004\032\333\001\n%AppQualityInsights" +
-      "IssueChangedDetails\022v\n\rstatus_change\030\001 \001" +
-      "(\0162_.android_studio.AppQualityInsightsUs" +
-      "ageEvent.AppQualityInsightsIssueChangedD" +
-      "etails.StatusChange\":\n\014StatusChange\022\022\n\016U" +
-      "NKNOWN_CHANGE\020\000\022\n\n\006OPENED\020\001\022\n\n\006CLOSED\020\002\032" +
-      "\303\001\n\036AppQualityInsightsNotesDetails\022i\n\nno" +
-      "te_event\030\001 \001(\0162U.android_studio.AppQuali" +
-      "tyInsightsUsageEvent.AppQualityInsightsN" +
-      "otesDetails.NoteEvent\"6\n\tNoteEvent\022\021\n\rUN" +
-      "KNOWN_EVENT\020\000\022\t\n\005ADDED\020\001\022\013\n\007REMOVED\020\002\032\300\002" +
-      "\n\020PerformanceStats\022\233\001\n$vc_based_line_num" +
-      "ber_mapping_latency\030\001 \001(\0132i.android_stud" +
-      "io.AppQualityInsightsUsageEvent.Performa" +
-      "nceStats.VersionControlBasedLineNumberMa" +
-      "ppingLatencyB\002(\001\032\215\001\n+VersionControlBased" +
-      "LineNumberMappingLatency\022\026\n\016min_latency_" +
-      "ms\030\001 \001(\003\022\026\n\016p50_latency_ms\030\002 \001(\003\022\026\n\016p90_" +
-      "latency_ms\030\003 \001(\003\022\026\n\016max_latency_ms\030\004 \001(\003" +
-      "\032J\n\014EventDetails\022\020\n\010issue_id\030\001 \001(\t\022\020\n\010ev" +
-      "ent_id\030\002 \001(\t\022\026\n\nis_fetched\030\003 \001(\010B\002\030\001\032\205\001\n" +
-      "\rEventsFetched\022\020\n\010issue_id\030\001 \001(\t\022J\n\ncras" +
-      "h_type\030\002 \001(\01626.android_studio.AppQuality" +
-      "InsightsUsageEvent.CrashType\022\026\n\016is_first" +
-      "_fetch\030\003 \001(\010\032\240\003\n\020InsightSentiment\022Z\n\tsen" +
-      "timent\030\001 \001(\0162G.android_studio.AppQuality" +
-      "InsightsUsageEvent.InsightSentiment.Sent" +
-      "iment\022R\n\nexperiment\030\002 \001(\0162>.android_stud" +
-      "io.AppQualityInsightsUsageEvent.InsightE" +
-      "xperiment\022J\n\ncrash_type\030\003 \001(\01626.android_" +
-      "studio.AppQualityInsightsUsageEvent.Cras" +
-      "hType\022L\n\006source\030\004 \001(\0162<.android_studio.A" +
-      "ppQualityInsightsUsageEvent.AiInsightSou" +
-      "rce\"B\n\tSentiment\022\025\n\021UNKNOWN_SENTIMENT\020\000\022" +
-      "\r\n\tTHUMBS_UP\020\001\022\017\n\013THUMBS_DOWN\020\002\032\366\003\n\023Insi" +
-      "ghtFetchDetails\022J\n\ncrash_type\030\001 \001(\01626.an" +
-      "droid_studio.AppQualityInsightsUsageEven" +
-      "t.CrashType\022R\n\nexperiment\030\002 \001(\0162>.androi" +
+      "vent.Resolution\"D\n\021ConsoleOpenSource\022\022\n\016" +
+      "UNKNOWN_SOURCE\020\000\022\013\n\007DETAILS\020\001\022\016\n\nINSPECT" +
+      "ION\020\002\032\267\003\n AppQualityInsightsMatcherDetai" +
+      "ls\022K\n\nconfidence\030\001 \001(\01627.android_studio." +
+      "AppQualityInsightsUsageEvent.Confidence\022" +
+      "K\n\nresolution\030\002 \001(\01627.android_studio.App" +
+      "QualityInsightsUsageEvent.Resolution\022k\n\006" +
+      "source\030\003 \001(\0162[.android_studio.AppQuality" +
+      "InsightsUsageEvent.AppQualityInsightsMat" +
+      "cherDetails.MatcherSource\022J\n\ncrash_type\030" +
+      "\004 \001(\01626.android_studio.AppQualityInsight" +
+      "sUsageEvent.CrashType\"@\n\rMatcherSource\022\022" +
+      "\n\016UNKNOWN_SOURCE\020\000\022\013\n\007DETAILS\020\001\022\016\n\nINSPE" +
+      "CTION\020\002\032\200\002\n\036AppQualityInsightsErrorDetai" +
+      "ls\022g\n\006source\030\001 \001(\0162W.android_studio.AppQ" +
+      "ualityInsightsUsageEvent.AppQualityInsig" +
+      "htsErrorDetails.ErrorSource\022\026\n\016api_error" +
+      "_code\030\002 \001(\005\"]\n\013ErrorSource\022\022\n\016UNKNOWN_SO" +
+      "URCE\020\000\022\017\n\013CONFIG_SCAN\020\001\022\007\n\003RPC\020\002\022\014\n\010MATC" +
+      "HERS\020\003\022\022\n\016AUTHENTICATION\020\004\032\333\001\n%AppQualit" +
+      "yInsightsIssueChangedDetails\022v\n\rstatus_c" +
+      "hange\030\001 \001(\0162_.android_studio.AppQualityI" +
+      "nsightsUsageEvent.AppQualityInsightsIssu" +
+      "eChangedDetails.StatusChange\":\n\014StatusCh" +
+      "ange\022\022\n\016UNKNOWN_CHANGE\020\000\022\n\n\006OPENED\020\001\022\n\n\006" +
+      "CLOSED\020\002\032\303\001\n\036AppQualityInsightsNotesDeta" +
+      "ils\022i\n\nnote_event\030\001 \001(\0162U.android_studio" +
+      ".AppQualityInsightsUsageEvent.AppQuality" +
+      "InsightsNotesDetails.NoteEvent\"6\n\tNoteEv" +
+      "ent\022\021\n\rUNKNOWN_EVENT\020\000\022\t\n\005ADDED\020\001\022\013\n\007REM" +
+      "OVED\020\002\032\300\002\n\020PerformanceStats\022\233\001\n$vc_based" +
+      "_line_number_mapping_latency\030\001 \001(\0132i.and" +
+      "roid_studio.AppQualityInsightsUsageEvent" +
+      ".PerformanceStats.VersionControlBasedLin" +
+      "eNumberMappingLatencyB\002(\001\032\215\001\n+VersionCon" +
+      "trolBasedLineNumberMappingLatency\022\026\n\016min" +
+      "_latency_ms\030\001 \001(\003\022\026\n\016p50_latency_ms\030\002 \001(" +
+      "\003\022\026\n\016p90_latency_ms\030\003 \001(\003\022\026\n\016max_latency" +
+      "_ms\030\004 \001(\003\032J\n\014EventDetails\022\020\n\010issue_id\030\001 " +
+      "\001(\t\022\020\n\010event_id\030\002 \001(\t\022\026\n\nis_fetched\030\003 \001(" +
+      "\010B\002\030\001\032\205\001\n\rEventsFetched\022\020\n\010issue_id\030\001 \001(" +
+      "\t\022J\n\ncrash_type\030\002 \001(\01626.android_studio.A" +
+      "ppQualityInsightsUsageEvent.CrashType\022\026\n" +
+      "\016is_first_fetch\030\003 \001(\010\032\240\003\n\020InsightSentime" +
+      "nt\022Z\n\tsentiment\030\001 \001(\0162G.android_studio.A" +
+      "ppQualityInsightsUsageEvent.InsightSenti" +
+      "ment.Sentiment\022R\n\nexperiment\030\002 \001(\0162>.and" +
+      "roid_studio.AppQualityInsightsUsageEvent" +
+      ".InsightExperiment\022J\n\ncrash_type\030\003 \001(\01626" +
+      ".android_studio.AppQualityInsightsUsageE" +
+      "vent.CrashType\022L\n\006source\030\004 \001(\0162<.android" +
+      "_studio.AppQualityInsightsUsageEvent.AiI" +
+      "nsightSource\"B\n\tSentiment\022\025\n\021UNKNOWN_SEN" +
+      "TIMENT\020\000\022\r\n\tTHUMBS_UP\020\001\022\017\n\013THUMBS_DOWN\020\002" +
+      "\032\366\003\n\023InsightFetchDetails\022J\n\ncrash_type\030\001" +
+      " \001(\01626.android_studio.AppQualityInsights" +
+      "UsageEvent.CrashType\022R\n\nexperiment\030\002 \001(\016" +
+      "2>.android_studio.AppQualityInsightsUsag" +
+      "eEvent.InsightExperiment\022\021\n\tis_cached\030\003 " +
+      "\001(\010\022L\n\006source\030\004 \001(\0162<.android_studio.App" +
+      "QualityInsightsUsageEvent.AiInsightSourc" +
+      "e\022u\n\024code_context_details\030\005 \001(\0132S.androi" +
       "d_studio.AppQualityInsightsUsageEvent.In" +
-      "sightExperiment\022\021\n\tis_cached\030\003 \001(\010\022L\n\006so" +
-      "urce\030\004 \001(\0162<.android_studio.AppQualityIn" +
-      "sightsUsageEvent.AiInsightSource\022u\n\024code" +
-      "_context_details\030\005 \001(\0132S.android_studio." +
-      "AppQualityInsightsUsageEvent.InsightFetc" +
-      "hDetails.CodeContextDetailsB\002(\001\032g\n\022CodeC" +
-      "ontextDetails\022\022\n\nfile_count\030\001 \001(\003\022\022\n\nlin" +
-      "e_count\030\002 \001(\003\022\022\n\nchar_count\030\003 \001(\003\022\025\n\rcon" +
-      "text_limit\030\004 \001(\003\032\373\001\n\022AgentActionDetails\022" +
-      "_\n\013action_type\030\001 \001(\0162J.android_studio.Ap" +
-      "pQualityInsightsUsageEvent.AgentActionDe" +
-      "tails.ActionType\022J\n\ncrash_type\030\002 \001(\01626.a" +
-      "ndroid_studio.AppQualityInsightsUsageEve" +
-      "nt.CrashType\"8\n\nActionType\022\022\n\016UNKNOWN_AC" +
-      "TION\020\000\022\r\n\tSHOW_MORE\020\001\022\007\n\003FIX\020\002\032\202\002\n\026Servi" +
-      "ceDeprecationInfo\022X\n\005panel\030\001 \001(\0162I.andro" +
-      "id_studio.AppQualityInsightsUsageEvent.S" +
-      "erviceDeprecationInfo.Panel\022O\n\034dev_servi" +
-      "ce_deprecation_info\030\002 \001(\0132).android_stud" +
-      "io.DevServiceDeprecationInfo\"=\n\005Panel\022\021\n" +
-      "\rUNKNOWN_PANEL\020\000\022\r\n\tTAB_PANEL\020\001\022\022\n\016INSIG" +
-      "HTS_PANEL\020\002\032\332\001\n\026GenerateInsightsAction\022Z" +
-      "\n\006action\030\001 \001(\0162J.android_studio.AppQuali" +
-      "tyInsightsUsageEvent.GenerateInsightsAct" +
-      "ion.Action\"d\n\006Action\022\022\n\016UNKNOWN_ACTION\020\000" +
-      "\022\021\n\rGENERATE_ONCE\020\001\022\030\n\024ENABLE_AUTO_GENER" +
-      "ATE\020\002\022\031\n\025DISABLE_AUTO_GENERATE\020\003\"\270\003\n App" +
-      "QualityInsightsUsageEventType\022\021\n\rUNKNOWN" +
-      "_EVENT\020\000\022\016\n\nZERO_STATE\020\001\022\023\n\017CRASHES_FETC" +
-      "HED\020\002\022\033\n\027CRASH_LIST_DETAILS_VIEW\020\003\022\026\n\022ST" +
-      "ACKTRACE_CLICKED\020\004\022\033\n\027FB_CONSOLE_LINK_CL" +
-      "ICKED\020\005\022\026\n\022MATCHERS_INITIATED\020\006\022\t\n\005ERROR" +
-      "\020\007\022\030\n\024ISSUE_STATUS_CHANGED\020\010\022\010\n\004NOTE\020\t\022\023" +
-      "\n\017MODE_TRANSITION\020\n\022\025\n\021PERFORMANCE_STATS" +
-      "\020\013\022\020\n\014EVENT_VIEWED\020\014\022\025\n\021INSIGHT_SENTIMEN" +
-      "T\020\r\022\021\n\rINSIGHT_FETCH\020\016\022\022\n\016EVENTS_FETCHED" +
-      "\020\017\022\027\n\023SERVICE_DEPRECATION\020\020\022\020\n\014AGENT_ACT" +
-      "ION\020\021\022\034\n\030GENERATE_INSIGHTS_ACTION\020\022\"@\n\tC" +
-      "rashType\022\020\n\014UNKNOWN_TYPE\020\000\022\t\n\005FATAL\020\001\022\r\n" +
-      "\tNON_FATAL\020\002\022\007\n\003ANR\020\003\"C\n\nConfidence\022\026\n\022U" +
-      "NKNOWN_CONFIDENCE\020\000\022\007\n\003LOW\020\001\022\n\n\006MEDIUM\020\002" +
-      "\022\010\n\004HIGH\020\003\"Q\n\nResolution\022\026\n\022UNKNOWN_RESO" +
-      "LUTION\020\000\022\010\n\004LINE\020\001\022\n\n\006METHOD\020\002\022\t\n\005CLASS\020" +
-      "\003\022\n\n\006FAILED\020\004\"o\n\'AppQualityInsightsModeT" +
-      "ransitionDetails\022\026\n\022UNKNOWN_TRANSITION\020\000" +
-      "\022\025\n\021ONLINE_TO_OFFLINE\020\001\022\025\n\021OFFLINE_TO_ON" +
-      "LINE\020\002\"n\n\035AppQualityInsightsProductType\022" +
-      "\030\n\024UNKNOWN_PRODUCT_TYPE\020\000\022\017\n\013CRASHLYTICS" +
-      "\020\001\022\017\n\013PLAY_VITALS\020\002\022\021\n\rPLAY_FINDINGS\020\003\"p" +
-      "\n\021InsightExperiment\022\026\n\022UNKNOWN_EXPERIMEN" +
-      "T\020\000\022\013\n\007CONTROL\020\001\022\016\n\nTOP_SOURCE\020\002\022\025\n\021TOP_" +
-      "THREE_SOURCES\020\003\022\017\n\013ALL_SOURCES\020\004\"p\n\017AiIn" +
-      "sightSource\022\022\n\016UNKNOWN_SOURCE\020\000\022 \n\034AI_IN" +
-      "SIGHT_SOURCE_STUDIO_BOT\020\001\022\'\n#AI_INSIGHT_" +
-      "SOURCE_CRASHLYTICS_TITAN\020\002\"\360\003\n\020FastPrevi" +
-      "ewEvent\0223\n\004type\030\001 \001(\0162%.android_studio.F" +
-      "astPreviewEvent.Type\022R\n\022compilation_resu" +
-      "lt\030\002 \001(\01322.android_studio.FastPreviewEve" +
-      "nt.CompilationResultB\002(\001\032\370\001\n\021Compilation" +
-      "Result\022I\n\006status\030\001 \001(\01629.android_studio." +
-      "FastPreviewEvent.CompilationResult.Statu" +
-      "s\022\026\n\016compiled_files\030\002 \001(\003\022\033\n\023compile_dur" +
-      "ation_ms\030\003 \001(\003\022\033\n\023refresh_duration_ms\030\004 ",
-      "\001(\003\"F\n\006Status\022\013\n\007UNKNOWN\020\000\022\013\n\007SUCCESS\020\001\022" +
-      "\026\n\022DAEMON_START_ERROR\020\002\022\n\n\006FAILED\020\003\"X\n\004T" +
-      "ype\022\013\n\007UNKNOWN\020\000\022\020\n\014USER_ENABLED\020\001\022\021\n\rUS" +
-      "ER_DISABLED\020\002\022\021\n\rAUTO_DISABLED\020\003\022\013\n\007COMP" +
-      "ILE\020\004\"\353\022\n\026MemoryUsageReportEvent\022R\n\017comp" +
-      "onent_stats\030\001 \003(\01329.android_studio.Memor" +
-      "yUsageReportEvent.ClusterMemoryUsage\022_\n\026" +
-      "shared_component_stats\030\002 \003(\0132?.android_s" +
-      "tudio.MemoryUsageReportEvent.SharedClust" +
-      "erMemoryUsage\022[\n\030component_category_stat" +
-      "s\030\004 \003(\01329.android_studio.MemoryUsageRepo" +
-      "rtEvent.ClusterMemoryUsage\022Z\n\010metadata\030\006" +
-      " \001(\0132D.android_studio.MemoryUsageReportE" +
-      "vent.MemoryUsageCollectionMetadataB\002(\001\032D" +
-      "\n\021ObjectsStatistics\022\025\n\robjects_count\030\001 \001" +
-      "(\r\022\030\n\020total_size_bytes\030\002 \001(\004\032\344\003\n\027MemoryT" +
-      "rafficStatistics\022Q\n\013total_stats\030\001 \001(\01328." +
-      "android_studio.MemoryUsageReportEvent.Ob" +
-      "jectsStatisticsB\002(\001\022\\\n\024new_generation_st" +
-      "ats\030\002 \001(\01328.android_studio.MemoryUsageRe" +
-      "portEvent.ObjectsStatisticsB\004\030\001(\001\022[\n\025old" +
-      "_generations_stats\030\003 \003(\01328.android_studi" +
-      "o.MemoryUsageReportEvent.ObjectsStatisti" +
-      "csB\002\030\001\022\\\n\026platform_objects_stats\030\004 \001(\01328" +
-      ".android_studio.MemoryUsageReportEvent.O" +
-      "bjectsStatisticsB\002(\001\022]\n\027platform_retaine" +
-      "d_stats\030\005 \001(\01328.android_studio.MemoryUsa" +
-      "geReportEvent.ObjectsStatisticsB\002(\001\032\337\001\n\030" +
-      "ClusterObjectsStatistics\022_\n\023owned_cluste" +
-      "r_stats\030\001 \001(\0132>.android_studio.MemoryUsa" +
-      "geReportEvent.MemoryTrafficStatisticsB\002(" +
-      "\001\022b\n\026retained_cluster_stats\030\002 \001(\0132>.andr" +
-      "oid_studio.MemoryUsageReportEvent.Memory" +
-      "TrafficStatisticsB\002(\001\032\272\002\n\022ClusterMemoryU" +
-      "sage\022\r\n\005label\030\001 \001(\t\022R\n\005stats\030\002 \001(\0132?.and" +
-      "roid_studio.MemoryUsageReportEvent.Clust" +
-      "erObjectsStatisticsB\002(\001\022\177\n\035instance_coun" +
-      "t_per_class_name\030\003 \003(\0132X.android_studio." +
-      "MemoryUsageReportEvent.ClusterMemoryUsag" +
-      "e.InstanceCountPerClassNameEntry\032@\n\036Inst" +
-      "anceCountPerClassNameEntry\022\013\n\003key\030\001 \001(\t\022" +
-      "\r\n\005value\030\002 \001(\005:\0028\001\032~\n\030SharedClusterMemor" +
-      "yUsage\022\017\n\003ids\030\001 \003(\005B\002\020\001\022Q\n\005stats\030\002 \001(\0132>" +
-      ".android_studio.MemoryUsageReportEvent.M" +
-      "emoryTrafficStatisticsB\002(\001\032\226\006\n\035MemoryUsa" +
-      "geCollectionMetadata\022d\n\013status_code\030\001 \001(" +
-      "\0162O.android_studio.MemoryUsageReportEven" +
-      "t.MemoryUsageCollectionMetadata.StatusCo" +
-      "de\022d\n\030total_heap_objects_stats\030\002 \001(\0132>.a" +
-      "ndroid_studio.MemoryUsageReportEvent.Mem" +
-      "oryTrafficStatisticsB\002(\001\022\036\n\026field_cache_" +
-      "count_peak\030\003 \001(\r\022 \n\030object_queue_length_" +
-      "peak\030\004 \001(\r\022,\n$garbage_collected_before_2" +
-      "pass_count\030\005 \001(\r\022\037\n\027collection_time_seco" +
-      "nds\030\006 \001(\001\022\035\n\025is_in_power_save_mode\030\007 \001(\010" +
-      "\022)\n!unsuccessful_field_accesses_count\030\010 " +
-      "\001(\r\022*\n\"collection_start_timestamp_second" +
-      "s\030\t \001(\001\022\034\n\024collection_iteration\030\n \001(\005\022\035\n" +
-      "\025is_in_essentials_mode\030\013 \001(\010\"\344\001\n\nStatusC" +
-      "ode\022\014\n\010NO_ERROR\020\000\022\023\n\017HEAP_IS_TOO_BIG\020\001\022\024" +
-      "\n\020CANT_TAG_OBJECTS\020\002\022\032\n\026OBJECTS_MAP_IS_T" +
-      "OO_BIG\020\003\022!\n\035CLASS_FIELDS_CACHE_IS_TOO_BI" +
-      "G\020\004\022\030\n\024WRONG_ROOT_OBJECT_ID\020\005\022\016\n\nLOW_MEM" +
-      "ORY\020\006\022\025\n\021AGENT_LOAD_FAILED\020\007\022\035\n\031POWER_SA" +
-      "VING_MODE_ENABLED\020\010\"\311\001\n\023ManifestMergerSt" +
-      "ats\022:\n\023success_run_time_ms\030\001 \001(\0132\031.andro" +
-      "id_studio.HistogramB\002(\001\022;\n\024canceled_run_" +
-      "time_ms\030\002 \001(\0132\031.android_studio.Histogram" +
-      "B\002(\001\0229\n\022failed_run_time_ms\030\003 \001(\0132\031.andro" +
-      "id_studio.HistogramB\002(\001\"^\n\030ThreadingAgen" +
-      "tUsageEvent\022\036\n\026verify_ui_thread_count\030\001 " +
-      "\001(\003\022\"\n\032verify_worker_thread_count\030\002 \001(\003\"" +
-      "\250\002\n\037ProjectViewSelectionChangeEvent\022^\n\022v" +
-      "iew_before_change\030\001 \001(\0162B.android_studio" +
-      ".ProjectViewSelectionChangeEvent.Project" +
-      "ViewContent\022]\n\021view_after_change\030\002 \001(\0162B" +
-      ".android_studio.ProjectViewSelectionChan" +
-      "geEvent.ProjectViewContent\"F\n\022ProjectVie" +
-      "wContent\022\013\n\007UNKNOWN\020\000\022\013\n\007ANDROID\020\001\022\013\n\007PR" +
-      "OJECT\020\002\022\t\n\005OTHER\020\003\"\237\006\n\017HeapReportEvent\0226" +
-      "\n\006status\030\001 \001(\0162&.android_studio.HeapRepo" +
-      "rtEvent.Status\0226\n\006reason\030\002 \001(\0162&.android" +
-      "_studio.HeapReportEvent.Reason\022\024\n\014freed_" +
-      "memory\030\003 \001(\003\"\372\003\n\006Status\022\013\n\007UNKNOWN\020\000\022\024\n\020" +
-      "LOW_MEMORY_EVENT\020\001\022\033\n\027INSUFFICIENT_DISK_" +
-      "SPACE\020\002\022\022\n\016HEAP_TOO_SMALL\020\003\022\020\n\014RATE_LIMI" +
-      "TED\020\004\022\026\n\022EXCESS_FREE_MEMORY\020\005\022\r\n\tFORCED_" +
-      "GC\020\006\022\037\n\033EXCESS_FREE_MEMORY_AFTER_GC\020\007\022\032\n" +
-      "\026REPORT_ALREADY_PENDING\020\010\022\033\n\027CAPTURE_SNA" +
-      "PSHOT_FAILED\020\t\022\024\n\020ANALYSIS_STARTED\020\n\022\031\n\025" +
-      "ERROR_DURING_ANALYSIS\020\013\022\025\n\021ANALYSIS_FINI" +
-      "SHED\020\014\022\027\n\023REVIEW_DIALOG_SHOWN\020\r\022\023\n\017REVIE" +
-      "W_ACCEPTED\020\016\022\023\n\017REVIEW_DECLINED\020\017\022\023\n\017REP" +
-      "ORT_UPLOADED\020\020\022\030\n\024REPORT_UPLOAD_FAILED\020\021" +
-      "\022\034\n\030DISABLED_SYSTEM_PROPERTY\020\022\022\030\n\024DISABL" +
-      "ED_SERVER_FLAG\020\023\022\027\n\023DISABLED_NOT_64_BIT\020" +
-      "\024\"\210\001\n\006Reason\022\010\n\004NONE\020\000\022\020\n\014USER_INVOKED\020\001" +
-      "\022\031\n\025INTERNAL_USER_INVOKED\020\002\022$\n FREQUENT_" +
-      "LOW_MEMORY_NOTIFICATION\020\003\022\016\n\nLOW_MEMORY\020" +
-      "\004\022\021\n\rOUT_OF_MEMORY\020\005\"\257\001\n\034CreateDiagnosti" +
-      "cReportAction\022L\n\013action_type\030\001 \001(\01627.and" +
-      "roid_studio.CreateDiagnosticReportAction" +
-      ".ActionType\"A\n\nActionType\022\027\n\023UNKNOWN_ACT" +
-      "ION_TYPE\020\000\022\r\n\tCANCELLED\020\001\022\013\n\007CREATED\020\002\"\264" +
-      "\026\n\026DirectAccessUsageEvent\022O\n\004type\030\001 \001(\0162" +
-      "A.android_studio.DirectAccessUsageEvent." +
-      "DirectAccessUsageEventType\022\031\n\021device_ses" +
-      "sion_id\030\002 \001(\t\022_\n\026reserve_device_details\030" +
-      "\003 \001(\0132;.android_studio.DirectAccessUsage" +
-      "Event.ReserveDeviceDetailsB\002(\001\022_\n\026connec" +
-      "t_device_details\030\004 \001(\0132;.android_studio." +
-      "DirectAccessUsageEvent.ConnectDeviceDeta" +
-      "ilsB\002(\001\022_\n\026stream_started_details\030\005 \001(\0132" +
-      ";.android_studio.DirectAccessUsageEvent." +
-      "StreamStartedDetailsB\002(\001\022g\n\032extend_reser" +
-      "vation_details\030\006 \001(\0132?.android_studio.Di" +
-      "rectAccessUsageEvent.ExtendReservationDe" +
-      "tailsB\002(\001\022a\n\027end_reservation_details\030\007 \001" +
-      "(\0132<.android_studio.DirectAccessUsageEve" +
-      "nt.EndReservationDetailsB\002(\001\022L\n\016failure_" +
-      "reason\030\010 \001(\01624.android_studio.DirectAcce" +
-      "ssUsageEvent.FailureReason\022e\n\031disconnect" +
-      "_device_details\030\t \001(\0132>.android_studio.D" +
-      "irectAccessUsageEvent.DisconnectDeviceDe" +
-      "tailsB\002(\001\022S\n\034dev_service_deprecation_inf" +
-      "o\030\n \001(\0132).android_studio.DevServiceDepre" +
-      "cationInfoB\002(\001\022^\n\026oem_lab_dialog_details" +
-      "\030\013 \001(\0132:.android_studio.DirectAccessUsag" +
-      "eEvent.OemLabDialogDetailsB\002(\001\032]\n\024Reserv" +
-      "eDeviceDetails\022\017\n\007success\030\001 \001(\010\022\027\n\017reser" +
-      "ve_time_ms\030\002 \001(\r\022\033\n\023devicestreaming_api\030" +
-      "\003 \001(\010\032S\n\024ConnectDeviceDetails\022\017\n\007success" +
-      "\030\001 \001(\010\022\021\n\treconnect\030\002 \001(\010\022\027\n\017connect_tim" +
-      "e_ms\030\003 \001(\r\032;\n\024StreamStartedDetails\022\017\n\007su" +
-      "ccess\030\001 \001(\010\022\022\n\nlatency_ms\030\002 \001(\r\032\216\002\n\030Exte" +
-      "ndReservationDetails\022\017\n\007success\030\001 \001(\010\022~\n" +
-      "\033extend_reservation_duration\030\002 \001(\0162Y.and" +
-      "roid_studio.DirectAccessUsageEvent.Exten" +
-      "dReservationDetails.ExtendReservationDur" +
-      "ation\"a\n\031ExtendReservationDuration\022\010\n\004NO" +
-      "NE\020\000\022\022\n\016THIRTY_MINUTES\020\001\022\021\n\rSIXTY_MINUTE" +
-      "S\020\002\022\023\n\017FIFTEEN_MINUTES\020\003\032E\n\027DisconnectDe" +
-      "viceDetails\022\017\n\007success\030\001 \001(\010\022\031\n\021user_dis" +
-      "connected\030\002 \001(\010\032[\n\021ConnectionMetrics\022\026\n\016" +
-      "max_latency_ms\030\001 \001(\r\022\026\n\016p50_latency_ms\030\002" +
-      " \001(\r\022\026\n\016p90_latency_ms\030\003 \001(\r\032\246\003\n\025EndRese" +
-      "rvationDetails\022\017\n\007success\030\001 \001(\010\022\026\n\nuser_" +
-      "ended\030\002 \001(\010B\002\030\001\022\"\n\032total_reservation_tim" +
-      "e_sec\030\003 \001(\r\022)\n\035average_connection_latenc" +
-      "y_ms\030\004 \001(\rB\002\030\001\022m\n\024end_reservation_type\030\005" +
-      " \001(\0162O.android_studio.DirectAccessUsageE" +
-      "vent.EndReservationDetails.EndReservatio" +
-      "nType\022X\n\022connection_metrics\030\006 \001(\01328.andr" +
-      "oid_studio.DirectAccessUsageEvent.Connec" +
-      "tionMetricsB\002(\001\"L\n\022EndReservationType\022\013\n" +
-      "\007UNKNOWN\020\000\022\t\n\005ERROR\020\001\022\n\n\006EXPIRE\020\002\022\022\n\016FOR" +
-      "CE_CHECK_IN\020\003\032\220\002\n\023OemLabDialogDetails\022i\n" +
-      "\023access_check_result\030\001 \001(\0162L.android_stu" +
-      "dio.DirectAccessUsageEvent.OemLabDialogD" +
-      "etails.AccessCheckResult\022$\n\034clicked_clou" +
-      "d_console_button\030\002 \001(\010\022\031\n\021received_callb" +
-      "ack\030\003 \001(\010\"M\n\021AccessCheckResult\022\013\n\007UNKNOW" +
-      "N\020\000\022\020\n\014CHECK_FAILED\020\001\022\n\n\006ACCESS\020\002\022\r\n\tNO_" +
-      "ACCESS\020\003\"\334\001\n\032DirectAccessUsageEventType\022" +
-      "\021\n\rUNKNOWN_EVENT\020\000\022\022\n\016RESERVE_DEVICE\020\001\022\022" +
-      "\n\016CONNECT_DEVICE\020\002\022\022\n\016STREAM_STARTED\020\003\022\026" +
-      "\n\022EXTEND_RESERVATION\020\004\022\023\n\017END_RESERVATIO" +
-      "N\020\005\022\025\n\021DISCONNECT_DEVICE\020\006\022\027\n\023SERVICE_DE" +
-      "PRECATION\020\007\022\022\n\016OEM_LAB_DIALOG\020\010\"\223\002\n\rFail" +
-      "ureReason\022\023\n\017UNKNOWN_FAILURE\020\000\022\023\n\017USER_L" +
-      "OGGED_OUT\020\001\022\023\n\017SCOPE_CANCELLED\020\002\022\023\n\017PROJ" +
-      "ECT_CLOSING\020\003\022\026\n\022RESOURCE_EXHAUSTED\020\004\022\025\n" +
-      "\021CONNECTION_FAILED\020\013\022\024\n\020ADB_DISCONNECTED" +
-      "\020\014\022\026\n\022LATENCY_DISCONNECT\020\r\022\021\n\rSESSION_EN" +
-      "DED\020\016\022\037\n\033DISCONNECT_BEFORE_CONNECTED\020\017\022\035" +
-      "\n\031FAILED_TO_ALLOCATE_DEVICE\020\025\"\275\005\n\022SafeMo" +
-      "deStatsEvent\0221\n\002os\030\001 \001(\0162%.android_studi" +
-      "o.SafeModeStatsEvent.OS\022B\n\013entry_point\030\002" +
-      " \001(\0162-.android_studio.SafeModeStatsEvent" +
-      ".EntryPoint\022;\n\007trigger\030\003 \001(\0162*.android_s" +
-      "tudio.SafeModeStatsEvent.Trigger\022I\n\017star" +
-      "t_up_result\030\004 \001(\01620.android_studio.SafeM" +
-      "odeStatsEvent.StartUpResult\022\026\n\016studio_ve" +
-      "rsion\030\005 \001(\t\022\024\n\014jdk_modified\030\006 \001(\t\022\027\n\017kot" +
-      "lin_modified\030\007 \001(\t\022\030\n\020disabled_plugins\030\010" +
-      " \003(\t\022\032\n\022vmoptions_modified\030\t \003(\t\"5\n\002OS\022\016" +
-      "\n\nUNKNOWN_OS\020\000\022\013\n\007WINDOWS\020\001\022\007\n\003MAC\020\002\022\t\n\005" +
-      "LINUX\020\003\"W\n\nEntryPoint\022\027\n\023UNKNOWN_ENTRY_P" +
-      "OINT\020\000\022\n\n\006SCRIPT\020\001\022\007\n\003IDE\020\002\022\020\n\014CONTEXT_M" +
-      "ENU\020\003\022\t\n\005POPUP\020\004\"2\n\007Trigger\022\023\n\017UNKNOWN_T" +
-      "RIGGER\020\000\022\022\n\016STARTUP_FAILED\020\001\"g\n\rStartUpR" +
-      "esult\022\032\n\026UNKNOWN_STARTUP_RESULT\020\000\022\025\n\021SAF" +
-      "E_MODE_SUCCESS\020\001\022#\n\037STARTUP_SUCCESS_AFTE" +
-      "R_SAFE_MODE\020\002\"\376\007\n\013TSdkUAEvent\022C\n\014state_u" +
-      "pdate\030\001 \001(\0132\'.android_studio.TSdkUAEvent" +
-      ".StateUpdateB\002(\001H\000\022?\n\nfilter_run\030\002 \001(\0132%" +
-      ".android_studio.TSdkUAEvent.FilterRunB\002(" +
-      "\001H\000\022A\n\013user_motion\030\003 \001(\0132&.android_studi" +
-      "o.TSdkUAEvent.UserMotionB\002(\001H\000\032\301\001\n\013State" +
-      "Update\022\024\n\014timestamp_ms\030\001 \001(\004\022\027\n\017mapping_" +
-      "version\030\002 \001(\r\022\024\n\014active_steps\030\003 \001(\014\022:\n\004t" +
-      "ype\030\004 \001(\0162,.android_studio.TSdkUAEvent.S" +
-      "tateUpdate.Type\"1\n\004Type\022\024\n\020UNSPECIFIED_T" +
-      "YPE\020\000\022\010\n\004INIT\020\001\022\t\n\005DELTA\020\002\032\347\002\n\tFilterRun" +
-      "\022\021\n\tfilter_id\030\001 \001(\r\022\026\n\016filter_version\030\002 " +
-      "\001(\r\022\022\n\nelapsed_ms\030\003 \001(\r\022\017\n\005count\030\004 \001(\rH\000" +
-      "\022@\n\007problem\030\005 \001(\0162-.android_studio.TSdkU" +
-      "AEvent.FilterRun.ProblemH\000\022<\n\006origin\030\006 \001" +
-      "(\0162,.android_studio.TSdkUAEvent.FilterRu" +
-      "n.Origin\":\n\007Problem\022\027\n\023UNSPECIFIED_PROBL" +
-      "EM\020\000\022\013\n\007TIMEOUT\020\001\022\t\n\005ERROR\020\002\"D\n\006Origin\022\026" +
-      "\n\022UNSPECIFIED_ORIGIN\020\000\022\020\n\014RUN_ON_START\020\001" +
-      "\022\020\n\014RERUN_BUTTON\020\002B\010\n\006result\032\354\001\n\nUserMot" +
-      "ion\022C\n\006opened\030\001 \001(\0132-.android_studio.TSd" +
-      "kUAEvent.UserMotion.OpenedB\002(\001H\000\022C\n\006clos" +
-      "ed\030\002 \001(\0132-.android_studio.TSdkUAEvent.Us" +
-      "erMotion.ClosedB\002(\001H\000\032\032\n\006Opened\022\020\n\010block" +
-      "_id\030\001 \001(\t\032.\n\006Closed\022\020\n\010block_id\030\001 \001(\t\022\022\n" +
-      "\nelapsed_ms\030\002 \001(\004B\010\n\006motionB\t\n\007content\"(" +
-      "\n\022IntelliJNewUIState\022\022\n\nis_enabled\030\001 \001(\010" +
-      "\"\361\004\n\027KotlinGradlePerformance\022A\n\007use_fir\030" +
-      "\001 \001(\01620.android_studio.KotlinGradlePerfo" +
-      "rmance.FirUsage\022\032\n\022kotlin_api_version\030\002 " +
-      "\001(\t\022\037\n\027kotlin_compiler_version\030\003 \001(\t\022\037\n\027" +
-      "kotlin_language_version\030\004 \001(\t\022\035\n\025kotlin_" +
-      "stdlib_version\030\005 \001(\t\022\026\n\016plugin_version\030\006" +
-      " \001(\t\022(\n enabled_compiler_plugin_all_open" +
-      "\030\007 \001(\010\022(\n enabled_compiler_plugin_atomic" +
-      "fu\030\010 \001(\010\022+\n#enabled_compiler_plugin_jpa_" +
-      "support\030\t \001(\010\022&\n\036enabled_compiler_plugin" +
-      "_lombok\030\n \001(\010\022&\n\036enabled_compiler_plugin" +
-      "_no_arg\030\013 \001(\010\022)\n!enabled_compiler_plugin" +
-      "_parcelize\030\014 \001(\010\0221\n)enabled_compiler_plu" +
-      "gin_sam_with_receiver\030\r \001(\010\022\020\n\010kts_used\030" +
-      "\016 \001(\010\"=\n\010FirUsage\022\017\n\013UNSPECIFIED\020\000\022\010\n\004NO" +
-      "NE\020\001\022\013\n\007PARTIAL\020\002\022\t\n\005TOTAL\020\003\"\324\003\n\035BuildOu" +
-      "tputDownloadsInfoEvent\022@\n\004view\030\001 \001(\01622.a" +
-      "ndroid_studio.BuildOutputDownloadsInfoEv" +
-      "ent.View\022N\n\013interaction\030\002 \001(\01629.android_" +
-      "studio.BuildOutputDownloadsInfoEvent.Int" +
-      "eraction\022\026\n\016build_finished\030\003 \001(\010\022\034\n\024ms_s" +
-      "ince_build_start\030\004 \001(\r\"7\n\004View\022\020\n\014UNKNOW" +
-      "N_VIEW\020\000\022\r\n\tSYNC_VIEW\020\001\022\016\n\nBUILD_VIEW\020\002\"" +
-      "\261\001\n\013Interaction\022\027\n\023UNKNOWN_INTERACTION\020\000" +
-      "\022\032\n\026OPEN_DOWNLOADS_INFO_UI\020\001\022\031\n\025CLICK_LE" +
-      "ARN_MORE_LINK\020\002\022\031\n\025SELECT_REPOSITORY_ROW" +
-      "\020\003\022\032\n\026NOTIFICATION_TRIGGERED\020\004\022\033\n\027NOTIFI" +
-      "CATION_LINK_CLICK\020\005\"\324\001\n\023SmlResponseMetad" +
-      "ata\022\025\n\rrpc_global_id\030\001 \001(\003\022\035\n\025server_exp" +
-      "eriment_ids\030\002 \003(\005\022\025\n\ragent_task_id\030\003 \001(\t" +
-      "\022\031\n\021model_provider_id\030\004 \001(\t\022\020\n\010model_id\030" +
-      "\005 \001(\t\022\021\n\tthread_id\030\006 \001(\t\0220\n\nagent_type\030\007" +
-      " \001(\0162\034.android_studio.SmlAgentType\"\264\002\n\017S" +
-      "mlCitationInfo\022>\n\006action\030\001 \001(\0162..android" +
-      "_studio.SmlCitationInfo.CitationAction\022:" +
-      "\n\004type\030\002 \001(\0162,.android_studio.SmlCitatio" +
-      "nInfo.CitationType\"S\n\016CitationAction\022\022\n\016" +
-      "UNKNOWN_ACTION\020\000\022\021\n\rCITE_INDIRECT\020\001\022\017\n\013C" +
-      "ITE_DIRECT\020\002\022\t\n\005BLOCK\020\003\"P\n\014CitationType\022" +
-      "\020\n\014UNKNOWN_TYPE\020\000\022\007\n\003WEB\020\001\022\025\n\021REMOTE_REP" +
-      "OSITORY\020\002\022\016\n\nLOCAL_FILE\020\003\"\355\017\n\022SmlComplet" +
-      "ionEvent\022M\n\007request\030\001 \001(\01324.android_stud" +
-      "io.SmlCompletionEvent.CompletionRequestB" +
-      "\004\030\001(\001H\000\022O\n\010response\030\002 \001(\01325.android_stud" +
-      "io.SmlCompletionEvent.CompletionResponse" +
-      "B\004\030\001(\001H\000\022I\n\005shown\030\003 \001(\01322.android_studio" +
-      ".SmlCompletionEvent.CompletionShownB\004\030\001(" +
-      "\001H\000\022O\n\010accepted\030\004 \001(\01325.android_studio.S" +
-      "mlCompletionEvent.CompletionAcceptedB\004\030\001" +
-      "(\001H\000\022T\n\taggregate\030\005 \001(\0132;.android_studio" +
-      ".SmlCompletionEvent.CompletionAggregateE" +
-      "ventB\002(\001H\000\032\224\002\n\021CompletionRequest\022Q\n\007trig" +
-      "ger\030\001 \001(\0162<.android_studio.SmlCompletion" +
-      "Event.CompletionRequest.TriggerB\002\030\001\0225\n\tf" +
-      "ile_type\030\002 \001(\0162\036.android_studio.EditorFi" +
-      "leTypeB\002\030\001\022\031\n\rprefix_length\030\003 \001(\rB\002\030\001\022\031\n" +
-      "\rsuffix_length\030\004 \001(\rB\002\030\001\";\n\007Trigger\022\017\n\007U" +
-      "NKNOWN\020\000\032\002\010\001\022\014\n\004USER\020\001\032\002\010\001\022\021\n\tAUTOMATIC\020" +
-      "\002\032\002\010\001:\002\030\001\032.\n\017CompletionError\022\027\n\013status_c" +
-      "ode\030\001 \001(\005B\002\030\001:\002\030\001\032\210\001\n\020CompletionResult\022;" +
+      "sightFetchDetails.CodeContextDetailsB\002(\001" +
+      "\032g\n\022CodeContextDetails\022\022\n\nfile_count\030\001 \001" +
+      "(\003\022\022\n\nline_count\030\002 \001(\003\022\022\n\nchar_count\030\003 \001" +
+      "(\003\022\025\n\rcontext_limit\030\004 \001(\003\032\373\001\n\022AgentActio" +
+      "nDetails\022_\n\013action_type\030\001 \001(\0162J.android_" +
+      "studio.AppQualityInsightsUsageEvent.Agen" +
+      "tActionDetails.ActionType\022J\n\ncrash_type\030" +
+      "\002 \001(\01626.android_studio.AppQualityInsight" +
+      "sUsageEvent.CrashType\"8\n\nActionType\022\022\n\016U" +
+      "NKNOWN_ACTION\020\000\022\r\n\tSHOW_MORE\020\001\022\007\n\003FIX\020\002\032" +
+      "\202\002\n\026ServiceDeprecationInfo\022X\n\005panel\030\001 \001(" +
+      "\0162I.android_studio.AppQualityInsightsUsa" +
+      "geEvent.ServiceDeprecationInfo.Panel\022O\n\034" +
+      "dev_service_deprecation_info\030\002 \001(\0132).and" +
+      "roid_studio.DevServiceDeprecationInfo\"=\n" +
+      "\005Panel\022\021\n\rUNKNOWN_PANEL\020\000\022\r\n\tTAB_PANEL\020\001" +
+      "\022\022\n\016INSIGHTS_PANEL\020\002\032\332\001\n\026GenerateInsight" +
+      "sAction\022Z\n\006action\030\001 \001(\0162J.android_studio" +
+      ".AppQualityInsightsUsageEvent.GenerateIn" +
+      "sightsAction.Action\"d\n\006Action\022\022\n\016UNKNOWN" +
+      "_ACTION\020\000\022\021\n\rGENERATE_ONCE\020\001\022\030\n\024ENABLE_A" +
+      "UTO_GENERATE\020\002\022\031\n\025DISABLE_AUTO_GENERATE\020" +
+      "\003\"\270\003\n AppQualityInsightsUsageEventType\022\021" +
+      "\n\rUNKNOWN_EVENT\020\000\022\016\n\nZERO_STATE\020\001\022\023\n\017CRA" +
+      "SHES_FETCHED\020\002\022\033\n\027CRASH_LIST_DETAILS_VIE" +
+      "W\020\003\022\026\n\022STACKTRACE_CLICKED\020\004\022\033\n\027FB_CONSOL" +
+      "E_LINK_CLICKED\020\005\022\026\n\022MATCHERS_INITIATED\020\006" +
+      "\022\t\n\005ERROR\020\007\022\030\n\024ISSUE_STATUS_CHANGED\020\010\022\010\n" +
+      "\004NOTE\020\t\022\023\n\017MODE_TRANSITION\020\n\022\025\n\021PERFORMA" +
+      "NCE_STATS\020\013\022\020\n\014EVENT_VIEWED\020\014\022\025\n\021INSIGHT" +
+      "_SENTIMENT\020\r\022\021\n\rINSIGHT_FETCH\020\016\022\022\n\016EVENT" +
+      "S_FETCHED\020\017\022\027\n\023SERVICE_DEPRECATION\020\020\022\020\n\014" +
+      "AGENT_ACTION\020\021\022\034\n\030GENERATE_INSIGHTS_ACTI" +
+      "ON\020\022\"@\n\tCrashType\022\020\n\014UNKNOWN_TYPE\020\000\022\t\n\005F" +
+      "ATAL\020\001\022\r\n\tNON_FATAL\020\002\022\007\n\003ANR\020\003\"C\n\nConfid" +
+      "ence\022\026\n\022UNKNOWN_CONFIDENCE\020\000\022\007\n\003LOW\020\001\022\n\n",
+      "\006MEDIUM\020\002\022\010\n\004HIGH\020\003\"Q\n\nResolution\022\026\n\022UNK" +
+      "NOWN_RESOLUTION\020\000\022\010\n\004LINE\020\001\022\n\n\006METHOD\020\002\022" +
+      "\t\n\005CLASS\020\003\022\n\n\006FAILED\020\004\"o\n\'AppQualityInsi" +
+      "ghtsModeTransitionDetails\022\026\n\022UNKNOWN_TRA" +
+      "NSITION\020\000\022\025\n\021ONLINE_TO_OFFLINE\020\001\022\025\n\021OFFL" +
+      "INE_TO_ONLINE\020\002\"n\n\035AppQualityInsightsPro" +
+      "ductType\022\030\n\024UNKNOWN_PRODUCT_TYPE\020\000\022\017\n\013CR" +
+      "ASHLYTICS\020\001\022\017\n\013PLAY_VITALS\020\002\022\021\n\rPLAY_FIN" +
+      "DINGS\020\003\"p\n\021InsightExperiment\022\026\n\022UNKNOWN_" +
+      "EXPERIMENT\020\000\022\013\n\007CONTROL\020\001\022\016\n\nTOP_SOURCE\020" +
+      "\002\022\025\n\021TOP_THREE_SOURCES\020\003\022\017\n\013ALL_SOURCES\020" +
+      "\004\"p\n\017AiInsightSource\022\022\n\016UNKNOWN_SOURCE\020\000" +
+      "\022 \n\034AI_INSIGHT_SOURCE_STUDIO_BOT\020\001\022\'\n#AI" +
+      "_INSIGHT_SOURCE_CRASHLYTICS_TITAN\020\002\"\360\003\n\020" +
+      "FastPreviewEvent\0223\n\004type\030\001 \001(\0162%.android" +
+      "_studio.FastPreviewEvent.Type\022R\n\022compila" +
+      "tion_result\030\002 \001(\01322.android_studio.FastP" +
+      "reviewEvent.CompilationResultB\002(\001\032\370\001\n\021Co" +
+      "mpilationResult\022I\n\006status\030\001 \001(\01629.androi" +
+      "d_studio.FastPreviewEvent.CompilationRes" +
+      "ult.Status\022\026\n\016compiled_files\030\002 \001(\003\022\033\n\023co" +
+      "mpile_duration_ms\030\003 \001(\003\022\033\n\023refresh_durat" +
+      "ion_ms\030\004 \001(\003\"F\n\006Status\022\013\n\007UNKNOWN\020\000\022\013\n\007S" +
+      "UCCESS\020\001\022\026\n\022DAEMON_START_ERROR\020\002\022\n\n\006FAIL" +
+      "ED\020\003\"X\n\004Type\022\013\n\007UNKNOWN\020\000\022\020\n\014USER_ENABLE" +
+      "D\020\001\022\021\n\rUSER_DISABLED\020\002\022\021\n\rAUTO_DISABLED\020" +
+      "\003\022\013\n\007COMPILE\020\004\"\353\022\n\026MemoryUsageReportEven" +
+      "t\022R\n\017component_stats\030\001 \003(\01329.android_stu" +
+      "dio.MemoryUsageReportEvent.ClusterMemory" +
+      "Usage\022_\n\026shared_component_stats\030\002 \003(\0132?." +
+      "android_studio.MemoryUsageReportEvent.Sh" +
+      "aredClusterMemoryUsage\022[\n\030component_cate" +
+      "gory_stats\030\004 \003(\01329.android_studio.Memory" +
+      "UsageReportEvent.ClusterMemoryUsage\022Z\n\010m" +
+      "etadata\030\006 \001(\0132D.android_studio.MemoryUsa" +
+      "geReportEvent.MemoryUsageCollectionMetad" +
+      "ataB\002(\001\032D\n\021ObjectsStatistics\022\025\n\robjects_" +
+      "count\030\001 \001(\r\022\030\n\020total_size_bytes\030\002 \001(\004\032\344\003" +
+      "\n\027MemoryTrafficStatistics\022Q\n\013total_stats" +
+      "\030\001 \001(\01328.android_studio.MemoryUsageRepor" +
+      "tEvent.ObjectsStatisticsB\002(\001\022\\\n\024new_gene" +
+      "ration_stats\030\002 \001(\01328.android_studio.Memo" +
+      "ryUsageReportEvent.ObjectsStatisticsB\004\030\001" +
+      "(\001\022[\n\025old_generations_stats\030\003 \003(\01328.andr" +
+      "oid_studio.MemoryUsageReportEvent.Object" +
+      "sStatisticsB\002\030\001\022\\\n\026platform_objects_stat" +
+      "s\030\004 \001(\01328.android_studio.MemoryUsageRepo" +
+      "rtEvent.ObjectsStatisticsB\002(\001\022]\n\027platfor" +
+      "m_retained_stats\030\005 \001(\01328.android_studio." +
+      "MemoryUsageReportEvent.ObjectsStatistics" +
+      "B\002(\001\032\337\001\n\030ClusterObjectsStatistics\022_\n\023own" +
+      "ed_cluster_stats\030\001 \001(\0132>.android_studio." +
+      "MemoryUsageReportEvent.MemoryTrafficStat" +
+      "isticsB\002(\001\022b\n\026retained_cluster_stats\030\002 \001" +
+      "(\0132>.android_studio.MemoryUsageReportEve" +
+      "nt.MemoryTrafficStatisticsB\002(\001\032\272\002\n\022Clust" +
+      "erMemoryUsage\022\r\n\005label\030\001 \001(\t\022R\n\005stats\030\002 " +
+      "\001(\0132?.android_studio.MemoryUsageReportEv" +
+      "ent.ClusterObjectsStatisticsB\002(\001\022\177\n\035inst" +
+      "ance_count_per_class_name\030\003 \003(\0132X.androi" +
+      "d_studio.MemoryUsageReportEvent.ClusterM" +
+      "emoryUsage.InstanceCountPerClassNameEntr" +
+      "y\032@\n\036InstanceCountPerClassNameEntry\022\013\n\003k" +
+      "ey\030\001 \001(\t\022\r\n\005value\030\002 \001(\005:\0028\001\032~\n\030SharedClu" +
+      "sterMemoryUsage\022\017\n\003ids\030\001 \003(\005B\002\020\001\022Q\n\005stat" +
+      "s\030\002 \001(\0132>.android_studio.MemoryUsageRepo" +
+      "rtEvent.MemoryTrafficStatisticsB\002(\001\032\226\006\n\035" +
+      "MemoryUsageCollectionMetadata\022d\n\013status_" +
+      "code\030\001 \001(\0162O.android_studio.MemoryUsageR" +
+      "eportEvent.MemoryUsageCollectionMetadata" +
+      ".StatusCode\022d\n\030total_heap_objects_stats\030" +
+      "\002 \001(\0132>.android_studio.MemoryUsageReport" +
+      "Event.MemoryTrafficStatisticsB\002(\001\022\036\n\026fie" +
+      "ld_cache_count_peak\030\003 \001(\r\022 \n\030object_queu" +
+      "e_length_peak\030\004 \001(\r\022,\n$garbage_collected" +
+      "_before_2pass_count\030\005 \001(\r\022\037\n\027collection_" +
+      "time_seconds\030\006 \001(\001\022\035\n\025is_in_power_save_m" +
+      "ode\030\007 \001(\010\022)\n!unsuccessful_field_accesses" +
+      "_count\030\010 \001(\r\022*\n\"collection_start_timesta" +
+      "mp_seconds\030\t \001(\001\022\034\n\024collection_iteration" +
+      "\030\n \001(\005\022\035\n\025is_in_essentials_mode\030\013 \001(\010\"\344\001" +
+      "\n\nStatusCode\022\014\n\010NO_ERROR\020\000\022\023\n\017HEAP_IS_TO" +
+      "O_BIG\020\001\022\024\n\020CANT_TAG_OBJECTS\020\002\022\032\n\026OBJECTS" +
+      "_MAP_IS_TOO_BIG\020\003\022!\n\035CLASS_FIELDS_CACHE_" +
+      "IS_TOO_BIG\020\004\022\030\n\024WRONG_ROOT_OBJECT_ID\020\005\022\016" +
+      "\n\nLOW_MEMORY\020\006\022\025\n\021AGENT_LOAD_FAILED\020\007\022\035\n" +
+      "\031POWER_SAVING_MODE_ENABLED\020\010\"\311\001\n\023Manifes" +
+      "tMergerStats\022:\n\023success_run_time_ms\030\001 \001(" +
+      "\0132\031.android_studio.HistogramB\002(\001\022;\n\024canc" +
+      "eled_run_time_ms\030\002 \001(\0132\031.android_studio." +
+      "HistogramB\002(\001\0229\n\022failed_run_time_ms\030\003 \001(" +
+      "\0132\031.android_studio.HistogramB\002(\001\"^\n\030Thre" +
+      "adingAgentUsageEvent\022\036\n\026verify_ui_thread" +
+      "_count\030\001 \001(\003\022\"\n\032verify_worker_thread_cou" +
+      "nt\030\002 \001(\003\"\250\002\n\037ProjectViewSelectionChangeE" +
+      "vent\022^\n\022view_before_change\030\001 \001(\0162B.andro" +
+      "id_studio.ProjectViewSelectionChangeEven" +
+      "t.ProjectViewContent\022]\n\021view_after_chang" +
+      "e\030\002 \001(\0162B.android_studio.ProjectViewSele" +
+      "ctionChangeEvent.ProjectViewContent\"F\n\022P" +
+      "rojectViewContent\022\013\n\007UNKNOWN\020\000\022\013\n\007ANDROI" +
+      "D\020\001\022\013\n\007PROJECT\020\002\022\t\n\005OTHER\020\003\"\237\006\n\017HeapRepo" +
+      "rtEvent\0226\n\006status\030\001 \001(\0162&.android_studio" +
+      ".HeapReportEvent.Status\0226\n\006reason\030\002 \001(\0162" +
+      "&.android_studio.HeapReportEvent.Reason\022" +
+      "\024\n\014freed_memory\030\003 \001(\003\"\372\003\n\006Status\022\013\n\007UNKN" +
+      "OWN\020\000\022\024\n\020LOW_MEMORY_EVENT\020\001\022\033\n\027INSUFFICI" +
+      "ENT_DISK_SPACE\020\002\022\022\n\016HEAP_TOO_SMALL\020\003\022\020\n\014" +
+      "RATE_LIMITED\020\004\022\026\n\022EXCESS_FREE_MEMORY\020\005\022\r" +
+      "\n\tFORCED_GC\020\006\022\037\n\033EXCESS_FREE_MEMORY_AFTE" +
+      "R_GC\020\007\022\032\n\026REPORT_ALREADY_PENDING\020\010\022\033\n\027CA" +
+      "PTURE_SNAPSHOT_FAILED\020\t\022\024\n\020ANALYSIS_STAR" +
+      "TED\020\n\022\031\n\025ERROR_DURING_ANALYSIS\020\013\022\025\n\021ANAL" +
+      "YSIS_FINISHED\020\014\022\027\n\023REVIEW_DIALOG_SHOWN\020\r" +
+      "\022\023\n\017REVIEW_ACCEPTED\020\016\022\023\n\017REVIEW_DECLINED" +
+      "\020\017\022\023\n\017REPORT_UPLOADED\020\020\022\030\n\024REPORT_UPLOAD" +
+      "_FAILED\020\021\022\034\n\030DISABLED_SYSTEM_PROPERTY\020\022\022" +
+      "\030\n\024DISABLED_SERVER_FLAG\020\023\022\027\n\023DISABLED_NO" +
+      "T_64_BIT\020\024\"\210\001\n\006Reason\022\010\n\004NONE\020\000\022\020\n\014USER_" +
+      "INVOKED\020\001\022\031\n\025INTERNAL_USER_INVOKED\020\002\022$\n " +
+      "FREQUENT_LOW_MEMORY_NOTIFICATION\020\003\022\016\n\nLO" +
+      "W_MEMORY\020\004\022\021\n\rOUT_OF_MEMORY\020\005\"\257\001\n\034Create" +
+      "DiagnosticReportAction\022L\n\013action_type\030\001 " +
+      "\001(\01627.android_studio.CreateDiagnosticRep" +
+      "ortAction.ActionType\"A\n\nActionType\022\027\n\023UN" +
+      "KNOWN_ACTION_TYPE\020\000\022\r\n\tCANCELLED\020\001\022\013\n\007CR" +
+      "EATED\020\002\"\264\026\n\026DirectAccessUsageEvent\022O\n\004ty" +
+      "pe\030\001 \001(\0162A.android_studio.DirectAccessUs" +
+      "ageEvent.DirectAccessUsageEventType\022\031\n\021d" +
+      "evice_session_id\030\002 \001(\t\022_\n\026reserve_device" +
+      "_details\030\003 \001(\0132;.android_studio.DirectAc" +
+      "cessUsageEvent.ReserveDeviceDetailsB\002(\001\022" +
+      "_\n\026connect_device_details\030\004 \001(\0132;.androi" +
+      "d_studio.DirectAccessUsageEvent.ConnectD" +
+      "eviceDetailsB\002(\001\022_\n\026stream_started_detai" +
+      "ls\030\005 \001(\0132;.android_studio.DirectAccessUs" +
+      "ageEvent.StreamStartedDetailsB\002(\001\022g\n\032ext" +
+      "end_reservation_details\030\006 \001(\0132?.android_" +
+      "studio.DirectAccessUsageEvent.ExtendRese" +
+      "rvationDetailsB\002(\001\022a\n\027end_reservation_de" +
+      "tails\030\007 \001(\0132<.android_studio.DirectAcces" +
+      "sUsageEvent.EndReservationDetailsB\002(\001\022L\n" +
+      "\016failure_reason\030\010 \001(\01624.android_studio.D" +
+      "irectAccessUsageEvent.FailureReason\022e\n\031d" +
+      "isconnect_device_details\030\t \001(\0132>.android" +
+      "_studio.DirectAccessUsageEvent.Disconnec" +
+      "tDeviceDetailsB\002(\001\022S\n\034dev_service_deprec" +
+      "ation_info\030\n \001(\0132).android_studio.DevSer" +
+      "viceDeprecationInfoB\002(\001\022^\n\026oem_lab_dialo" +
+      "g_details\030\013 \001(\0132:.android_studio.DirectA" +
+      "ccessUsageEvent.OemLabDialogDetailsB\002(\001\032" +
+      "]\n\024ReserveDeviceDetails\022\017\n\007success\030\001 \001(\010" +
+      "\022\027\n\017reserve_time_ms\030\002 \001(\r\022\033\n\023devicestrea" +
+      "ming_api\030\003 \001(\010\032S\n\024ConnectDeviceDetails\022\017" +
+      "\n\007success\030\001 \001(\010\022\021\n\treconnect\030\002 \001(\010\022\027\n\017co" +
+      "nnect_time_ms\030\003 \001(\r\032;\n\024StreamStartedDeta" +
+      "ils\022\017\n\007success\030\001 \001(\010\022\022\n\nlatency_ms\030\002 \001(\r" +
+      "\032\216\002\n\030ExtendReservationDetails\022\017\n\007success" +
+      "\030\001 \001(\010\022~\n\033extend_reservation_duration\030\002 " +
+      "\001(\0162Y.android_studio.DirectAccessUsageEv" +
+      "ent.ExtendReservationDetails.ExtendReser" +
+      "vationDuration\"a\n\031ExtendReservationDurat" +
+      "ion\022\010\n\004NONE\020\000\022\022\n\016THIRTY_MINUTES\020\001\022\021\n\rSIX" +
+      "TY_MINUTES\020\002\022\023\n\017FIFTEEN_MINUTES\020\003\032E\n\027Dis" +
+      "connectDeviceDetails\022\017\n\007success\030\001 \001(\010\022\031\n" +
+      "\021user_disconnected\030\002 \001(\010\032[\n\021ConnectionMe" +
+      "trics\022\026\n\016max_latency_ms\030\001 \001(\r\022\026\n\016p50_lat" +
+      "ency_ms\030\002 \001(\r\022\026\n\016p90_latency_ms\030\003 \001(\r\032\246\003" +
+      "\n\025EndReservationDetails\022\017\n\007success\030\001 \001(\010" +
+      "\022\026\n\nuser_ended\030\002 \001(\010B\002\030\001\022\"\n\032total_reserv" +
+      "ation_time_sec\030\003 \001(\r\022)\n\035average_connecti" +
+      "on_latency_ms\030\004 \001(\rB\002\030\001\022m\n\024end_reservati" +
+      "on_type\030\005 \001(\0162O.android_studio.DirectAcc" +
+      "essUsageEvent.EndReservationDetails.EndR" +
+      "eservationType\022X\n\022connection_metrics\030\006 \001" +
+      "(\01328.android_studio.DirectAccessUsageEve" +
+      "nt.ConnectionMetricsB\002(\001\"L\n\022EndReservati" +
+      "onType\022\013\n\007UNKNOWN\020\000\022\t\n\005ERROR\020\001\022\n\n\006EXPIRE" +
+      "\020\002\022\022\n\016FORCE_CHECK_IN\020\003\032\220\002\n\023OemLabDialogD" +
+      "etails\022i\n\023access_check_result\030\001 \001(\0162L.an" +
+      "droid_studio.DirectAccessUsageEvent.OemL" +
+      "abDialogDetails.AccessCheckResult\022$\n\034cli" +
+      "cked_cloud_console_button\030\002 \001(\010\022\031\n\021recei" +
+      "ved_callback\030\003 \001(\010\"M\n\021AccessCheckResult\022" +
+      "\013\n\007UNKNOWN\020\000\022\020\n\014CHECK_FAILED\020\001\022\n\n\006ACCESS" +
+      "\020\002\022\r\n\tNO_ACCESS\020\003\"\334\001\n\032DirectAccessUsageE" +
+      "ventType\022\021\n\rUNKNOWN_EVENT\020\000\022\022\n\016RESERVE_D" +
+      "EVICE\020\001\022\022\n\016CONNECT_DEVICE\020\002\022\022\n\016STREAM_ST" +
+      "ARTED\020\003\022\026\n\022EXTEND_RESERVATION\020\004\022\023\n\017END_R" +
+      "ESERVATION\020\005\022\025\n\021DISCONNECT_DEVICE\020\006\022\027\n\023S" +
+      "ERVICE_DEPRECATION\020\007\022\022\n\016OEM_LAB_DIALOG\020\010" +
+      "\"\223\002\n\rFailureReason\022\023\n\017UNKNOWN_FAILURE\020\000\022" +
+      "\023\n\017USER_LOGGED_OUT\020\001\022\023\n\017SCOPE_CANCELLED\020" +
+      "\002\022\023\n\017PROJECT_CLOSING\020\003\022\026\n\022RESOURCE_EXHAU" +
+      "STED\020\004\022\025\n\021CONNECTION_FAILED\020\013\022\024\n\020ADB_DIS" +
+      "CONNECTED\020\014\022\026\n\022LATENCY_DISCONNECT\020\r\022\021\n\rS" +
+      "ESSION_ENDED\020\016\022\037\n\033DISCONNECT_BEFORE_CONN" +
+      "ECTED\020\017\022\035\n\031FAILED_TO_ALLOCATE_DEVICE\020\025\"\275" +
+      "\005\n\022SafeModeStatsEvent\0221\n\002os\030\001 \001(\0162%.andr" +
+      "oid_studio.SafeModeStatsEvent.OS\022B\n\013entr" +
+      "y_point\030\002 \001(\0162-.android_studio.SafeModeS" +
+      "tatsEvent.EntryPoint\022;\n\007trigger\030\003 \001(\0162*." +
+      "android_studio.SafeModeStatsEvent.Trigge" +
+      "r\022I\n\017start_up_result\030\004 \001(\01620.android_stu" +
+      "dio.SafeModeStatsEvent.StartUpResult\022\026\n\016" +
+      "studio_version\030\005 \001(\t\022\024\n\014jdk_modified\030\006 \001" +
+      "(\t\022\027\n\017kotlin_modified\030\007 \001(\t\022\030\n\020disabled_" +
+      "plugins\030\010 \003(\t\022\032\n\022vmoptions_modified\030\t \003(" +
+      "\t\"5\n\002OS\022\016\n\nUNKNOWN_OS\020\000\022\013\n\007WINDOWS\020\001\022\007\n\003" +
+      "MAC\020\002\022\t\n\005LINUX\020\003\"W\n\nEntryPoint\022\027\n\023UNKNOW" +
+      "N_ENTRY_POINT\020\000\022\n\n\006SCRIPT\020\001\022\007\n\003IDE\020\002\022\020\n\014" +
+      "CONTEXT_MENU\020\003\022\t\n\005POPUP\020\004\"2\n\007Trigger\022\023\n\017" +
+      "UNKNOWN_TRIGGER\020\000\022\022\n\016STARTUP_FAILED\020\001\"g\n" +
+      "\rStartUpResult\022\032\n\026UNKNOWN_STARTUP_RESULT" +
+      "\020\000\022\025\n\021SAFE_MODE_SUCCESS\020\001\022#\n\037STARTUP_SUC" +
+      "CESS_AFTER_SAFE_MODE\020\002\"\376\007\n\013TSdkUAEvent\022C" +
+      "\n\014state_update\030\001 \001(\0132\'.android_studio.TS" +
+      "dkUAEvent.StateUpdateB\002(\001H\000\022?\n\nfilter_ru" +
+      "n\030\002 \001(\0132%.android_studio.TSdkUAEvent.Fil" +
+      "terRunB\002(\001H\000\022A\n\013user_motion\030\003 \001(\0132&.andr" +
+      "oid_studio.TSdkUAEvent.UserMotionB\002(\001H\000\032" +
+      "\301\001\n\013StateUpdate\022\024\n\014timestamp_ms\030\001 \001(\004\022\027\n" +
+      "\017mapping_version\030\002 \001(\r\022\024\n\014active_steps\030\003" +
+      " \001(\014\022:\n\004type\030\004 \001(\0162,.android_studio.TSdk" +
+      "UAEvent.StateUpdate.Type\"1\n\004Type\022\024\n\020UNSP" +
+      "ECIFIED_TYPE\020\000\022\010\n\004INIT\020\001\022\t\n\005DELTA\020\002\032\347\002\n\t" +
+      "FilterRun\022\021\n\tfilter_id\030\001 \001(\r\022\026\n\016filter_v" +
+      "ersion\030\002 \001(\r\022\022\n\nelapsed_ms\030\003 \001(\r\022\017\n\005coun" +
+      "t\030\004 \001(\rH\000\022@\n\007problem\030\005 \001(\0162-.android_stu" +
+      "dio.TSdkUAEvent.FilterRun.ProblemH\000\022<\n\006o" +
+      "rigin\030\006 \001(\0162,.android_studio.TSdkUAEvent" +
+      ".FilterRun.Origin\":\n\007Problem\022\027\n\023UNSPECIF" +
+      "IED_PROBLEM\020\000\022\013\n\007TIMEOUT\020\001\022\t\n\005ERROR\020\002\"D\n" +
+      "\006Origin\022\026\n\022UNSPECIFIED_ORIGIN\020\000\022\020\n\014RUN_O" +
+      "N_START\020\001\022\020\n\014RERUN_BUTTON\020\002B\010\n\006result\032\354\001" +
+      "\n\nUserMotion\022C\n\006opened\030\001 \001(\0132-.android_s" +
+      "tudio.TSdkUAEvent.UserMotion.OpenedB\002(\001H" +
+      "\000\022C\n\006closed\030\002 \001(\0132-.android_studio.TSdkU" +
+      "AEvent.UserMotion.ClosedB\002(\001H\000\032\032\n\006Opened" +
+      "\022\020\n\010block_id\030\001 \001(\t\032.\n\006Closed\022\020\n\010block_id" +
+      "\030\001 \001(\t\022\022\n\nelapsed_ms\030\002 \001(\004B\010\n\006motionB\t\n\007" +
+      "content\"(\n\022IntelliJNewUIState\022\022\n\nis_enab" +
+      "led\030\001 \001(\010\"\361\004\n\027KotlinGradlePerformance\022A\n" +
+      "\007use_fir\030\001 \001(\01620.android_studio.KotlinGr" +
+      "adlePerformance.FirUsage\022\032\n\022kotlin_api_v" +
+      "ersion\030\002 \001(\t\022\037\n\027kotlin_compiler_version\030" +
+      "\003 \001(\t\022\037\n\027kotlin_language_version\030\004 \001(\t\022\035" +
+      "\n\025kotlin_stdlib_version\030\005 \001(\t\022\026\n\016plugin_" +
+      "version\030\006 \001(\t\022(\n enabled_compiler_plugin" +
+      "_all_open\030\007 \001(\010\022(\n enabled_compiler_plug" +
+      "in_atomicfu\030\010 \001(\010\022+\n#enabled_compiler_pl" +
+      "ugin_jpa_support\030\t \001(\010\022&\n\036enabled_compil" +
+      "er_plugin_lombok\030\n \001(\010\022&\n\036enabled_compil" +
+      "er_plugin_no_arg\030\013 \001(\010\022)\n!enabled_compil" +
+      "er_plugin_parcelize\030\014 \001(\010\0221\n)enabled_com" +
+      "piler_plugin_sam_with_receiver\030\r \001(\010\022\020\n\010" +
+      "kts_used\030\016 \001(\010\"=\n\010FirUsage\022\017\n\013UNSPECIFIE" +
+      "D\020\000\022\010\n\004NONE\020\001\022\013\n\007PARTIAL\020\002\022\t\n\005TOTAL\020\003\"\324\003" +
+      "\n\035BuildOutputDownloadsInfoEvent\022@\n\004view\030" +
+      "\001 \001(\01622.android_studio.BuildOutputDownlo" +
+      "adsInfoEvent.View\022N\n\013interaction\030\002 \001(\01629" +
+      ".android_studio.BuildOutputDownloadsInfo" +
+      "Event.Interaction\022\026\n\016build_finished\030\003 \001(" +
+      "\010\022\034\n\024ms_since_build_start\030\004 \001(\r\"7\n\004View\022" +
+      "\020\n\014UNKNOWN_VIEW\020\000\022\r\n\tSYNC_VIEW\020\001\022\016\n\nBUIL" +
+      "D_VIEW\020\002\"\261\001\n\013Interaction\022\027\n\023UNKNOWN_INTE" +
+      "RACTION\020\000\022\032\n\026OPEN_DOWNLOADS_INFO_UI\020\001\022\031\n" +
+      "\025CLICK_LEARN_MORE_LINK\020\002\022\031\n\025SELECT_REPOS" +
+      "ITORY_ROW\020\003\022\032\n\026NOTIFICATION_TRIGGERED\020\004\022" +
+      "\033\n\027NOTIFICATION_LINK_CLICK\020\005\"\324\001\n\023SmlResp" +
+      "onseMetadata\022\025\n\rrpc_global_id\030\001 \001(\003\022\035\n\025s" +
+      "erver_experiment_ids\030\002 \003(\005\022\025\n\ragent_task" +
+      "_id\030\003 \001(\t\022\031\n\021model_provider_id\030\004 \001(\t\022\020\n\010" +
+      "model_id\030\005 \001(\t\022\021\n\tthread_id\030\006 \001(\t\0220\n\nage" +
+      "nt_type\030\007 \001(\0162\034.android_studio.SmlAgentT" +
+      "ype\"\264\002\n\017SmlCitationInfo\022>\n\006action\030\001 \001(\0162" +
+      "..android_studio.SmlCitationInfo.Citatio" +
+      "nAction\022:\n\004type\030\002 \001(\0162,.android_studio.S" +
+      "mlCitationInfo.CitationType\"S\n\016CitationA" +
+      "ction\022\022\n\016UNKNOWN_ACTION\020\000\022\021\n\rCITE_INDIRE" +
+      "CT\020\001\022\017\n\013CITE_DIRECT\020\002\022\t\n\005BLOCK\020\003\"P\n\014Cita" +
+      "tionType\022\020\n\014UNKNOWN_TYPE\020\000\022\007\n\003WEB\020\001\022\025\n\021R" +
+      "EMOTE_REPOSITORY\020\002\022\016\n\nLOCAL_FILE\020\003\"\355\017\n\022S" +
+      "mlCompletionEvent\022M\n\007request\030\001 \001(\01324.and" +
+      "roid_studio.SmlCompletionEvent.Completio" +
+      "nRequestB\004\030\001(\001H\000\022O\n\010response\030\002 \001(\01325.and" +
+      "roid_studio.SmlCompletionEvent.Completio" +
+      "nResponseB\004\030\001(\001H\000\022I\n\005shown\030\003 \001(\01322.andro" +
+      "id_studio.SmlCompletionEvent.CompletionS" +
+      "hownB\004\030\001(\001H\000\022O\n\010accepted\030\004 \001(\01325.android" +
+      "_studio.SmlCompletionEvent.CompletionAcc" +
+      "eptedB\004\030\001(\001H\000\022T\n\taggregate\030\005 \001(\0132;.andro" +
+      "id_studio.SmlCompletionEvent.CompletionA" +
+      "ggregateEventB\002(\001H\000\032\224\002\n\021CompletionReques" +
+      "t\022Q\n\007trigger\030\001 \001(\0162<.android_studio.SmlC" +
+      "ompletionEvent.CompletionRequest.Trigger" +
+      "B\002\030\001\0225\n\tfile_type\030\002 \001(\0162\036.android_studio" +
+      ".EditorFileTypeB\002\030\001\022\031\n\rprefix_length\030\003 \001" +
+      "(\rB\002\030\001\022\031\n\rsuffix_length\030\004 \001(\rB\002\030\001\";\n\007Tri" +
+      "gger\022\017\n\007UNKNOWN\020\000\032\002\010\001\022\014\n\004USER\020\001\032\002\010\001\022\021\n\tA" +
+      "UTOMATIC\020\002\032\002\010\001:\002\030\001\032.\n\017CompletionError\022\027\n" +
+      "\013status_code\030\001 \001(\005B\002\030\001:\002\030\001\032\210\001\n\020Completio" +
+      "nResult\022;\n\010metadata\030\001 \001(\0132#.android_stud" +
+      "io.SmlResponseMetadataB\004\030\001(\001\022\026\n\nlatency_" +
+      "ms\030\002 \001(\004B\002\030\001\022\033\n\017num_completions\030\003 \001(\005B\002\030" +
+      "\001:\002\030\001\032\264\001\n\022CompletionResponse\022I\n\006result\030\001" +
+      " \001(\01323.android_studio.SmlCompletionEvent" +
+      ".CompletionResultB\004\030\001(\001\022O\n\rbackend_error" +
+      "\030\002 \001(\01322.android_studio.SmlCompletionEve" +
+      "nt.CompletionErrorB\004\030\001(\001:\002\030\001\032v\n\017Completi" +
+      "onShown\022;\n\010metadata\030\001 \001(\0132#.android_stud" +
+      "io.SmlResponseMetadataB\004\030\001(\001\022\"\n\026shown_su" +
+      "ggestion_index\030\002 \001(\005B\002\030\001:\002\030\001\032\244\001\n\022Complet" +
+      "ionAccepted\022;\n\010metadata\030\001 \001(\0132#.android_" +
+      "studio.SmlResponseMetadataB\004\030\001(\001\022%\n\031acce" +
+      "pted_suggestion_index\030\002 \001(\005B\002\030\001\022&\n\032accep" +
+      "ted_suggestion_length\030\003 \001(\005B\002\030\001:\002\030\001\032\216\005\n\030" +
+      "CompletionAggregateEvent\022\020\n\010model_id\030\001 \001" +
+      "(\t\022T\n\007trigger\030\002 \001(\0162C.android_studio.Sml" +
+      "CompletionEvent.CompletionAggregateEvent" +
+      ".Trigger\0221\n\tfile_type\030\003 \001(\0162\036.android_st" +
+      "udio.EditorFileType\022\031\n\021completions_shown" +
+      "\030\004 \001(\r\022\034\n\024completions_accepted\030\005 \001(\r\0223\n\014" +
+      "latencies_ms\030\006 \001(\0132\031.android_studio.Hist" +
+      "ogramB\002(\001\022F\n\037not_accepted_shown_duration" +
+      "s_ms\030\007 \001(\0132\031.android_studio.HistogramB\002(" +
+      "\001\022\034\n\024completion_responses\030\010 \001(\005\022/\n\'compl" +
+      "etion_responses_with_all_citations\030\t \001(\005" +
+      "\0220\n(completion_responses_with_some_citat" +
+      "ions\030\n \001(\005\022.\n&completion_responses_with_" +
+      "no_citations\030\013 \001(\005\022?\n\030suggestions_per_re" +
+      "sponse\030\014 \001(\0132\031.android_studio.HistogramB" +
+      "\002(\001\"/\n\007Trigger\022\013\n\007UNKNOWN\020\000\022\010\n\004USER\020\001\022\r\n" +
+      "\tAUTOMATIC\020\002B\014\n\ncompletion\"\374\016\n\021SmlTransf" +
+      "ormEvent\022I\n\007request\030\001 \001(\01322.android_stud" +
+      "io.SmlTransformEvent.TransformRequestB\002(" +
+      "\001H\000\022K\n\010response\030\002 \001(\01323.android_studio.S" +
+      "mlTransformEvent.TransformResponseB\002(\001H\000" +
+      "\022E\n\005shown\030\003 \001(\01320.android_studio.SmlTran" +
+      "sformEvent.TransformShownB\002(\001H\000\022K\n\010accep" +
+      "ted\030\004 \001(\01323.android_studio.SmlTransformE" +
+      "vent.TransformAcceptedB\002(\001H\000\022K\n\010rejected" +
+      "\030\006 \001(\01323.android_studio.SmlTransformEven" +
+      "t.TransformRejectedB\002(\001H\000\022G\n\016transform_k" +
+      "ind\030\005 \001(\0162/.android_studio.SmlTransformE" +
+      "vent.TransformKind\022\022\n\nsession_id\030\007 \001(\t\022I" +
+      "\n\017transform_phase\030\010 \001(\01620.android_studio" +
+      ".SmlTransformEvent.TransformPhase\032D\n\020Tra" +
+      "nsformRequest\022\026\n\016context_length\030\001 \001(\r\022\030\n" +
+      "\020selection_length\030\002 \001(\r\032\261\001\n\017TransformRes" +
+      "ult\0229\n\010metadata\030\001 \001(\0132#.android_studio.S" +
+      "mlResponseMetadataB\002(\001\022\022\n\nlatency_ms\030\002 \001" +
+      "(\004\022\033\n\023num_transformations\030\003 \001(\005\0222\n\tcitat" +
+      "ions\030\004 \003(\0132\037.android_studio.SmlCitationI" +
+      "nfo\032\331\002\n\016TransformError\022\023\n\013status_code\030\001 " +
+      "\001(\005\022L\n\005cause\030\002 \001(\0162=.android_studio.SmlT" +
+      "ransformEvent.TransformError.FailureCaus" +
+      "e\022\034\n\024exception_class_name\030\003 \001(\t\0229\n\010metad" +
+      "ata\030\004 \001(\0132#.android_studio.SmlResponseMe" +
+      "tadataB\002(\001\"\212\001\n\014FailureCause\022\021\n\rUNKNOWN_C" +
+      "AUSE\020\000\022\025\n\021RUNTIME_EXCEPTION\020\001\022\021\n\rBACKEND" +
+      "_ERROR\020\002\022\022\n\016EMPTY_RESPONSE\020\003\022\022\n\016INVALID_" +
+      "FORMAT\020\004\022\025\n\021CITATIONS_BLOCKED\020\005\032\202\002\n\021Tran" +
+      "sformResponse\022G\n\006result\030\001 \001(\01321.android_" +
+      "studio.SmlTransformEvent.TransformResult" +
+      "B\002(\001H\000\022O\n\rbackend_error\030\002 \001(\01320.android_" +
+      "studio.SmlTransformEvent.TransformErrorB" +
+      "\004\030\001(\001H\000\022G\n\007failure\030\003 \001(\01320.android_studi" +
+      "o.SmlTransformEvent.TransformErrorB\002(\001H\000" +
+      "B\n\n\010response\032K\n\016TransformShown\0229\n\010metada" +
+      "ta\030\001 \001(\0132#.android_studio.SmlResponseMet" +
+      "adataB\002(\001\032N\n\021TransformAccepted\0229\n\010metada" +
+      "ta\030\001 \001(\0132#.android_studio.SmlResponseMet" +
+      "adataB\002(\001\032N\n\021TransformRejected\0229\n\010metada" +
+      "ta\030\001 \001(\0132#.android_studio.SmlResponseMet" +
+      "adataB\002(\001\"\230\001\n\rTransformKind\022\013\n\007UNKNOWN\020\000" +
+      "\022\n\n\006CUSTOM\020\001\022\014\n\010DOCUMENT\020\002\022\036\n\032MULTIMODAL" +
+      "_COMPOSE_PREVIEW\020\003\022\034\n\030GENERATE_COMPOSE_P" +
+      "REVIEW\020\004\022\"\n\036GENERATE_INSIGHT_SUGGESTED_F" +
+      "IX\020\005\"V\n\016TransformPhase\022\021\n\rUNKNOWN_PHASE\020" +
+      "\000\022\025\n\021INITIAL_TRANSFORM\020\001\022\n\n\006REFINE\020\002\022\016\n\n" +
+      "REGENERATE\020\003B\013\n\ttransform\"\364X\n\017SmlChatBot" +
+      "Event\022C\n\010response\030\001 \001(\0132+.android_studio" +
+      ".SmlChatBotEvent.BotResponseB\002(\001H\000\022I\n\rus" +
+      "er_feedback\030\002 \001(\0132,.android_studio.SmlCh" +
+      "atBotEvent.UserFeedbackB\002(\001H\000\022K\n\016action_" +
+      "invoked\030\003 \001(\0132-.android_studio.SmlChatBo" +
+      "tEvent.ActionInvokedB\002(\001H\000\022I\n\raction_res" +
+      "ult\030\004 \001(\0132,.android_studio.SmlChatBotEve" +
+      "nt.ActionResultB\002(\001H\000\022G\n\014parse_result\030\005 " +
+      "\001(\0132+.android_studio.SmlChatBotEvent.Par" +
+      "seResultB\002(\001H\000\022E\n\013bot_invoked\030\006 \001(\0132*.an" +
+      "droid_studio.SmlChatBotEvent.BotInvokedB" +
+      "\002(\001H\000\022G\n\014slash_action\030\007 \001(\0132+.android_st" +
+      "udio.SmlChatBotEvent.SlashActionB\002(\001H\000\022Y" +
+      "\n\025dependency_suggestion\030\010 \001(\01324.android_" +
+      "studio.SmlChatBotEvent.DependencySuggest" +
+      "ionB\002(\001H\000\022h\n\035hallucination_detector_resu" +
+      "lt\030\t \001(\0132;.android_studio.SmlChatBotEven" +
+      "t.HallucinationDetectorResultB\002(\001H\000\022L\n\017q",
+      "uery_box_event\030\n \001(\0132-.android_studio.Sm" +
+      "lChatBotEvent.QueryBoxEventB\002(\001H\000\022V\n\024con" +
+      "text_drawer_event\030\013 \001(\01322.android_studio" +
+      ".SmlChatBotEvent.ContextDrawerEventB\002(\001H" +
+      "\000\022A\n\ttool_call\030\014 \001(\0132(.android_studio.Sm" +
+      "lChatBotEvent.ToolCallB\002(\001H\000\022^\n\031tool_cal" +
+      "l_follow_up_event\030\r \001(\01325.android_studio" +
+      ".SmlChatBotEvent.ToolCallFollowUpEventB\002" +
+      "(\001H\000\022R\n\022tool_call_response\030\016 \001(\01320.andro" +
+      "id_studio.SmlChatBotEvent.ToolCallRespon" +
+      "seB\002(\001H\000\022Q\n\021deprecation_shown\030\017 \001(\01320.an" +
+      "droid_studio.SmlChatBotEvent.Deprecation" +
+      "ShownB\002(\001H\000\022R\n\022bot_response_error\030\020 \001(\0132" +
+      "0.android_studio.SmlChatBotEvent.BotResp" +
+      "onseErrorB\002(\001H\000\022X\n\025session_manager_event" +
+      "\030\021 \001(\01323.android_studio.SmlChatBotEvent." +
+      "SessionManagerEventB\002(\001H\000\022R\n\022recent_chat" +
+      "s_event\030\022 \001(\01320.android_studio.SmlChatBo" +
+      "tEvent.RecentChatsEventB\002(\001H\000\022V\n\024changes" +
+      "_drawer_event\030\023 \001(\01322.android_studio.Sml" +
+      "ChatBotEvent.ChangesDrawerEventB\002(\001H\000\022d\n" +
+      "\033conversation_action_invoked\030\024 \001(\01329.and" +
+      "roid_studio.SmlChatBotEvent.Conversation" +
+      "ActionInvokedB\002(\001H\000\022T\n\023planning_mode_eve" +
+      "nt\030\025 \001(\01321.android_studio.SmlChatBotEven" +
+      "t.PlanningModeEventB\002(\001H\000\022X\n\025timeline_ba" +
+      "nner_event\030\026 \001(\01323.android_studio.SmlCha" +
+      "tBotEvent.TimelineBannerEventB\002(\001H\000\032\267\001\n\013" +
+      "BotResponse\0229\n\010metadata\030\001 \001(\0132#.android_" +
+      "studio.SmlResponseMetadataB\002(\001\022\022\n\nlatenc" +
+      "y_ms\030\002 \001(\004\022\034\n\024retrieval_latency_ms\030\003 \001(\004" +
+      "\022;\n\tchat_mode\030\004 \001(\0162(.android_studio.Sml" +
+      "ChatBotEvent.ChatMode\032\312\001\n\014UserFeedback\0229" +
       "\n\010metadata\030\001 \001(\0132#.android_studio.SmlRes" +
-      "ponseMetadataB\004\030\001(\001\022\026\n\nlatency_ms\030\002 \001(\004B" +
-      "\002\030\001\022\033\n\017num_completions\030\003 \001(\005B\002\030\001:\002\030\001\032\264\001\n" +
-      "\022CompletionResponse\022I\n\006result\030\001 \001(\01323.an" +
-      "droid_studio.SmlCompletionEvent.Completi" +
-      "onResultB\004\030\001(\001\022O\n\rbackend_error\030\002 \001(\01322." +
-      "android_studio.SmlCompletionEvent.Comple" +
-      "tionErrorB\004\030\001(\001:\002\030\001\032v\n\017CompletionShown\022;" +
-      "\n\010metadata\030\001 \001(\0132#.android_studio.SmlRes" +
-      "ponseMetadataB\004\030\001(\001\022\"\n\026shown_suggestion_" +
-      "index\030\002 \001(\005B\002\030\001:\002\030\001\032\244\001\n\022CompletionAccept" +
-      "ed\022;\n\010metadata\030\001 \001(\0132#.android_studio.Sm" +
-      "lResponseMetadataB\004\030\001(\001\022%\n\031accepted_sugg" +
-      "estion_index\030\002 \001(\005B\002\030\001\022&\n\032accepted_sugge" +
-      "stion_length\030\003 \001(\005B\002\030\001:\002\030\001\032\216\005\n\030Completio" +
-      "nAggregateEvent\022\020\n\010model_id\030\001 \001(\t\022T\n\007tri" +
-      "gger\030\002 \001(\0162C.android_studio.SmlCompletio" +
-      "nEvent.CompletionAggregateEvent.Trigger\022" +
-      "1\n\tfile_type\030\003 \001(\0162\036.android_studio.Edit" +
-      "orFileType\022\031\n\021completions_shown\030\004 \001(\r\022\034\n" +
-      "\024completions_accepted\030\005 \001(\r\0223\n\014latencies" +
-      "_ms\030\006 \001(\0132\031.android_studio.HistogramB\002(\001" +
-      "\022F\n\037not_accepted_shown_durations_ms\030\007 \001(" +
-      "\0132\031.android_studio.HistogramB\002(\001\022\034\n\024comp" +
-      "letion_responses\030\010 \001(\005\022/\n\'completion_res" +
-      "ponses_with_all_citations\030\t \001(\005\0220\n(compl" +
-      "etion_responses_with_some_citations\030\n \001(" +
-      "\005\022.\n&completion_responses_with_no_citati" +
-      "ons\030\013 \001(\005\022?\n\030suggestions_per_response\030\014 " +
-      "\001(\0132\031.android_studio.HistogramB\002(\001\"/\n\007Tr" +
-      "igger\022\013\n\007UNKNOWN\020\000\022\010\n\004USER\020\001\022\r\n\tAUTOMATI" +
-      "C\020\002B\014\n\ncompletion\"\374\016\n\021SmlTransformEvent\022" +
-      "I\n\007request\030\001 \001(\01322.android_studio.SmlTra" +
-      "nsformEvent.TransformRequestB\002(\001H\000\022K\n\010re" +
-      "sponse\030\002 \001(\01323.android_studio.SmlTransfo" +
-      "rmEvent.TransformResponseB\002(\001H\000\022E\n\005shown" +
-      "\030\003 \001(\01320.android_studio.SmlTransformEven" +
-      "t.TransformShownB\002(\001H\000\022K\n\010accepted\030\004 \001(\013" +
-      "23.android_studio.SmlTransformEvent.Tran" +
-      "sformAcceptedB\002(\001H\000\022K\n\010rejected\030\006 \001(\01323." +
-      "android_studio.SmlTransformEvent.Transfo" +
-      "rmRejectedB\002(\001H\000\022G\n\016transform_kind\030\005 \001(\016" +
-      "2/.android_studio.SmlTransformEvent.Tran" +
-      "sformKind\022\022\n\nsession_id\030\007 \001(\t\022I\n\017transfo" +
-      "rm_phase\030\010 \001(\01620.android_studio.SmlTrans" +
-      "formEvent.TransformPhase\032D\n\020TransformReq" +
-      "uest\022\026\n\016context_length\030\001 \001(\r\022\030\n\020selectio" +
-      "n_length\030\002 \001(\r\032\261\001\n\017TransformResult\0229\n\010me" +
-      "tadata\030\001 \001(\0132#.android_studio.SmlRespons" +
-      "eMetadataB\002(\001\022\022\n\nlatency_ms\030\002 \001(\004\022\033\n\023num" +
-      "_transformations\030\003 \001(\005\0222\n\tcitations\030\004 \003(" +
-      "\0132\037.android_studio.SmlCitationInfo\032\331\002\n\016T" +
-      "ransformError\022\023\n\013status_code\030\001 \001(\005\022L\n\005ca" +
-      "use\030\002 \001(\0162=.android_studio.SmlTransformE" +
-      "vent.TransformError.FailureCause\022\034\n\024exce" +
-      "ption_class_name\030\003 \001(\t\0229\n\010metadata\030\004 \001(\013" +
+      "ponseMetadataB\002(\001\022I\n\tsentiment\030\002 \001(\01626.a" +
+      "ndroid_studio.SmlChatBotEvent.UserFeedba" +
+      "ck.Sentiment\"4\n\tSentiment\022\013\n\007UNKNOWN\020\000\022\014" +
+      "\n\010POSITIVE\020\001\022\014\n\010NEGATIVE\020\002\032\210\001\n\nBotInvoke" +
+      "d\0229\n\010metadata\030\001 \001(\0132#.android_studio.Sml" +
+      "ResponseMetadataB\002(\001\022?\n\013entry_point\030\002 \001(" +
+      "\0162*.android_studio.SmlChatBotEvent.Entry" +
+      "Point\032\265\001\n\rActionInvoked\0229\n\010metadata\030\001 \001(" +
+      "\0132#.android_studio.SmlResponseMetadataB\002" +
+      "(\001\0226\n\006action\030\002 \001(\0162&.android_studio.SmlC" +
+      "hatBotEvent.Action\0221\n\tfile_type\030\003 \001(\0162\036." +
+      "android_studio.EditorFileType\032\305\001\n\014Action" +
+      "Result\0229\n\010metadata\030\001 \001(\0132#.android_studi" +
+      "o.SmlResponseMetadataB\002(\001\0226\n\006action\030\002 \001(" +
+      "\0162&.android_studio.SmlChatBotEvent.Actio" +
+      "n\0221\n\tfile_type\030\003 \001(\0162\036.android_studio.Ed" +
+      "itorFileType\022\017\n\007success\030\004 \001(\010\032c\n\024Depende" +
+      "ncySuggestion\0229\n\010metadata\030\001 \001(\0132#.androi" +
+      "d_studio.SmlResponseMetadataB\002(\001\022\020\n\010acce" +
+      "pted\030\002 \001(\010\032G\n\013SlashAction\0228\n\007command\030\001 \001" +
+      "(\0162\'.android_studio.SmlChatBotEvent.Comm" +
+      "and\032\270\001\n\013ParseResult\0229\n\010metadata\030\001 \001(\0132#." +
+      "android_studio.SmlResponseMetadataB\002(\001\0221" +
+      "\n\tfile_type\030\002 \001(\0162\036.android_studio.Edito" +
+      "rFileType\022\023\n\007success\030\003 \001(\010B\002\030\001\022\021\n\thas_er" +
+      "ror\030\004 \001(\010\022\023\n\013did_timeout\030\005 \001(\010\032\325\002\n\033Hallu" +
+      "cinationDetectorResult\0229\n\010metadata\030\001 \001(\013" +
       "2#.android_studio.SmlResponseMetadataB\002(" +
-      "\001\"\212\001\n\014FailureCause\022\021\n\rUNKNOWN_CAUSE\020\000\022\025\n" +
-      "\021RUNTIME_EXCEPTION\020\001\022\021\n\rBACKEND_ERROR\020\002\022" +
-      "\022\n\016EMPTY_RESPONSE\020\003\022\022\n\016INVALID_FORMAT\020\004\022" +
-      "\025\n\021CITATIONS_BLOCKED\020\005\032\202\002\n\021TransformResp" +
-      "onse\022G\n\006result\030\001 \001(\01321.android_studio.Sm" +
-      "lTransformEvent.TransformResultB\002(\001H\000\022O\n" +
-      "\rbackend_error\030\002 \001(\01320.android_studio.Sm" +
-      "lTransformEvent.TransformErrorB\004\030\001(\001H\000\022G" +
-      "\n\007failure\030\003 \001(\01320.android_studio.SmlTran" +
-      "sformEvent.TransformErrorB\002(\001H\000B\n\n\010respo" +
-      "nse\032K\n\016TransformShown\0229\n\010metadata\030\001 \001(\0132" +
-      "#.android_studio.SmlResponseMetadataB\002(\001" +
-      "\032N\n\021TransformAccepted\0229\n\010metadata\030\001 \001(\0132" +
-      "#.android_studio.SmlResponseMetadataB\002(\001" +
-      "\032N\n\021TransformRejected\0229\n\010metadata\030\001 \001(\0132" +
-      "#.android_studio.SmlResponseMetadataB\002(\001" +
-      "\"\230\001\n\rTransformKind\022\013\n\007UNKNOWN\020\000\022\n\n\006CUSTO" +
-      "M\020\001\022\014\n\010DOCUMENT\020\002\022\036\n\032MULTIMODAL_COMPOSE_" +
-      "PREVIEW\020\003\022\034\n\030GENERATE_COMPOSE_PREVIEW\020\004\022" +
-      "\"\n\036GENERATE_INSIGHT_SUGGESTED_FIX\020\005\"V\n\016T" +
-      "ransformPhase\022\021\n\rUNKNOWN_PHASE\020\000\022\025\n\021INIT" +
-      "IAL_TRANSFORM\020\001\022\n\n\006REFINE\020\002\022\016\n\nREGENERAT" +
-      "E\020\003B\013\n\ttransform\"\364X\n\017SmlChatBotEvent\022C\n\010" +
-      "response\030\001 \001(\0132+.android_studio.SmlChatB" +
-      "otEvent.BotResponseB\002(\001H\000\022I\n\ruser_feedba" +
-      "ck\030\002 \001(\0132,.android_studio.SmlChatBotEven" +
-      "t.UserFeedbackB\002(\001H\000\022K\n\016action_invoked\030\003" +
-      " \001(\0132-.android_studio.SmlChatBotEvent.Ac" +
-      "tionInvokedB\002(\001H\000\022I\n\raction_result\030\004 \001(\013" +
-      "2,.android_studio.SmlChatBotEvent.Action" +
-      "ResultB\002(\001H\000\022G\n\014parse_result\030\005 \001(\0132+.and" +
-      "roid_studio.SmlChatBotEvent.ParseResultB" +
-      "\002(\001H\000\022E\n\013bot_invoked\030\006 \001(\0132*.android_stu" +
-      "dio.SmlChatBotEvent.BotInvokedB\002(\001H\000\022G\n\014" +
-      "slash_action\030\007 \001(\0132+.android_studio.SmlC" +
-      "hatBotEvent.SlashActionB\002(\001H\000\022Y\n\025depende" +
-      "ncy_suggestion\030\010 \001(\01324.android_studio.Sm" +
-      "lChatBotEvent.DependencySuggestionB\002(\001H\000" +
-      "\022h\n\035hallucination_detector_result\030\t \001(\0132" +
-      ";.android_studio.SmlChatBotEvent.Halluci" +
-      "nationDetectorResultB\002(\001H\000\022L\n\017query_box_" +
-      "event\030\n \001(\0132-.android_studio.SmlChatBotE" +
-      "vent.QueryBoxEventB\002(\001H\000\022V\n\024context_draw" +
-      "er_event\030\013 \001(\01322.android_studio.SmlChatB" +
-      "otEvent.ContextDrawerEventB\002(\001H\000\022A\n\ttool" +
-      "_call\030\014 \001(\0132(.android_studio.SmlChatBotE" +
-      "vent.ToolCallB\002(\001H\000\022^\n\031tool_call_follow_" +
-      "up_event\030\r \001(\01325.android_studio.SmlChatB" +
-      "otEvent.ToolCallFollowUpEventB\002(\001H\000\022R\n\022t" +
-      "ool_call_response\030\016 \001(\01320.android_studio" +
-      ".SmlChatBotEvent.ToolCallResponseB\002(\001H\000\022" +
-      "Q\n\021deprecation_shown\030\017 \001(\01320.android_stu" +
-      "dio.SmlChatBotEvent.DeprecationShownB\002(\001" +
-      "H\000\022R\n\022bot_response_error\030\020 \001(\01320.android" +
-      "_studio.SmlChatBotEvent.BotResponseError" +
-      "B\002(\001H\000\022X\n\025session_manager_event\030\021 \001(\01323." +
-      "android_studio.SmlChatBotEvent.SessionMa" +
-      "nagerEventB\002(\001H\000\022R\n\022recent_chats_event\030\022" +
-      " \001(\01320.android_studio.SmlChatBotEvent.Re" +
-      "centChatsEventB\002(\001H\000\022V\n\024changes_drawer_e" +
-      "vent\030\023 \001(\01322.android_studio.SmlChatBotEv" +
-      "ent.ChangesDrawerEventB\002(\001H\000\022d\n\033conversa" +
-      "tion_action_invoked\030\024 \001(\01329.android_stud",
-      "io.SmlChatBotEvent.ConversationActionInv" +
-      "okedB\002(\001H\000\022T\n\023planning_mode_event\030\025 \001(\0132" +
-      "1.android_studio.SmlChatBotEvent.Plannin" +
-      "gModeEventB\002(\001H\000\022X\n\025timeline_banner_even" +
-      "t\030\026 \001(\01323.android_studio.SmlChatBotEvent" +
-      ".TimelineBannerEventB\002(\001H\000\032\267\001\n\013BotRespon" +
-      "se\0229\n\010metadata\030\001 \001(\0132#.android_studio.Sm" +
-      "lResponseMetadataB\002(\001\022\022\n\nlatency_ms\030\002 \001(" +
-      "\004\022\034\n\024retrieval_latency_ms\030\003 \001(\004\022;\n\tchat_" +
-      "mode\030\004 \001(\0162(.android_studio.SmlChatBotEv" +
-      "ent.ChatMode\032\312\001\n\014UserFeedback\0229\n\010metadat" +
-      "a\030\001 \001(\0132#.android_studio.SmlResponseMeta" +
-      "dataB\002(\001\022I\n\tsentiment\030\002 \001(\01626.android_st" +
-      "udio.SmlChatBotEvent.UserFeedback.Sentim" +
-      "ent\"4\n\tSentiment\022\013\n\007UNKNOWN\020\000\022\014\n\010POSITIV" +
-      "E\020\001\022\014\n\010NEGATIVE\020\002\032\210\001\n\nBotInvoked\0229\n\010meta" +
-      "data\030\001 \001(\0132#.android_studio.SmlResponseM" +
-      "etadataB\002(\001\022?\n\013entry_point\030\002 \001(\0162*.andro" +
-      "id_studio.SmlChatBotEvent.EntryPoint\032\265\001\n" +
-      "\rActionInvoked\0229\n\010metadata\030\001 \001(\0132#.andro" +
-      "id_studio.SmlResponseMetadataB\002(\001\0226\n\006act" +
-      "ion\030\002 \001(\0162&.android_studio.SmlChatBotEve" +
-      "nt.Action\0221\n\tfile_type\030\003 \001(\0162\036.android_s" +
-      "tudio.EditorFileType\032\305\001\n\014ActionResult\0229\n" +
-      "\010metadata\030\001 \001(\0132#.android_studio.SmlResp" +
-      "onseMetadataB\002(\001\0226\n\006action\030\002 \001(\0162&.andro" +
-      "id_studio.SmlChatBotEvent.Action\0221\n\tfile" +
-      "_type\030\003 \001(\0162\036.android_studio.EditorFileT" +
-      "ype\022\017\n\007success\030\004 \001(\010\032c\n\024DependencySugges" +
-      "tion\0229\n\010metadata\030\001 \001(\0132#.android_studio." +
-      "SmlResponseMetadataB\002(\001\022\020\n\010accepted\030\002 \001(" +
-      "\010\032G\n\013SlashAction\0228\n\007command\030\001 \001(\0162\'.andr" +
-      "oid_studio.SmlChatBotEvent.Command\032\270\001\n\013P" +
-      "arseResult\0229\n\010metadata\030\001 \001(\0132#.android_s" +
-      "tudio.SmlResponseMetadataB\002(\001\0221\n\tfile_ty" +
-      "pe\030\002 \001(\0162\036.android_studio.EditorFileType" +
-      "\022\023\n\007success\030\003 \001(\010B\002\030\001\022\021\n\thas_error\030\004 \001(\010" +
-      "\022\023\n\013did_timeout\030\005 \001(\010\032\325\002\n\033HallucinationD" +
-      "etectorResult\0229\n\010metadata\030\001 \001(\0132#.androi" +
-      "d_studio.SmlResponseMetadataB\002(\001\022\031\n\021has_" +
-      "hallucination\030\002 \001(\010\0221\n\tfile_type\030\003 \001(\0162\036" +
-      ".android_studio.EditorFileType\022D\n\014code_d" +
-      "omains\030\004 \003(\0162*.android_studio.SmlChatBot" +
-      "Event.CodeDomainB\002\020\001\022R\n\023hallucination_ty" +
-      "pes\030\005 \003(\01621.android_studio.SmlChatBotEve" +
-      "nt.HallucinationTypeB\002\020\001\022\023\n\013did_timeout\030" +
-      "\006 \001(\010\032\374\004\n\025QueryBoxEventMetadata\022]\n\017attac" +
-      "hment_type\030\001 \001(\0162D.android_studio.SmlCha" +
-      "tBotEvent.QueryBoxEventMetadata.Attachme" +
-      "ntType\022\030\n\020attachment_count\030\002 \001(\005\022b\n\022cont" +
-      "ext_file_stats\030\003 \003(\0132F.android_studio.Sm" +
-      "lChatBotEvent.QueryBoxEventMetadata.Cont" +
-      "extFileStats\032\217\002\n\020ContextFileStats\022p\n\020con" +
-      "text_provider\030\001 \001(\0162V.android_studio.Sml" +
-      "ChatBotEvent.QueryBoxEventMetadata.Conte" +
-      "xtFileStats.ContextProvider\022\021\n\tfile_size" +
-      "\030\002 \001(\003\"v\n\017ContextProvider\022\034\n\030UNKNOWN_CON" +
-      "TEXT_PROVIDER\020\000\022\014\n\010AGENT_MD\020\001\022\017\n\013RECENT_" +
-      "FILE\020\002\022\020\n\014CURRENT_FILE\020\003\022\024\n\020ATTACHED_BY_" +
-      "USER\020\004\"t\n\016AttachmentType\022\013\n\007UNKNOWN\020\000\022\t\n" +
-      "\005FILES\020\001\022\013\n\007FOLDERS\020\002\022\t\n\005TOOLS\020\003\022\022\n\016PROM" +
-      "PT_LIBRARY\020\004\022\022\n\016REMOTE_CONTEXT\020\005\022\n\n\006SKIL" +
-      "LS\020\006\032\245\001\n\rQueryBoxEvent\022E\n\nevent_type\030\001 \001" +
-      "(\01621.android_studio.SmlChatBotEvent.Quer" +
-      "yBoxEventType\022M\n\016event_metadata\030\002 \001(\01325." +
-      "android_studio.SmlChatBotEvent.QueryBoxE" +
-      "ventMetadata\032`\n\022ContextDrawerEvent\022J\n\nev" +
-      "ent_type\030\001 \001(\01626.android_studio.SmlChatB" +
-      "otEvent.ContextDrawerEventType\032\244\004\n\016Chang" +
-      "eResolved\022\024\n\014total_chunks\030\001 \001(\005\022\'\n\037chunk" +
-      "s_rejected_in_editor_count\030\002 \001(\005\022\'\n\037chun" +
-      "ks_rejected_in_drawer_count\030\003 \001(\005\022\'\n\037chu" +
-      "nks_accepted_in_editor_count\030\004 \001(\005\022\'\n\037ch" +
-      "unks_accepted_in_drawer_count\030\005 \001(\005\022\027\n\017c" +
-      "hunks_iterated\030\006 \001(\005\022_\n\021resolution_actio" +
-      "n\030\007 \001(\0162D.android_studio.SmlChatBotEvent" +
-      ".ChangeResolved.FinalResolutionAction\022\025\n" +
-      "\rtool_call_ids\030\010 \003(\t\"\306\001\n\025FinalResolution" +
-      "Action\022\013\n\007UNKNOWN\020\000\022\026\n\022RESOLVED_IN_EDITO" +
-      "R\020\001\022\025\n\021ACCEPT_INDIVIDUAL\020\002\022\016\n\nACCEPT_ALL" +
-      "\020\003\022\025\n\021REJECT_INDIVIDUAL\020\004\022\016\n\nREJECT_ALL\020" +
-      "\005\022\037\n\033ACCEPT_ALL_SWITCHED_SESSION\020\006\022\031\n\025AC" +
-      "CEPT_ALL_CLOSED_IDE\020\007\032]\n\022ChangesDrawerEv" +
-      "ent\022G\n\017change_resolved\030\001 \001(\0132..android_s" +
-      "tudio.SmlChatBotEvent.ChangeResolved\032n\n\010" +
-      "ToolCall\022\021\n\ttool_name\030\001 \001(\t\0229\n\010metadata\030" +
-      "\002 \001(\0132#.android_studio.SmlResponseMetada" +
-      "taB\002(\001\022\024\n\014tool_call_id\030\003 \001(\t\032\273\001\n\025ToolCal" +
-      "lFollowUpEvent\022\021\n\ttool_name\030\001 \001(\t\022>\n\006sta" +
-      "tus\030\002 \001(\0162..android_studio.SmlChatBotEve" +
-      "nt.ToolCallStatus\0229\n\010metadata\030\003 \001(\0132#.an" +
-      "droid_studio.SmlResponseMetadataB\002(\001\022\024\n\014" +
-      "tool_call_id\030\004 \001(\t\032\301\002\n\020ToolCallResponse\022" +
-      "\021\n\ttool_name\030\001 \001(\t\022O\n\017response_status\030\002 " +
-      "\001(\01626.android_studio.SmlChatBotEvent.Too" +
-      "lCallResponseStatus\0229\n\010metadata\030\003 \001(\0132#." +
-      "android_studio.SmlResponseMetadataB\002(\001\022\024" +
-      "\n\014tool_call_id\030\004 \001(\t\022n\n#update_deps_refa" +
-      "ctoring_tool_result\030\005 \001(\0132?.android_stud" +
-      "io.SmlChatBotEvent.UpdateDepsRefactoring" +
-      "ToolResultH\000B\010\n\006result\032\375\001\n\037UpdateDepsRef" +
-      "actoringToolResult\022t\n\026dependency_suggest" +
-      "ions\030\001 \003(\0132T.android_studio.SmlChatBotEv" +
-      "ent.UpdateDepsRefactoringToolResult.Depe" +
-      "ndencySuggestion\032d\n\024DependencySuggestion" +
-      "\022\020\n\010artifact\030\001 \001(\t\022\024\n\014from_version\030\002 \001(\t" +
-      "\022\022\n\nto_version\030\003 \001(\t\022\020\n\010accepted\030\004 \001(\010\032c" +
-      "\n\020DeprecationShown\022O\n\030service_deprecatio" +
-      "n_info\030\001 \001(\0132).android_studio.DevService" +
-      "DeprecationInfoB\002(\001\032e\n\020BotResponseError\022" +
-      "9\n\010metadata\030\001 \001(\0132#.android_studio.SmlRe" +
-      "sponseMetadataB\002(\001\022\026\n\016exception_type\030\002 \001" +
-      "(\t\032\230\003\n\023SessionManagerEvent\022S\n\nlist_chats" +
-      "\030\001 \001(\0132=.android_studio.SmlChatBotEvent." +
-      "SessionManagerEvent.ListChatsH\000\022Q\n\tload_" +
-      "chat\030\002 \001(\0132<.android_studio.SmlChatBotEv" +
-      "ent.SessionManagerEvent.LoadChatH\000\032o\n\tLi" +
-      "stChats\022\r\n\005count\030\001 \001(\005\022;\n\tchat_mode\030\002 \001(" +
-      "\0162(.android_studio.SmlChatBotEvent.ChatM" +
-      "ode\022\026\n\016latency_millis\030\003 \001(\005\032_\n\010LoadChat\022" +
-      ";\n\tchat_mode\030\001 \001(\0162(.android_studio.SmlC" +
-      "hatBotEvent.ChatMode\022\026\n\016latency_millis\030\002" +
-      " \001(\005B\007\n\005event\032\231\007\n\020RecentChatsEvent\022R\n\013se" +
-      "lect_chat\030\001 \001(\0132;.android_studio.SmlChat" +
-      "BotEvent.RecentChatsEvent.SelectChatH\000\022R" +
-      "\n\013delete_chat\030\002 \001(\0132;.android_studio.Sml" +
-      "ChatBotEvent.RecentChatsEvent.DeleteChat" +
-      "H\000\022L\n\010new_chat\030\003 \001(\01328.android_studio.Sm" +
-      "lChatBotEvent.RecentChatsEvent.NewChatH\000" +
-      "\032I\n\013ChatSession\022\022\n\nsession_id\030\001 \001(\t\022&\n\036l" +
-      "ast_modified_timestamp_millis\030\002 \001(\003\032\367\001\n\n" +
-      "SelectChat\022;\n\tchat_mode\030\001 \001(\0162(.android_" +
-      "studio.SmlChatBotEvent.ChatMode\022V\n\020selec" +
-      "ted_session\030\002 \001(\0132<.android_studio.SmlCh" +
-      "atBotEvent.RecentChatsEvent.ChatSession\022" +
-      "T\n\016closed_session\030\003 \001(\0132<.android_studio" +
-      ".SmlChatBotEvent.RecentChatsEvent.ChatSe" +
-      "ssion\032\240\001\n\nDeleteChat\022;\n\tchat_mode\030\001 \001(\0162" +
-      "(.android_studio.SmlChatBotEvent.ChatMod" +
-      "e\022U\n\017deleted_session\030\002 \001(\0132<.android_stu" +
+      "\001\022\031\n\021has_hallucination\030\002 \001(\010\0221\n\tfile_typ" +
+      "e\030\003 \001(\0162\036.android_studio.EditorFileType\022" +
+      "D\n\014code_domains\030\004 \003(\0162*.android_studio.S" +
+      "mlChatBotEvent.CodeDomainB\002\020\001\022R\n\023halluci" +
+      "nation_types\030\005 \003(\01621.android_studio.SmlC" +
+      "hatBotEvent.HallucinationTypeB\002\020\001\022\023\n\013did" +
+      "_timeout\030\006 \001(\010\032\374\004\n\025QueryBoxEventMetadata" +
+      "\022]\n\017attachment_type\030\001 \001(\0162D.android_stud" +
+      "io.SmlChatBotEvent.QueryBoxEventMetadata" +
+      ".AttachmentType\022\030\n\020attachment_count\030\002 \001(" +
+      "\005\022b\n\022context_file_stats\030\003 \003(\0132F.android_" +
+      "studio.SmlChatBotEvent.QueryBoxEventMeta" +
+      "data.ContextFileStats\032\217\002\n\020ContextFileSta" +
+      "ts\022p\n\020context_provider\030\001 \001(\0162V.android_s" +
+      "tudio.SmlChatBotEvent.QueryBoxEventMetad" +
+      "ata.ContextFileStats.ContextProvider\022\021\n\t" +
+      "file_size\030\002 \001(\003\"v\n\017ContextProvider\022\034\n\030UN" +
+      "KNOWN_CONTEXT_PROVIDER\020\000\022\014\n\010AGENT_MD\020\001\022\017" +
+      "\n\013RECENT_FILE\020\002\022\020\n\014CURRENT_FILE\020\003\022\024\n\020ATT" +
+      "ACHED_BY_USER\020\004\"t\n\016AttachmentType\022\013\n\007UNK" +
+      "NOWN\020\000\022\t\n\005FILES\020\001\022\013\n\007FOLDERS\020\002\022\t\n\005TOOLS\020" +
+      "\003\022\022\n\016PROMPT_LIBRARY\020\004\022\022\n\016REMOTE_CONTEXT\020" +
+      "\005\022\n\n\006SKILLS\020\006\032\245\001\n\rQueryBoxEvent\022E\n\nevent" +
+      "_type\030\001 \001(\01621.android_studio.SmlChatBotE" +
+      "vent.QueryBoxEventType\022M\n\016event_metadata" +
+      "\030\002 \001(\01325.android_studio.SmlChatBotEvent." +
+      "QueryBoxEventMetadata\032`\n\022ContextDrawerEv" +
+      "ent\022J\n\nevent_type\030\001 \001(\01626.android_studio" +
+      ".SmlChatBotEvent.ContextDrawerEventType\032" +
+      "\244\004\n\016ChangeResolved\022\024\n\014total_chunks\030\001 \001(\005" +
+      "\022\'\n\037chunks_rejected_in_editor_count\030\002 \001(" +
+      "\005\022\'\n\037chunks_rejected_in_drawer_count\030\003 \001" +
+      "(\005\022\'\n\037chunks_accepted_in_editor_count\030\004 " +
+      "\001(\005\022\'\n\037chunks_accepted_in_drawer_count\030\005" +
+      " \001(\005\022\027\n\017chunks_iterated\030\006 \001(\005\022_\n\021resolut" +
+      "ion_action\030\007 \001(\0162D.android_studio.SmlCha" +
+      "tBotEvent.ChangeResolved.FinalResolution" +
+      "Action\022\025\n\rtool_call_ids\030\010 \003(\t\"\306\001\n\025FinalR" +
+      "esolutionAction\022\013\n\007UNKNOWN\020\000\022\026\n\022RESOLVED" +
+      "_IN_EDITOR\020\001\022\025\n\021ACCEPT_INDIVIDUAL\020\002\022\016\n\nA" +
+      "CCEPT_ALL\020\003\022\025\n\021REJECT_INDIVIDUAL\020\004\022\016\n\nRE" +
+      "JECT_ALL\020\005\022\037\n\033ACCEPT_ALL_SWITCHED_SESSIO" +
+      "N\020\006\022\031\n\025ACCEPT_ALL_CLOSED_IDE\020\007\032]\n\022Change" +
+      "sDrawerEvent\022G\n\017change_resolved\030\001 \001(\0132.." +
+      "android_studio.SmlChatBotEvent.ChangeRes" +
+      "olved\032n\n\010ToolCall\022\021\n\ttool_name\030\001 \001(\t\0229\n\010" +
+      "metadata\030\002 \001(\0132#.android_studio.SmlRespo" +
+      "nseMetadataB\002(\001\022\024\n\014tool_call_id\030\003 \001(\t\032\273\001" +
+      "\n\025ToolCallFollowUpEvent\022\021\n\ttool_name\030\001 \001" +
+      "(\t\022>\n\006status\030\002 \001(\0162..android_studio.SmlC" +
+      "hatBotEvent.ToolCallStatus\0229\n\010metadata\030\003" +
+      " \001(\0132#.android_studio.SmlResponseMetadat" +
+      "aB\002(\001\022\024\n\014tool_call_id\030\004 \001(\t\032\301\002\n\020ToolCall" +
+      "Response\022\021\n\ttool_name\030\001 \001(\t\022O\n\017response_" +
+      "status\030\002 \001(\01626.android_studio.SmlChatBot" +
+      "Event.ToolCallResponseStatus\0229\n\010metadata" +
+      "\030\003 \001(\0132#.android_studio.SmlResponseMetad" +
+      "ataB\002(\001\022\024\n\014tool_call_id\030\004 \001(\t\022n\n#update_" +
+      "deps_refactoring_tool_result\030\005 \001(\0132?.and" +
+      "roid_studio.SmlChatBotEvent.UpdateDepsRe" +
+      "factoringToolResultH\000B\010\n\006result\032\375\001\n\037Upda" +
+      "teDepsRefactoringToolResult\022t\n\026dependenc" +
+      "y_suggestions\030\001 \003(\0132T.android_studio.Sml" +
+      "ChatBotEvent.UpdateDepsRefactoringToolRe" +
+      "sult.DependencySuggestion\032d\n\024DependencyS" +
+      "uggestion\022\020\n\010artifact\030\001 \001(\t\022\024\n\014from_vers" +
+      "ion\030\002 \001(\t\022\022\n\nto_version\030\003 \001(\t\022\020\n\010accepte" +
+      "d\030\004 \001(\010\032c\n\020DeprecationShown\022O\n\030service_d" +
+      "eprecation_info\030\001 \001(\0132).android_studio.D" +
+      "evServiceDeprecationInfoB\002(\001\032e\n\020BotRespo" +
+      "nseError\0229\n\010metadata\030\001 \001(\0132#.android_stu" +
+      "dio.SmlResponseMetadataB\002(\001\022\026\n\016exception" +
+      "_type\030\002 \001(\t\032\230\003\n\023SessionManagerEvent\022S\n\nl" +
+      "ist_chats\030\001 \001(\0132=.android_studio.SmlChat" +
+      "BotEvent.SessionManagerEvent.ListChatsH\000" +
+      "\022Q\n\tload_chat\030\002 \001(\0132<.android_studio.Sml" +
+      "ChatBotEvent.SessionManagerEvent.LoadCha" +
+      "tH\000\032o\n\tListChats\022\r\n\005count\030\001 \001(\005\022;\n\tchat_" +
+      "mode\030\002 \001(\0162(.android_studio.SmlChatBotEv" +
+      "ent.ChatMode\022\026\n\016latency_millis\030\003 \001(\005\032_\n\010" +
+      "LoadChat\022;\n\tchat_mode\030\001 \001(\0162(.android_st" +
+      "udio.SmlChatBotEvent.ChatMode\022\026\n\016latency" +
+      "_millis\030\002 \001(\005B\007\n\005event\032\231\007\n\020RecentChatsEv" +
+      "ent\022R\n\013select_chat\030\001 \001(\0132;.android_studi" +
+      "o.SmlChatBotEvent.RecentChatsEvent.Selec" +
+      "tChatH\000\022R\n\013delete_chat\030\002 \001(\0132;.android_s" +
+      "tudio.SmlChatBotEvent.RecentChatsEvent.D" +
+      "eleteChatH\000\022L\n\010new_chat\030\003 \001(\01328.android_" +
+      "studio.SmlChatBotEvent.RecentChatsEvent." +
+      "NewChatH\000\032I\n\013ChatSession\022\022\n\nsession_id\030\001" +
+      " \001(\t\022&\n\036last_modified_timestamp_millis\030\002" +
+      " \001(\003\032\367\001\n\nSelectChat\022;\n\tchat_mode\030\001 \001(\0162(" +
+      ".android_studio.SmlChatBotEvent.ChatMode" +
+      "\022V\n\020selected_session\030\002 \001(\0132<.android_stu" +
       "dio.SmlChatBotEvent.RecentChatsEvent.Cha" +
-      "tSession\032\234\001\n\007NewChat\022;\n\tchat_mode\030\001 \001(\0162" +
-      "(.android_studio.SmlChatBotEvent.ChatMod" +
-      "e\022T\n\016closed_session\030\002 \001(\0132<.android_stud" +
-      "io.SmlChatBotEvent.RecentChatsEvent.Chat" +
-      "SessionB\010\n\006action\032\344\001\n\031ConversationAction" +
-      "Invoked\0229\n\010metadata\030\001 \001(\0132#.android_stud" +
-      "io.SmlResponseMetadataB\002(\001\022O\n\023conversati" +
-      "on_action\030\002 \001(\01622.android_studio.SmlChat" +
-      "BotEvent.ConversationAction\022;\n\tchat_mode" +
-      "\030\003 \001(\0162(.android_studio.SmlChatBotEvent." +
-      "ChatMode\032\373\005\n\021PlanningModeEvent\022\022\n\nsessio" +
-      "n_id\030\001 \001(\t\022U\n\014plan_created\030\002 \001(\0132=.andro" +
-      "id_studio.SmlChatBotEvent.PlanningModeEv" +
-      "ent.PlanCreatedH\000\022W\n\rplan_approved\030\003 \001(\013" +
-      "2>.android_studio.SmlChatBotEvent.Planni" +
-      "ngModeEvent.PlanApprovedH\000\022W\n\rcomments_s" +
-      "ent\030\004 \001(\0132>.android_studio.SmlChatBotEve" +
-      "nt.PlanningModeEvent.CommentsSentH\000\022[\n\017a" +
-      "rtifact_edited\030\005 \001(\0132@.android_studio.Sm" +
-      "lChatBotEvent.PlanningModeEvent.Artifact" +
-      "EditedH\000\032\r\n\013PlanCreated\032\016\n\014PlanApproved\032" +
-      "&\n\014CommentsSent\022\026\n\016comments_count\030\001 \001(\005\032" +
-      "\233\002\n\016ArtifactEdited\022\025\n\rartifact_name\030\001 \001(" +
-      "\t\022d\n\rartifact_type\030\002 \001(\0162M.android_studi" +
-      "o.SmlChatBotEvent.PlanningModeEvent.Arti" +
-      "factEdited.ArtifactType\"\213\001\n\014ArtifactType" +
-      "\022\035\n\031ARTIFACT_TYPE_UNSPECIFIED\020\000\022%\n!ARTIF" +
-      "ACT_TYPE_IMPLEMENTATION_PLAN\020\001\022\026\n\022ARTIFA" +
-      "CT_TYPE_TASK\020\002\022\035\n\031ARTIFACT_TYPE_WALKTHRO" +
-      "UGH\020\003B\007\n\005event\032\376\002\n\023TimelineBannerEvent\0229" +
-      "\n\010metadata\030\001 \001(\0132#.android_studio.SmlRes" +
-      "ponseMetadataB\002(\001\022S\n\013banner_type\030\002 \001(\0162>" +
-      ".android_studio.SmlChatBotEvent.Timeline" +
-      "BannerEvent.BannerType\022Q\n\nevent_type\030\003 \001" +
-      "(\0162=.android_studio.SmlChatBotEvent.Time" +
-      "lineBannerEvent.EventType\"J\n\nBannerType\022" +
-      "\027\n\023BANNER_TYPE_UNKNOWN\020\000\022#\n\037RESOURCE_EXH" +
-      "AUSTED_ERROR_BANNER\020\001\"8\n\tEventType\022\021\n\rUN" +
-      "KNOWN_EVENT\020\000\022\t\n\005SHOWN\020\001\022\r\n\tDISMISSED\020\002\"" +
-      "m\n\010ChatMode\022\016\n\nOTHER_MODE\020\000\022\010\n\004CHAT\020\001\022\016\n" +
-      "\nAGENT_MODE\020\002\022\031\n\025VERSION_UPGRADE_AGENT\020\003" +
-      "\022\016\n\nQUICK_EDIT\020\004\022\014\n\010PLANNING\020\005\"\376\001\n\nEntry" +
-      "Point\022\013\n\007UNKNOWN\020\000\022\014\n\010DOCUMENT\020\001\022\013\n\007COMM" +
-      "ENT\020\002\022\014\n\010SIMPLIFY\020\003\022\013\n\007EXPLAIN\020\004\022\020\n\014OTHE" +
-      "R_EDITOR\020\005\022\r\n\tIDE_ERROR\020\006\022\010\n\004SYNC\020\007\022\t\n\005B" +
-      "UILD\020\010\022\017\n\013CRASHLYTICS\020\t\022\017\n\013PLAY_VITALS\020\n" +
-      "\022\n\n\006LOGCAT\020\013\022\024\n\020REFACTORING_MENU\020\014\022\034\n\030UP" +
-      "DATE_DEPENDENCY_ACTION\020\r\022\025\n\021QUICK_EDIT_A" +
-      "CTION\020\016\"\222\002\n\006Action\022\013\n\007INVALID\020\000\022\022\n\016MOVE_" +
-      "TO_EDITOR\020\001\022\021\n\rMOVE_TO_CARET\020\002\022\024\n\020MOVE_T" +
-      "O_NEW_FILE\020\003\022\022\n\016ADD_DEPENDENCY\020\004\022\020\n\014BROW" +
-      "SE_TOPIC\020\005\022\031\n\025EXPLORE_IN_PLAYGROUND\020\006\022\022\n" +
-      "\016MERGE_MANIFEST\020\007\022\024\n\020MERGE_SUGGESTION\020\t\022" +
-      "\024\n\020INSERT_RESOURCES\020\n\022\033\n\027INSERT_NAME_SUG" +
-      "GESTIONS\020\013\022\017\n\013COPY_BUTTON\020\014\022\017\n\013COPY_MANU" +
-      "AL\020\r\"\224\003\n\007Command\022\r\n\tCMD_OTHER\020\000\022\r\n\tCMD_A" +
-      "BOUT\020\001\022\014\n\010CMD_HELP\020\002\022\r\n\tCMD_CLEAR\020\003\022\017\n\013C" +
-      "MD_HISTORY\020\004\022\r\n\tCMD_CLOSE\020\005\022\022\n\016CMD_SCREE" +
-      "NSHOT\020\006\022\014\n\010CMD_SAVE\020\007\022\n\n\006CMD_ME\020\010\022\014\n\010CMD" +
-      "_EDIT\020\t\022\014\n\010CMD_UNDO\020\n\022\014\n\010CMD_REDO\020\013\022\016\n\nC" +
-      "MD_FORMAT\020\014\022\016\n\nCMD_RENAME\020\r\022\r\n\tCMD_BUILD" +
-      "\020\016\022\013\n\007CMD_RUN\020\017\022\r\n\tCMD_DEBUG\020\020\022\017\n\013CMD_PR" +
-      "OFILE\020\021\022\014\n\010CMD_TEST\020\022\022\014\n\010CMD_STOP\020\023\022\014\n\010C" +
-      "MD_SYNC\020\024\022\020\n\014CMD_TERMINAL\020\025\022\r\n\tCMD_SPLIT" +
-      "\020\026\022\017\n\013CMD_UNSPLIT\020\027\022\014\n\010CMD_OPEN\020\030\022\020\n\014CMD" +
-      "_GOTOTEST\020\031\"(\n\nCodeDomain\022\r\n\tUNDEFINED\020\000" +
-      "\022\013\n\007COMPOSE\020\001\"B\n\021HallucinationType\022\t\n\005OT" +
-      "HER\020\000\022\013\n\007BAD_API\020\001\022\025\n\021COMPOSE_SEMANTICS\020" +
-      "\002\"\335\001\n\021QueryBoxEventType\022\023\n\017QUERY_BOX_OTH" +
-      "ER\020\000\022\026\n\022COMPLETION_STARTED\020\001\022\027\n\023COMPLETI" +
-      "ON_ACCEPTED\020\002\022\030\n\024COMPLETION_DISMISSED\020\003\022" +
-      " \n\034QUERY_WITH_CONTEXT_SUBMITTED\020\004\022\025\n\021REF" +
-      "ERENCE_DELETED\020\005\022\034\n\030IMAGE_ATTACHMENT_CLI" +
-      "CKED\020\006\022\021\n\rQUERY_STOPPED\020\007\"n\n\026ContextDraw" +
-      "erEventType\022\030\n\024CONTEXT_DRAWER_OTHER\020\000\022\031\n" +
-      "\025CONTEXT_DRAWER_OPENED\020\001\022\037\n\033CONTEXT_DRAW" +
-      "ER_ITEM_REMOVED\020\002\"\231\001\n\016ToolCallStatus\022\020\n\014" +
-      "OTHER_STATUS\020\000\022\021\n\rAUTO_ACCEPTED\020\001\022\014\n\010PRO" +
-      "POSED\020\002\022\025\n\021ACCEPTED_MANUALLY\020\003\022\014\n\010REJECT" +
-      "ED\020\004\022\014\n\010REVERTED\020\005\022\020\n\014ERROR_SEVERE\020\006\022\017\n\013" +
-      "ERROR_MINOR\020\007\"\254\006\n\026ToolCallResponseStatus" +
-      "\022\033\n\027UNKNOWN_RESPONSE_STATUS\020\000\022\006\n\002OK\020\001\022\022\n" +
-      "\016ERROR_OCCURRED\020\002\022\026\n\022ERR_FILE_NOT_FOUND\020" +
-      "\003\022\031\n\025ERR_FILE_INACCESSIBLE\020\004\022\033\n\027ERR_FILE" +
-      "_NOT_IN_PROJECT\020\005\022\"\n\036ERR_FILE_BLOCKED_BY" +
-      "_AI_EXCLUDE\020\006\022\024\n\020ERR_IO_EXECPTION\020\007\0224\n0E" +
-      "RR_REPLACE_TEXT_NO_OCCURRENCES_FOUND_TO_" +
-      "REPLACE\020\010\0220\n,ERR_WRITE_FILE_NEW_TEXT_IDE" +
-      "NTICAL_TO_CURRENT\020\t\022\036\n\032ERR_USER_REJECTED" +
-      "_PROPOSAL\020\n\022\037\n\033BUILD_FINISHED_SUCCESSFUL" +
-      "LY\020\013\022\036\n\032BUILD_FINISHED_WITH_ERRORS\020\014\022\020\n\014" +
-      "BUILD_FAILED\020\r\022\025\n\021BUILD_INTERRUPTED\020\016\022\031\n" +
-      "\025GRADLE_ERR_NO_MODULES\020\017\022\032\n\026GRADLE_ERR_N" +
-      "OT_ANDROID\020\020\022\037\n\033GRADLE_ERR_MODULE_NOT_FO" +
-      "UND\020\021\022!\n\035GRADLE_ERR_ARTIFACT_NOT_FOUND\020\022" +
-      "\022 \n\034GRADLE_ERR_VARIANT_NOT_FOUND\020\023\022\035\n\031GR" +
-      "ADLE_ERR_WRONG_ARTIFACT\020\024\022\033\n\027GRADLE_ERR_" +
-      "MISSING_DATA\020\025\022\030\n\024BUILD_TASK_NOT_FOUND\020\026" +
-      "\022\024\n\020SUB_AGENT_RESULT\020\027\022$\n SUB_AGENT_ENDE" +
-      "D_WITHOUT_RESPONSE\020\030\022\031\n\025ERR_INVALID_ARGU" +
-      "MENTS\020\031\022\023\n\017ERR_INVALID_URL\020\032\"N\n\022Conversa" +
-      "tionAction\022\022\n\016UNKNOWN_ACTION\020\000\022\n\n\006DELETE" +
-      "\020\001\022\010\n\004EDIT\020\002\022\016\n\nREGENERATE\020\003B\t\n\007content\"" +
-      "\334\\\n\024GeminiTelemetryEvent\022D\n\010envelope\030\001 \001" +
-      "(\01322.android_studio.GeminiTelemetryEvent" +
-      ".EventEnvelope\022H\n\014server_event\030\002 \001(\01320.a" +
-      "ndroid_studio.GeminiTelemetryEvent.Serve" +
-      "rEventH\000\022@\n\010ui_event\030\003 \001(\0132,.android_stu" +
-      "dio.GeminiTelemetryEvent.UiEventH\000\022F\n\013ag" +
-      "ent_event\030\004 \001(\0132/.android_studio.GeminiT" +
-      "elemetryEvent.AgentEventH\000\022a\n\031permission" +
-      "_approval_event\030\005 \001(\0132<.android_studio.G" +
-      "eminiTelemetryEvent.PermissionApprovalEv" +
-      "entH\000\032\213\006\n\rEventEnvelope\022\025\n\rtrajectory_id" +
-      "\030\001 \001(\t\022\034\n\024parent_trajectory_id\030\002 \001(\t\022\032\n\022" +
-      "root_trajectory_id\030\003 \001(\t\022\026\n\016is_chat_thre" +
-      "ad\030\004 \001(\010\022\022\n\nrequest_id\030\005 \001(\t\022\027\n\017server_t" +
-      "race_id\030\006 \001(\t\022\031\n\021model_provider_id\030\007 \001(\t" +
-      "\022\024\n\010model_id\030\010 \001(\tB\002\030\001\022\030\n\020is_default_mod" +
-      "el\030\t \001(\010\022\025\n\ruser_query_id\030\n \001(\t\022B\n\nagent" +
-      "_info\030\013 \001(\0132..android_studio.GeminiTelem" +
-      "etryEvent.AgentInfo\022$\n\005model\030\014 \001(\0162\025.and" +
-      "roid_studio.Model\022\\\n\020activity_surface\030\r " +
-      "\001(\0162B.android_studio.GeminiTelemetryEven" +
-      "t.EventEnvelope.ActivitySurface\022b\n\023conve" +
-      "rsation_origin\030\016 \001(\0162E.android_studio.Ge" +
-      "miniTelemetryEvent.EventEnvelope.Convers" +
-      "ationOrigin\"S\n\017ActivitySurface\022 \n\034ACTIVI" +
-      "TY_SURFACE_UNSPECIFIED\020\000\022\017\n\013TOOL_WINDOW\020" +
-      "\001\022\r\n\tAGENT_TAB\020\002\"\200\001\n\022ConversationOrigin\022" +
-      "#\n\037CONVERSATION_ORIGIN_UNSPECIFIED\020\000\022\010\n\004" +
-      "CHAT\020\001\022\025\n\021NEW_PROJECT_AGENT\020\002\022\022\n\016IMPORT_" +
-      "PROJECT\020\003\022\020\n\014OTHER_ORIGIN\020\004\032\245\002\n\tAgentInf" +
-      "o\022L\n\nagent_type\030\001 \001(\01628.android_studio.G" +
-      "eminiTelemetryEvent.AgentInfo.AgentType\022" +
-      "\025\n\ragent_version\030\002 \001(\t\022\034\n\024acp_protocol_v" +
-      "ersion\030\003 \001(\005\"\224\001\n\tAgentType\022\032\n\026AGENT_TYPE" +
-      "_UNSPECIFIED\020\000\022\014\n\010BUILT_IN\020\001\022\017\n\013CLAUDE_C" +
-      "ODE\020\002\022\t\n\005CODEX\020\003\022\017\n\013ANTIGRAVITY\020\004\022\014\n\010OPE" +
-      "NCODE\020\005\022\013\n\007COPILOT\020\006\022\n\n\006JETSKI\020\010\022\t\n\005OTHE" +
-      "R\020\007\032\260\020\n\013ServerEvent\022T\n\rrequest_event\030\001 \001" +
-      "(\0132=.android_studio.GeminiTelemetryEvent" +
-      ".ServerEvent.RequestEvent\022V\n\016response_ev" +
-      "ent\030\002 \001(\0132>.android_studio.GeminiTelemet" +
-      "ryEvent.ServerEvent.ResponseEvent\032r\n\014Req" +
-      "uestEvent\022\035\n\025history_message_count\030\001 \001(\005" +
-      "\022\'\n\037system_instruction_length_chars\030\002 \001(" +
-      "\005\022\032\n\022request_size_bytes\030\003 \001(\003\032\376\r\n\rRespon" +
-      "seEvent\022\030\n\020http_status_code\030\001 \001(\005\022\022\n\nlat" +
-      "ency_ms\030\002 \001(\003\022\017\n\007ttfc_ms\030\003 \001(\003\022\033\n\023respon" +
-      "se_size_bytes\030\004 \001(\003\022\031\n\021input_token_count" +
-      "\030\005 \001(\005\022\032\n\022output_token_count\030\006 \001(\005\022\036\n\026ca" +
-      "che_read_token_count\030\007 \001(\005\022\033\n\017actual_mod" +
-      "el_id\030\010 \001(\tB\002\030\001\022b\n\rfinish_reason\030\t \001(\0162K" +
-      ".android_studio.GeminiTelemetryEvent.Ser" +
-      "verEvent.ResponseEvent.FinishReason\022]\n\006s" +
-      "tatus\030\n \001(\0162M.android_studio.GeminiTelem" +
-      "etryEvent.ServerEvent.ResponseEvent.Mode" +
-      "lApiStatus\022e\n\017response_chunks\030\013 \003(\0132L.an" +
-      "droid_studio.GeminiTelemetryEvent.Server" +
-      "Event.ResponseEvent.ResponseChunk\032u\n\rRes" +
-      "ponseChunk\022\024\n\014timestamp_ms\030\001 \001(\003\022\031\n\021text" +
-      "_length_chars\030\002 \001(\005\022\034\n\024thought_length_ch" +
-      "ars\030\003 \001(\005\022\025\n\rhas_signature\030\004 \001(\010\"\231\003\n\014Fin" +
-      "ishReason\022\035\n\031FINISH_REASON_UNSPECIFIED\020\000" +
-      "\022\010\n\004STOP\020\001\022\016\n\nMAX_TOKENS\020\002\022\n\n\006SAFETY\020\003\022\016" +
-      "\n\nRECITATION\020\004\022\035\n\031MISSING_THOUGHT_SIGNAT" +
-      "URE\020\005\022\014\n\010LANGUAGE\020\006\022\t\n\005OTHER\020\007\022\r\n\tBLOCKL" +
-      "IST\020\010\022\026\n\022PROHIBITED_CONTENT\020\t\022\010\n\004SPII\020\n\022" +
-      "\033\n\027MALFORMED_FUNCTION_CALL\020\013\022\020\n\014IMAGE_SA" +
-      "FETY\020\014\022\034\n\030IMAGE_PROHIBITED_CONTENT\020\r\022\017\n\013" +
-      "IMAGE_OTHER\020\016\022\014\n\010NO_IMAGE\020\017\022\024\n\020IMAGE_REC" +
-      "ITATION\020\020\022\030\n\024UNEXPECTED_TOOL_CALL\020\021\022\027\n\023T" +
-      "OO_MANY_TOOL_CALLS\020\022\022\026\n\022MALFORMED_RESPON" +
-      "SE\020\023\"\337\005\n\016ModelApiStatus\022 \n\034MODEL_API_STA" +
-      "TUS_UNSPECIFIED\020\000\022\027\n\023MODEL_API_STATUS_OK" +
-      "\020\001\022\036\n\032MODEL_API_STATUS_CANCELLED\020\002\022\034\n\030MO" +
-      "DEL_API_STATUS_UNKNOWN\020\003\022%\n!MODEL_API_ST" +
-      "ATUS_INVALID_ARGUMENT\020\004\022&\n\"MODEL_API_STA" +
-      "TUS_DEADLINE_EXCEEDED\020\005\022\036\n\032MODEL_API_STA" +
-      "TUS_NOT_FOUND\020\006\022#\n\037MODEL_API_STATUS_ALRE" +
-      "ADY_EXISTS\020\007\022&\n\"MODEL_API_STATUS_PERMISS" +
-      "ION_DENIED\020\010\022$\n MODEL_API_STATUS_UNAUTHE" +
-      "NTICATED\020\t\022\'\n#MODEL_API_STATUS_RESOURCE_" +
-      "EXHAUSTED\020\n\022+\n\'MODEL_API_STATUS_CLIENT_S" +
-      "IDE_RATE_LIMIT\020\013\022(\n$MODEL_API_STATUS_FAI" +
-      "LED_PRECONDITION\020\014\022\034\n\030MODEL_API_STATUS_A" +
-      "BORTED\020\r\022!\n\035MODEL_API_STATUS_OUT_OF_RANG" +
-      "E\020\016\022\"\n\036MODEL_API_STATUS_UNIMPLEMENTED\020\017\022" +
-      "\035\n\031MODEL_API_STATUS_INTERNAL\020\020\022 \n\034MODEL_" +
-      "API_STATUS_UNAVAILABLE\020\021\022\036\n\032MODEL_API_ST" +
-      "ATUS_DATA_LOSS\020\022\022,\n(MODEL_API_STATUS_MAL" +
-      "FORMED_FUNCTION_CALL\020\023\032\215\016\n\007UiEvent\022_\n\024ch" +
-      "anges_drawer_event\030\001 \001(\0132?.android_studi" +
-      "o.GeminiTelemetryEvent.UiEvent.ChangesDr" +
-      "awerEventH\000\022Y\n\021guided_mode_event\030\002 \001(\0132<" +
-      ".android_studio.GeminiTelemetryEvent.UiE" +
-      "vent.GuidedModeEventH\000\022[\n\022user_query_sta" +
-      "rted\030\003 \001(\0132=.android_studio.GeminiTeleme" +
-      "tryEvent.UiEvent.UserQueryStartedH\000\022]\n\023u" +
-      "ser_query_finished\030\004 \001(\0132>.android_studi" +
-      "o.GeminiTelemetryEvent.UiEvent.UserQuery" +
-      "FinishedH\000\022[\n\022model_picker_event\030\005 \001(\0132=" +
-      ".android_studio.GeminiTelemetryEvent.UiE" +
-      "vent.ModelPickerEventH\000\022l\n\033thinking_leve" +
-      "l_picker_event\030\006 \001(\0132E.android_studio.Ge" +
-      "miniTelemetryEvent.UiEvent.ThinkingLevel" +
-      "PickerEventH\000\032]\n\022ChangesDrawerEvent\022G\n\017c" +
-      "hange_resolved\030\001 \001(\0132..android_studio.Sm" +
-      "lChatBotEvent.ChangeResolved\032a\n\017GuidedMo" +
-      "deEvent\022N\n\023planning_mode_event\030\001 \001(\01321.a" +
-      "ndroid_studio.SmlChatBotEvent.PlanningMo" +
-      "deEvent\032\240\002\n\020UserQueryStarted\022\032\n\022from_sla" +
-      "sh_command\030\001 \001(\010\022d\n\017user_query_type\030\002 \001(" +
-      "\0162K.android_studio.GeminiTelemetryEvent." +
-      "UiEvent.UserQueryStarted.UserQueryType\022\025" +
-      "\n\ruser_query_id\030\003 \001(\t\"s\n\rUserQueryType\022\037" +
-      "\n\033USER_QUERY_TYPE_UNSPECIFIED\020\000\022\013\n\007DEFAU" +
-      "LT\020\001\022\t\n\005STEER\020\002\022\n\n\006QUEUED\020\003\022\r\n\tSUB_AGENT" +
-      "\020\004\022\016\n\nAUTO_RETRY\020\005\032\225\001\n\021UserQueryFinished" +
-      "\022\032\n\022from_slash_command\030\001 \001(\010\022\034\n\024exceptio" +
-      "n_class_name\030\002 \001(\t\022\022\n\nlatency_ms\030\003 \001(\003\022\025" +
-      "\n\ruser_query_id\030\004 \001(\t\022\033\n\023json_rpc_error_" +
-      "code\030\005 \001(\005\032\300\001\n\020ModelPickerEvent\022-\n\016selec" +
-      "ted_model\030\001 \001(\0162\025.android_studio.Model\022\"" +
-      "\n\032selected_model_provider_id\030\002 \001(\t\022Y\n\022mo" +
-      "del_profile_type\030\003 \001(\0162=.android_studio." +
-      "GeminiTelemetryEvent.UiEvent.ModelProfil" +
-      "eType\032\200\002\n\030ThinkingLevelPickerEvent\022\"\n\032se" +
-      "lected_thinking_level_id\030\001 \001(\t\022\022\n\nis_def" +
-      "ault\030\002 \001(\010\022-\n\016selected_model\030\003 \001(\0162\025.and" +
-      "roid_studio.Model\022\"\n\032selected_model_prov" +
-      "ider_id\030\004 \001(\t\022Y\n\022model_profile_type\030\005 \001(" +
-      "\0162=.android_studio.GeminiTelemetryEvent." +
-      "UiEvent.ModelProfileType\"s\n\020ModelProfile" +
-      "Type\022\036\n\032MODEL_PROFILE_TYPE_UNKNOWN\020\000\022\035\n\031" +
-      "MODEL_PROFILE_TYPE_DIRECT\020\001\022 \n\034MODEL_PRO" +
-      "FILE_TYPE_ACP_AGENT\020\002B\007\n\005event\032\214\010\n\027Permi" +
-      "ssionApprovalEvent\022d\n\017permission_mode\030\001 " +
-      "\001(\0162K.android_studio.GeminiTelemetryEven" +
-      "t.PermissionApprovalEvent.PermissionMode" +
-      "\022d\n\017decision_source\030\002 \001(\0162K.android_stud" +
-      "io.GeminiTelemetryEvent.PermissionApprov" +
-      "alEvent.DecisionSource\022f\n\020auditor_decisi" +
-      "on\030\003 \001(\0162L.android_studio.GeminiTelemetr" +
-      "yEvent.PermissionApprovalEvent.AuditorDe" +
-      "cision\022p\n\020decision_outcome\030\004 \001(\0162V.andro" +
-      "id_studio.GeminiTelemetryEvent.Permissio" +
-      "nApprovalEvent.PermissionDecisionOutcome" +
-      "\022d\n\017permission_type\030\005 \001(\0162K.android_stud" +
-      "io.GeminiTelemetryEvent.PermissionApprov" +
-      "alEvent.PermissionType\"W\n\016PermissionMode" +
-      "\022\037\n\033PERMISSION_MODE_UNSPECIFIED\020\000\022\n\n\006STR" +
-      "ICT\020\001\022\016\n\nSUPERVISED\020\002\022\010\n\004YOLO\020\003\"v\n\016Decis" +
-      "ionSource\022\037\n\033DECISION_SOURCE_UNSPECIFIED" +
-      "\020\000\022\016\n\nFAST_TRACK\020\001\022\021\n\rSESSION_CACHE\020\002\022\017\n" +
-      "\013LLM_AUDITOR\020\003\022\017\n\013USER_MANUAL\020\004\"I\n\017Audit" +
-      "orDecision\022 \n\034AUDITOR_DECISION_UNSPECIFI" +
-      "ED\020\000\022\010\n\004SAFE\020\001\022\n\n\006REVIEW\020\002\"b\n\031Permission",
-      "DecisionOutcome\022+\n\'PERMISSION_DECISION_O" +
-      "UTCOME_UNSPECIFIED\020\000\022\014\n\010APPROVED\020\001\022\n\n\006DE" +
-      "NIED\020\002\"e\n\016PermissionType\022\037\n\033PERMISSION_T" +
-      "YPE_UNSPECIFIED\020\000\022\013\n\007EXECUTE\020\001\022\010\n\004FILE\020\002" +
-      "\022\007\n\003URL\020\003\022\007\n\003MCP\020\004\022\t\n\005OTHER\020\005\032\264*\n\nAgentE" +
-      "vent\022^\n\023tool_execution_span\030\001 \001(\0132A.andr" +
-      "oid_studio.GeminiTelemetryEvent.AgentEve" +
-      "nt.ToolExecutionSpan\032\305)\n\021ToolExecutionSp" +
-      "an\022\021\n\ttool_name\030\001 \001(\t\022\024\n\014tool_call_id\030\002 " +
-      "\001(\t\022\032\n\022start_timestamp_ms\030\003 \001(\003\022\021\n\tactiv" +
-      "e_ms\030\004 \001(\003\022\020\n\010total_ms\030\005 \001(\003\022k\n\020executio" +
-      "n_status\030\006 \001(\0162Q.android_studio.GeminiTe" +
-      "lemetryEvent.AgentEvent.ToolExecutionSpa" +
-      "n.ExecutionStatus\022i\n\017response_status\030\007 \001" +
-      "(\0162P.android_studio.GeminiTelemetryEvent" +
-      ".AgentEvent.ToolExecutionSpan.ResponseSt" +
-      "atus\022\210\001\n\037find_declaration_tool_call_data" +
-      "\030\010 \001(\0132].android_studio.GeminiTelemetryE" +
-      "vent.AgentEvent.ToolExecutionSpan.FindDe" +
-      "clarationToolCallDataH\000\022|\n\031find_files_to" +
-      "ol_call_data\030\t \001(\0132W.android_studio.Gemi" +
-      "niTelemetryEvent.AgentEvent.ToolExecutio" +
-      "nSpan.FindFilesToolCallDataH\000\022~\n\032find_us" +
-      "ages_tool_call_data\030\n \001(\0132X.android_stud" +
-      "io.GeminiTelemetryEvent.AgentEvent.ToolE" +
-      "xecutionSpan.FindUsagesToolCallDataH\000\022q\n" +
-      "\023grep_tool_call_data\030\013 \001(\0132R.android_stu" +
-      "dio.GeminiTelemetryEvent.AgentEvent.Tool" +
-      "ExecutionSpan.GrepToolCallDataH\000\022o\n\022rag_" +
-      "tool_call_data\030\014 \001(\0132Q.android_studio.Ge" +
-      "miniTelemetryEvent.AgentEvent.ToolExecut" +
-      "ionSpan.RagToolCallDataH\000\022z\n\030read_file_t" +
-      "ool_call_data\030\r \001(\0132V.android_studio.Gem" +
-      "iniTelemetryEvent.AgentEvent.ToolExecuti" +
-      "onSpan.ReadFileToolCallDataH\000\022z\n\030set_pla" +
-      "n_state_call_data\030\016 \001(\0132V.android_studio" +
+      "tSession\022T\n\016closed_session\030\003 \001(\0132<.andro" +
+      "id_studio.SmlChatBotEvent.RecentChatsEve" +
+      "nt.ChatSession\032\240\001\n\nDeleteChat\022;\n\tchat_mo" +
+      "de\030\001 \001(\0162(.android_studio.SmlChatBotEven" +
+      "t.ChatMode\022U\n\017deleted_session\030\002 \001(\0132<.an" +
+      "droid_studio.SmlChatBotEvent.RecentChats" +
+      "Event.ChatSession\032\234\001\n\007NewChat\022;\n\tchat_mo" +
+      "de\030\001 \001(\0162(.android_studio.SmlChatBotEven" +
+      "t.ChatMode\022T\n\016closed_session\030\002 \001(\0132<.and" +
+      "roid_studio.SmlChatBotEvent.RecentChatsE" +
+      "vent.ChatSessionB\010\n\006action\032\344\001\n\031Conversat" +
+      "ionActionInvoked\0229\n\010metadata\030\001 \001(\0132#.and" +
+      "roid_studio.SmlResponseMetadataB\002(\001\022O\n\023c" +
+      "onversation_action\030\002 \001(\01622.android_studi" +
+      "o.SmlChatBotEvent.ConversationAction\022;\n\t" +
+      "chat_mode\030\003 \001(\0162(.android_studio.SmlChat" +
+      "BotEvent.ChatMode\032\373\005\n\021PlanningModeEvent\022" +
+      "\022\n\nsession_id\030\001 \001(\t\022U\n\014plan_created\030\002 \001(" +
+      "\0132=.android_studio.SmlChatBotEvent.Plann" +
+      "ingModeEvent.PlanCreatedH\000\022W\n\rplan_appro" +
+      "ved\030\003 \001(\0132>.android_studio.SmlChatBotEve" +
+      "nt.PlanningModeEvent.PlanApprovedH\000\022W\n\rc" +
+      "omments_sent\030\004 \001(\0132>.android_studio.SmlC" +
+      "hatBotEvent.PlanningModeEvent.CommentsSe" +
+      "ntH\000\022[\n\017artifact_edited\030\005 \001(\0132@.android_" +
+      "studio.SmlChatBotEvent.PlanningModeEvent" +
+      ".ArtifactEditedH\000\032\r\n\013PlanCreated\032\016\n\014Plan" +
+      "Approved\032&\n\014CommentsSent\022\026\n\016comments_cou" +
+      "nt\030\001 \001(\005\032\233\002\n\016ArtifactEdited\022\025\n\rartifact_" +
+      "name\030\001 \001(\t\022d\n\rartifact_type\030\002 \001(\0162M.andr" +
+      "oid_studio.SmlChatBotEvent.PlanningModeE" +
+      "vent.ArtifactEdited.ArtifactType\"\213\001\n\014Art" +
+      "ifactType\022\035\n\031ARTIFACT_TYPE_UNSPECIFIED\020\000" +
+      "\022%\n!ARTIFACT_TYPE_IMPLEMENTATION_PLAN\020\001\022" +
+      "\026\n\022ARTIFACT_TYPE_TASK\020\002\022\035\n\031ARTIFACT_TYPE" +
+      "_WALKTHROUGH\020\003B\007\n\005event\032\376\002\n\023TimelineBann" +
+      "erEvent\0229\n\010metadata\030\001 \001(\0132#.android_stud" +
+      "io.SmlResponseMetadataB\002(\001\022S\n\013banner_typ" +
+      "e\030\002 \001(\0162>.android_studio.SmlChatBotEvent" +
+      ".TimelineBannerEvent.BannerType\022Q\n\nevent" +
+      "_type\030\003 \001(\0162=.android_studio.SmlChatBotE" +
+      "vent.TimelineBannerEvent.EventType\"J\n\nBa" +
+      "nnerType\022\027\n\023BANNER_TYPE_UNKNOWN\020\000\022#\n\037RES" +
+      "OURCE_EXHAUSTED_ERROR_BANNER\020\001\"8\n\tEventT" +
+      "ype\022\021\n\rUNKNOWN_EVENT\020\000\022\t\n\005SHOWN\020\001\022\r\n\tDIS" +
+      "MISSED\020\002\"m\n\010ChatMode\022\016\n\nOTHER_MODE\020\000\022\010\n\004" +
+      "CHAT\020\001\022\016\n\nAGENT_MODE\020\002\022\031\n\025VERSION_UPGRAD" +
+      "E_AGENT\020\003\022\016\n\nQUICK_EDIT\020\004\022\014\n\010PLANNING\020\005\"" +
+      "\376\001\n\nEntryPoint\022\013\n\007UNKNOWN\020\000\022\014\n\010DOCUMENT\020" +
+      "\001\022\013\n\007COMMENT\020\002\022\014\n\010SIMPLIFY\020\003\022\013\n\007EXPLAIN\020" +
+      "\004\022\020\n\014OTHER_EDITOR\020\005\022\r\n\tIDE_ERROR\020\006\022\010\n\004SY" +
+      "NC\020\007\022\t\n\005BUILD\020\010\022\017\n\013CRASHLYTICS\020\t\022\017\n\013PLAY" +
+      "_VITALS\020\n\022\n\n\006LOGCAT\020\013\022\024\n\020REFACTORING_MEN" +
+      "U\020\014\022\034\n\030UPDATE_DEPENDENCY_ACTION\020\r\022\025\n\021QUI" +
+      "CK_EDIT_ACTION\020\016\"\222\002\n\006Action\022\013\n\007INVALID\020\000" +
+      "\022\022\n\016MOVE_TO_EDITOR\020\001\022\021\n\rMOVE_TO_CARET\020\002\022" +
+      "\024\n\020MOVE_TO_NEW_FILE\020\003\022\022\n\016ADD_DEPENDENCY\020" +
+      "\004\022\020\n\014BROWSE_TOPIC\020\005\022\031\n\025EXPLORE_IN_PLAYGR" +
+      "OUND\020\006\022\022\n\016MERGE_MANIFEST\020\007\022\024\n\020MERGE_SUGG" +
+      "ESTION\020\t\022\024\n\020INSERT_RESOURCES\020\n\022\033\n\027INSERT" +
+      "_NAME_SUGGESTIONS\020\013\022\017\n\013COPY_BUTTON\020\014\022\017\n\013" +
+      "COPY_MANUAL\020\r\"\224\003\n\007Command\022\r\n\tCMD_OTHER\020\000" +
+      "\022\r\n\tCMD_ABOUT\020\001\022\014\n\010CMD_HELP\020\002\022\r\n\tCMD_CLE" +
+      "AR\020\003\022\017\n\013CMD_HISTORY\020\004\022\r\n\tCMD_CLOSE\020\005\022\022\n\016" +
+      "CMD_SCREENSHOT\020\006\022\014\n\010CMD_SAVE\020\007\022\n\n\006CMD_ME" +
+      "\020\010\022\014\n\010CMD_EDIT\020\t\022\014\n\010CMD_UNDO\020\n\022\014\n\010CMD_RE" +
+      "DO\020\013\022\016\n\nCMD_FORMAT\020\014\022\016\n\nCMD_RENAME\020\r\022\r\n\t" +
+      "CMD_BUILD\020\016\022\013\n\007CMD_RUN\020\017\022\r\n\tCMD_DEBUG\020\020\022" +
+      "\017\n\013CMD_PROFILE\020\021\022\014\n\010CMD_TEST\020\022\022\014\n\010CMD_ST" +
+      "OP\020\023\022\014\n\010CMD_SYNC\020\024\022\020\n\014CMD_TERMINAL\020\025\022\r\n\t" +
+      "CMD_SPLIT\020\026\022\017\n\013CMD_UNSPLIT\020\027\022\014\n\010CMD_OPEN" +
+      "\020\030\022\020\n\014CMD_GOTOTEST\020\031\"(\n\nCodeDomain\022\r\n\tUN" +
+      "DEFINED\020\000\022\013\n\007COMPOSE\020\001\"B\n\021HallucinationT" +
+      "ype\022\t\n\005OTHER\020\000\022\013\n\007BAD_API\020\001\022\025\n\021COMPOSE_S" +
+      "EMANTICS\020\002\"\335\001\n\021QueryBoxEventType\022\023\n\017QUER" +
+      "Y_BOX_OTHER\020\000\022\026\n\022COMPLETION_STARTED\020\001\022\027\n" +
+      "\023COMPLETION_ACCEPTED\020\002\022\030\n\024COMPLETION_DIS" +
+      "MISSED\020\003\022 \n\034QUERY_WITH_CONTEXT_SUBMITTED" +
+      "\020\004\022\025\n\021REFERENCE_DELETED\020\005\022\034\n\030IMAGE_ATTAC" +
+      "HMENT_CLICKED\020\006\022\021\n\rQUERY_STOPPED\020\007\"n\n\026Co" +
+      "ntextDrawerEventType\022\030\n\024CONTEXT_DRAWER_O" +
+      "THER\020\000\022\031\n\025CONTEXT_DRAWER_OPENED\020\001\022\037\n\033CON" +
+      "TEXT_DRAWER_ITEM_REMOVED\020\002\"\231\001\n\016ToolCallS" +
+      "tatus\022\020\n\014OTHER_STATUS\020\000\022\021\n\rAUTO_ACCEPTED" +
+      "\020\001\022\014\n\010PROPOSED\020\002\022\025\n\021ACCEPTED_MANUALLY\020\003\022" +
+      "\014\n\010REJECTED\020\004\022\014\n\010REVERTED\020\005\022\020\n\014ERROR_SEV" +
+      "ERE\020\006\022\017\n\013ERROR_MINOR\020\007\"\254\006\n\026ToolCallRespo" +
+      "nseStatus\022\033\n\027UNKNOWN_RESPONSE_STATUS\020\000\022\006" +
+      "\n\002OK\020\001\022\022\n\016ERROR_OCCURRED\020\002\022\026\n\022ERR_FILE_N" +
+      "OT_FOUND\020\003\022\031\n\025ERR_FILE_INACCESSIBLE\020\004\022\033\n" +
+      "\027ERR_FILE_NOT_IN_PROJECT\020\005\022\"\n\036ERR_FILE_B" +
+      "LOCKED_BY_AI_EXCLUDE\020\006\022\024\n\020ERR_IO_EXECPTI" +
+      "ON\020\007\0224\n0ERR_REPLACE_TEXT_NO_OCCURRENCES_" +
+      "FOUND_TO_REPLACE\020\010\0220\n,ERR_WRITE_FILE_NEW" +
+      "_TEXT_IDENTICAL_TO_CURRENT\020\t\022\036\n\032ERR_USER" +
+      "_REJECTED_PROPOSAL\020\n\022\037\n\033BUILD_FINISHED_S" +
+      "UCCESSFULLY\020\013\022\036\n\032BUILD_FINISHED_WITH_ERR" +
+      "ORS\020\014\022\020\n\014BUILD_FAILED\020\r\022\025\n\021BUILD_INTERRU" +
+      "PTED\020\016\022\031\n\025GRADLE_ERR_NO_MODULES\020\017\022\032\n\026GRA" +
+      "DLE_ERR_NOT_ANDROID\020\020\022\037\n\033GRADLE_ERR_MODU" +
+      "LE_NOT_FOUND\020\021\022!\n\035GRADLE_ERR_ARTIFACT_NO" +
+      "T_FOUND\020\022\022 \n\034GRADLE_ERR_VARIANT_NOT_FOUN" +
+      "D\020\023\022\035\n\031GRADLE_ERR_WRONG_ARTIFACT\020\024\022\033\n\027GR" +
+      "ADLE_ERR_MISSING_DATA\020\025\022\030\n\024BUILD_TASK_NO" +
+      "T_FOUND\020\026\022\024\n\020SUB_AGENT_RESULT\020\027\022$\n SUB_A" +
+      "GENT_ENDED_WITHOUT_RESPONSE\020\030\022\031\n\025ERR_INV" +
+      "ALID_ARGUMENTS\020\031\022\023\n\017ERR_INVALID_URL\020\032\"N\n" +
+      "\022ConversationAction\022\022\n\016UNKNOWN_ACTION\020\000\022" +
+      "\n\n\006DELETE\020\001\022\010\n\004EDIT\020\002\022\016\n\nREGENERATE\020\003B\t\n" +
+      "\007content\"\334\\\n\024GeminiTelemetryEvent\022D\n\010env" +
+      "elope\030\001 \001(\01322.android_studio.GeminiTelem" +
+      "etryEvent.EventEnvelope\022H\n\014server_event\030" +
+      "\002 \001(\01320.android_studio.GeminiTelemetryEv" +
+      "ent.ServerEventH\000\022@\n\010ui_event\030\003 \001(\0132,.an" +
+      "droid_studio.GeminiTelemetryEvent.UiEven" +
+      "tH\000\022F\n\013agent_event\030\004 \001(\0132/.android_studi" +
+      "o.GeminiTelemetryEvent.AgentEventH\000\022a\n\031p" +
+      "ermission_approval_event\030\005 \001(\0132<.android" +
+      "_studio.GeminiTelemetryEvent.PermissionA" +
+      "pprovalEventH\000\032\213\006\n\rEventEnvelope\022\025\n\rtraj" +
+      "ectory_id\030\001 \001(\t\022\034\n\024parent_trajectory_id\030" +
+      "\002 \001(\t\022\032\n\022root_trajectory_id\030\003 \001(\t\022\026\n\016is_" +
+      "chat_thread\030\004 \001(\010\022\022\n\nrequest_id\030\005 \001(\t\022\027\n" +
+      "\017server_trace_id\030\006 \001(\t\022\031\n\021model_provider" +
+      "_id\030\007 \001(\t\022\024\n\010model_id\030\010 \001(\tB\002\030\001\022\030\n\020is_de" +
+      "fault_model\030\t \001(\010\022\025\n\ruser_query_id\030\n \001(\t" +
+      "\022B\n\nagent_info\030\013 \001(\0132..android_studio.Ge" +
+      "miniTelemetryEvent.AgentInfo\022$\n\005model\030\014 " +
+      "\001(\0162\025.android_studio.Model\022\\\n\020activity_s" +
+      "urface\030\r \001(\0162B.android_studio.GeminiTele" +
+      "metryEvent.EventEnvelope.ActivitySurface" +
+      "\022b\n\023conversation_origin\030\016 \001(\0162E.android_" +
+      "studio.GeminiTelemetryEvent.EventEnvelop" +
+      "e.ConversationOrigin\"S\n\017ActivitySurface\022" +
+      " \n\034ACTIVITY_SURFACE_UNSPECIFIED\020\000\022\017\n\013TOO" +
+      "L_WINDOW\020\001\022\r\n\tAGENT_TAB\020\002\"\200\001\n\022Conversati" +
+      "onOrigin\022#\n\037CONVERSATION_ORIGIN_UNSPECIF" +
+      "IED\020\000\022\010\n\004CHAT\020\001\022\025\n\021NEW_PROJECT_AGENT\020\002\022\022" +
+      "\n\016IMPORT_PROJECT\020\003\022\020\n\014OTHER_ORIGIN\020\004\032\245\002\n" +
+      "\tAgentInfo\022L\n\nagent_type\030\001 \001(\01628.android" +
+      "_studio.GeminiTelemetryEvent.AgentInfo.A" +
+      "gentType\022\025\n\ragent_version\030\002 \001(\t\022\034\n\024acp_p" +
+      "rotocol_version\030\003 \001(\005\"\224\001\n\tAgentType\022\032\n\026A" +
+      "GENT_TYPE_UNSPECIFIED\020\000\022\014\n\010BUILT_IN\020\001\022\017\n" +
+      "\013CLAUDE_CODE\020\002\022\t\n\005CODEX\020\003\022\017\n\013ANTIGRAVITY" +
+      "\020\004\022\014\n\010OPENCODE\020\005\022\013\n\007COPILOT\020\006\022\n\n\006JETSKI\020" +
+      "\010\022\t\n\005OTHER\020\007\032\260\020\n\013ServerEvent\022T\n\rrequest_" +
+      "event\030\001 \001(\0132=.android_studio.GeminiTelem" +
+      "etryEvent.ServerEvent.RequestEvent\022V\n\016re" +
+      "sponse_event\030\002 \001(\0132>.android_studio.Gemi" +
+      "niTelemetryEvent.ServerEvent.ResponseEve" +
+      "nt\032r\n\014RequestEvent\022\035\n\025history_message_co" +
+      "unt\030\001 \001(\005\022\'\n\037system_instruction_length_c" +
+      "hars\030\002 \001(\005\022\032\n\022request_size_bytes\030\003 \001(\003\032\376" +
+      "\r\n\rResponseEvent\022\030\n\020http_status_code\030\001 \001" +
+      "(\005\022\022\n\nlatency_ms\030\002 \001(\003\022\017\n\007ttfc_ms\030\003 \001(\003\022" +
+      "\033\n\023response_size_bytes\030\004 \001(\003\022\031\n\021input_to" +
+      "ken_count\030\005 \001(\005\022\032\n\022output_token_count\030\006 " +
+      "\001(\005\022\036\n\026cache_read_token_count\030\007 \001(\005\022\033\n\017a" +
+      "ctual_model_id\030\010 \001(\tB\002\030\001\022b\n\rfinish_reaso" +
+      "n\030\t \001(\0162K.android_studio.GeminiTelemetry" +
+      "Event.ServerEvent.ResponseEvent.FinishRe" +
+      "ason\022]\n\006status\030\n \001(\0162M.android_studio.Ge" +
+      "miniTelemetryEvent.ServerEvent.ResponseE" +
+      "vent.ModelApiStatus\022e\n\017response_chunks\030\013" +
+      " \003(\0132L.android_studio.GeminiTelemetryEve" +
+      "nt.ServerEvent.ResponseEvent.ResponseChu" +
+      "nk\032u\n\rResponseChunk\022\024\n\014timestamp_ms\030\001 \001(" +
+      "\003\022\031\n\021text_length_chars\030\002 \001(\005\022\034\n\024thought_" +
+      "length_chars\030\003 \001(\005\022\025\n\rhas_signature\030\004 \001(" +
+      "\010\"\231\003\n\014FinishReason\022\035\n\031FINISH_REASON_UNSP" +
+      "ECIFIED\020\000\022\010\n\004STOP\020\001\022\016\n\nMAX_TOKENS\020\002\022\n\n\006S" +
+      "AFETY\020\003\022\016\n\nRECITATION\020\004\022\035\n\031MISSING_THOUG" +
+      "HT_SIGNATURE\020\005\022\014\n\010LANGUAGE\020\006\022\t\n\005OTHER\020\007\022" +
+      "\r\n\tBLOCKLIST\020\010\022\026\n\022PROHIBITED_CONTENT\020\t\022\010" +
+      "\n\004SPII\020\n\022\033\n\027MALFORMED_FUNCTION_CALL\020\013\022\020\n" +
+      "\014IMAGE_SAFETY\020\014\022\034\n\030IMAGE_PROHIBITED_CONT" +
+      "ENT\020\r\022\017\n\013IMAGE_OTHER\020\016\022\014\n\010NO_IMAGE\020\017\022\024\n\020" +
+      "IMAGE_RECITATION\020\020\022\030\n\024UNEXPECTED_TOOL_CA" +
+      "LL\020\021\022\027\n\023TOO_MANY_TOOL_CALLS\020\022\022\026\n\022MALFORM" +
+      "ED_RESPONSE\020\023\"\337\005\n\016ModelApiStatus\022 \n\034MODE" +
+      "L_API_STATUS_UNSPECIFIED\020\000\022\027\n\023MODEL_API_" +
+      "STATUS_OK\020\001\022\036\n\032MODEL_API_STATUS_CANCELLE" +
+      "D\020\002\022\034\n\030MODEL_API_STATUS_UNKNOWN\020\003\022%\n!MOD" +
+      "EL_API_STATUS_INVALID_ARGUMENT\020\004\022&\n\"MODE" +
+      "L_API_STATUS_DEADLINE_EXCEEDED\020\005\022\036\n\032MODE" +
+      "L_API_STATUS_NOT_FOUND\020\006\022#\n\037MODEL_API_ST" +
+      "ATUS_ALREADY_EXISTS\020\007\022&\n\"MODEL_API_STATU" +
+      "S_PERMISSION_DENIED\020\010\022$\n MODEL_API_STATU" +
+      "S_UNAUTHENTICATED\020\t\022\'\n#MODEL_API_STATUS_" +
+      "RESOURCE_EXHAUSTED\020\n\022+\n\'MODEL_API_STATUS" +
+      "_CLIENT_SIDE_RATE_LIMIT\020\013\022(\n$MODEL_API_S" +
+      "TATUS_FAILED_PRECONDITION\020\014\022\034\n\030MODEL_API" +
+      "_STATUS_ABORTED\020\r\022!\n\035MODEL_API_STATUS_OU" +
+      "T_OF_RANGE\020\016\022\"\n\036MODEL_API_STATUS_UNIMPLE" +
+      "MENTED\020\017\022\035\n\031MODEL_API_STATUS_INTERNAL\020\020\022" +
+      " \n\034MODEL_API_STATUS_UNAVAILABLE\020\021\022\036\n\032MOD" +
+      "EL_API_STATUS_DATA_LOSS\020\022\022,\n(MODEL_API_S" +
+      "TATUS_MALFORMED_FUNCTION_CALL\020\023\032\215\016\n\007UiEv" +
+      "ent\022_\n\024changes_drawer_event\030\001 \001(\0132?.andr" +
+      "oid_studio.GeminiTelemetryEvent.UiEvent." +
+      "ChangesDrawerEventH\000\022Y\n\021guided_mode_even" +
+      "t\030\002 \001(\0132<.android_studio.GeminiTelemetry" +
+      "Event.UiEvent.GuidedModeEventH\000\022[\n\022user_" +
+      "query_started\030\003 \001(\0132=.android_studio.Gem" +
+      "iniTelemetryEvent.UiEvent.UserQueryStart" +
+      "edH\000\022]\n\023user_query_finished\030\004 \001(\0132>.andr" +
+      "oid_studio.GeminiTelemetryEvent.UiEvent." +
+      "UserQueryFinishedH\000\022[\n\022model_picker_even" +
+      "t\030\005 \001(\0132=.android_studio.GeminiTelemetry" +
+      "Event.UiEvent.ModelPickerEventH\000\022l\n\033thin" +
+      "king_level_picker_event\030\006 \001(\0132E.android_" +
+      "studio.GeminiTelemetryEvent.UiEvent.Thin" +
+      "kingLevelPickerEventH\000\032]\n\022ChangesDrawerE" +
+      "vent\022G\n\017change_resolved\030\001 \001(\0132..android_" +
+      "studio.SmlChatBotEvent.ChangeResolved\032a\n" +
+      "\017GuidedModeEvent\022N\n\023planning_mode_event\030" +
+      "\001 \001(\01321.android_studio.SmlChatBotEvent.P" +
+      "lanningModeEvent\032\240\002\n\020UserQueryStarted\022\032\n" +
+      "\022from_slash_command\030\001 \001(\010\022d\n\017user_query_" +
+      "type\030\002 \001(\0162K.android_studio.GeminiTeleme" +
+      "tryEvent.UiEvent.UserQueryStarted.UserQu" +
+      "eryType\022\025\n\ruser_query_id\030\003 \001(\t\"s\n\rUserQu" +
+      "eryType\022\037\n\033USER_QUERY_TYPE_UNSPECIFIED\020\000" +
+      "\022\013\n\007DEFAULT\020\001\022\t\n\005STEER\020\002\022\n\n\006QUEUED\020\003\022\r\n\t" +
+      "SUB_AGENT\020\004\022\016\n\nAUTO_RETRY\020\005\032\225\001\n\021UserQuer" +
+      "yFinished\022\032\n\022from_slash_command\030\001 \001(\010\022\034\n" +
+      "\024exception_class_name\030\002 \001(\t\022\022\n\nlatency_m" +
+      "s\030\003 \001(\003\022\025\n\ruser_query_id\030\004 \001(\t\022\033\n\023json_r" +
+      "pc_error_code\030\005 \001(\005\032\300\001\n\020ModelPickerEvent" +
+      "\022-\n\016selected_model\030\001 \001(\0162\025.android_studi" +
+      "o.Model\022\"\n\032selected_model_provider_id\030\002 " +
+      "\001(\t\022Y\n\022model_profile_type\030\003 \001(\0162=.androi" +
+      "d_studio.GeminiTelemetryEvent.UiEvent.Mo" +
+      "delProfileType\032\200\002\n\030ThinkingLevelPickerEv" +
+      "ent\022\"\n\032selected_thinking_level_id\030\001 \001(\t\022" +
+      "\022\n\nis_default\030\002 \001(\010\022-\n\016selected_model\030\003 " +
+      "\001(\0162\025.android_studio.Model\022\"\n\032selected_m" +
+      "odel_provider_id\030\004 \001(\t\022Y\n\022model_profile_" +
+      "type\030\005 \001(\0162=.android_studio.GeminiTeleme" +
+      "tryEvent.UiEvent.ModelProfileType\"s\n\020Mod" +
+      "elProfileType\022\036\n\032MODEL_PROFILE_TYPE_UNKN" +
+      "OWN\020\000\022\035\n\031MODEL_PROFILE_TYPE_DIRECT\020\001\022 \n\034",
+      "MODEL_PROFILE_TYPE_ACP_AGENT\020\002B\007\n\005event\032" +
+      "\214\010\n\027PermissionApprovalEvent\022d\n\017permissio" +
+      "n_mode\030\001 \001(\0162K.android_studio.GeminiTele" +
+      "metryEvent.PermissionApprovalEvent.Permi" +
+      "ssionMode\022d\n\017decision_source\030\002 \001(\0162K.and" +
+      "roid_studio.GeminiTelemetryEvent.Permiss" +
+      "ionApprovalEvent.DecisionSource\022f\n\020audit" +
+      "or_decision\030\003 \001(\0162L.android_studio.Gemin" +
+      "iTelemetryEvent.PermissionApprovalEvent." +
+      "AuditorDecision\022p\n\020decision_outcome\030\004 \001(" +
+      "\0162V.android_studio.GeminiTelemetryEvent." +
+      "PermissionApprovalEvent.PermissionDecisi" +
+      "onOutcome\022d\n\017permission_type\030\005 \001(\0162K.and" +
+      "roid_studio.GeminiTelemetryEvent.Permiss" +
+      "ionApprovalEvent.PermissionType\"W\n\016Permi" +
+      "ssionMode\022\037\n\033PERMISSION_MODE_UNSPECIFIED" +
+      "\020\000\022\n\n\006STRICT\020\001\022\016\n\nSUPERVISED\020\002\022\010\n\004YOLO\020\003" +
+      "\"v\n\016DecisionSource\022\037\n\033DECISION_SOURCE_UN" +
+      "SPECIFIED\020\000\022\016\n\nFAST_TRACK\020\001\022\021\n\rSESSION_C" +
+      "ACHE\020\002\022\017\n\013LLM_AUDITOR\020\003\022\017\n\013USER_MANUAL\020\004" +
+      "\"I\n\017AuditorDecision\022 \n\034AUDITOR_DECISION_" +
+      "UNSPECIFIED\020\000\022\010\n\004SAFE\020\001\022\n\n\006REVIEW\020\002\"b\n\031P" +
+      "ermissionDecisionOutcome\022+\n\'PERMISSION_D" +
+      "ECISION_OUTCOME_UNSPECIFIED\020\000\022\014\n\010APPROVE" +
+      "D\020\001\022\n\n\006DENIED\020\002\"e\n\016PermissionType\022\037\n\033PER" +
+      "MISSION_TYPE_UNSPECIFIED\020\000\022\013\n\007EXECUTE\020\001\022" +
+      "\010\n\004FILE\020\002\022\007\n\003URL\020\003\022\007\n\003MCP\020\004\022\t\n\005OTHER\020\005\032\264" +
+      "*\n\nAgentEvent\022^\n\023tool_execution_span\030\001 \001" +
+      "(\0132A.android_studio.GeminiTelemetryEvent" +
+      ".AgentEvent.ToolExecutionSpan\032\305)\n\021ToolEx" +
+      "ecutionSpan\022\021\n\ttool_name\030\001 \001(\t\022\024\n\014tool_c" +
+      "all_id\030\002 \001(\t\022\032\n\022start_timestamp_ms\030\003 \001(\003" +
+      "\022\021\n\tactive_ms\030\004 \001(\003\022\020\n\010total_ms\030\005 \001(\003\022k\n" +
+      "\020execution_status\030\006 \001(\0162Q.android_studio" +
       ".GeminiTelemetryEvent.AgentEvent.ToolExe" +
-      "cutionSpan.SetPlanStateCallDataH\000\022\211\001\n ru" +
-      "n_shell_command_tool_call_data\030\017 \001(\0132].a" +
-      "ndroid_studio.GeminiTelemetryEvent.Agent" +
-      "Event.ToolExecutionSpan.RunShellCommandT" +
-      "oolCallDataH\000\022m\n\021kb_tool_call_data\030\020 \001(\013" +
-      "2P.android_studio.GeminiTelemetryEvent.A" +
-      "gentEvent.ToolExecutionSpan.KbToolCallDa" +
-      "taH\000\032\243\001\n\017SearchArguments\022\023\n\013lines_after\030" +
-      "\001 \001(\005\022\024\n\014lines_before\030\002 \001(\005\022\025\n\rlines_con" +
-      "text\030\003 \001(\005\022\016\n\006filter\030\004 \001(\t\022\014\n\004type\030\005 \001(\t" +
-      "\022\027\n\017include_pattern\030\006 \001(\t\022\027\n\017exclude_pat" +
-      "tern\030\007 \001(\t\032D\n\016SearchResponse\022\027\n\017response" +
-      "_length\030\001 \001(\005\022\031\n\021raw_result_length\030\002 \001(\005" +
-      "\032\227\002\n\033FindDeclarationToolCallData\022\021\n\texce" +
-      "ption\030\001 \001(\t\022\024\n\014result_count\030\002 \001(\005\022k\n\020sea" +
-      "rch_arguments\030\003 \001(\0132Q.android_studio.Gem" +
-      "iniTelemetryEvent.AgentEvent.ToolExecuti" +
-      "onSpan.SearchArguments\022b\n\010response\030\004 \001(\013" +
-      "2P.android_studio.GeminiTelemetryEvent.A" +
-      "gentEvent.ToolExecutionSpan.SearchRespon" +
-      "se\032\377\001\n\025FindFilesToolCallData\022\021\n\texceptio" +
-      "n\030\001 \001(\t\022\035\n\025combined_result_count\030\002 \001(\005\022\031" +
-      "\n\021bm25_search_count\030\003 \001(\005\022\031\n\021found_files" +
-      "_count\030\004 \001(\005\022\032\n\022total_indexed_docs\030\005 \001(\005" +
-      "\022b\n\010response\030\006 \001(\0132P.android_studio.Gemi" +
-      "niTelemetryEvent.AgentEvent.ToolExecutio" +
-      "nSpan.SearchResponse\032\222\002\n\026FindUsagesToolC" +
-      "allData\022\021\n\texception\030\001 \001(\t\022\024\n\014result_cou" +
-      "nt\030\002 \001(\005\022k\n\020search_arguments\030\003 \001(\0132Q.and" +
+      "cutionSpan.ExecutionStatus\022i\n\017response_s" +
+      "tatus\030\007 \001(\0162P.android_studio.GeminiTelem" +
+      "etryEvent.AgentEvent.ToolExecutionSpan.R" +
+      "esponseStatus\022\210\001\n\037find_declaration_tool_" +
+      "call_data\030\010 \001(\0132].android_studio.GeminiT" +
+      "elemetryEvent.AgentEvent.ToolExecutionSp" +
+      "an.FindDeclarationToolCallDataH\000\022|\n\031find" +
+      "_files_tool_call_data\030\t \001(\0132W.android_st" +
+      "udio.GeminiTelemetryEvent.AgentEvent.Too" +
+      "lExecutionSpan.FindFilesToolCallDataH\000\022~" +
+      "\n\032find_usages_tool_call_data\030\n \001(\0132X.and" +
       "roid_studio.GeminiTelemetryEvent.AgentEv" +
-      "ent.ToolExecutionSpan.SearchArguments\022b\n" +
-      "\010response\030\004 \001(\0132P.android_studio.GeminiT" +
-      "elemetryEvent.AgentEvent.ToolExecutionSp" +
-      "an.SearchResponse\032\340\002\n\020GrepToolCallData\022\024" +
-      "\n\014result_count\030\001 \001(\005\022\023\n\013regex_query\030\002 \001(" +
-      "\010\022\031\n\021bm25_result_count\030\003 \001(\005\022\031\n\021grep_res" +
-      "ult_count\030\004 \001(\005\022\032\n\022total_indexed_docs\030\005 " +
-      "\001(\005\022k\n\020search_arguments\030\006 \001(\0132Q.android_" +
+      "ent.ToolExecutionSpan.FindUsagesToolCall" +
+      "DataH\000\022q\n\023grep_tool_call_data\030\013 \001(\0132R.an" +
+      "droid_studio.GeminiTelemetryEvent.AgentE" +
+      "vent.ToolExecutionSpan.GrepToolCallDataH" +
+      "\000\022o\n\022rag_tool_call_data\030\014 \001(\0132Q.android_" +
       "studio.GeminiTelemetryEvent.AgentEvent.T" +
-      "oolExecutionSpan.SearchArguments\022b\n\010resp" +
-      "onse\030\007 \001(\0132P.android_studio.GeminiTeleme" +
-      "tryEvent.AgentEvent.ToolExecutionSpan.Se" +
-      "archResponse\032\330\002\n\017RagToolCallData\022\021\n\texce" +
-      "ption\030\001 \001(\t\022\024\n\014result_count\030\002 \001(\005\022\026\n\016res" +
-      "ource_count\030\003 \001(\005\022\027\n\017generated_files\030\004 \001" +
-      "(\005\022\032\n\022total_indexed_docs\030\005 \001(\005\022b\n\010respon" +
-      "se\030\006 \001(\0132P.android_studio.GeminiTelemetr" +
-      "yEvent.AgentEvent.ToolExecutionSpan.Sear" +
-      "chResponse\022k\n\020search_arguments\030\007 \001(\0132Q.a" +
-      "ndroid_studio.GeminiTelemetryEvent.Agent" +
-      "Event.ToolExecutionSpan.SearchArguments\032" +
-      "\243\001\n\024ReadFileToolCallData\022\025\n\ris_skill_fil" +
-      "e\030\001 \001(\010\0229\n\nskill_name\030\002 \001(\0162%.android_st" +
-      "udio.SkillsEvent.SkillName\022\034\n\024requested_" +
-      "line_count\030\003 \001(\005\022\033\n\023returned_line_count\030" +
-      "\004 \001(\005\032\356\001\n\024SetPlanStateCallData\022j\n\022prev_p" +
-      "lanner_state\030\001 \001(\0162N.android_studio.Gemi" +
-      "niTelemetryEvent.AgentEvent.ToolExecutio" +
-      "nSpan.PlannerState\022j\n\022curr_planner_state" +
-      "\030\002 \001(\0162N.android_studio.GeminiTelemetryE" +
-      "vent.AgentEvent.ToolExecutionSpan.Planne" +
-      "rState\032\266\001\n\033RunShellCommandToolCallData\022_" +
-      "\n\007command\030\001 \001(\0162N.android_studio.GeminiT" +
+      "oolExecutionSpan.RagToolCallDataH\000\022z\n\030re" +
+      "ad_file_tool_call_data\030\r \001(\0132V.android_s" +
+      "tudio.GeminiTelemetryEvent.AgentEvent.To" +
+      "olExecutionSpan.ReadFileToolCallDataH\000\022z" +
+      "\n\030set_plan_state_call_data\030\016 \001(\0132V.andro" +
+      "id_studio.GeminiTelemetryEvent.AgentEven" +
+      "t.ToolExecutionSpan.SetPlanStateCallData" +
+      "H\000\022\211\001\n run_shell_command_tool_call_data\030" +
+      "\017 \001(\0132].android_studio.GeminiTelemetryEv" +
+      "ent.AgentEvent.ToolExecutionSpan.RunShel" +
+      "lCommandToolCallDataH\000\022m\n\021kb_tool_call_d" +
+      "ata\030\020 \001(\0132P.android_studio.GeminiTelemet" +
+      "ryEvent.AgentEvent.ToolExecutionSpan.KbT" +
+      "oolCallDataH\000\032\243\001\n\017SearchArguments\022\023\n\013lin" +
+      "es_after\030\001 \001(\005\022\024\n\014lines_before\030\002 \001(\005\022\025\n\r" +
+      "lines_context\030\003 \001(\005\022\016\n\006filter\030\004 \001(\t\022\014\n\004t" +
+      "ype\030\005 \001(\t\022\027\n\017include_pattern\030\006 \001(\t\022\027\n\017ex" +
+      "clude_pattern\030\007 \001(\t\032D\n\016SearchResponse\022\027\n" +
+      "\017response_length\030\001 \001(\005\022\031\n\021raw_result_len" +
+      "gth\030\002 \001(\005\032\227\002\n\033FindDeclarationToolCallDat" +
+      "a\022\021\n\texception\030\001 \001(\t\022\024\n\014result_count\030\002 \001" +
+      "(\005\022k\n\020search_arguments\030\003 \001(\0132Q.android_s" +
+      "tudio.GeminiTelemetryEvent.AgentEvent.To" +
+      "olExecutionSpan.SearchArguments\022b\n\010respo" +
+      "nse\030\004 \001(\0132P.android_studio.GeminiTelemet" +
+      "ryEvent.AgentEvent.ToolExecutionSpan.Sea" +
+      "rchResponse\032\377\001\n\025FindFilesToolCallData\022\021\n" +
+      "\texception\030\001 \001(\t\022\035\n\025combined_result_coun" +
+      "t\030\002 \001(\005\022\031\n\021bm25_search_count\030\003 \001(\005\022\031\n\021fo" +
+      "und_files_count\030\004 \001(\005\022\032\n\022total_indexed_d" +
+      "ocs\030\005 \001(\005\022b\n\010response\030\006 \001(\0132P.android_st" +
+      "udio.GeminiTelemetryEvent.AgentEvent.Too" +
+      "lExecutionSpan.SearchResponse\032\222\002\n\026FindUs" +
+      "agesToolCallData\022\021\n\texception\030\001 \001(\t\022\024\n\014r" +
+      "esult_count\030\002 \001(\005\022k\n\020search_arguments\030\003 " +
+      "\001(\0132Q.android_studio.GeminiTelemetryEven" +
+      "t.AgentEvent.ToolExecutionSpan.SearchArg" +
+      "uments\022b\n\010response\030\004 \001(\0132P.android_studi" +
+      "o.GeminiTelemetryEvent.AgentEvent.ToolEx" +
+      "ecutionSpan.SearchResponse\032\340\002\n\020GrepToolC" +
+      "allData\022\024\n\014result_count\030\001 \001(\005\022\023\n\013regex_q" +
+      "uery\030\002 \001(\010\022\031\n\021bm25_result_count\030\003 \001(\005\022\031\n" +
+      "\021grep_result_count\030\004 \001(\005\022\032\n\022total_indexe" +
+      "d_docs\030\005 \001(\005\022k\n\020search_arguments\030\006 \001(\0132Q" +
+      ".android_studio.GeminiTelemetryEvent.Age" +
+      "ntEvent.ToolExecutionSpan.SearchArgument" +
+      "s\022b\n\010response\030\007 \001(\0132P.android_studio.Gem" +
+      "iniTelemetryEvent.AgentEvent.ToolExecuti" +
+      "onSpan.SearchResponse\032\330\002\n\017RagToolCallDat" +
+      "a\022\021\n\texception\030\001 \001(\t\022\024\n\014result_count\030\002 \001" +
+      "(\005\022\026\n\016resource_count\030\003 \001(\005\022\027\n\017generated_" +
+      "files\030\004 \001(\005\022\032\n\022total_indexed_docs\030\005 \001(\005\022" +
+      "b\n\010response\030\006 \001(\0132P.android_studio.Gemin" +
+      "iTelemetryEvent.AgentEvent.ToolExecution" +
+      "Span.SearchResponse\022k\n\020search_arguments\030" +
+      "\007 \001(\0132Q.android_studio.GeminiTelemetryEv" +
+      "ent.AgentEvent.ToolExecutionSpan.SearchA" +
+      "rguments\032\243\001\n\024ReadFileToolCallData\022\025\n\ris_" +
+      "skill_file\030\001 \001(\010\0229\n\nskill_name\030\002 \001(\0162%.a" +
+      "ndroid_studio.SkillsEvent.SkillName\022\034\n\024r" +
+      "equested_line_count\030\003 \001(\005\022\033\n\023returned_li" +
+      "ne_count\030\004 \001(\005\032\356\001\n\024SetPlanStateCallData\022" +
+      "j\n\022prev_planner_state\030\001 \001(\0162N.android_st" +
+      "udio.GeminiTelemetryEvent.AgentEvent.Too" +
+      "lExecutionSpan.PlannerState\022j\n\022curr_plan" +
+      "ner_state\030\002 \001(\0162N.android_studio.GeminiT" +
       "elemetryEvent.AgentEvent.ToolExecutionSp" +
-      "an.ShellCommand\022 \n\030delegated_to_native_t" +
-      "ool\030\002 \001(\010\022\024\n\014option_names\030\003 \003(\t\032^\n\016KbToo" +
-      "lCallData\022\033\n\023search_result_count\030\001 \001(\005\022\031" +
-      "\n\021fetched_doc_count\030\002 \001(\005\022\024\n\014fetched_doc" +
-      "s\030\003 \003(\t\"W\n\017ExecutionStatus\022\022\n\016UNKNOWN_ST" +
-      "ATUS\020\000\022\013\n\007SUCCESS\020\001\022\017\n\013INTERRUPTED\020\002\022\022\n\016" +
-      "INTERNAL_ERROR\020\003\"\317\007\n\016ResponseStatus\022\033\n\027U" +
-      "NKNOWN_RESPONSE_STATUS\020\000\022\006\n\002OK\020\001\022\022\n\016ERRO" +
-      "R_OCCURRED\020\002\022\026\n\022ERR_FILE_NOT_FOUND\020\003\022\031\n\025" +
-      "ERR_FILE_INACCESSIBLE\020\004\022\033\n\027ERR_FILE_NOT_" +
-      "IN_PROJECT\020\005\022\"\n\036ERR_FILE_BLOCKED_BY_AI_E" +
-      "XCLUDE\020\006\022\024\n\020ERR_IO_EXCEPTION\020\007\0224\n0ERR_RE" +
-      "PLACE_TEXT_NO_OCCURRENCES_FOUND_TO_REPLA" +
-      "CE\020\010\022\036\n\032ERR_USER_REJECTED_PROPOSAL\020\t\022\037\n\033" +
-      "BUILD_FINISHED_SUCCESSFULLY\020\n\022\036\n\032BUILD_F" +
-      "INISHED_WITH_ERRORS\020\013\022\020\n\014BUILD_FAILED\020\014\022" +
-      "\025\n\021BUILD_INTERRUPTED\020\r\022\031\n\025GRADLE_ERR_NO_" +
-      "MODULES\020\016\022\032\n\026GRADLE_ERR_NOT_ANDROID\020\017\022\037\n" +
-      "\033GRADLE_ERR_MODULE_NOT_FOUND\020\020\022!\n\035GRADLE" +
-      "_ERR_ARTIFACT_NOT_FOUND\020\021\022 \n\034GRADLE_ERR_" +
-      "VARIANT_NOT_FOUND\020\022\022\035\n\031GRADLE_ERR_WRONG_" +
-      "ARTIFACT\020\023\022\033\n\027GRADLE_ERR_MISSING_DATA\020\024\022" +
-      "\030\n\024BUILD_TASK_NOT_FOUND\020\025\022\024\n\020SUB_AGENT_R" +
-      "ESULT\020\026\022$\n SUB_AGENT_ENDED_WITHOUT_RESPO" +
-      "NSE\020\027\022\031\n\025ERR_INVALID_ARGUMENTS\020\030\022\023\n\017ERR_" +
-      "INVALID_URL\020\031\022\"\n\036ERR_FILE_BLOCKED_BY_GIT" +
-      "_IGNORE\020\032\022\035\n\031ERR_FILE_CRITIC_TIMED_OUT\020\033" +
-      "\022\031\n\025ERR_FILE_IS_DIRECTORY\020\034\022\032\n\026ERR_INVAL" +
-      "ID_LINE_RANGE\020\035\022%\n!ERR_FILE_MODIFIED_BY_" +
-      "SOMEONE_ELSE\020\036\022\032\n\026MALFORMATTED_TOOL_CALL" +
-      "\020\037\022\036\n\032TOOL_EXECUTION_INTERRUPTED\020 \"\227\001\n\014P" +
-      "lannerState\022\031\n\025UNKNOWN_PLANNER_STATE\020\000\022\026" +
-      "\n\022PLANNER_STATE_IDLE\020\001\022\032\n\026PLANNER_STATE_" +
-      "REFINING\020\002\022\033\n\027PLANNER_STATE_EXECUTING\020\003\022" +
-      "\033\n\027PLANNER_STATE_COMPLETED\020\004\"\243\001\n\014ShellCo" +
-      "mmand\022\013\n\007UNKNOWN\020\000\022\016\n\nWRITE_FILE\020\001\022\r\n\tRE" +
-      "AD_FILE\020\002\022\036\n\032MULTI_REPLACE_FILE_CONTENT\020" +
-      "\003\022\016\n\nLIST_FILES\020\004\022\017\n\013DELETE_FILE\020\005\022\010\n\004GR" +
-      "EP\020\006\022\016\n\nFIND_FILES\020\007\022\014\n\010READ_URL\020\010B\030\n\026to" +
-      "ol_specific_metadataB\010\n\006domain\"\330!\n\033Studi" +
-      "oBotConfigurationEvent\022K\n\010envelope\030\002 \001(\013" +
-      "29.android_studio.StudioBotConfiguration" +
-      "Event.EventEnvelope\022W\n\020onboarding_event\030" +
-      "\001 \001(\0132;.android_studio.StudioBotConfigur" +
-      "ationEvent.OnboardingEventH\000\022_\n\024authenti" +
-      "cation_event\030\003 \001(\0132?.android_studio.Stud" +
-      "ioBotConfigurationEvent.AuthenticationEv" +
-      "entH\000\032\331\020\n\017OnboardingEvent\022k\n\022onboarding_" +
-      "started\030\001 \001(\0132M.android_studio.StudioBot" +
-      "ConfigurationEvent.OnboardingEvent.Onboa" +
-      "rdingStartedH\000\022e\n\017onboarding_step\030\002 \001(\0132" +
-      "J.android_studio.StudioBotConfigurationE" +
-      "vent.OnboardingEvent.OnboardingStepH\000\022o\n" +
-      "\024onboarding_completed\030\003 \001(\0132O.android_st" +
-      "udio.StudioBotConfigurationEvent.Onboard" +
-      "ingEvent.OnboardingCompletedH\000\032\341\002\n\021Onboa" +
-      "rdingStarted\022m\n\013entry_point\030\001 \001(\0162X.andr" +
-      "oid_studio.StudioBotConfigurationEvent.O" +
-      "nboardingEvent.OnboardingStarted.EntryPo" +
-      "int\022]\n\014license_type\030\002 \001(\0162G.android_stud" +
-      "io.StudioBotConfigurationEvent.Onboardin" +
-      "gEvent.LicenseType\"~\n\nEntryPoint\022\027\n\023ENTR" +
-      "Y_POINT_UNKNOWN\020\000\022\034\n\030ENTRY_POINT_MODEL_P" +
-      "ICKER\020\001\022\032\n\026ENTRY_POINT_BACKGROUND\020\002\022\035\n\031E" +
-      "NTRY_POINT_ACP_PROMOTION\020\003\032\236\007\n\016Onboardin" +
-      "gStep\022k\n\nimpression\030\001 \001(\0132U.android_stud" +
-      "io.StudioBotConfigurationEvent.Onboardin" +
-      "gEvent.OnboardingStep.ImpressionH\000\022c\n\006ac" +
-      "tion\030\002 \001(\0132Q.android_studio.StudioBotCon" +
-      "figurationEvent.OnboardingEvent.Onboardi" +
-      "ngStep.ActionH\000\032k\n\nImpression\022]\n\004page\030\001 " +
-      "\001(\0162O.android_studio.StudioBotConfigurat" +
-      "ionEvent.OnboardingEvent.OnboardingStep." +
-      "Page\032\265\002\n\006Action\022]\n\004page\030\001 \001(\0162O.android_" +
-      "studio.StudioBotConfigurationEvent.Onboa" +
-      "rdingEvent.OnboardingStep.Page\022j\n\004type\030\002" +
-      " \001(\0162\\.android_studio.StudioBotConfigura" +
-      "tionEvent.OnboardingEvent.OnboardingStep" +
-      ".Action.ActionType\"`\n\nActionType\022\022\n\016ACTI" +
-      "ON_UNKNOWN\020\000\022\024\n\020ACTION_COMPLETED\020\001\022\024\n\020AC" +
-      "TION_CANCELLED\020\002\022\022\n\016ACTION_SKIPPED\020\003\"\213\002\n" +
-      "\004Page\022\020\n\014PAGE_UNKNOWN\020\000\022\036\n\032PAGE_GCP_PROJ" +
-      "ECT_SELECTION\020\001\022\020\n\014PAGE_SIGN_IN\020\002\022\036\n\026PAG" +
-      "E_LICENSE_SELECTION\020\003\032\002\010\001\022\037\n\033PAGE_PRODUC" +
-      "T_TIER_SELECTION\020\004\022%\n!PAGE_ENTERPRISE_LI" +
-      "CENSE_SELECTION\020\005\022\'\n#PAGE_ENTERPRISE_SEL" +
-      "F_ASSIGN_LICENSE\020\006\022\030\n\024PAGE_AGENT_SELECTI" +
-      "ON\020\007\022\024\n\020PAGE_AGENT_TERMS\020\010B\007\n\005event\032\200\002\n\023" +
-      "OnboardingCompleted\022\021\n\ttier_name\030\001 \001(\t\022]" +
-      "\n\014license_type\030\002 \001(\0162G.android_studio.St" +
-      "udioBotConfigurationEvent.OnboardingEven" +
-      "t.LicenseType\022f\n\021user_account_type\030\003 \001(\016" +
-      "2K.android_studio.StudioBotConfiguration" +
-      "Event.OnboardingEvent.UserAccountType\022\017\n" +
-      "\007tier_id\030\004 \001(\t\"z\n\013LicenseType\022\030\n\024LICENSE" +
-      "_TYPE_UNKNOWN\020\000\022\031\n\025LICENSE_TYPE_CONSUMER" +
-      "\020\001\022\031\n\025LICENSE_TYPE_BUSINESS\020\002\022\033\n\027LICENSE" +
-      "_TYPE_ENTERPRISE\020\003\"p\n\017UserAccountType\022\035\n" +
-      "\031USER_ACCOUNT_TYPE_UNKNOWN\020\000\022 \n\034USER_ACC" +
-      "OUNT_TYPE_NON_DASHER\020\001\022\034\n\030USER_ACCOUNT_T" +
-      "YPE_DASHER\020\002B\013\n\tmilestone\032\367\r\n\023Authentica" +
-      "tionEvent\022c\n\014auth_started\030\001 \001(\0132K.androi" +
-      "d_studio.StudioBotConfigurationEvent.Aut" +
-      "henticationEvent.AuthStartedH\000\022]\n\tauth_s" +
-      "tep\030\002 \001(\0132H.android_studio.StudioBotConf" +
-      "igurationEvent.AuthenticationEvent.AuthS" +
-      "tepH\000\022g\n\016auth_completed\030\003 \001(\0132M.android_" +
-      "studio.StudioBotConfigurationEvent.Authe" +
-      "nticationEvent.AuthCompletedH\000\032\301\001\n\013AuthS" +
-      "tarted\022k\n\013entry_point\030\001 \001(\0162V.android_st" +
+      "an.PlannerState\032\266\001\n\033RunShellCommandToolC" +
+      "allData\022_\n\007command\030\001 \001(\0162N.android_studi" +
+      "o.GeminiTelemetryEvent.AgentEvent.ToolEx" +
+      "ecutionSpan.ShellCommand\022 \n\030delegated_to" +
+      "_native_tool\030\002 \001(\010\022\024\n\014option_names\030\003 \003(\t" +
+      "\032^\n\016KbToolCallData\022\033\n\023search_result_coun" +
+      "t\030\001 \001(\005\022\031\n\021fetched_doc_count\030\002 \001(\005\022\024\n\014fe" +
+      "tched_docs\030\003 \003(\t\"W\n\017ExecutionStatus\022\022\n\016U" +
+      "NKNOWN_STATUS\020\000\022\013\n\007SUCCESS\020\001\022\017\n\013INTERRUP" +
+      "TED\020\002\022\022\n\016INTERNAL_ERROR\020\003\"\317\007\n\016ResponseSt" +
+      "atus\022\033\n\027UNKNOWN_RESPONSE_STATUS\020\000\022\006\n\002OK\020" +
+      "\001\022\022\n\016ERROR_OCCURRED\020\002\022\026\n\022ERR_FILE_NOT_FO" +
+      "UND\020\003\022\031\n\025ERR_FILE_INACCESSIBLE\020\004\022\033\n\027ERR_" +
+      "FILE_NOT_IN_PROJECT\020\005\022\"\n\036ERR_FILE_BLOCKE" +
+      "D_BY_AI_EXCLUDE\020\006\022\024\n\020ERR_IO_EXCEPTION\020\007\022" +
+      "4\n0ERR_REPLACE_TEXT_NO_OCCURRENCES_FOUND" +
+      "_TO_REPLACE\020\010\022\036\n\032ERR_USER_REJECTED_PROPO" +
+      "SAL\020\t\022\037\n\033BUILD_FINISHED_SUCCESSFULLY\020\n\022\036" +
+      "\n\032BUILD_FINISHED_WITH_ERRORS\020\013\022\020\n\014BUILD_" +
+      "FAILED\020\014\022\025\n\021BUILD_INTERRUPTED\020\r\022\031\n\025GRADL" +
+      "E_ERR_NO_MODULES\020\016\022\032\n\026GRADLE_ERR_NOT_AND" +
+      "ROID\020\017\022\037\n\033GRADLE_ERR_MODULE_NOT_FOUND\020\020\022" +
+      "!\n\035GRADLE_ERR_ARTIFACT_NOT_FOUND\020\021\022 \n\034GR" +
+      "ADLE_ERR_VARIANT_NOT_FOUND\020\022\022\035\n\031GRADLE_E" +
+      "RR_WRONG_ARTIFACT\020\023\022\033\n\027GRADLE_ERR_MISSIN" +
+      "G_DATA\020\024\022\030\n\024BUILD_TASK_NOT_FOUND\020\025\022\024\n\020SU" +
+      "B_AGENT_RESULT\020\026\022$\n SUB_AGENT_ENDED_WITH" +
+      "OUT_RESPONSE\020\027\022\031\n\025ERR_INVALID_ARGUMENTS\020" +
+      "\030\022\023\n\017ERR_INVALID_URL\020\031\022\"\n\036ERR_FILE_BLOCK" +
+      "ED_BY_GIT_IGNORE\020\032\022\035\n\031ERR_FILE_CRITIC_TI" +
+      "MED_OUT\020\033\022\031\n\025ERR_FILE_IS_DIRECTORY\020\034\022\032\n\026" +
+      "ERR_INVALID_LINE_RANGE\020\035\022%\n!ERR_FILE_MOD" +
+      "IFIED_BY_SOMEONE_ELSE\020\036\022\032\n\026MALFORMATTED_" +
+      "TOOL_CALL\020\037\022\036\n\032TOOL_EXECUTION_INTERRUPTE" +
+      "D\020 \"\227\001\n\014PlannerState\022\031\n\025UNKNOWN_PLANNER_" +
+      "STATE\020\000\022\026\n\022PLANNER_STATE_IDLE\020\001\022\032\n\026PLANN" +
+      "ER_STATE_REFINING\020\002\022\033\n\027PLANNER_STATE_EXE" +
+      "CUTING\020\003\022\033\n\027PLANNER_STATE_COMPLETED\020\004\"\243\001" +
+      "\n\014ShellCommand\022\013\n\007UNKNOWN\020\000\022\016\n\nWRITE_FIL" +
+      "E\020\001\022\r\n\tREAD_FILE\020\002\022\036\n\032MULTI_REPLACE_FILE" +
+      "_CONTENT\020\003\022\016\n\nLIST_FILES\020\004\022\017\n\013DELETE_FIL" +
+      "E\020\005\022\010\n\004GREP\020\006\022\016\n\nFIND_FILES\020\007\022\014\n\010READ_UR" +
+      "L\020\010B\030\n\026tool_specific_metadataB\010\n\006domain\"" +
+      "\330!\n\033StudioBotConfigurationEvent\022K\n\010envel" +
+      "ope\030\002 \001(\01329.android_studio.StudioBotConf" +
+      "igurationEvent.EventEnvelope\022W\n\020onboardi" +
+      "ng_event\030\001 \001(\0132;.android_studio.StudioBo" +
+      "tConfigurationEvent.OnboardingEventH\000\022_\n" +
+      "\024authentication_event\030\003 \001(\0132?.android_st" +
       "udio.StudioBotConfigurationEvent.Authent" +
-      "icationEvent.AuthStarted.EntryPoint\"E\n\nE" +
-      "ntryPoint\022\013\n\007UNKNOWN\020\000\022\021\n\rCHAT_TIMELINE\020" +
-      "\001\022\014\n\010SETTINGS\020\002\022\t\n\005OTHER\020\003\032\337\003\n\010AuthStep\022" +
-      "[\n\004page\030\001 \001(\0162M.android_studio.StudioBot" +
-      "ConfigurationEvent.AuthenticationEvent.A" +
-      "uthStep.Page\022a\n\004type\030\002 \001(\0162S.android_stu" +
-      "dio.StudioBotConfigurationEvent.Authenti" +
-      "cationEvent.AuthStep.ActionType\022c\n\017selec" +
-      "ted_method\030\003 \001(\0162J.android_studio.Studio" +
-      "BotConfigurationEvent.AuthenticationEven" +
-      "t.AuthMethod\"\\\n\004Page\022\013\n\007UNKNOWN\020\000\022\024\n\020MET" +
-      "HOD_SELECTION\020\001\022\022\n\016AUTHENTICATING\020\002\022\022\n\016E" +
-      "NV_VAR_EDITOR\020\003\022\t\n\005OTHER\020\004\"P\n\nActionType" +
-      "\022\022\n\016ACTION_UNKNOWN\020\000\022\r\n\tCOMPLETED\020\001\022\r\n\tC" +
-      "ANCELLED\020\002\022\020\n\014ACTION_OTHER\020\003\032\250\005\n\rAuthCom" +
-      "pleted\022Z\n\006method\030\001 \001(\0162J.android_studio." +
+      "icationEventH\000\032\331\020\n\017OnboardingEvent\022k\n\022on" +
+      "boarding_started\030\001 \001(\0132M.android_studio." +
+      "StudioBotConfigurationEvent.OnboardingEv" +
+      "ent.OnboardingStartedH\000\022e\n\017onboarding_st" +
+      "ep\030\002 \001(\0132J.android_studio.StudioBotConfi" +
+      "gurationEvent.OnboardingEvent.Onboarding" +
+      "StepH\000\022o\n\024onboarding_completed\030\003 \001(\0132O.a" +
+      "ndroid_studio.StudioBotConfigurationEven" +
+      "t.OnboardingEvent.OnboardingCompletedH\000\032" +
+      "\341\002\n\021OnboardingStarted\022m\n\013entry_point\030\001 \001" +
+      "(\0162X.android_studio.StudioBotConfigurati" +
+      "onEvent.OnboardingEvent.OnboardingStarte" +
+      "d.EntryPoint\022]\n\014license_type\030\002 \001(\0162G.and" +
+      "roid_studio.StudioBotConfigurationEvent." +
+      "OnboardingEvent.LicenseType\"~\n\nEntryPoin" +
+      "t\022\027\n\023ENTRY_POINT_UNKNOWN\020\000\022\034\n\030ENTRY_POIN" +
+      "T_MODEL_PICKER\020\001\022\032\n\026ENTRY_POINT_BACKGROU" +
+      "ND\020\002\022\035\n\031ENTRY_POINT_ACP_PROMOTION\020\003\032\236\007\n\016" +
+      "OnboardingStep\022k\n\nimpression\030\001 \001(\0132U.and" +
+      "roid_studio.StudioBotConfigurationEvent." +
+      "OnboardingEvent.OnboardingStep.Impressio" +
+      "nH\000\022c\n\006action\030\002 \001(\0132Q.android_studio.Stu" +
+      "dioBotConfigurationEvent.OnboardingEvent" +
+      ".OnboardingStep.ActionH\000\032k\n\nImpression\022]" +
+      "\n\004page\030\001 \001(\0162O.android_studio.StudioBotC" +
+      "onfigurationEvent.OnboardingEvent.Onboar" +
+      "dingStep.Page\032\265\002\n\006Action\022]\n\004page\030\001 \001(\0162O" +
+      ".android_studio.StudioBotConfigurationEv" +
+      "ent.OnboardingEvent.OnboardingStep.Page\022" +
+      "j\n\004type\030\002 \001(\0162\\.android_studio.StudioBot" +
+      "ConfigurationEvent.OnboardingEvent.Onboa" +
+      "rdingStep.Action.ActionType\"`\n\nActionTyp" +
+      "e\022\022\n\016ACTION_UNKNOWN\020\000\022\024\n\020ACTION_COMPLETE" +
+      "D\020\001\022\024\n\020ACTION_CANCELLED\020\002\022\022\n\016ACTION_SKIP" +
+      "PED\020\003\"\213\002\n\004Page\022\020\n\014PAGE_UNKNOWN\020\000\022\036\n\032PAGE" +
+      "_GCP_PROJECT_SELECTION\020\001\022\020\n\014PAGE_SIGN_IN" +
+      "\020\002\022\036\n\026PAGE_LICENSE_SELECTION\020\003\032\002\010\001\022\037\n\033PA" +
+      "GE_PRODUCT_TIER_SELECTION\020\004\022%\n!PAGE_ENTE" +
+      "RPRISE_LICENSE_SELECTION\020\005\022\'\n#PAGE_ENTER" +
+      "PRISE_SELF_ASSIGN_LICENSE\020\006\022\030\n\024PAGE_AGEN" +
+      "T_SELECTION\020\007\022\024\n\020PAGE_AGENT_TERMS\020\010B\007\n\005e" +
+      "vent\032\200\002\n\023OnboardingCompleted\022\021\n\ttier_nam" +
+      "e\030\001 \001(\t\022]\n\014license_type\030\002 \001(\0162G.android_" +
+      "studio.StudioBotConfigurationEvent.Onboa" +
+      "rdingEvent.LicenseType\022f\n\021user_account_t" +
+      "ype\030\003 \001(\0162K.android_studio.StudioBotConf" +
+      "igurationEvent.OnboardingEvent.UserAccou" +
+      "ntType\022\017\n\007tier_id\030\004 \001(\t\"z\n\013LicenseType\022\030" +
+      "\n\024LICENSE_TYPE_UNKNOWN\020\000\022\031\n\025LICENSE_TYPE" +
+      "_CONSUMER\020\001\022\031\n\025LICENSE_TYPE_BUSINESS\020\002\022\033" +
+      "\n\027LICENSE_TYPE_ENTERPRISE\020\003\"p\n\017UserAccou" +
+      "ntType\022\035\n\031USER_ACCOUNT_TYPE_UNKNOWN\020\000\022 \n" +
+      "\034USER_ACCOUNT_TYPE_NON_DASHER\020\001\022\034\n\030USER_" +
+      "ACCOUNT_TYPE_DASHER\020\002B\013\n\tmilestone\032\367\r\n\023A" +
+      "uthenticationEvent\022c\n\014auth_started\030\001 \001(\013" +
+      "2K.android_studio.StudioBotConfiguration" +
+      "Event.AuthenticationEvent.AuthStartedH\000\022" +
+      "]\n\tauth_step\030\002 \001(\0132H.android_studio.Stud" +
+      "ioBotConfigurationEvent.AuthenticationEv" +
+      "ent.AuthStepH\000\022g\n\016auth_completed\030\003 \001(\0132M" +
+      ".android_studio.StudioBotConfigurationEv" +
+      "ent.AuthenticationEvent.AuthCompletedH\000\032" +
+      "\301\001\n\013AuthStarted\022k\n\013entry_point\030\001 \001(\0162V.a" +
+      "ndroid_studio.StudioBotConfigurationEven" +
+      "t.AuthenticationEvent.AuthStarted.EntryP" +
+      "oint\"E\n\nEntryPoint\022\013\n\007UNKNOWN\020\000\022\021\n\rCHAT_" +
+      "TIMELINE\020\001\022\014\n\010SETTINGS\020\002\022\t\n\005OTHER\020\003\032\337\003\n\010" +
+      "AuthStep\022[\n\004page\030\001 \001(\0162M.android_studio." +
       "StudioBotConfigurationEvent.Authenticati" +
-      "onEvent.AuthMethod\022f\n\007outcome\030\002 \001(\0162U.an" +
+      "onEvent.AuthStep.Page\022a\n\004type\030\002 \001(\0162S.an" +
       "droid_studio.StudioBotConfigurationEvent" +
-      ".AuthenticationEvent.AuthCompleted.Outco" +
-      "me\022k\n\nerror_code\030\003 \001(\0162W.android_studio." +
-      "StudioBotConfigurationEvent.Authenticati" +
-      "onEvent.AuthCompleted.ErrorCode\"I\n\007Outco" +
-      "me\022\013\n\007UNKNOWN\020\000\022\013\n\007SUCCESS\020\001\022\r\n\tCANCELLE" +
-      "D\020\002\022\n\n\006FAILED\020\003\022\t\n\005OTHER\020\004\"\232\002\n\tErrorCode" +
-      "\022\021\n\rERROR_UNKNOWN\020\000\022\022\n\016MISSING_SECRET\020\001\022" +
-      "\033\n\027UNSUPPORTED_AUTH_METHOD\020\002\022\027\n\023AGENT_NO" +
-      "T_INSTALLED\020\003\022\032\n\026PROCESS_STARTUP_FAILED\020" +
-      "\004\022\025\n\021HANDSHAKE_TIMEOUT\020\005\022\025\n\021CONNECTION_F" +
-      "AILED\020\006\022\030\n\024TERMINAL_AUTH_FAILED\020\007\022\024\n\020REC" +
-      "ONNECT_FAILED\020\010\022\021\n\rAUTH_REQUIRED\020\t\022\022\n\016PR" +
-      "OTOCOL_ERROR\020\n\022\017\n\013ERROR_OTHER\020\013\"Y\n\nAuthM" +
-      "ethod\022\013\n\007UNKNOWN\020\000\022\022\n\016OAUTH_PERSONAL\020\001\022\022" +
-      "\n\016OAUTH_BUSINESS\020\002\022\013\n\007API_KEY\020\003\022\t\n\005OTHER" +
-      "\020\004B\007\n\005event\032S\n\rEventEnvelope\022B\n\nagent_in" +
-      "fo\030\001 \001(\0132..android_studio.GeminiTelemetr" +
-      "yEvent.AgentInfoB\007\n\005event\"\360\007\n\025SmlConfigu" +
-      "rationEvent\022\025\n\rsml_available\030\001 \001(\010\022\"\n\026bo" +
-      "t_onboarding_started\030\004 \001(\010B\002\030\001\022$\n\030bot_on" +
-      "boarding_completed\030\005 \001(\010B\002\030\001\022\032\n\022completi" +
-      "on_enabled\030\002 \001(\010\022\031\n\021transform_enabled\030\003 " +
-      "\001(\010\022\037\n\027project_context_enabled\030\006 \001(\010\022T\n\017" +
-      "product_variant\030\007 \001(\01627.android_studio.S" +
-      "mlConfigurationEvent.SmlProductVariantB\002" +
-      "\030\001\022!\n\031agent_auto_accept_enabled\030\010 \001(\010\022\021\n" +
-      "\ttier_name\030\t \001(\t\022G\n\014license_type\030\n \001(\01621" +
-      ".android_studio.SmlConfigurationEvent.Li" +
-      "censeType\022P\n\021user_account_type\030\013 \001(\01625.a" +
-      "ndroid_studio.SmlConfigurationEvent.User" +
-      "AccountType\022\017\n\007tier_id\030\014 \001(\t\022\035\n\025configur" +
-      "ation_time_ms\030\r \001(\003\"\332\001\n\021SmlProductVarian" +
-      "t\022\033\n\027PRODUCT_VARIANT_UNKNOWN\020\000\022\030\n\024PRODUC" +
-      "T_VARIANT_FREE\020\001\022\034\n\030PRODUCT_VARIANT_BUSI" +
-      "NESS\020\002\022*\n\"PRODUCT_VARIANT_DASHER_USER_CH" +
-      "OICE\020\003\032\002\010\001\022\037\n\033PRODUCT_VARIANT_DASHER_FRE" +
-      "E\020\004\022#\n\037PRODUCT_VARIANT_DASHER_BUSINESS\020\005" +
-      "\"n\n\017UserAccountType\022\035\n\031USER_ACCOUNT_TYPE" +
-      "_UNKNOWN\020\000\022\036\n\032USER_ACCOUNT_TYPE_CONSUMER" +
-      "\020\001\022\034\n\030USER_ACCOUNT_TYPE_DASHER\020\002\"z\n\013Lice" +
-      "nseType\022\030\n\024LICENSE_TYPE_UNKNOWN\020\000\022\031\n\025LIC" +
-      "ENSE_TYPE_CONSUMER\020\001\022\031\n\025LICENSE_TYPE_BUS" +
-      "INESS\020\002\022\033\n\027LICENSE_TYPE_ENTERPRISE\020\003\"\205\001\n" +
-      "\021SmlAiExcludeEvent\022\025\n\rpaste_blocked\030\001 \001(" +
-      "\010\022 \n\030intention_action_blocked\030\002 \001(\010\022\036\n\026p" +
-      "assive_action_blocked\030\003 \001(\010\022\027\n\017context_b" +
-      "locked\030\004 \001(\010\"c\n\023SmlGeolocationEvent\022\020\n\010m" +
-      "odel_id\030\001 \001(\t\022\030\n\020check_successful\030\002 \001(\010\022" +
-      " \n\030grpc_error_response_code\030\003 \001(\005\"T\n\036Sml" +
-      "CompletionRequestErrorEvent\022\020\n\010model_id\030" +
-      "\001 \001(\t\022 \n\030grpc_error_response_code\030\003 \001(\005\"" +
-      "\344\034\n\013SmlRagEvent\022F\n\trag_index\030\001 \001(\0132-.and" +
-      "roid_studio.SmlRagEvent.RagIndexerMetric" +
-      "sB\002(\001H\000\022B\n\010rag_tool\030\002 \001(\0132*.android_stud" +
-      "io.SmlRagEvent.RagToolMetricsB\002(\001H\000\022D\n\tf" +
-      "ind_file\030\003 \001(\0132+.android_studio.SmlRagEv" +
-      "ent.FindFileMetricsB\002(\001H\000\022;\n\004grep\030\004 \001(\0132" +
-      "\'.android_studio.SmlRagEvent.GrepMetrics" +
-      "B\002(\001H\000\022E\n\006kb_rag\030\005 \001(\0132/.android_studio." +
-      "SmlRagEvent.KbRagIndexerMetricsB\002(\001H\000\022R\n" +
-      "\020find_declaration\030\006 \001(\01322.android_studio" +
-      ".SmlRagEvent.FindDeclarationMetricsB\002(\001H" +
-      "\000\022H\n\013find_usages\030\007 \001(\0132-.android_studio." +
-      "SmlRagEvent.FindUsagesMetricsB\002(\001H\000\022L\n\016l" +
-      "ucene_metrics\030\010 \001(\0132..android_studio.Sml" +
-      "RagEvent.LuceneIndexMetricsB\002(\001H\000\022L\n\rint" +
-      "ellij_scan\030\t \001(\0132/.android_studio.SmlRag" +
-      "Event.IntellijScanMetricsB\002(\001H\000\022N\n\016intel" +
-      "lij_index\030\n \001(\01320.android_studio.SmlRagE" +
-      "vent.IntellijIndexMetricsB\002(\001H\000\032\243\001\n\017Sear" +
-      "chArguments\022\023\n\013lines_after\030\001 \001(\005\022\024\n\014line" +
-      "s_before\030\002 \001(\005\022\025\n\rlines_context\030\003 \001(\005\022\016\n" +
-      "\006filter\030\004 \001(\t\022\014\n\004type\030\005 \001(\t\022\027\n\017include_p" +
-      "attern\030\006 \001(\t\022\027\n\017exclude_pattern\030\007 \001(\t\032D\n" +
-      "\016SearchResponse\022\027\n\017response_length\030\001 \001(\005" +
-      "\022\031\n\021raw_result_length\030\002 \001(\005\032\331\001\n\021RagIndex" +
-      "erMetrics\022\024\n\014indexer_type\030\001 \001(\t\022\025\n\rindex" +
-      "_version\030\002 \001(\005\022\027\n\017index_exception\030\003 \001(\t\022" +
-      "\025\n\rindexed_files\030\004 \001(\005\022\030\n\020indexed_kt_fil" +
-      "es\030\005 \001(\005\022\032\n\022indexed_java_files\030\006 \001(\005\022\027\n\017" +
-      "generated_files\030\007 \001(\005\022\030\n\020indexing_time_m" +
-      "s\030\010 \001(\003\032\343\001\n\016RagToolMetrics\022\030\n\020search_exc" +
-      "eption\030\001 \001(\t\022\024\n\014result_count\030\002 \001(\005\022\026\n\016re" +
-      "source_count\030\003 \001(\005\022\027\n\017generated_files\030\004 " +
-      "\001(\005\022\026\n\016search_time_ms\030\005 \001(\003\022\032\n\022total_ind" +
-      "exed_docs\030\006 \001(\005\022<\n\010response\030\007 \001(\0132*.andr" +
-      "oid_studio.SmlRagEvent.SearchResponse\032\350\001" +
-      "\n\026FindDeclarationMetrics\022\021\n\texception\030\001 " +
-      "\001(\t\022\024\n\014result_count\030\002 \001(\005\022 \n\030find_declar" +
-      "ation_time_ms\030\003 \001(\003\022E\n\020search_arguments\030" +
-      "\004 \001(\0132+.android_studio.SmlRagEvent.Searc" +
-      "hArguments\022<\n\010response\030\005 \001(\0132*.android_s" +
-      "tudio.SmlRagEvent.SearchResponse\032\336\001\n\017Fin" +
-      "dFileMetrics\022\034\n\024find_files_exception\030\001 \001" +
-      "(\t\022\035\n\025combined_result_count\030\002 \001(\005\022\031\n\021bm2" +
-      "5_search_count\030\003 \001(\005\022\031\n\021found_files_coun" +
-      "t\030\004 \001(\005\022\032\n\022total_indexed_docs\030\005 \001(\005\022<\n\010r" +
-      "esponse\030\006 \001(\0132*.android_studio.SmlRagEve" +
-      "nt.SearchResponse\032\336\001\n\021FindUsagesMetrics\022" +
-      "\021\n\texception\030\001 \001(\t\022\024\n\014result_count\030\002 \001(\005" +
-      "\022\033\n\023find_usages_time_ms\030\003 \001(\003\022E\n\020search_" +
-      "arguments\030\004 \001(\0132+.android_studio.SmlRagE" +
-      "vent.SearchArguments\022<\n\010response\030\005 \001(\0132*" +
-      ".android_studio.SmlRagEvent.SearchRespon" +
-      "se\032\217\002\n\013GrepMetrics\022\024\n\014result_count\030\001 \001(\005" +
-      "\022\023\n\013regex_query\030\002 \001(\010\022\031\n\021bm25_result_cou" +
-      "nt\030\003 \001(\005\022\031\n\021grep_result_count\030\004 \001(\005\022\032\n\022t" +
-      "otal_indexed_docs\030\005 \001(\005\022E\n\020search_argume" +
-      "nts\030\006 \001(\0132+.android_studio.SmlRagEvent.S" +
-      "earchArguments\022<\n\010response\030\007 \001(\0132*.andro" +
-      "id_studio.SmlRagEvent.SearchResponse\032g\n\023" +
-      "KbRagIndexerMetrics\022\027\n\017index_exception\030\001" +
-      " \001(\t\022\030\n\020indexing_time_ms\030\002 \001(\003\022\035\n\025index_" +
-      "downloaded_docs\030\003 \001(\010\032\213\006\n\022LuceneIndexMet" +
-      "rics\022\024\n\014indexer_type\030\001 \001(\t\022\021\n\tis_active\030" +
-      "\002 \001(\010\022Q\n\roverall_stats\030\003 \001(\0132:.android_s" +
+      ".AuthenticationEvent.AuthStep.ActionType" +
+      "\022c\n\017selected_method\030\003 \001(\0162J.android_stud" +
+      "io.StudioBotConfigurationEvent.Authentic" +
+      "ationEvent.AuthMethod\"\\\n\004Page\022\013\n\007UNKNOWN" +
+      "\020\000\022\024\n\020METHOD_SELECTION\020\001\022\022\n\016AUTHENTICATI" +
+      "NG\020\002\022\022\n\016ENV_VAR_EDITOR\020\003\022\t\n\005OTHER\020\004\"P\n\nA" +
+      "ctionType\022\022\n\016ACTION_UNKNOWN\020\000\022\r\n\tCOMPLET" +
+      "ED\020\001\022\r\n\tCANCELLED\020\002\022\020\n\014ACTION_OTHER\020\003\032\250\005" +
+      "\n\rAuthCompleted\022Z\n\006method\030\001 \001(\0162J.androi" +
+      "d_studio.StudioBotConfigurationEvent.Aut" +
+      "henticationEvent.AuthMethod\022f\n\007outcome\030\002" +
+      " \001(\0162U.android_studio.StudioBotConfigura" +
+      "tionEvent.AuthenticationEvent.AuthComple" +
+      "ted.Outcome\022k\n\nerror_code\030\003 \001(\0162W.androi" +
+      "d_studio.StudioBotConfigurationEvent.Aut" +
+      "henticationEvent.AuthCompleted.ErrorCode" +
+      "\"I\n\007Outcome\022\013\n\007UNKNOWN\020\000\022\013\n\007SUCCESS\020\001\022\r\n" +
+      "\tCANCELLED\020\002\022\n\n\006FAILED\020\003\022\t\n\005OTHER\020\004\"\232\002\n\t" +
+      "ErrorCode\022\021\n\rERROR_UNKNOWN\020\000\022\022\n\016MISSING_" +
+      "SECRET\020\001\022\033\n\027UNSUPPORTED_AUTH_METHOD\020\002\022\027\n" +
+      "\023AGENT_NOT_INSTALLED\020\003\022\032\n\026PROCESS_STARTU" +
+      "P_FAILED\020\004\022\025\n\021HANDSHAKE_TIMEOUT\020\005\022\025\n\021CON" +
+      "NECTION_FAILED\020\006\022\030\n\024TERMINAL_AUTH_FAILED" +
+      "\020\007\022\024\n\020RECONNECT_FAILED\020\010\022\021\n\rAUTH_REQUIRE" +
+      "D\020\t\022\022\n\016PROTOCOL_ERROR\020\n\022\017\n\013ERROR_OTHER\020\013" +
+      "\"Y\n\nAuthMethod\022\013\n\007UNKNOWN\020\000\022\022\n\016OAUTH_PER" +
+      "SONAL\020\001\022\022\n\016OAUTH_BUSINESS\020\002\022\013\n\007API_KEY\020\003" +
+      "\022\t\n\005OTHER\020\004B\007\n\005event\032S\n\rEventEnvelope\022B\n" +
+      "\nagent_info\030\001 \001(\0132..android_studio.Gemin" +
+      "iTelemetryEvent.AgentInfoB\007\n\005event\"\360\007\n\025S" +
+      "mlConfigurationEvent\022\025\n\rsml_available\030\001 " +
+      "\001(\010\022\"\n\026bot_onboarding_started\030\004 \001(\010B\002\030\001\022" +
+      "$\n\030bot_onboarding_completed\030\005 \001(\010B\002\030\001\022\032\n" +
+      "\022completion_enabled\030\002 \001(\010\022\031\n\021transform_e" +
+      "nabled\030\003 \001(\010\022\037\n\027project_context_enabled\030" +
+      "\006 \001(\010\022T\n\017product_variant\030\007 \001(\01627.android" +
+      "_studio.SmlConfigurationEvent.SmlProduct" +
+      "VariantB\002\030\001\022!\n\031agent_auto_accept_enabled" +
+      "\030\010 \001(\010\022\021\n\ttier_name\030\t \001(\t\022G\n\014license_typ" +
+      "e\030\n \001(\01621.android_studio.SmlConfiguratio" +
+      "nEvent.LicenseType\022P\n\021user_account_type\030" +
+      "\013 \001(\01625.android_studio.SmlConfigurationE" +
+      "vent.UserAccountType\022\017\n\007tier_id\030\014 \001(\t\022\035\n" +
+      "\025configuration_time_ms\030\r \001(\003\"\332\001\n\021SmlProd" +
+      "uctVariant\022\033\n\027PRODUCT_VARIANT_UNKNOWN\020\000\022" +
+      "\030\n\024PRODUCT_VARIANT_FREE\020\001\022\034\n\030PRODUCT_VAR" +
+      "IANT_BUSINESS\020\002\022*\n\"PRODUCT_VARIANT_DASHE" +
+      "R_USER_CHOICE\020\003\032\002\010\001\022\037\n\033PRODUCT_VARIANT_D" +
+      "ASHER_FREE\020\004\022#\n\037PRODUCT_VARIANT_DASHER_B" +
+      "USINESS\020\005\"n\n\017UserAccountType\022\035\n\031USER_ACC" +
+      "OUNT_TYPE_UNKNOWN\020\000\022\036\n\032USER_ACCOUNT_TYPE" +
+      "_CONSUMER\020\001\022\034\n\030USER_ACCOUNT_TYPE_DASHER\020" +
+      "\002\"z\n\013LicenseType\022\030\n\024LICENSE_TYPE_UNKNOWN" +
+      "\020\000\022\031\n\025LICENSE_TYPE_CONSUMER\020\001\022\031\n\025LICENSE" +
+      "_TYPE_BUSINESS\020\002\022\033\n\027LICENSE_TYPE_ENTERPR" +
+      "ISE\020\003\"\205\001\n\021SmlAiExcludeEvent\022\025\n\rpaste_blo" +
+      "cked\030\001 \001(\010\022 \n\030intention_action_blocked\030\002" +
+      " \001(\010\022\036\n\026passive_action_blocked\030\003 \001(\010\022\027\n\017" +
+      "context_blocked\030\004 \001(\010\"c\n\023SmlGeolocationE" +
+      "vent\022\020\n\010model_id\030\001 \001(\t\022\030\n\020check_successf" +
+      "ul\030\002 \001(\010\022 \n\030grpc_error_response_code\030\003 \001" +
+      "(\005\"T\n\036SmlCompletionRequestErrorEvent\022\020\n\010" +
+      "model_id\030\001 \001(\t\022 \n\030grpc_error_response_co" +
+      "de\030\003 \001(\005\"\344\034\n\013SmlRagEvent\022F\n\trag_index\030\001 " +
+      "\001(\0132-.android_studio.SmlRagEvent.RagInde" +
+      "xerMetricsB\002(\001H\000\022B\n\010rag_tool\030\002 \001(\0132*.and" +
+      "roid_studio.SmlRagEvent.RagToolMetricsB\002" +
+      "(\001H\000\022D\n\tfind_file\030\003 \001(\0132+.android_studio" +
+      ".SmlRagEvent.FindFileMetricsB\002(\001H\000\022;\n\004gr" +
+      "ep\030\004 \001(\0132\'.android_studio.SmlRagEvent.Gr" +
+      "epMetricsB\002(\001H\000\022E\n\006kb_rag\030\005 \001(\0132/.androi" +
+      "d_studio.SmlRagEvent.KbRagIndexerMetrics" +
+      "B\002(\001H\000\022R\n\020find_declaration\030\006 \001(\01322.andro" +
+      "id_studio.SmlRagEvent.FindDeclarationMet" +
+      "ricsB\002(\001H\000\022H\n\013find_usages\030\007 \001(\0132-.androi" +
+      "d_studio.SmlRagEvent.FindUsagesMetricsB\002" +
+      "(\001H\000\022L\n\016lucene_metrics\030\010 \001(\0132..android_s" +
+      "tudio.SmlRagEvent.LuceneIndexMetricsB\002(\001" +
+      "H\000\022L\n\rintellij_scan\030\t \001(\0132/.android_stud" +
+      "io.SmlRagEvent.IntellijScanMetricsB\002(\001H\000" +
+      "\022N\n\016intellij_index\030\n \001(\01320.android_studi" +
+      "o.SmlRagEvent.IntellijIndexMetricsB\002(\001H\000" +
+      "\032\243\001\n\017SearchArguments\022\023\n\013lines_after\030\001 \001(" +
+      "\005\022\024\n\014lines_before\030\002 \001(\005\022\025\n\rlines_context" +
+      "\030\003 \001(\005\022\016\n\006filter\030\004 \001(\t\022\014\n\004type\030\005 \001(\t\022\027\n\017" +
+      "include_pattern\030\006 \001(\t\022\027\n\017exclude_pattern" +
+      "\030\007 \001(\t\032D\n\016SearchResponse\022\027\n\017response_len" +
+      "gth\030\001 \001(\005\022\031\n\021raw_result_length\030\002 \001(\005\032\331\001\n" +
+      "\021RagIndexerMetrics\022\024\n\014indexer_type\030\001 \001(\t" +
+      "\022\025\n\rindex_version\030\002 \001(\005\022\027\n\017index_excepti" +
+      "on\030\003 \001(\t\022\025\n\rindexed_files\030\004 \001(\005\022\030\n\020index" +
+      "ed_kt_files\030\005 \001(\005\022\032\n\022indexed_java_files\030" +
+      "\006 \001(\005\022\027\n\017generated_files\030\007 \001(\005\022\030\n\020indexi" +
+      "ng_time_ms\030\010 \001(\003\032\343\001\n\016RagToolMetrics\022\030\n\020s" +
+      "earch_exception\030\001 \001(\t\022\024\n\014result_count\030\002 " +
+      "\001(\005\022\026\n\016resource_count\030\003 \001(\005\022\027\n\017generated" +
+      "_files\030\004 \001(\005\022\026\n\016search_time_ms\030\005 \001(\003\022\032\n\022" +
+      "total_indexed_docs\030\006 \001(\005\022<\n\010response\030\007 \001" +
+      "(\0132*.android_studio.SmlRagEvent.SearchRe" +
+      "sponse\032\350\001\n\026FindDeclarationMetrics\022\021\n\texc" +
+      "eption\030\001 \001(\t\022\024\n\014result_count\030\002 \001(\005\022 \n\030fi" +
+      "nd_declaration_time_ms\030\003 \001(\003\022E\n\020search_a" +
+      "rguments\030\004 \001(\0132+.android_studio.SmlRagEv" +
+      "ent.SearchArguments\022<\n\010response\030\005 \001(\0132*." +
+      "android_studio.SmlRagEvent.SearchRespons" +
+      "e\032\336\001\n\017FindFileMetrics\022\034\n\024find_files_exce" +
+      "ption\030\001 \001(\t\022\035\n\025combined_result_count\030\002 \001" +
+      "(\005\022\031\n\021bm25_search_count\030\003 \001(\005\022\031\n\021found_f" +
+      "iles_count\030\004 \001(\005\022\032\n\022total_indexed_docs\030\005" +
+      " \001(\005\022<\n\010response\030\006 \001(\0132*.android_studio." +
+      "SmlRagEvent.SearchResponse\032\336\001\n\021FindUsage" +
+      "sMetrics\022\021\n\texception\030\001 \001(\t\022\024\n\014result_co" +
+      "unt\030\002 \001(\005\022\033\n\023find_usages_time_ms\030\003 \001(\003\022E" +
+      "\n\020search_arguments\030\004 \001(\0132+.android_studi" +
+      "o.SmlRagEvent.SearchArguments\022<\n\010respons" +
+      "e\030\005 \001(\0132*.android_studio.SmlRagEvent.Sea" +
+      "rchResponse\032\217\002\n\013GrepMetrics\022\024\n\014result_co" +
+      "unt\030\001 \001(\005\022\023\n\013regex_query\030\002 \001(\010\022\031\n\021bm25_r" +
+      "esult_count\030\003 \001(\005\022\031\n\021grep_result_count\030\004" +
+      " \001(\005\022\032\n\022total_indexed_docs\030\005 \001(\005\022E\n\020sear" +
+      "ch_arguments\030\006 \001(\0132+.android_studio.SmlR" +
+      "agEvent.SearchArguments\022<\n\010response\030\007 \001(" +
+      "\0132*.android_studio.SmlRagEvent.SearchRes" +
+      "ponse\032g\n\023KbRagIndexerMetrics\022\027\n\017index_ex" +
+      "ception\030\001 \001(\t\022\030\n\020indexing_time_ms\030\002 \001(\003\022" +
+      "\035\n\025index_downloaded_docs\030\003 \001(\010\032\213\006\n\022Lucen" +
+      "eIndexMetrics\022\024\n\014indexer_type\030\001 \001(\t\022\021\n\ti" +
+      "s_active\030\002 \001(\010\022Q\n\roverall_stats\030\003 \001(\0132:." +
+      "android_studio.SmlRagEvent.LuceneIndexMe" +
+      "trics.UpdateStats\022\033\n\023index_flush_time_ms" +
+      "\030\004 \001(\003\022\034\n\024index_commit_time_ms\030\005 \001(\003\022_\n\022" +
+      "stats_by_file_type\030\006 \003(\0132C.android_studi" +
+      "o.SmlRagEvent.LuceneIndexMetrics.StatsBy" +
+      "FileTypeEntry\022^\n\021stats_by_language\030\007 \003(\013" +
+      "2C.android_studio.SmlRagEvent.LuceneInde" +
+      "xMetrics.StatsByLanguageEntry\022\034\n\024index_d" +
+      "ocument_count\030\010 \001(\005\022\030\n\020index_size_bytes\030" +
+      "\t \001(\003\032]\n\013UpdateStats\022\024\n\014update_count\030\001 \001" +
+      "(\005\022\033\n\023index_queue_time_ms\030\002 \001(\003\022\033\n\023index" +
+      "_write_time_ms\030\003 \001(\003\032r\n\024StatsByFileTypeE" +
+      "ntry\022\013\n\003key\030\001 \001(\t\022I\n\005value\030\002 \001(\0132:.andro" +
+      "id_studio.SmlRagEvent.LuceneIndexMetrics" +
+      ".UpdateStats:\0028\001\032r\n\024StatsByLanguageEntry" +
+      "\022\013\n\003key\030\001 \001(\t\022I\n\005value\030\002 \001(\0132:.android_s" +
       "tudio.SmlRagEvent.LuceneIndexMetrics.Upd" +
-      "ateStats\022\033\n\023index_flush_time_ms\030\004 \001(\003\022\034\n" +
-      "\024index_commit_time_ms\030\005 \001(\003\022_\n\022stats_by_" +
-      "file_type\030\006 \003(\0132C.android_studio.SmlRagE" +
-      "vent.LuceneIndexMetrics.StatsByFileTypeE" +
-      "ntry\022^\n\021stats_by_language\030\007 \003(\0132C.androi" +
-      "d_studio.SmlRagEvent.LuceneIndexMetrics." +
-      "StatsByLanguageEntry\022\034\n\024index_document_c" +
-      "ount\030\010 \001(\005\022\030\n\020index_size_bytes\030\t \001(\003\032]\n\013" +
-      "UpdateStats\022\024\n\014update_count\030\001 \001(\005\022\033\n\023ind" +
-      "ex_queue_time_ms\030\002 \001(\003\022\033\n\023index_write_ti" +
-      "me_ms\030\003 \001(\003\032r\n\024StatsByFileTypeEntry\022\013\n\003k" +
-      "ey\030\001 \001(\t\022I\n\005value\030\002 \001(\0132:.android_studio" +
-      ".SmlRagEvent.LuceneIndexMetrics.UpdateSt" +
-      "ats:\0028\001\032r\n\024StatsByLanguageEntry\022\013\n\003key\030\001" +
-      " \001(\t\022I\n\005value\030\002 \001(\0132:.android_studio.Sml" +
-      "RagEvent.LuceneIndexMetrics.UpdateStats:" +
-      "\0028\001\032\323\001\n\023IntellijScanMetrics\022\024\n\014indexer_t" +
-      "ype\030\001 \001(\t\022\025\n\rfiles_scanned\030\002 \001(\005\022\032\n\022tota" +
-      "l_scan_time_ms\030\003 \001(\003\022\035\n\025vfs_iteration_ti" +
-      "me_ms\030\004 \001(\003\022!\n\031file_status_check_time_ms" +
-      "\030\005 \001(\003\022\031\n\021dumb_mode_time_ms\030\006 \001(\003\022\026\n\016pau" +
-      "sed_time_ms\030\007 \001(\003\032\257\001\n\024IntellijIndexMetri" +
-      "cs\022\024\n\014indexer_type\030\001 \001(\t\022\025\n\rfiles_indexe" +
-      "d\030\002 \001(\005\022\025\n\rbytes_indexed\030\003 \001(\003\022 \n\030index_" +
-      "evaluation_time_ms\030\004 \001(\003\022\031\n\021dumb_mode_ti" +
-      "me_ms\030\005 \001(\003\022\026\n\016paused_time_ms\030\006 \001(\003B\t\n\007c" +
-      "ontent\"\330\004\n\027UnitTestGenerationEvent\022G\n\013en" +
-      "try_point\030\001 \001(\01622.android_studio.UnitTes" +
-      "tGenerationEvent.EntryPoint\022C\n\tuser_mode" +
-      "\030\002 \001(\01620.android_studio.UnitTestGenerati" +
-      "onEvent.UserMode\022\035\n\025self_correction_loop" +
-      "s\030\003 \001(\005\022\025\n\rbuild_success\030\004 \001(\010\022\032\n\022tests_" +
-      "passed_count\030\005 \001(\005\022\032\n\022tests_failed_count" +
-      "\030\006 \001(\005\022\036\n\026total_chunks_generated\030\007 \001(\005\022\027" +
-      "\n\017chunks_accepted\030\010 \001(\005\022\027\n\017chunks_reject" +
-      "ed\030\t \001(\005\022\024\n\014accepted_all\030\n \001(\010\022!\n\031latenc" +
-      "y_to_first_token_ms\030\013 \001(\003\022\"\n\032total_workf" +
-      "low_duration_ms\030\014 \001(\003\"M\n\nEntryPoint\022\027\n\023U" +
-      "NKNOWN_ENTRY_POINT\020\000\022\024\n\020RIGHT_CLICK_MENU" +
-      "\020\001\022\020\n\014AGENT_WINDOW\020\002\"C\n\010UserMode\022\025\n\021UNKN" +
-      "OWN_USER_MODE\020\000\022\010\n\004CHAT\020\001\022\010\n\004FAST\020\002\022\014\n\010P" +
-      "LANNING\020\003\"\231\007\n\021TestScenarioEvent\022L\n\007reque" +
-      "st\030\001 \001(\01325.android_studio.TestScenarioEv" +
-      "ent.TestScenarioRequestB\002(\001H\000\022W\n\022inconsi" +
-      "stent_count\030\002 \001(\01323.android_studio.TestS" +
-      "cenarioEvent.InconsistentCountB\004\030\001(\001H\000\022X" +
-      "\n\024test_scenario_result\030\003 \001(\01324.android_s" +
-      "tudio.TestScenarioEvent.TestScenarioResu" +
-      "ltB\002(\001H\000\032\231\002\n\023TestScenarioRequest\022\026\n\016cont" +
-      "ext_length\030\001 \001(\r\0228\n\020target_file_type\030\002 \001" +
-      "(\0132\030.android_studio.FileTypeB\004\030\001(\001\0226\n\016te" +
-      "st_file_type\030\003 \001(\0132\030.android_studio.File",
-      "TypeB\004\030\001(\001\022<\n\024target_file_language\030\004 \001(\016" +
-      "2\036.android_studio.EditorFileType\022:\n\022test" +
-      "_file_language\030\005 \001(\0162\036.android_studio.Ed" +
-      "itorFileType\032X\n\021InconsistentCount\022 \n\024tes" +
-      "t_scenarios_count\030\001 \001(\005B\002\030\001\022!\n\025test_sign" +
-      "atures_count\030\002 \001(\005B\002\030\001\032\255\001\n\022TestScenarioR" +
-      "esult\022#\n\033misformatted_response_count\030\001 \001" +
-      "(\r\022I\n\017generation_type\030\002 \001(\01620.android_st" +
-      "udio.TestScenarioEvent.GenerationType\022\022\n" +
-      "\nnum_accept\030\003 \001(\r\022\023\n\013num_decline\030\004 \001(\r\"P" +
-      "\n\016GenerationType\022\035\n\031GENERATION_TYPE_UNDE" +
-      "FINED\020\000\022\014\n\010NEW_FILE\020\001\022\021\n\rEXISTING_FILE\020\002" +
-      "B\013\n\ttransform\"\327\002\n DeviceConnectedNotific" +
-      "ationEvent\022S\n\004type\030\001 \001(\0162E.android_studi" +
-      "o.DeviceConnectedNotificationEvent.Devic" +
-      "eConnectionType\022\026\n\016max_speed_mbps\030\002 \001(\004\022" +
-      "\035\n\025negotiated_speed_mbps\030\003 \001(\004\022+\n#speed_" +
-      "notifications_studio_disabled\030\004 \001(\010\022)\n!s" +
-      "peed_notifications_user_disabled\030\005 \001(\010\"O" +
-      "\n\024DeviceConnectionType\022\"\n\036UNKNOWN_DEVICE" +
-      "_CONNECTION_TYPE\020\000\022\007\n\003USB\020\001\022\n\n\006SOCKET\020\002\"" +
-      "\252\014\n\021IDeviceUsageEvent\0228\n\006method\030\001 \001(\0162(." +
-      "android_studio.IDeviceUsageEvent.Method\022" +
-      "A\n\013source_type\030\002 \001(\0162,.android_studio.ID" +
-      "eviceUsageEvent.SourceType\022\024\n\014is_excepti" +
-      "on\030\003 \001(\010\"\250\n\n\006Method\022\026\n\022METHOD_UNSPECIFIE" +
-      "D\020\000\022\014\n\010GET_NAME\020\001\022\033\n\027EXECUTE_SHELL_COMMA" +
-      "ND_1\020\002\022\033\n\027EXECUTE_SHELL_COMMAND_2\020\003\022\033\n\027E" +
-      "XECUTE_SHELL_COMMAND_3\020\004\022\033\n\027EXECUTE_SHEL" +
-      "L_COMMAND_4\020\005\022\033\n\027EXECUTE_SHELL_COMMAND_5" +
-      "\020\006\022\027\n\023GET_SYSTEM_PROPERTY\020\007\022\025\n\021GET_SERIA" +
-      "L_NUMBER\020\010\022\020\n\014GET_AVD_NAME\020\t\022\020\n\014GET_AVD_" +
-      "PATH\020\n\022\020\n\014GET_AVD_DATA\020\013\022\023\n\017CREATE_AVD_D" +
-      "ATA\020\014\022\r\n\tGET_STATE\020\r\022\022\n\016GET_PROPERTIES\020\016" +
-      "\022\026\n\022GET_PROPERTY_COUNT\020\017\022\020\n\014GET_PROPERTY" +
-      "\020\020\022\026\n\022ARE_PROPERTIES_SET\020\021\022\026\n\022SUPPORTS_F" +
-      "EATURE_1\020\022\022\026\n\022SUPPORTS_FEATURE_2\020\023\022\014\n\010SE" +
-      "RVICES\020\024\022\r\n\tTO_STRING\020\025\022\r\n\tIS_ONLINE\020\026\022\017" +
-      "\n\013IS_EMULATOR\020\027\022\016\n\nIS_OFFLINE\020\030\022\022\n\016IS_BO" +
-      "OT_LOADER\020\031\022\017\n\013GET_CLIENTS\020\032\022\016\n\nGET_CLIE" +
-      "NT\020\033\022\033\n\027GET_PROFILEABLE_CLIENTS\020\034\022\024\n\020CRE" +
-      "ATE_FORWARD_1\020\035\022\024\n\020CREATE_FORWARD_2\020\036\022\022\n" +
-      "\016REMOVE_FORWARD\020\037\022\023\n\017GET_CLIENT_NAME\020 \022\r" +
-      "\n\tPUSH_FILE\020!\022\r\n\tPULL_FILE\020\"\022\025\n\021INSTALL_" +
-      "PACKAGE_1\020#\022\025\n\021INSTALL_PACKAGE_2\020$\022\025\n\021IN" +
-      "STALL_PACKAGE_3\020%\022\026\n\022INSTALL_PACKAGES_1\020" +
-      "&\022\026\n\022INSTALL_PACKAGES_2\020\'\022\034\n\030GET_LAST_IN" +
-      "STALL_METRICS\020(\022\032\n\026SYNC_PACKAGE_TO_DEVIC" +
-      "E\020)\022\032\n\026INSTALL_REMOTE_PACKAGE\020*\022\031\n\025REMOV" +
-      "E_REMOTE_PACKAGE\020+\022\025\n\021UNINSTALL_PACKAGE\020" +
-      ",\022\021\n\rUNINSTALL_APP\020-\022\010\n\004ROOT\020.\022\016\n\nFORCE_" +
-      "STOP\020/\022\010\n\004KILL\0200\022\013\n\007IS_ROOT\0201\022\014\n\010GET_ABI" +
-      "S\0202\022\017\n\013GET_DENSITY\0203\022\017\n\013GET_VERSION\0204\022\034\n" +
-      "\030EXECUTE_REMOTE_COMMAND_1\0205\022\034\n\030EXECUTE_R" +
-      "EMOTE_COMMAND_2\0206\022\034\n\030EXECUTE_REMOTE_COMM" +
-      "AND_3\0207\022\034\n\030EXECUTE_REMOTE_COMMAND_4\0208\022\r\n" +
-      "\tRAW_EXEC2\0209\022\r\n\tSTAT_FILE\020:\022\026\n\022UNSUPPORT" +
-      "ED_METHOD\020;\022\022\n\016CREATE_REVERSE\020<\022\022\n\016REMOV" +
-      "E_REVERSE\020=\"W\n\nSourceType\022\033\n\027SOURCE_TYPE" +
-      "_UNSPECIFIED\020\000\022\017\n\013DEVICE_IMPL\020\001\022\033\n\027ADBLI" +
-      "B_I_DEVICE_WRAPPER\020\002\"\276\n\n\025AdbDelegateUsag" +
-      "eEvent\022<\n\006method\030\001 \001(\0162,.android_studio." +
-      "AdbDelegateUsageEvent.Method\022E\n\013source_t" +
-      "ype\030\002 \001(\01620.android_studio.AdbDelegateUs" +
-      "ageEvent.SourceType\022\024\n\014is_exception\030\003 \001(" +
-      "\010\"\300\010\n\006Method\022\026\n\022METHOD_UNSPECIFIED\020\000\022\036\n\032" +
-      "ADD_CLIENT_CHANGE_LISTENER\020\001\022$\n ADD_DEBU" +
-      "G_BRIDGE_CHANGE_LISTENER\020\002\022\036\n\032ADD_DEVICE" +
-      "_CHANGE_LISTENER\020\003\022\022\n\016CLIENT_CHANGED\020\004\022\023" +
-      "\n\017CREATE_BRIDGE_1\020\005\022\023\n\017CREATE_BRIDGE_2\020\006" +
-      "\022\023\n\017CREATE_BRIDGE_3\020\007\022\023\n\017CREATE_BRIDGE_4" +
-      "\020\010\022\022\n\016DEVICE_CHANGED\020\t\022\024\n\020DEVICE_CONNECT" +
-      "ED\020\n\022\027\n\023DEVICE_DISCONNECTED\020\013\022 \n\034DISABLE" +
-      "_FAKE_ADB_SERVER_MODE\020\014\022\027\n\023DISCONNECT_BR" +
-      "IDGE_1\020\r\022\027\n\023DISCONNECT_BRIDGE_2\020\016\022\037\n\033ENA" +
-      "BLE_FAKE_ADB_SERVER_MODE\020\017\022\023\n\017GET_ADB_VE" +
-      "RSION\020\020\022\016\n\nGET_BRIDGE\020\021\022\026\n\022GET_CLIENT_MA" +
-      "NAGER\020\022\022\026\n\022GET_CLIENT_SUPPORT\020\023\022\033\n\027GET_C" +
-      "URRENT_ADB_VERSION\020\024\022*\n&GET_DEBUG_BRIDGE" +
-      "_CHANGE_LISTENER_COUNT\020\025\022$\n GET_DEVICE_C" +
-      "HANGE_LISTENER_COUNT\020\026\022\017\n\013GET_DEVICES\020\027\022" +
-      "\035\n\031GET_IDEVICE_USAGE_TRACKER\020\030\022\027\n\023GET_RA" +
-      "W_DEVICE_LIST\020\031\022\026\n\022GET_SOCKET_ADDRESS\020\032\022" +
-      "\031\n\025GET_VIRTUAL_DEVICE_ID\020\033\022\033\n\027HAS_INITIA" +
-      "L_DEVICE_LIST\020\034\022\n\n\006INIT_1\020\035\022\n\n\006INIT_2\020\036\022" +
-      "\n\n\006INIT_3\020\037\022\022\n\016INIT_IF_NEEDED\020 \022\020\n\014IS_CO" +
-      "NNECTED\020!\022\034\n\030IS_USER_MANAGED_ADB_MODE\020\"\022" +
-      "\023\n\017OPEN_CONNECTION\020#\022\023\n\017OPTIONS_CHANGED\020" +
-      "$\022!\n\035REMOVE_CLIENT_CHANGE_LISTENER\020%\022\'\n#" +
-      "REMOVE_DEBUG_BRIDGE_CHANGE_LISTENER\020&\022!\n" +
-      "\035REMOVE_DEVICE_CHANGE_LISTENER\020\'\022\r\n\tREST" +
-      "ART_1\020(\022\r\n\tRESTART_2\020)\022\r\n\tSTART_ADB\020*\022\r\n" +
-      "\tTERMINATE\020+\"G\n\nSourceType\022\033\n\027SOURCE_TYP" +
-      "E_UNSPECIFIED\020\000\022\014\n\010ADB_IMPL\020\001\022\016\n\nADBLIB_" +
-      "ADB\020\002\"\366\017\n\rAdbUsageEvent\022i\n\030process_prope" +
-      "rties_event\030\001 \001(\0132A.android_studio.AdbUs" +
-      "ageEvent.JdwpProcessPropertiesCollectorE" +
-      "ventB\002(\001H\000\022`\n\031device_state_change_event\030" +
-      "\002 \001(\01327.android_studio.AdbUsageEvent.Adb" +
-      "DeviceStateChangeEventB\002(\001H\000\022u\n!app_info" +
-      "_process_properties_event\030\003 \001(\0132D.androi" +
-      "d_studio.AdbUsageEvent.AppInfoProcessPro" +
-      "pertiesCollectorEventB\002(\001H\000\022W\n\026app_info_" +
-      "support_event\030\004 \001(\01321.android_studio.Adb" +
-      "UsageEvent.AppInfoSupportEventB\002(\001H\000\032\207\003\n" +
-      "\031AdbDeviceStateChangeEvent\022Y\n\014device_sta" +
-      "te\030\001 \001(\0162C.android_studio.AdbUsageEvent." +
-      "AdbDeviceStateChangeEvent.DeviceState\022b\n" +
-      "\025previous_device_state\030\002 \001(\0162C.android_s" +
-      "tudio.AdbUsageEvent.AdbDeviceStateChange" +
-      "Event.DeviceState\022\026\n\016last_online_ms\030\003 \001(" +
-      "\003\"\222\001\n\013DeviceState\022\034\n\030DEVICE_STATE_UNSPEC" +
-      "IFIED\020\000\022\t\n\005OTHER\020\001\022\016\n\nBOOTLOADER\020\002\022\017\n\013AU" +
-      "THORIZING\020\003\022\016\n\nCONNECTING\020\004\022\013\n\007OFFLINE\020\005" +
-      "\022\n\n\006ONLINE\020\006\022\020\n\014DISCONNECTED\020\007\032\307\003\n#JdwpP" +
-      "rocessPropertiesCollectorEvent\022\017\n\007succes" +
-      "s\030\001 \001(\010\022c\n\014failure_type\030\002 \001(\0162M.android_" +
-      "studio.AdbUsageEvent.JdwpProcessProperti" +
-      "esCollectorEvent.FailureType\022\037\n\027previous" +
-      "ly_failed_count\030\003 \001(\005\022l\n\025previous_failur" +
-      "e_type\030\004 \001(\0162M.android_studio.AdbUsageEv" +
-      "ent.JdwpProcessPropertiesCollectorEvent." +
-      "FailureType\"\232\001\n\013FailureType\022\034\n\030FAILURE_T" +
-      "YPE_UNSPECIFIED\020\000\022\017\n\013NO_RESPONSE\020\001\022\034\n\030CL" +
-      "OSED_CHANNEL_EXCEPTION\020\002\022\033\n\027CONNECTION_C" +
-      "LOSED_ERROR\020\003\022\020\n\014IO_EXCEPTION\020\005\022\017\n\013OTHER" +
-      "_ERROR\020\004\032\344\002\n&AppInfoProcessPropertiesCol" +
-      "lectorEvent\022b\n\nevent_type\030\001 \001(\0162N.androi" +
-      "d_studio.AdbUsageEvent.AppInfoProcessPro" +
-      "pertiesCollectorEvent.EventType\"\325\001\n\tEven" +
-      "tType\022\032\n\026EVENT_TYPE_UNSPECIFIED\020\000\022\035\n\031TRA" +
-      "CK_APP_VALUE_COLLECTED\020\001\022\033\n\027VM_INFO_VALU" +
-      "E_COLLECTED\020\002\022\032\n\026TRACK_APP_IO_EXCEPTION\020" +
-      "\003\022\035\n\031TRACK_APP_OTHER_EXCEPTION\020\004\022\030\n\024VM_I" +
-      "NFO_IO_EXCEPTION\020\005\022\033\n\027VM_INFO_OTHER_EXCE" +
-      "PTION\020\006\032\203\003\n\023AppInfoSupportEvent\022H\n\006reaso" +
-      "n\030\001 \001(\01628.android_studio.AdbUsageEvent.A" +
-      "ppInfoSupportEvent.Reason\"\241\002\n\006Reason\022\026\n\022" +
-      "REASON_UNSPECIFIED\020\000\022\r\n\tSUPPORTED\020\001\022\033\n\027T" +
-      "RACK_APP_NOT_SUPPORTED\020\002\022\032\n\026APP_INFO_NOT" +
-      "_SUPPORTED\020\003\022/\n+ACTIVITY_MANAGER_CAPABIL" +
-      "ITIES_NOT_SUPPORTED\020\004\022!\n\035VM_CAPABILITIES" +
-      "_NOT_SUPPORTED\020\005\022(\n$FRAMEWORK_CAPABILITI" +
-      "ES_NOT_SUPPORTED\020\006\022\030\n\024API_LEVEL_IS_DEFAU" +
-      "LT\020\007\022\037\n\033DISABLED_BY_CONFIG_PROPERTY\020\010B\007\n" +
-      "\005event\"g\n\025KotlinSupportDeclined\022N\n\021templ" +
-      "ate_renderer\030\001 \001(\01623.android_studio.Andr" +
-      "oidStudioEvent.TemplateRenderer\"\362\002\n\025Devi" +
-      "ceScreenshotEvent\022E\n\013device_type\030\001 \001(\01620" +
-      ".android_studio.DeviceScreenshotEvent.De" +
-      "viceType\022Q\n\021decoration_option\030\002 \001(\01626.an" +
-      "droid_studio.DeviceScreenshotEvent.Decor" +
-      "ationOption\"B\n\nDeviceType\022\027\n\023UNKNOWN_DEV" +
-      "ICE_TYPE\020\000\022\t\n\005PHONE\020\001\022\010\n\004WEAR\020\002\022\006\n\002TV\020\003\"" +
-      "{\n\020DecorationOption\022\035\n\031UNKNOWN_DECORATIO" +
-      "N_OPTION\020\000\022\017\n\013RECTANGULAR\020\001\022\026\n\022DISPLAY_S" +
-      "HAPE_CLIP\020\002\022\023\n\017PLAY_COMPATIBLE\020\003\022\n\n\006FRAM" +
-      "ED\020\004\"\232\001\n\022EditorNotification\022N\n\021notificat" +
-      "ion_type\030\001 \001(\01623.android_studio.EditorNo" +
-      "tification.NotificationType\"4\n\020Notificat" +
-      "ionType\022\013\n\007UNKNOWN\020\000\022\023\n\017ESSENTIALS_MODE\020" +
-      "\001\"\373\t\n\rDebuggerEvent\0220\n\004type\030\001 \001(\0162\".andr" +
-      "oid_studio.DebuggerEvent.Type\022K\n\020breakpo" +
-      "int_added\030\002 \001(\0132-.android_studio.Debugge" +
-      "rEvent.BreakpointAddedB\002(\001\022P\n\023frames_vie" +
-      "w_updated\030\003 \001(\0132/.android_studio.Debugge" +
-      "rEvent.FramesViewUpdatedB\002(\001\022r\n%smart_st" +
-      "ep_target_filtering_performed\030\004 \001(\0132?.an" +
+      "ateStats:\0028\001\032\323\001\n\023IntellijScanMetrics\022\024\n\014" +
+      "indexer_type\030\001 \001(\t\022\025\n\rfiles_scanned\030\002 \001(" +
+      "\005\022\032\n\022total_scan_time_ms\030\003 \001(\003\022\035\n\025vfs_ite" +
+      "ration_time_ms\030\004 \001(\003\022!\n\031file_status_chec" +
+      "k_time_ms\030\005 \001(\003\022\031\n\021dumb_mode_time_ms\030\006 \001" +
+      "(\003\022\026\n\016paused_time_ms\030\007 \001(\003\032\257\001\n\024IntellijI" +
+      "ndexMetrics\022\024\n\014indexer_type\030\001 \001(\t\022\025\n\rfil" +
+      "es_indexed\030\002 \001(\005\022\025\n\rbytes_indexed\030\003 \001(\003\022" +
+      " \n\030index_evaluation_time_ms\030\004 \001(\003\022\031\n\021dum" +
+      "b_mode_time_ms\030\005 \001(\003\022\026\n\016paused_time_ms\030\006" +
+      " \001(\003B\t\n\007content\"\330\004\n\027UnitTestGenerationEv" +
+      "ent\022G\n\013entry_point\030\001 \001(\01622.android_studi" +
+      "o.UnitTestGenerationEvent.EntryPoint\022C\n\t" +
+      "user_mode\030\002 \001(\01620.android_studio.UnitTes",
+      "tGenerationEvent.UserMode\022\035\n\025self_correc" +
+      "tion_loops\030\003 \001(\005\022\025\n\rbuild_success\030\004 \001(\010\022" +
+      "\032\n\022tests_passed_count\030\005 \001(\005\022\032\n\022tests_fai" +
+      "led_count\030\006 \001(\005\022\036\n\026total_chunks_generate" +
+      "d\030\007 \001(\005\022\027\n\017chunks_accepted\030\010 \001(\005\022\027\n\017chun" +
+      "ks_rejected\030\t \001(\005\022\024\n\014accepted_all\030\n \001(\010\022" +
+      "!\n\031latency_to_first_token_ms\030\013 \001(\003\022\"\n\032to" +
+      "tal_workflow_duration_ms\030\014 \001(\003\"M\n\nEntryP" +
+      "oint\022\027\n\023UNKNOWN_ENTRY_POINT\020\000\022\024\n\020RIGHT_C" +
+      "LICK_MENU\020\001\022\020\n\014AGENT_WINDOW\020\002\"C\n\010UserMod" +
+      "e\022\025\n\021UNKNOWN_USER_MODE\020\000\022\010\n\004CHAT\020\001\022\010\n\004FA" +
+      "ST\020\002\022\014\n\010PLANNING\020\003\"\231\007\n\021TestScenarioEvent" +
+      "\022L\n\007request\030\001 \001(\01325.android_studio.TestS" +
+      "cenarioEvent.TestScenarioRequestB\002(\001H\000\022W" +
+      "\n\022inconsistent_count\030\002 \001(\01323.android_stu" +
+      "dio.TestScenarioEvent.InconsistentCountB" +
+      "\004\030\001(\001H\000\022X\n\024test_scenario_result\030\003 \001(\01324." +
+      "android_studio.TestScenarioEvent.TestSce" +
+      "narioResultB\002(\001H\000\032\231\002\n\023TestScenarioReques" +
+      "t\022\026\n\016context_length\030\001 \001(\r\0228\n\020target_file" +
+      "_type\030\002 \001(\0132\030.android_studio.FileTypeB\004\030" +
+      "\001(\001\0226\n\016test_file_type\030\003 \001(\0132\030.android_st" +
+      "udio.FileTypeB\004\030\001(\001\022<\n\024target_file_langu" +
+      "age\030\004 \001(\0162\036.android_studio.EditorFileTyp" +
+      "e\022:\n\022test_file_language\030\005 \001(\0162\036.android_" +
+      "studio.EditorFileType\032X\n\021InconsistentCou" +
+      "nt\022 \n\024test_scenarios_count\030\001 \001(\005B\002\030\001\022!\n\025" +
+      "test_signatures_count\030\002 \001(\005B\002\030\001\032\255\001\n\022Test" +
+      "ScenarioResult\022#\n\033misformatted_response_" +
+      "count\030\001 \001(\r\022I\n\017generation_type\030\002 \001(\01620.a" +
+      "ndroid_studio.TestScenarioEvent.Generati" +
+      "onType\022\022\n\nnum_accept\030\003 \001(\r\022\023\n\013num_declin" +
+      "e\030\004 \001(\r\"P\n\016GenerationType\022\035\n\031GENERATION_" +
+      "TYPE_UNDEFINED\020\000\022\014\n\010NEW_FILE\020\001\022\021\n\rEXISTI" +
+      "NG_FILE\020\002B\013\n\ttransform\"\327\002\n DeviceConnect" +
+      "edNotificationEvent\022S\n\004type\030\001 \001(\0162E.andr" +
+      "oid_studio.DeviceConnectedNotificationEv" +
+      "ent.DeviceConnectionType\022\026\n\016max_speed_mb" +
+      "ps\030\002 \001(\004\022\035\n\025negotiated_speed_mbps\030\003 \001(\004\022" +
+      "+\n#speed_notifications_studio_disabled\030\004" +
+      " \001(\010\022)\n!speed_notifications_user_disable" +
+      "d\030\005 \001(\010\"O\n\024DeviceConnectionType\022\"\n\036UNKNO" +
+      "WN_DEVICE_CONNECTION_TYPE\020\000\022\007\n\003USB\020\001\022\n\n\006" +
+      "SOCKET\020\002\"\252\014\n\021IDeviceUsageEvent\0228\n\006method" +
+      "\030\001 \001(\0162(.android_studio.IDeviceUsageEven" +
+      "t.Method\022A\n\013source_type\030\002 \001(\0162,.android_" +
+      "studio.IDeviceUsageEvent.SourceType\022\024\n\014i" +
+      "s_exception\030\003 \001(\010\"\250\n\n\006Method\022\026\n\022METHOD_U" +
+      "NSPECIFIED\020\000\022\014\n\010GET_NAME\020\001\022\033\n\027EXECUTE_SH" +
+      "ELL_COMMAND_1\020\002\022\033\n\027EXECUTE_SHELL_COMMAND" +
+      "_2\020\003\022\033\n\027EXECUTE_SHELL_COMMAND_3\020\004\022\033\n\027EXE" +
+      "CUTE_SHELL_COMMAND_4\020\005\022\033\n\027EXECUTE_SHELL_" +
+      "COMMAND_5\020\006\022\027\n\023GET_SYSTEM_PROPERTY\020\007\022\025\n\021" +
+      "GET_SERIAL_NUMBER\020\010\022\020\n\014GET_AVD_NAME\020\t\022\020\n" +
+      "\014GET_AVD_PATH\020\n\022\020\n\014GET_AVD_DATA\020\013\022\023\n\017CRE" +
+      "ATE_AVD_DATA\020\014\022\r\n\tGET_STATE\020\r\022\022\n\016GET_PRO" +
+      "PERTIES\020\016\022\026\n\022GET_PROPERTY_COUNT\020\017\022\020\n\014GET" +
+      "_PROPERTY\020\020\022\026\n\022ARE_PROPERTIES_SET\020\021\022\026\n\022S" +
+      "UPPORTS_FEATURE_1\020\022\022\026\n\022SUPPORTS_FEATURE_" +
+      "2\020\023\022\014\n\010SERVICES\020\024\022\r\n\tTO_STRING\020\025\022\r\n\tIS_O" +
+      "NLINE\020\026\022\017\n\013IS_EMULATOR\020\027\022\016\n\nIS_OFFLINE\020\030" +
+      "\022\022\n\016IS_BOOT_LOADER\020\031\022\017\n\013GET_CLIENTS\020\032\022\016\n" +
+      "\nGET_CLIENT\020\033\022\033\n\027GET_PROFILEABLE_CLIENTS" +
+      "\020\034\022\024\n\020CREATE_FORWARD_1\020\035\022\024\n\020CREATE_FORWA" +
+      "RD_2\020\036\022\022\n\016REMOVE_FORWARD\020\037\022\023\n\017GET_CLIENT" +
+      "_NAME\020 \022\r\n\tPUSH_FILE\020!\022\r\n\tPULL_FILE\020\"\022\025\n" +
+      "\021INSTALL_PACKAGE_1\020#\022\025\n\021INSTALL_PACKAGE_" +
+      "2\020$\022\025\n\021INSTALL_PACKAGE_3\020%\022\026\n\022INSTALL_PA" +
+      "CKAGES_1\020&\022\026\n\022INSTALL_PACKAGES_2\020\'\022\034\n\030GE" +
+      "T_LAST_INSTALL_METRICS\020(\022\032\n\026SYNC_PACKAGE" +
+      "_TO_DEVICE\020)\022\032\n\026INSTALL_REMOTE_PACKAGE\020*" +
+      "\022\031\n\025REMOVE_REMOTE_PACKAGE\020+\022\025\n\021UNINSTALL" +
+      "_PACKAGE\020,\022\021\n\rUNINSTALL_APP\020-\022\010\n\004ROOT\020.\022" +
+      "\016\n\nFORCE_STOP\020/\022\010\n\004KILL\0200\022\013\n\007IS_ROOT\0201\022\014" +
+      "\n\010GET_ABIS\0202\022\017\n\013GET_DENSITY\0203\022\017\n\013GET_VER" +
+      "SION\0204\022\034\n\030EXECUTE_REMOTE_COMMAND_1\0205\022\034\n\030" +
+      "EXECUTE_REMOTE_COMMAND_2\0206\022\034\n\030EXECUTE_RE" +
+      "MOTE_COMMAND_3\0207\022\034\n\030EXECUTE_REMOTE_COMMA" +
+      "ND_4\0208\022\r\n\tRAW_EXEC2\0209\022\r\n\tSTAT_FILE\020:\022\026\n\022" +
+      "UNSUPPORTED_METHOD\020;\022\022\n\016CREATE_REVERSE\020<" +
+      "\022\022\n\016REMOVE_REVERSE\020=\"W\n\nSourceType\022\033\n\027SO" +
+      "URCE_TYPE_UNSPECIFIED\020\000\022\017\n\013DEVICE_IMPL\020\001" +
+      "\022\033\n\027ADBLIB_I_DEVICE_WRAPPER\020\002\"\276\n\n\025AdbDel" +
+      "egateUsageEvent\022<\n\006method\030\001 \001(\0162,.androi" +
+      "d_studio.AdbDelegateUsageEvent.Method\022E\n" +
+      "\013source_type\030\002 \001(\01620.android_studio.AdbD" +
+      "elegateUsageEvent.SourceType\022\024\n\014is_excep" +
+      "tion\030\003 \001(\010\"\300\010\n\006Method\022\026\n\022METHOD_UNSPECIF" +
+      "IED\020\000\022\036\n\032ADD_CLIENT_CHANGE_LISTENER\020\001\022$\n" +
+      " ADD_DEBUG_BRIDGE_CHANGE_LISTENER\020\002\022\036\n\032A" +
+      "DD_DEVICE_CHANGE_LISTENER\020\003\022\022\n\016CLIENT_CH" +
+      "ANGED\020\004\022\023\n\017CREATE_BRIDGE_1\020\005\022\023\n\017CREATE_B" +
+      "RIDGE_2\020\006\022\023\n\017CREATE_BRIDGE_3\020\007\022\023\n\017CREATE" +
+      "_BRIDGE_4\020\010\022\022\n\016DEVICE_CHANGED\020\t\022\024\n\020DEVIC" +
+      "E_CONNECTED\020\n\022\027\n\023DEVICE_DISCONNECTED\020\013\022 " +
+      "\n\034DISABLE_FAKE_ADB_SERVER_MODE\020\014\022\027\n\023DISC" +
+      "ONNECT_BRIDGE_1\020\r\022\027\n\023DISCONNECT_BRIDGE_2" +
+      "\020\016\022\037\n\033ENABLE_FAKE_ADB_SERVER_MODE\020\017\022\023\n\017G" +
+      "ET_ADB_VERSION\020\020\022\016\n\nGET_BRIDGE\020\021\022\026\n\022GET_" +
+      "CLIENT_MANAGER\020\022\022\026\n\022GET_CLIENT_SUPPORT\020\023" +
+      "\022\033\n\027GET_CURRENT_ADB_VERSION\020\024\022*\n&GET_DEB" +
+      "UG_BRIDGE_CHANGE_LISTENER_COUNT\020\025\022$\n GET" +
+      "_DEVICE_CHANGE_LISTENER_COUNT\020\026\022\017\n\013GET_D" +
+      "EVICES\020\027\022\035\n\031GET_IDEVICE_USAGE_TRACKER\020\030\022" +
+      "\027\n\023GET_RAW_DEVICE_LIST\020\031\022\026\n\022GET_SOCKET_A" +
+      "DDRESS\020\032\022\031\n\025GET_VIRTUAL_DEVICE_ID\020\033\022\033\n\027H" +
+      "AS_INITIAL_DEVICE_LIST\020\034\022\n\n\006INIT_1\020\035\022\n\n\006" +
+      "INIT_2\020\036\022\n\n\006INIT_3\020\037\022\022\n\016INIT_IF_NEEDED\020 " +
+      "\022\020\n\014IS_CONNECTED\020!\022\034\n\030IS_USER_MANAGED_AD" +
+      "B_MODE\020\"\022\023\n\017OPEN_CONNECTION\020#\022\023\n\017OPTIONS" +
+      "_CHANGED\020$\022!\n\035REMOVE_CLIENT_CHANGE_LISTE" +
+      "NER\020%\022\'\n#REMOVE_DEBUG_BRIDGE_CHANGE_LIST" +
+      "ENER\020&\022!\n\035REMOVE_DEVICE_CHANGE_LISTENER\020" +
+      "\'\022\r\n\tRESTART_1\020(\022\r\n\tRESTART_2\020)\022\r\n\tSTART" +
+      "_ADB\020*\022\r\n\tTERMINATE\020+\"G\n\nSourceType\022\033\n\027S" +
+      "OURCE_TYPE_UNSPECIFIED\020\000\022\014\n\010ADB_IMPL\020\001\022\016" +
+      "\n\nADBLIB_ADB\020\002\"\366\017\n\rAdbUsageEvent\022i\n\030proc" +
+      "ess_properties_event\030\001 \001(\0132A.android_stu" +
+      "dio.AdbUsageEvent.JdwpProcessPropertiesC" +
+      "ollectorEventB\002(\001H\000\022`\n\031device_state_chan" +
+      "ge_event\030\002 \001(\01327.android_studio.AdbUsage" +
+      "Event.AdbDeviceStateChangeEventB\002(\001H\000\022u\n" +
+      "!app_info_process_properties_event\030\003 \001(\013" +
+      "2D.android_studio.AdbUsageEvent.AppInfoP" +
+      "rocessPropertiesCollectorEventB\002(\001H\000\022W\n\026" +
+      "app_info_support_event\030\004 \001(\01321.android_s" +
+      "tudio.AdbUsageEvent.AppInfoSupportEventB" +
+      "\002(\001H\000\032\207\003\n\031AdbDeviceStateChangeEvent\022Y\n\014d" +
+      "evice_state\030\001 \001(\0162C.android_studio.AdbUs" +
+      "ageEvent.AdbDeviceStateChangeEvent.Devic" +
+      "eState\022b\n\025previous_device_state\030\002 \001(\0162C." +
+      "android_studio.AdbUsageEvent.AdbDeviceSt" +
+      "ateChangeEvent.DeviceState\022\026\n\016last_onlin" +
+      "e_ms\030\003 \001(\003\"\222\001\n\013DeviceState\022\034\n\030DEVICE_STA" +
+      "TE_UNSPECIFIED\020\000\022\t\n\005OTHER\020\001\022\016\n\nBOOTLOADE" +
+      "R\020\002\022\017\n\013AUTHORIZING\020\003\022\016\n\nCONNECTING\020\004\022\013\n\007" +
+      "OFFLINE\020\005\022\n\n\006ONLINE\020\006\022\020\n\014DISCONNECTED\020\007\032" +
+      "\307\003\n#JdwpProcessPropertiesCollectorEvent\022" +
+      "\017\n\007success\030\001 \001(\010\022c\n\014failure_type\030\002 \001(\0162M" +
+      ".android_studio.AdbUsageEvent.JdwpProces" +
+      "sPropertiesCollectorEvent.FailureType\022\037\n" +
+      "\027previously_failed_count\030\003 \001(\005\022l\n\025previo" +
+      "us_failure_type\030\004 \001(\0162M.android_studio.A" +
+      "dbUsageEvent.JdwpProcessPropertiesCollec" +
+      "torEvent.FailureType\"\232\001\n\013FailureType\022\034\n\030" +
+      "FAILURE_TYPE_UNSPECIFIED\020\000\022\017\n\013NO_RESPONS" +
+      "E\020\001\022\034\n\030CLOSED_CHANNEL_EXCEPTION\020\002\022\033\n\027CON" +
+      "NECTION_CLOSED_ERROR\020\003\022\020\n\014IO_EXCEPTION\020\005" +
+      "\022\017\n\013OTHER_ERROR\020\004\032\344\002\n&AppInfoProcessProp" +
+      "ertiesCollectorEvent\022b\n\nevent_type\030\001 \001(\016" +
+      "2N.android_studio.AdbUsageEvent.AppInfoP" +
+      "rocessPropertiesCollectorEvent.EventType" +
+      "\"\325\001\n\tEventType\022\032\n\026EVENT_TYPE_UNSPECIFIED" +
+      "\020\000\022\035\n\031TRACK_APP_VALUE_COLLECTED\020\001\022\033\n\027VM_" +
+      "INFO_VALUE_COLLECTED\020\002\022\032\n\026TRACK_APP_IO_E" +
+      "XCEPTION\020\003\022\035\n\031TRACK_APP_OTHER_EXCEPTION\020" +
+      "\004\022\030\n\024VM_INFO_IO_EXCEPTION\020\005\022\033\n\027VM_INFO_O" +
+      "THER_EXCEPTION\020\006\032\203\003\n\023AppInfoSupportEvent" +
+      "\022H\n\006reason\030\001 \001(\01628.android_studio.AdbUsa" +
+      "geEvent.AppInfoSupportEvent.Reason\"\241\002\n\006R" +
+      "eason\022\026\n\022REASON_UNSPECIFIED\020\000\022\r\n\tSUPPORT" +
+      "ED\020\001\022\033\n\027TRACK_APP_NOT_SUPPORTED\020\002\022\032\n\026APP" +
+      "_INFO_NOT_SUPPORTED\020\003\022/\n+ACTIVITY_MANAGE" +
+      "R_CAPABILITIES_NOT_SUPPORTED\020\004\022!\n\035VM_CAP" +
+      "ABILITIES_NOT_SUPPORTED\020\005\022(\n$FRAMEWORK_C" +
+      "APABILITIES_NOT_SUPPORTED\020\006\022\030\n\024API_LEVEL" +
+      "_IS_DEFAULT\020\007\022\037\n\033DISABLED_BY_CONFIG_PROP" +
+      "ERTY\020\010B\007\n\005event\"g\n\025KotlinSupportDeclined" +
+      "\022N\n\021template_renderer\030\001 \001(\01623.android_st" +
+      "udio.AndroidStudioEvent.TemplateRenderer" +
+      "\"\362\002\n\025DeviceScreenshotEvent\022E\n\013device_typ" +
+      "e\030\001 \001(\01620.android_studio.DeviceScreensho" +
+      "tEvent.DeviceType\022Q\n\021decoration_option\030\002" +
+      " \001(\01626.android_studio.DeviceScreenshotEv" +
+      "ent.DecorationOption\"B\n\nDeviceType\022\027\n\023UN" +
+      "KNOWN_DEVICE_TYPE\020\000\022\t\n\005PHONE\020\001\022\010\n\004WEAR\020\002" +
+      "\022\006\n\002TV\020\003\"{\n\020DecorationOption\022\035\n\031UNKNOWN_" +
+      "DECORATION_OPTION\020\000\022\017\n\013RECTANGULAR\020\001\022\026\n\022" +
+      "DISPLAY_SHAPE_CLIP\020\002\022\023\n\017PLAY_COMPATIBLE\020" +
+      "\003\022\n\n\006FRAMED\020\004\"\232\001\n\022EditorNotification\022N\n\021" +
+      "notification_type\030\001 \001(\01623.android_studio" +
+      ".EditorNotification.NotificationType\"4\n\020" +
+      "NotificationType\022\013\n\007UNKNOWN\020\000\022\023\n\017ESSENTI" +
+      "ALS_MODE\020\001\"\373\t\n\rDebuggerEvent\0220\n\004type\030\001 \001" +
+      "(\0162\".android_studio.DebuggerEvent.Type\022K" +
+      "\n\020breakpoint_added\030\002 \001(\0132-.android_studi" +
+      "o.DebuggerEvent.BreakpointAddedB\002(\001\022P\n\023f" +
+      "rames_view_updated\030\003 \001(\0132/.android_studi" +
+      "o.DebuggerEvent.FramesViewUpdatedB\002(\001\022r\n" +
+      "%smart_step_target_filtering_performed\030\004" +
+      " \001(\0132?.android_studio.DebuggerEvent.Smar" +
+      "tStepTargetFilteringPerformedB\002(\001\032H\n\017Bre" +
+      "akpointAdded\022\014\n\004type\030\001 \001(\t\022\023\n\013plugin_typ" +
+      "e\030\002 \001(\t\022\022\n\nin_session\030\003 \001(\010\032\314\001\n\021FramesVi" +
+      "ewUpdated\022\023\n\013duration_ms\030\001 \001(\004\022\024\n\014total_" +
+      "frames\030\002 \001(\005\022U\n\017file_type_infos\030\003 \003(\0132<." +
+      "android_studio.DebuggerEvent.FramesViewU" +
+      "pdated.FileTypeInfo\0325\n\014FileTypeInfo\022\021\n\tf" +
+      "ile_type\030\001 \001(\t\022\022\n\nnum_frames\030\002 \001(\005\032\240\004\n!S" +
+      "martStepTargetFilteringPerformed\022\031\n\021dex_" +
+      "fetch_time_ms\030\001 \001(\004\022_\n\006status\030\002 \001(\0162O.an" +
       "droid_studio.DebuggerEvent.SmartStepTarg" +
-      "etFilteringPerformedB\002(\001\032H\n\017BreakpointAd" +
-      "ded\022\014\n\004type\030\001 \001(\t\022\023\n\013plugin_type\030\002 \001(\t\022\022" +
-      "\n\nin_session\030\003 \001(\010\032\314\001\n\021FramesViewUpdated" +
-      "\022\023\n\013duration_ms\030\001 \001(\004\022\024\n\014total_frames\030\002 " +
-      "\001(\005\022U\n\017file_type_infos\030\003 \003(\0132<.android_s" +
-      "tudio.DebuggerEvent.FramesViewUpdated.Fi" +
-      "leTypeInfo\0325\n\014FileTypeInfo\022\021\n\tfile_type\030" +
-      "\001 \001(\t\022\022\n\nnum_frames\030\002 \001(\005\032\240\004\n!SmartStepT" +
-      "argetFilteringPerformed\022\031\n\021dex_fetch_tim" +
-      "e_ms\030\001 \001(\004\022_\n\006status\030\002 \001(\0162O.android_stu" +
-      "dio.DebuggerEvent.SmartStepTargetFilteri" +
-      "ngPerformed.DexSearchStatus\022[\n\004mode\030\003 \001(" +
-      "\0162M.android_studio.DebuggerEvent.SmartSt" +
-      "epTargetFilteringPerformed.DexSearchMode" +
-      "\"\301\001\n\017DexSearchStatus\022\013\n\007UNKNOWN\020\000\022\036\n\032APK" +
-      "_PROVIDER_NOT_AVAILABLE\020\001\022\024\n\020MODULE_NOT_" +
-      "FOUND\020\002\022\027\n\023DEVICES_NOT_RUNNING\020\003\022\021\n\rAPK_" +
-      "NOT_FOUND\020\004\022\021\n\rDEX_NOT_FOUND\020\005\022\t\n\005FOUND\020" +
-      "\006\022\026\n\022DEX_FILE_TOO_LARGE\020\007\022\t\n\005ERROR\020\010\"^\n\r" +
-      "DexSearchMode\022\017\n\013UNSPECIFIED\020\000\022\020\n\014APK_PR" +
-      "OVIDER\020\001\022\023\n\017DEVICE_FALLBACK\020\002\022\n\n\006DEVICE\020" +
-      "\003\022\t\n\005FILES\020\004\"i\n\004Type\022\013\n\007UNKNOWN\020\000\022\032\n\026BRE" +
-      "AKPOINT_ADDED_EVENT\020\001\022\027\n\023FRAMES_VIEW_UPD" +
-      "ATED\020\002\022\037\n\033SMART_STEP_TARGET_FILTERING\020\003\"" +
-      "\317\002\n\016SoongSyncStats\0227\n\007trigger\030\001 \001(\0162&.an" +
-      "droid_studio.SoongSyncStats.Trigger\0225\n\006s" +
-      "tatus\030\002 \001(\0162%.android_studio.SoongSyncSt" +
-      "ats.Status\022\025\n\rtotal_time_ms\030\003 \001(\003\022\024\n\014lun" +
-      "ch_target\030\004 \001(\t\022\024\n\014module_paths\030\005 \003(\t\"F\n" +
-      "\007Trigger\022\023\n\017TRIGGER_UNKNOWN\020\000\022\020\n\014PROJECT" +
-      "_OPEN\020\001\022\024\n\020USER_SYNC_ACTION\020\002\"B\n\006Status\022" +
-      "\022\n\016STATUS_UNKNOWN\020\000\022\013\n\007SUCCESS\020\001\022\010\n\004FAIL" +
-      "\020\002\022\r\n\tCANCELLED\020\003\"\302\001\n\rSoongRunEvent\0226\n\007c" +
-      "ommand\030\001 \001(\0162%.android_studio.SoongRunEv" +
-      "ent.Command\022\022\n\nrun_target\030\002 \001(\t\022\024\n\014lunch" +
-      "_target\030\003 \001(\t\022\021\n\ton_device\030\004 \001(\010\"<\n\007Comm" +
-      "and\022\013\n\007UNKNOWN\020\000\022\t\n\005ATEST\020\001\022\013\n\007ADEVICE\020\002" +
-      "\022\014\n\010FLASHALL\020\003\"\202\002\n\023IntelliJNewUISwitch\022G" +
-      "\n\rswitch_source\030\001 \001(\01620.android_studio.I" +
-      "ntelliJNewUISwitch.SwitchSource\022\016\n\006new_u" +
-      "i\030\002 \001(\010\"\221\001\n\014SwitchSource\022\022\n\016SOURCE_UNKNO" +
-      "WN\020\000\022\030\n\024ENABLE_NEW_UI_ACTION\020\001\022\031\n\025DISABL" +
-      "E_NEW_UI_ACTION\020\002\022\021\n\rWELCOME_PROMO\020\003\022\022\n\016" +
-      "WHATS_NEW_PAGE\020\004\022\021\n\rSETTINGS_PAGE\020\005\"&\n\023E" +
-      "ssentialsModeEvent\022\017\n\007enabled\030\001 \001(\010\"5\n\024L" +
-      "intTooltipLinkEvent\022\020\n\010issue_id\030\001 \001(\t\022\013\n" +
-      "\003url\030\002 \001(\t\"\321\001\n\032RenderSecurityManagerEven" +
-      "t\022=\n\004type\030\001 \001(\0162/.android_studio.RenderS" +
-      "ecurityManagerEvent.Type\022\020\n\010resource\030\002 \001" +
-      "(\t\"b\n\004Type\022\020\n\014TYPE_UNKNOWN\020\000\022\021\n\rUSER_DIS" +
-      "ABLED\020\001\022\031\n\025RESOURCE_USAGE_DENIED\020\002\022\032\n\026RE" +
-      "SOURCE_USAGE_WARNING\020\003\"\367\002\n\016AdbServerStat" +
-      "e\022\022\n\nis_managed\030\001 \001(\010\022\017\n\007version\030\002 \001(\t\022@" +
-      "\n\014mdns_backend\030\003 \001(\0162*.android_studio.Ad" +
-      "bServerState.MDNDBackend\022>\n\013usb_backend\030" +
-      "\004 \001(\0162).android_studio.AdbServerState.US" +
-      "BBackend\"b\n\013MDNDBackend\022\025\n\021TYPE_MDNS_UNK" +
-      "NOWN\020\000\022\025\n\021TYPE_MDNS_DEFAULT\020\001\022\020\n\014TYPE_BO" +
-      "NJOUR\020\002\022\023\n\017TYPE_OPENSCREEN\020\003\"Z\n\nUSBBacke" +
-      "nd\022\024\n\020TYPE_USB_UNKNOWN\020\000\022\024\n\020TYPE_USB_DEF" +
-      "AULT\020\001\022\017\n\013TYPE_LIBUSB\020\002\022\017\n\013TYPE_NATIVE\020\003" +
-      "\"\223\004\n\017AdbServerStatus\022\022\n\nis_managed\030\001 \001(\010" +
-      "\022\017\n\007version\030\002 \001(\t\022A\n\014mdns_backend\030\003 \001(\0162" +
-      "+.android_studio.AdbServerStatus.MDNSBac" +
-      "kend\022?\n\013usb_backend\030\004 \001(\0162*.android_stud" +
-      "io.AdbServerStatus.USBBackend\022\036\n\026is_mdns" +
-      "_backend_forced\030\005 \001(\010\022\035\n\025is_usb_backend_" +
-      "forced\030\006 \001(\010\"\217\001\n\013MDNSBackend\022\025\n\021TYPE_MDN" +
-      "S_UNKNOWN\020\000\022\025\n\021TYPE_MDNS_DEFAULT\020\001\022\020\n\014TY" +
-      "PE_BONJOUR\020\002\022\023\n\017TYPE_OPENSCREEN\020\003\022\023\n\017TYP" +
-      "E_LIBADBMDNS\020\004\022\026\n\022TYPE_MDNS_DISABLED\020\005\"\205" +
-      "\001\n\nUSBBackend\022\024\n\020TYPE_USB_UNKNOWN\020\000\022\024\n\020T" +
-      "YPE_USB_DEFAULT\020\001\022\017\n\013TYPE_LIBUSB\020\002\022\017\n\013TY" +
-      "PE_NATIVE\020\003\022\025\n\021TYPE_USB_DISABLED\020\004\022\022\n\016TY" +
-      "PE_LIBADBUSB\020\005\"\306\010\n!ScreenshotTestCompose" +
-      "PreviewEvent\022D\n\004type\030\001 \001(\01626.android_stu" +
-      "dio.ScreenshotTestComposePreviewEvent.Ty" +
-      "pe\022a\n\021preview_discovery\030\002 \001(\0132B.android_" +
-      "studio.ScreenshotTestComposePreviewEvent" +
-      ".PreviewDiscoveryB\002(\001\022a\n\021preview_renderi" +
-      "ng\030\003 \001(\0132B.android_studio.ScreenshotTest" +
-      "ComposePreviewEvent.PreviewRenderingB\002(\001" +
-      "\032\\\n\020PreviewDiscovery\022\035\n\025num_processed_cl" +
-      "asses\030\001 \001(\r\022)\n!duration_building_multipr" +
-      "eview_ms\030\002 \001(\004\032\266\001\n\020PreviewRendering\022\033\n\023n" +
-      "um_rendered_images\030\001 \001(\r\022&\n\036duration_ren" +
-      "dering_previews_ms\030\002 \001(\004\022\037\n\027num_renderin" +
-      "g_succeeded\030\003 \001(\r\022\034\n\024num_rendering_error" +
-      "s\030\004 \001(\r\022\036\n\026num_rendering_warnings\030\005 \001(\r\"" +
-      "\375\003\n\004Type\022\020\n\014TYPE_UNKNOWN\020\000\022\025\n\021PREVIEW_DI" +
-      "SCOVERY\020\001\022\025\n\021PREVIEW_RENDERING\020\002\022\024\n\020VALI" +
-      "DATE_CLICKED\020\003\022\022\n\016UPDATE_CLICKED\020\004\022\032\n\026SC" +
-      "REENSHOT_DIALOG_OPEN\020\005\022\033\n\027SCREENSHOT_DIA" +
-      "LOG_CLOSE\020\006\022\"\n\036SCREENSHOT_DIALOG_ALREADY" +
-      "_OPEN\020\007\022+\n\'SCREENSHOT_DIALOG_UPDATE_ACTI" +
-      "ON_FAILURE\020\010\022$\n SCREENSHOT_DIALOG_RENDER" +
-      "_FAILURE\020\t\022(\n$SCREENSHOT_DIALOG_TEST_RES" +
-      "ULTS_EMPTY\020\n\022#\n\037SCREENSHOT_DIALOG_BUILD_" +
-      "FAILURE\020\013\022 \n\034SCREENSHOT_VIEW_TYPE_CHANGE" +
-      "D\020\014\022 \n\034SCREENSHOT_ATTRIBUTES_VIEWED\020\r\022)\n" +
-      "%SCREENSHOT_DIALOG_SOURCE_TEST_RESULTS\020\016" +
-      "\022\035\n\031SCREENSHOT_TOOLBAR_ACTION\020\017\"\306\004\n\027Fire" +
-      "baseManagementEvent\022Q\n\004type\030\001 \001(\0162C.andr" +
-      "oid_studio.FirebaseManagementEvent.Fireb" +
-      "aseManagementEventType\022\022\n\nproject_id\030\002 \001" +
-      "(\t\022q\n\037create_firebase_project_details\030\003 " +
-      "\001(\0132D.android_studio.FirebaseManagementE" +
-      "vent.CreateFirebaseProjectDetailsB\002(\001\032\201\002" +
-      "\n\034CreateFirebaseProjectDetails\022n\n\005state\030" +
-      "\001 \001(\0162_.android_studio.FirebaseManagemen" +
-      "tEvent.CreateFirebaseProjectDetails.Crea" +
-      "teFirebaseProjectState\"q\n\032CreateFirebase" +
-      "ProjectState\022\013\n\007UNKNOWN\020\000\022\013\n\007STARTED\020\001\022\016" +
-      "\n\nTOS_NEEDED\020\002\022\020\n\014TOS_ACCEPTED\020\003\022\013\n\007CREA" +
-      "TED\020\004\022\n\n\006FAILED\020\005\"M\n\033FirebaseManagementE" +
-      "ventType\022\021\n\rUNKNOWN_EVENT\020\000\022\033\n\027CREATE_FI" +
-      "REBASE_PROJECT\020\001\"\367\t\n\020BackupUsageEvent\0223\n" +
-      "\004type\030\001 \001(\0162%.android_studio.BackupUsage" +
-      "Event.Type\022@\n\006backup\030\002 \001(\0132,.android_stu" +
-      "dio.BackupUsageEvent.BackupEventB\002(\001\022B\n\007" +
-      "restore\030\003 \001(\0132-.android_studio.BackupUsa" +
-      "geEvent.RestoreEventB\002(\001\032\220\003\n\013BackupEvent" +
-      "\022C\n\004type\030\001 \001(\01621.android_studio.BackupUs" +
-      "ageEvent.BackupEvent.TypeB\002\030\001\022;\n\006source\030" +
-      "\002 \001(\0162\'.android_studio.BackupUsageEvent." +
-      "SourceB\002\030\001\022;\n\006result\030\003 \001(\0162\'.android_stu" +
-      "dio.BackupUsageEvent.ResultB\002\030\001\022\026\n\ntype_" +
-      "value\030\004 \001(\005B\002\030\001\022\030\n\014source_value\030\005 \001(\005B\002\030" +
-      "\001\022\030\n\014result_value\030\006 \001(\005B\002\030\001\022\023\n\013type_stri" +
-      "ng\030\007 \001(\t\022\025\n\rsource_string\030\010 \001(\t\022\025\n\rresul" +
-      "t_string\030\t \001(\t\"3\n\004Type\022\027\n\023UNKNOWN_BACKUP" +
-      "_TYPE\020\000\022\007\n\003D2D\020\001\022\t\n\005CLOUD\020\002\032\352\001\n\014RestoreE" +
-      "vent\022;\n\006source\030\001 \001(\0162\'.android_studio.Ba" +
-      "ckupUsageEvent.SourceB\002\030\001\022;\n\006result\030\002 \001(" +
-      "\0162\'.android_studio.BackupUsageEvent.Resu" +
-      "ltB\002\030\001\022\030\n\014source_value\030\003 \001(\005B\002\030\001\022\030\n\014resu" +
-      "lt_value\030\004 \001(\005B\002\030\001\022\025\n\rsource_string\030\005 \001(" +
-      "\t\022\025\n\rresult_string\030\006 \001(\t\"7\n\004Type\022\026\n\022UNKN" +
-      "OWN_EVENT_TYPE\020\000\022\n\n\006BACKUP\020\001\022\013\n\007RESTORE\020" +
-      "\002\"Q\n\006Source\022\022\n\016UNKNOWN_SOURCE\020\000\022\023\n\017DEVIC" +
-      "E_EXPLORER\020\001\022\014\n\010RUN_MENU\020\002\022\020\n\014PROJECT_VI" +
-      "EW\020\003\"\233\002\n\006Result\022\022\n\016UNKNOWN_RESULT\020\000\022\013\n\007S" +
-      "UCCESS\020\001\022\026\n\022CANNOT_ENABLE_BMGR\020\002\022\032\n\026TRAN" +
-      "SPORT_NOT_SELECTED\020\003\022\031\n\025TRANSPORT_INIT_F" +
-      "AILED\020\004\022\025\n\021GMSCORE_NOT_FOUND\020\005\022\026\n\022GMSCOR" +
-      "E_IS_TOO_OLD\020\006\022\021\n\rBACKUP_FAILED\020\007\022\022\n\016RES" +
-      "TORE_FAILED\020\010\022\027\n\023INVALID_BACKUP_FILE\020\t\022\024" +
-      "\n\020UNEXPECTED_ERROR\020\n\022\034\n\030PLAY_STORE_NOT_I" +
-      "NSTALLED\020\013\"\372\001\n\014StartupEvent\022\023\n\013duration_" +
-      "ms\030\001 \001(\r\022/\n\004type\030\002 \001(\0162!.android_studio." +
-      "StartupEvent.Type\"\243\001\n\004Type\022\036\n\032UNKNOWN_ST" +
-      "ARTUP_EVENT_TYPE\020\000\022\022\n\016TOTAL_DURATION\020\001\022\n" +
-      "\n\006SPLASH\020\002\022\r\n\tBOOTSTRAP\020\003\022\014\n\010APP_INIT\020\004\022" +
-      "\020\n\014SPLASH_SHOWN\020\005\022\021\n\rSPLASH_HIDDEN\020\006\022\031\n\025" +
-      "PROJECT_FRAME_VISIBLE\020\007\"\323\001\n#StartupPerfo" +
-      "rmanceFirstUiShownEvent\022\023\n\013duration_ms\030\001" +
-      " \001(\r\022P\n\004type\030\002 \001(\0162B.android_studio.Star" +
-      "tupPerformanceFirstUiShownEvent.UiRespon" +
-      "seType\"E\n\016UiResponseType\022\034\n\030UNKNOWN_UI_R" +
-      "ESPONSE_TYPE\020\000\022\n\n\006SPLASH\020\001\022\t\n\005FRAME\020\002\"\221\002" +
-      "\n)StartupPerformanceFrameBecameVisibleEv" +
-      "ent\022\023\n\013duration_ms\030\001 \001(\r\022\024\n\014has_settings" +
-      "\030\002 \001(\010\022[\n\014project_type\030\003 \001(\0162E.android_s" +
-      "tudio.StartupPerformanceFrameBecameVisib" +
-      "leEvent.ProjectType\"\\\n\013ProjectType\022\030\n\024UN" +
-      "KNOWN_PROJECT_TYPE\020\000\022\014\n\010REOPENED\020\001\022\026\n\022FR" +
-      "OM_FILES_TO_LOAD\020\002\022\r\n\tFROM_ARGS\020\003\"D\n-Sta" +
-      "rtupPerformanceFrameBecameInteractiveEve" +
-      "nt\022\023\n\013duration_ms\030\001 \001(\r\"\213\003\n.StartupPerfo" +
-      "rmanceCodeLoadedAndVisibleInEditor\022\023\n\013du" +
-      "ration_ms\030\001 \001(\r\022\021\n\tfile_type\030\002 \001(\t\022\024\n\014ha" +
-      "s_settings\030\003 \001(\010\022\034\n\024loaded_cached_markup" +
-      "\030\004 \001(\010\022\032\n\022no_editors_to_open\030\005 \001(\010\022x\n\031so" +
-      "urce_of_selected_editor\030\006 \001(\0162U.android_" +
-      "studio.StartupPerformanceCodeLoadedAndVi" +
-      "sibleInEditor.SourceOfSelectedEditor\"g\n\026" +
-      "SourceOfSelectedEditor\022%\n!UNKNOWN_SOURCE" +
-      "_OF_SELECTED_EDITOR\020\000\022\017\n\013TEXT_EDITOR\020\001\022\025" +
-      "\n\021FOUND_README_FILE\020\002\"\374\004\n\027UiToolsPrefere" +
-      "ncesEvent\022M\n\023resources_view_mode\030\001 \001(\01620" +
-      ".android_studio.UiToolsPreferencesEvent." +
-      "ViewMode\022J\n\020editor_view_mode\030\002 \001(\01620.and" +
-      "roid_studio.UiToolsPreferencesEvent.View" +
-      "Mode\022&\n\036show_split_mode_on_annotations\030\003" +
-      " \001(\010\022#\n\033track_pad_sensitivity_level\030\004 \001(" +
-      "\005\022O\n\023preview_layout_mode\030\006 \001(\01622.android" +
-      "_studio.UiToolsPreferencesEvent.LayoutMo" +
-      "de\022M\n\016resource_usage\030\007 \001(\01625.android_stu" +
-      "dio.UiToolsPreferencesEvent.ResourceUsag" +
-      "e\"B\n\010ViewMode\022\025\n\021UNKNOWN_VIEW_MODE\020\000\022\010\n\004" +
-      "CODE\020\001\022\t\n\005SPLIT\020\002\022\n\n\006DESIGN\020\003\"F\n\nLayoutM" +
-      "ode\022\027\n\023UNKNOWN_LAYOUT_MODE\020\000\022\010\n\004GRID\020\001\022\010" +
-      "\n\004LIST\020\002\022\013\n\007GALLERY\020\003\"M\n\rResourceUsage\022\013" +
-      "\n\007DEFAULT\020\000\022 \n\034DEFAULT_WITHOUT_LIVE_UPDA" +
-      "TES\020\001\022\r\n\tESSENTIAL\020\002\"\352\001\n\024SdkIndexProject" +
-      "Stats\022\037\n\027num_errors_and_warnings\030\001 \001(\r\022\033" +
-      "\n\023num_blocking_issues\030\002 \001(\r\022\031\n\021num_polic" +
-      "y_issues\030\003 \001(\r\022\033\n\023num_critical_issues\030\004 " +
-      "\001(\r\022\033\n\023num_outdated_issues\030\005 \001(\r\022 \n\030num_" +
-      "vulnerability_issues\030\006 \001(\r\022\035\n\025num_deprec" +
-      "ated_issues\030\007 \001(\r\"\263\002\n\034StudioCoreGeminiAc" +
-      "tionsEvent\022C\n\006action\030\001 \001(\01623.android_stu" +
-      "dio.StudioCoreGeminiActionsEvent.Action\022" +
-      "\023\n\013prompt_hash\030\002 \001(\r\022\023\n\013prompt_size\030\003 \001(" +
-      "\r\022\022\n\nlatency_ms\030\004 \001(\r\022\025\n\rresults_count\030\005" +
-      " \001(\r\022\025\n\rresults_taken\030\006 \001(\r\"b\n\006Action\022\013\n" +
-      "\007UNKNOWN\020\000\022\023\n\017RENAME_VARIABLE\020\001\022\032\n\026RETHI" +
-      "NK_VARIABLE_NAMES\020\002\022\032\n\026SUGGEST_COMMIT_ME" +
-      "SSAGE\020\003\"\303\004\n\023VirtualizationEvent\0226\n\002vm\030\001 " +
-      "\001(\0162*.android_studio.VirtualizationEvent" +
-      ".VmType\022D\n\tcontainer\030\002 \001(\01621.android_stu" +
-      "dio.VirtualizationEvent.ContainerType\"\367\001" +
-      "\n\006VmType\022\035\n\020VM_ERROR_TIMEOUT\020\377\377\377\377\377\377\377\377\377\001\022" +
-      "#\n\026VM_ERROR_CANNOT_DETECT\020\376\377\377\377\377\377\377\377\377\001\022\013\n\007" +
-      "VM_NONE\020\000\022\014\n\010VM_OTHER\020\001\022\020\n\014VM_MICROSOFT\020" +
-      "\002\022\r\n\tVM_VMWARE\020\003\022\n\n\006VM_KVM\020\004\022\r\n\tVM_AMAZO" +
-      "N\020\005\022\r\n\tVM_ORACLE\020\006\022\016\n\nVM_POWERVM\020\007\022\n\n\006VM" +
-      "_QNX\020\010\022\014\n\010VM_APPLE\020\t\022\r\n\tVM_GOOGLE\020\n\022\n\n\006V" +
-      "M_UML\020\013\"\263\001\n\rContainerType\022$\n\027CONTAINER_E" +
-      "RROR_TIMEOUT\020\377\377\377\377\377\377\377\377\377\001\022*\n\035CONTAINER_ERR" +
-      "OR_CANNOT_DETECT\020\376\377\377\377\377\377\377\377\377\001\022\022\n\016CONTAINER" +
-      "_NONE\020\000\022\023\n\017CONTAINER_OTHER\020\001\022\024\n\020CONTAINE" +
-      "R_DOCKER\020\002\022\021\n\rCONTAINER_WSL\020\003\"\335\001\n\037Daemon" +
-      "CodeAnalyzerFinishedEvent\022\033\n\023segment_dur" +
-      "ation_ms\030\001 \001(\004\022&\n\036full_duration_since_st" +
-      "arted_ms\030\002 \001(\004\022\016\n\006errors\030\003 \001(\r\022\020\n\010warnin" +
-      "gs\030\004 \001(\r\022\r\n\005lines\030\005 \001(\r\022\021\n\tfile_type\030\006 \001" +
-      "(\t\022\036\n\026highlighting_completed\030\007 \001(\010\022\021\n\tdu" +
-      "mb_mode\030\010 \001(\010\"\337\010\n\023EditingMetricsEvent\022O\n" +
-      "\021character_metrics\030\001 \001(\01324.android_studi" +
-      "o.EditingMetricsEvent.CharacterMetrics\022J",
-      "\n\017quick_doc_event\030\002 \001(\01321.android_studio" +
-      ".EditingMetricsEvent.QuickDocEvent\022[\n\030ex" +
-      "ternal_quick_doc_event\030\003 \001(\01329.android_s" +
-      "tudio.EditingMetricsEvent.ExternalQuickD" +
-      "ocEvent\032\363\003\n\020CharacterMetrics\022U\n\013chars_ad" +
-      "ded\030\001 \003(\0132@.android_studio.EditingMetric" +
-      "sEvent.CharacterMetrics.SourceCount\022W\n\rc" +
-      "hars_deleted\030\002 \003(\0132@.android_studio.Edit" +
+      "etFilteringPerformed.DexSearchStatus\022[\n\004" +
+      "mode\030\003 \001(\0162M.android_studio.DebuggerEven" +
+      "t.SmartStepTargetFilteringPerformed.DexS" +
+      "earchMode\"\301\001\n\017DexSearchStatus\022\013\n\007UNKNOWN" +
+      "\020\000\022\036\n\032APK_PROVIDER_NOT_AVAILABLE\020\001\022\024\n\020MO" +
+      "DULE_NOT_FOUND\020\002\022\027\n\023DEVICES_NOT_RUNNING\020" +
+      "\003\022\021\n\rAPK_NOT_FOUND\020\004\022\021\n\rDEX_NOT_FOUND\020\005\022" +
+      "\t\n\005FOUND\020\006\022\026\n\022DEX_FILE_TOO_LARGE\020\007\022\t\n\005ER" +
+      "ROR\020\010\"^\n\rDexSearchMode\022\017\n\013UNSPECIFIED\020\000\022" +
+      "\020\n\014APK_PROVIDER\020\001\022\023\n\017DEVICE_FALLBACK\020\002\022\n" +
+      "\n\006DEVICE\020\003\022\t\n\005FILES\020\004\"i\n\004Type\022\013\n\007UNKNOWN" +
+      "\020\000\022\032\n\026BREAKPOINT_ADDED_EVENT\020\001\022\027\n\023FRAMES" +
+      "_VIEW_UPDATED\020\002\022\037\n\033SMART_STEP_TARGET_FIL" +
+      "TERING\020\003\"\317\002\n\016SoongSyncStats\0227\n\007trigger\030\001" +
+      " \001(\0162&.android_studio.SoongSyncStats.Tri" +
+      "gger\0225\n\006status\030\002 \001(\0162%.android_studio.So" +
+      "ongSyncStats.Status\022\025\n\rtotal_time_ms\030\003 \001" +
+      "(\003\022\024\n\014lunch_target\030\004 \001(\t\022\024\n\014module_paths" +
+      "\030\005 \003(\t\"F\n\007Trigger\022\023\n\017TRIGGER_UNKNOWN\020\000\022\020" +
+      "\n\014PROJECT_OPEN\020\001\022\024\n\020USER_SYNC_ACTION\020\002\"B" +
+      "\n\006Status\022\022\n\016STATUS_UNKNOWN\020\000\022\013\n\007SUCCESS\020" +
+      "\001\022\010\n\004FAIL\020\002\022\r\n\tCANCELLED\020\003\"\302\001\n\rSoongRunE" +
+      "vent\0226\n\007command\030\001 \001(\0162%.android_studio.S" +
+      "oongRunEvent.Command\022\022\n\nrun_target\030\002 \001(\t" +
+      "\022\024\n\014lunch_target\030\003 \001(\t\022\021\n\ton_device\030\004 \001(" +
+      "\010\"<\n\007Command\022\013\n\007UNKNOWN\020\000\022\t\n\005ATEST\020\001\022\013\n\007" +
+      "ADEVICE\020\002\022\014\n\010FLASHALL\020\003\"\202\002\n\023IntelliJNewU" +
+      "ISwitch\022G\n\rswitch_source\030\001 \001(\01620.android" +
+      "_studio.IntelliJNewUISwitch.SwitchSource" +
+      "\022\016\n\006new_ui\030\002 \001(\010\"\221\001\n\014SwitchSource\022\022\n\016SOU" +
+      "RCE_UNKNOWN\020\000\022\030\n\024ENABLE_NEW_UI_ACTION\020\001\022" +
+      "\031\n\025DISABLE_NEW_UI_ACTION\020\002\022\021\n\rWELCOME_PR" +
+      "OMO\020\003\022\022\n\016WHATS_NEW_PAGE\020\004\022\021\n\rSETTINGS_PA" +
+      "GE\020\005\"&\n\023EssentialsModeEvent\022\017\n\007enabled\030\001" +
+      " \001(\010\"5\n\024LintTooltipLinkEvent\022\020\n\010issue_id" +
+      "\030\001 \001(\t\022\013\n\003url\030\002 \001(\t\"\321\001\n\032RenderSecurityMa" +
+      "nagerEvent\022=\n\004type\030\001 \001(\0162/.android_studi" +
+      "o.RenderSecurityManagerEvent.Type\022\020\n\010res" +
+      "ource\030\002 \001(\t\"b\n\004Type\022\020\n\014TYPE_UNKNOWN\020\000\022\021\n" +
+      "\rUSER_DISABLED\020\001\022\031\n\025RESOURCE_USAGE_DENIE" +
+      "D\020\002\022\032\n\026RESOURCE_USAGE_WARNING\020\003\"\367\002\n\016AdbS" +
+      "erverState\022\022\n\nis_managed\030\001 \001(\010\022\017\n\007versio" +
+      "n\030\002 \001(\t\022@\n\014mdns_backend\030\003 \001(\0162*.android_" +
+      "studio.AdbServerState.MDNDBackend\022>\n\013usb" +
+      "_backend\030\004 \001(\0162).android_studio.AdbServe" +
+      "rState.USBBackend\"b\n\013MDNDBackend\022\025\n\021TYPE" +
+      "_MDNS_UNKNOWN\020\000\022\025\n\021TYPE_MDNS_DEFAULT\020\001\022\020" +
+      "\n\014TYPE_BONJOUR\020\002\022\023\n\017TYPE_OPENSCREEN\020\003\"Z\n" +
+      "\nUSBBackend\022\024\n\020TYPE_USB_UNKNOWN\020\000\022\024\n\020TYP" +
+      "E_USB_DEFAULT\020\001\022\017\n\013TYPE_LIBUSB\020\002\022\017\n\013TYPE" +
+      "_NATIVE\020\003\"\223\004\n\017AdbServerStatus\022\022\n\nis_mana" +
+      "ged\030\001 \001(\010\022\017\n\007version\030\002 \001(\t\022A\n\014mdns_backe" +
+      "nd\030\003 \001(\0162+.android_studio.AdbServerStatu" +
+      "s.MDNSBackend\022?\n\013usb_backend\030\004 \001(\0162*.and" +
+      "roid_studio.AdbServerStatus.USBBackend\022\036" +
+      "\n\026is_mdns_backend_forced\030\005 \001(\010\022\035\n\025is_usb" +
+      "_backend_forced\030\006 \001(\010\"\217\001\n\013MDNSBackend\022\025\n" +
+      "\021TYPE_MDNS_UNKNOWN\020\000\022\025\n\021TYPE_MDNS_DEFAUL" +
+      "T\020\001\022\020\n\014TYPE_BONJOUR\020\002\022\023\n\017TYPE_OPENSCREEN" +
+      "\020\003\022\023\n\017TYPE_LIBADBMDNS\020\004\022\026\n\022TYPE_MDNS_DIS" +
+      "ABLED\020\005\"\205\001\n\nUSBBackend\022\024\n\020TYPE_USB_UNKNO" +
+      "WN\020\000\022\024\n\020TYPE_USB_DEFAULT\020\001\022\017\n\013TYPE_LIBUS" +
+      "B\020\002\022\017\n\013TYPE_NATIVE\020\003\022\025\n\021TYPE_USB_DISABLE" +
+      "D\020\004\022\022\n\016TYPE_LIBADBUSB\020\005\"\306\010\n!ScreenshotTe" +
+      "stComposePreviewEvent\022D\n\004type\030\001 \001(\01626.an" +
+      "droid_studio.ScreenshotTestComposePrevie" +
+      "wEvent.Type\022a\n\021preview_discovery\030\002 \001(\0132B" +
+      ".android_studio.ScreenshotTestComposePre" +
+      "viewEvent.PreviewDiscoveryB\002(\001\022a\n\021previe" +
+      "w_rendering\030\003 \001(\0132B.android_studio.Scree" +
+      "nshotTestComposePreviewEvent.PreviewRend" +
+      "eringB\002(\001\032\\\n\020PreviewDiscovery\022\035\n\025num_pro" +
+      "cessed_classes\030\001 \001(\r\022)\n!duration_buildin" +
+      "g_multipreview_ms\030\002 \001(\004\032\266\001\n\020PreviewRende" +
+      "ring\022\033\n\023num_rendered_images\030\001 \001(\r\022&\n\036dur" +
+      "ation_rendering_previews_ms\030\002 \001(\004\022\037\n\027num" +
+      "_rendering_succeeded\030\003 \001(\r\022\034\n\024num_render" +
+      "ing_errors\030\004 \001(\r\022\036\n\026num_rendering_warnin" +
+      "gs\030\005 \001(\r\"\375\003\n\004Type\022\020\n\014TYPE_UNKNOWN\020\000\022\025\n\021P" +
+      "REVIEW_DISCOVERY\020\001\022\025\n\021PREVIEW_RENDERING\020" +
+      "\002\022\024\n\020VALIDATE_CLICKED\020\003\022\022\n\016UPDATE_CLICKE" +
+      "D\020\004\022\032\n\026SCREENSHOT_DIALOG_OPEN\020\005\022\033\n\027SCREE" +
+      "NSHOT_DIALOG_CLOSE\020\006\022\"\n\036SCREENSHOT_DIALO" +
+      "G_ALREADY_OPEN\020\007\022+\n\'SCREENSHOT_DIALOG_UP" +
+      "DATE_ACTION_FAILURE\020\010\022$\n SCREENSHOT_DIAL" +
+      "OG_RENDER_FAILURE\020\t\022(\n$SCREENSHOT_DIALOG" +
+      "_TEST_RESULTS_EMPTY\020\n\022#\n\037SCREENSHOT_DIAL" +
+      "OG_BUILD_FAILURE\020\013\022 \n\034SCREENSHOT_VIEW_TY" +
+      "PE_CHANGED\020\014\022 \n\034SCREENSHOT_ATTRIBUTES_VI" +
+      "EWED\020\r\022)\n%SCREENSHOT_DIALOG_SOURCE_TEST_" +
+      "RESULTS\020\016\022\035\n\031SCREENSHOT_TOOLBAR_ACTION\020\017" +
+      "\"\306\004\n\027FirebaseManagementEvent\022Q\n\004type\030\001 \001" +
+      "(\0162C.android_studio.FirebaseManagementEv" +
+      "ent.FirebaseManagementEventType\022\022\n\nproje" +
+      "ct_id\030\002 \001(\t\022q\n\037create_firebase_project_d" +
+      "etails\030\003 \001(\0132D.android_studio.FirebaseMa" +
+      "nagementEvent.CreateFirebaseProjectDetai" +
+      "lsB\002(\001\032\201\002\n\034CreateFirebaseProjectDetails\022" +
+      "n\n\005state\030\001 \001(\0162_.android_studio.Firebase" +
+      "ManagementEvent.CreateFirebaseProjectDet" +
+      "ails.CreateFirebaseProjectState\"q\n\032Creat" +
+      "eFirebaseProjectState\022\013\n\007UNKNOWN\020\000\022\013\n\007ST" +
+      "ARTED\020\001\022\016\n\nTOS_NEEDED\020\002\022\020\n\014TOS_ACCEPTED\020" +
+      "\003\022\013\n\007CREATED\020\004\022\n\n\006FAILED\020\005\"M\n\033FirebaseMa" +
+      "nagementEventType\022\021\n\rUNKNOWN_EVENT\020\000\022\033\n\027" +
+      "CREATE_FIREBASE_PROJECT\020\001\"\367\t\n\020BackupUsag" +
+      "eEvent\0223\n\004type\030\001 \001(\0162%.android_studio.Ba" +
+      "ckupUsageEvent.Type\022@\n\006backup\030\002 \001(\0132,.an" +
+      "droid_studio.BackupUsageEvent.BackupEven" +
+      "tB\002(\001\022B\n\007restore\030\003 \001(\0132-.android_studio." +
+      "BackupUsageEvent.RestoreEventB\002(\001\032\220\003\n\013Ba" +
+      "ckupEvent\022C\n\004type\030\001 \001(\01621.android_studio" +
+      ".BackupUsageEvent.BackupEvent.TypeB\002\030\001\022;" +
+      "\n\006source\030\002 \001(\0162\'.android_studio.BackupUs" +
+      "ageEvent.SourceB\002\030\001\022;\n\006result\030\003 \001(\0162\'.an" +
+      "droid_studio.BackupUsageEvent.ResultB\002\030\001" +
+      "\022\026\n\ntype_value\030\004 \001(\005B\002\030\001\022\030\n\014source_value" +
+      "\030\005 \001(\005B\002\030\001\022\030\n\014result_value\030\006 \001(\005B\002\030\001\022\023\n\013" +
+      "type_string\030\007 \001(\t\022\025\n\rsource_string\030\010 \001(\t" +
+      "\022\025\n\rresult_string\030\t \001(\t\"3\n\004Type\022\027\n\023UNKNO" +
+      "WN_BACKUP_TYPE\020\000\022\007\n\003D2D\020\001\022\t\n\005CLOUD\020\002\032\352\001\n" +
+      "\014RestoreEvent\022;\n\006source\030\001 \001(\0162\'.android_" +
+      "studio.BackupUsageEvent.SourceB\002\030\001\022;\n\006re" +
+      "sult\030\002 \001(\0162\'.android_studio.BackupUsageE" +
+      "vent.ResultB\002\030\001\022\030\n\014source_value\030\003 \001(\005B\002\030" +
+      "\001\022\030\n\014result_value\030\004 \001(\005B\002\030\001\022\025\n\rsource_st" +
+      "ring\030\005 \001(\t\022\025\n\rresult_string\030\006 \001(\t\"7\n\004Typ" +
+      "e\022\026\n\022UNKNOWN_EVENT_TYPE\020\000\022\n\n\006BACKUP\020\001\022\013\n" +
+      "\007RESTORE\020\002\"Q\n\006Source\022\022\n\016UNKNOWN_SOURCE\020\000" +
+      "\022\023\n\017DEVICE_EXPLORER\020\001\022\014\n\010RUN_MENU\020\002\022\020\n\014P" +
+      "ROJECT_VIEW\020\003\"\233\002\n\006Result\022\022\n\016UNKNOWN_RESU" +
+      "LT\020\000\022\013\n\007SUCCESS\020\001\022\026\n\022CANNOT_ENABLE_BMGR\020" +
+      "\002\022\032\n\026TRANSPORT_NOT_SELECTED\020\003\022\031\n\025TRANSPO" +
+      "RT_INIT_FAILED\020\004\022\025\n\021GMSCORE_NOT_FOUND\020\005\022" +
+      "\026\n\022GMSCORE_IS_TOO_OLD\020\006\022\021\n\rBACKUP_FAILED" +
+      "\020\007\022\022\n\016RESTORE_FAILED\020\010\022\027\n\023INVALID_BACKUP" +
+      "_FILE\020\t\022\024\n\020UNEXPECTED_ERROR\020\n\022\034\n\030PLAY_ST" +
+      "ORE_NOT_INSTALLED\020\013\"\372\001\n\014StartupEvent\022\023\n\013" +
+      "duration_ms\030\001 \001(\r\022/\n\004type\030\002 \001(\0162!.androi" +
+      "d_studio.StartupEvent.Type\"\243\001\n\004Type\022\036\n\032U" +
+      "NKNOWN_STARTUP_EVENT_TYPE\020\000\022\022\n\016TOTAL_DUR" +
+      "ATION\020\001\022\n\n\006SPLASH\020\002\022\r\n\tBOOTSTRAP\020\003\022\014\n\010AP" +
+      "P_INIT\020\004\022\020\n\014SPLASH_SHOWN\020\005\022\021\n\rSPLASH_HID" +
+      "DEN\020\006\022\031\n\025PROJECT_FRAME_VISIBLE\020\007\"\323\001\n#Sta" +
+      "rtupPerformanceFirstUiShownEvent\022\023\n\013dura" +
+      "tion_ms\030\001 \001(\r\022P\n\004type\030\002 \001(\0162B.android_st" +
+      "udio.StartupPerformanceFirstUiShownEvent" +
+      ".UiResponseType\"E\n\016UiResponseType\022\034\n\030UNK" +
+      "NOWN_UI_RESPONSE_TYPE\020\000\022\n\n\006SPLASH\020\001\022\t\n\005F" +
+      "RAME\020\002\"\221\002\n)StartupPerformanceFrameBecame" +
+      "VisibleEvent\022\023\n\013duration_ms\030\001 \001(\r\022\024\n\014has" +
+      "_settings\030\002 \001(\010\022[\n\014project_type\030\003 \001(\0162E." +
+      "android_studio.StartupPerformanceFrameBe" +
+      "cameVisibleEvent.ProjectType\"\\\n\013ProjectT" +
+      "ype\022\030\n\024UNKNOWN_PROJECT_TYPE\020\000\022\014\n\010REOPENE" +
+      "D\020\001\022\026\n\022FROM_FILES_TO_LOAD\020\002\022\r\n\tFROM_ARGS" +
+      "\020\003\"D\n-StartupPerformanceFrameBecameInter" +
+      "activeEvent\022\023\n\013duration_ms\030\001 \001(\r\"\213\003\n.Sta" +
+      "rtupPerformanceCodeLoadedAndVisibleInEdi" +
+      "tor\022\023\n\013duration_ms\030\001 \001(\r\022\021\n\tfile_type\030\002 " +
+      "\001(\t\022\024\n\014has_settings\030\003 \001(\010\022\034\n\024loaded_cach" +
+      "ed_markup\030\004 \001(\010\022\032\n\022no_editors_to_open\030\005 " +
+      "\001(\010\022x\n\031source_of_selected_editor\030\006 \001(\0162U" +
+      ".android_studio.StartupPerformanceCodeLo" +
+      "adedAndVisibleInEditor.SourceOfSelectedE" +
+      "ditor\"g\n\026SourceOfSelectedEditor\022%\n!UNKNO" +
+      "WN_SOURCE_OF_SELECTED_EDITOR\020\000\022\017\n\013TEXT_E" +
+      "DITOR\020\001\022\025\n\021FOUND_README_FILE\020\002\"\374\004\n\027UiToo" +
+      "lsPreferencesEvent\022M\n\023resources_view_mod" +
+      "e\030\001 \001(\01620.android_studio.UiToolsPreferen" +
+      "cesEvent.ViewMode\022J\n\020editor_view_mode\030\002 " +
+      "\001(\01620.android_studio.UiToolsPreferencesE" +
+      "vent.ViewMode\022&\n\036show_split_mode_on_anno" +
+      "tations\030\003 \001(\010\022#\n\033track_pad_sensitivity_l" +
+      "evel\030\004 \001(\005\022O\n\023preview_layout_mode\030\006 \001(\0162" +
+      "2.android_studio.UiToolsPreferencesEvent" +
+      ".LayoutMode\022M\n\016resource_usage\030\007 \001(\01625.an" +
+      "droid_studio.UiToolsPreferencesEvent.Res" +
+      "ourceUsage\"B\n\010ViewMode\022\025\n\021UNKNOWN_VIEW_M" +
+      "ODE\020\000\022\010\n\004CODE\020\001\022\t\n\005SPLIT\020\002\022\n\n\006DESIGN\020\003\"F" +
+      "\n\nLayoutMode\022\027\n\023UNKNOWN_LAYOUT_MODE\020\000\022\010\n" +
+      "\004GRID\020\001\022\010\n\004LIST\020\002\022\013\n\007GALLERY\020\003\"M\n\rResour" +
+      "ceUsage\022\013\n\007DEFAULT\020\000\022 \n\034DEFAULT_WITHOUT_" +
+      "LIVE_UPDATES\020\001\022\r\n\tESSENTIAL\020\002\"\352\001\n\024SdkInd" +
+      "exProjectStats\022\037\n\027num_errors_and_warning" +
+      "s\030\001 \001(\r\022\033\n\023num_blocking_issues\030\002 \001(\r\022\031\n\021" +
+      "num_policy_issues\030\003 \001(\r\022\033\n\023num_critical_" +
+      "issues\030\004 \001(\r\022\033\n\023num_outdated_issues\030\005 \001(" +
+      "\r\022 \n\030num_vulnerability_issues\030\006 \001(\r\022\035\n\025n" +
+      "um_deprecated_issues\030\007 \001(\r\"\263\002\n\034StudioCor" +
+      "eGeminiActionsEvent\022C\n\006action\030\001 \001(\01623.an" +
+      "droid_studio.StudioCoreGeminiActionsEven" +
+      "t.Action\022\023\n\013prompt_hash\030\002 \001(\r\022\023\n\013prompt_" +
+      "size\030\003 \001(\r\022\022\n\nlatency_ms\030\004 \001(\r\022\025\n\rresult" +
+      "s_count\030\005 \001(\r\022\025\n\rresults_taken\030\006 \001(\r\"b\n\006" +
+      "Action\022\013\n\007UNKNOWN\020\000\022\023\n\017RENAME_VARIABLE\020\001" +
+      "\022\032\n\026RETHINK_VARIABLE_NAMES\020\002\022\032\n\026SUGGEST_" +
+      "COMMIT_MESSAGE\020\003\"\303\004\n\023VirtualizationEvent",
+      "\0226\n\002vm\030\001 \001(\0162*.android_studio.Virtualiza" +
+      "tionEvent.VmType\022D\n\tcontainer\030\002 \001(\01621.an" +
+      "droid_studio.VirtualizationEvent.Contain" +
+      "erType\"\367\001\n\006VmType\022\035\n\020VM_ERROR_TIMEOUT\020\377\377" +
+      "\377\377\377\377\377\377\377\001\022#\n\026VM_ERROR_CANNOT_DETECT\020\376\377\377\377\377" +
+      "\377\377\377\377\001\022\013\n\007VM_NONE\020\000\022\014\n\010VM_OTHER\020\001\022\020\n\014VM_M" +
+      "ICROSOFT\020\002\022\r\n\tVM_VMWARE\020\003\022\n\n\006VM_KVM\020\004\022\r\n" +
+      "\tVM_AMAZON\020\005\022\r\n\tVM_ORACLE\020\006\022\016\n\nVM_POWERV" +
+      "M\020\007\022\n\n\006VM_QNX\020\010\022\014\n\010VM_APPLE\020\t\022\r\n\tVM_GOOG" +
+      "LE\020\n\022\n\n\006VM_UML\020\013\"\263\001\n\rContainerType\022$\n\027CO" +
+      "NTAINER_ERROR_TIMEOUT\020\377\377\377\377\377\377\377\377\377\001\022*\n\035CONT" +
+      "AINER_ERROR_CANNOT_DETECT\020\376\377\377\377\377\377\377\377\377\001\022\022\n\016" +
+      "CONTAINER_NONE\020\000\022\023\n\017CONTAINER_OTHER\020\001\022\024\n" +
+      "\020CONTAINER_DOCKER\020\002\022\021\n\rCONTAINER_WSL\020\003\"\335" +
+      "\001\n\037DaemonCodeAnalyzerFinishedEvent\022\033\n\023se" +
+      "gment_duration_ms\030\001 \001(\004\022&\n\036full_duration" +
+      "_since_started_ms\030\002 \001(\004\022\016\n\006errors\030\003 \001(\r\022" +
+      "\020\n\010warnings\030\004 \001(\r\022\r\n\005lines\030\005 \001(\r\022\021\n\tfile" +
+      "_type\030\006 \001(\t\022\036\n\026highlighting_completed\030\007 " +
+      "\001(\010\022\021\n\tdumb_mode\030\010 \001(\010\"\337\010\n\023EditingMetric" +
+      "sEvent\022O\n\021character_metrics\030\001 \001(\01324.andr" +
+      "oid_studio.EditingMetricsEvent.Character" +
+      "Metrics\022J\n\017quick_doc_event\030\002 \001(\01321.andro" +
+      "id_studio.EditingMetricsEvent.QuickDocEv" +
+      "ent\022[\n\030external_quick_doc_event\030\003 \001(\01329." +
+      "android_studio.EditingMetricsEvent.Exter" +
+      "nalQuickDocEvent\032\363\003\n\020CharacterMetrics\022U\n" +
+      "\013chars_added\030\001 \003(\0132@.android_studio.Edit" +
       "ingMetricsEvent.CharacterMetrics.SourceC" +
-      "ount\022\023\n\013duration_ms\030\003 \001(\004\032i\n\013SourceCount" +
-      "\022K\n\006source\030\001 \001(\0162;.android_studio.Editin" +
-      "gMetricsEvent.CharacterMetrics.Source\022\r\n" +
-      "\005count\030\002 \001(\004\"\256\001\n\006Source\022\013\n\007UNKNOWN\020\000\022\n\n\006" +
-      "TYPING\020\001\022\016\n\nIDE_ACTION\020\002\022\t\n\005PASTE\020\003\022\017\n\013R" +
-      "EFACTORING\020\004\022\023\n\017CODE_COMPLETION\020\005\022\026\n\022AI_" +
-      "CODE_COMPLETION\020\006\022\032\n\026AI_CODE_TRANSFORMAT" +
-      "ION\020\007\022\026\n\022PASTE_FROM_AI_CHAT\020\010\032]\n\rQuickDo" +
-      "cEvent\0221\n\tfile_type\030\001 \001(\0162\036.android_stud" +
-      "io.EditorFileType\022\031\n\021shown_duration_ms\030\002" +
-      " \001(\004\032\370\001\n\025ExternalQuickDocEvent\0221\n\tfile_t" +
-      "ype\030\001 \001(\0162\036.android_studio.EditorFileTyp" +
-      "e\022\031\n\021fetch_duration_ms\030\002 \001(\004\022\017\n\007success\030" +
-      "\003 \001(\010\022\021\n\tcache_hit\030\004 \001(\010\022\033\n\023server_not_m" +
-      "odified\030\005 \001(\010\022\031\n\021num_bytes_fetched\030\006 \001(\004" +
-      "\022\030\n\020num_bytes_cached\030\007 \001(\004\022\033\n\023num_bytes_" +
-      "displayed\030\010 \001(\004\"\341\001\n\017StudioLabsEvent\022I\n\020p" +
-      "age_interaction\030\002 \001(\0162/.android_studio.S" +
-      "tudioLabsEvent.PageInteraction\"\202\001\n\017PageI" +
-      "nteraction\022\027\n\023UNKNOWN_INTERACTION\020\000\022\n\n\006O" +
-      "PENED\020\001\022\030\n\024APPLY_BUTTON_CLICKED\020\002\022\031\n\025CAN" +
-      "CEL_BUTTON_CLICKED\020\003\022\025\n\021OK_BUTTON_CLICKE" +
-      "D\020\004\"\300\002\n\022PromptLibraryEvent\0229\n\006update\030\001 \001" +
-      "(\0132).android_studio.PromptLibraryEvent.U" +
-      "pdate\0229\n\006invoke\030\002 \001(\0132).android_studio.P" +
-      "romptLibraryEvent.Invoke\032w\n\006Update\022\032\n\022pr" +
-      "ompts_in_library\030\001 \001(\r\022\023\n\013rules_count\030\002 " +
-      "\001(\005\022 \n\030builtins_overrides_count\030\003 \001(\005\022\032\n" +
-      "\022user_prompts_count\030\004 \001(\005\032;\n\006Invoke\0221\n\tf" +
-      "ile_type\030\002 \001(\0162\036.android_studio.EditorFi" +
-      "leType\"\312\001\n\022ModelProviderEvent\0229\n\006update\030" +
-      "\001 \001(\0132).android_studio.ModelProviderEven" +
-      "t.Update\032y\n\006Update\022#\n\033local_model_provid" +
-      "ers_count\030\001 \001(\005\022$\n\034remote_model_provider" +
-      "s_count\030\002 \001(\005\022$\n\034gemini_model_providers_" +
-      "count\030\003 \001(\005\"\367\014\n\020SetupWizardEvent\022>\n\004mode" +
-      "\030\001 \001(\01620.android_studio.SetupWizardEvent" +
-      ".SetupWizardMode\022L\n\021completion_status\030\002 " +
-      "\001(\01621.android_studio.SetupWizardEvent.Co" +
-      "mpletionStatus\022\037\n\027time_spent_in_wizard_m" +
-      "s\030\003 \001(\003\022A\n\014wizard_steps\030\004 \003(\0132+.android_" +
-      "studio.SetupWizardEvent.WizardStep\022L\n\021in" +
-      "stallation_mode\030\005 \001(\01621.android_studio.S" +
-      "etupWizardEvent.InstallationMode\022Y\n\030sdk_" +
-      "installation_metrics\030\006 \001(\01327.android_stu" +
-      "dio.SetupWizardEvent.SdkInstallationMetr" +
-      "ics\022\034\n\024is_deprecated_wizard\030\007 \001(\010\032\361\002\n\nWi" +
-      "zardStep\022T\n\020wizard_step_kind\030\001 \001(\0162:.and" +
-      "roid_studio.SetupWizardEvent.WizardStep." +
-      "WizardStepKind\022\035\n\025time_spent_in_step_ms\030" +
-      "\002 \001(\003\"\355\001\n\016WizardStepKind\022\020\n\014UNKNOWN_STEP" +
-      "\020\000\022\013\n\007WELCOME\020\001\022\025\n\021MISSING_SDK_ALERT\020\002\022\020" +
-      "\n\014INSTALL_TYPE\020\003\022\022\n\016SDK_COMPONENTS\020\004\022\023\n\017" +
-      "INSTALL_SUMMARY\020\005\022\025\n\021LICENSE_AGREEMENT\020\006" +
-      "\022\022\n\016LINUX_KVM_INFO\020\007\022\017\n\013INSTALL_SDK\020\010\022\025\n" +
-      "\021AEHD_INSTALL_INFO\020\t\022\027\n\023AEHD_UNINSTALL_I" +
-      "NFO\020\n\032\250\004\n\026SdkInstallationMetrics\022$\n\034sdk_" +
-      "install_location_changed\030\001 \001(\010\022o\n\031sdk_co" +
-      "mponents_to_install\030\002 \003(\0162H.android_stud" +
+      "ount\022W\n\rchars_deleted\030\002 \003(\0132@.android_st" +
+      "udio.EditingMetricsEvent.CharacterMetric" +
+      "s.SourceCount\022\023\n\013duration_ms\030\003 \001(\004\032i\n\013So" +
+      "urceCount\022K\n\006source\030\001 \001(\0162;.android_stud" +
+      "io.EditingMetricsEvent.CharacterMetrics." +
+      "Source\022\r\n\005count\030\002 \001(\004\"\256\001\n\006Source\022\013\n\007UNKN" +
+      "OWN\020\000\022\n\n\006TYPING\020\001\022\016\n\nIDE_ACTION\020\002\022\t\n\005PAS" +
+      "TE\020\003\022\017\n\013REFACTORING\020\004\022\023\n\017CODE_COMPLETION" +
+      "\020\005\022\026\n\022AI_CODE_COMPLETION\020\006\022\032\n\026AI_CODE_TR" +
+      "ANSFORMATION\020\007\022\026\n\022PASTE_FROM_AI_CHAT\020\010\032]" +
+      "\n\rQuickDocEvent\0221\n\tfile_type\030\001 \001(\0162\036.and" +
+      "roid_studio.EditorFileType\022\031\n\021shown_dura" +
+      "tion_ms\030\002 \001(\004\032\370\001\n\025ExternalQuickDocEvent\022" +
+      "1\n\tfile_type\030\001 \001(\0162\036.android_studio.Edit" +
+      "orFileType\022\031\n\021fetch_duration_ms\030\002 \001(\004\022\017\n" +
+      "\007success\030\003 \001(\010\022\021\n\tcache_hit\030\004 \001(\010\022\033\n\023ser" +
+      "ver_not_modified\030\005 \001(\010\022\031\n\021num_bytes_fetc" +
+      "hed\030\006 \001(\004\022\030\n\020num_bytes_cached\030\007 \001(\004\022\033\n\023n" +
+      "um_bytes_displayed\030\010 \001(\004\"\341\001\n\017StudioLabsE" +
+      "vent\022I\n\020page_interaction\030\002 \001(\0162/.android" +
+      "_studio.StudioLabsEvent.PageInteraction\"" +
+      "\202\001\n\017PageInteraction\022\027\n\023UNKNOWN_INTERACTI" +
+      "ON\020\000\022\n\n\006OPENED\020\001\022\030\n\024APPLY_BUTTON_CLICKED" +
+      "\020\002\022\031\n\025CANCEL_BUTTON_CLICKED\020\003\022\025\n\021OK_BUTT" +
+      "ON_CLICKED\020\004\"\300\002\n\022PromptLibraryEvent\0229\n\006u" +
+      "pdate\030\001 \001(\0132).android_studio.PromptLibra" +
+      "ryEvent.Update\0229\n\006invoke\030\002 \001(\0132).android" +
+      "_studio.PromptLibraryEvent.Invoke\032w\n\006Upd" +
+      "ate\022\032\n\022prompts_in_library\030\001 \001(\r\022\023\n\013rules" +
+      "_count\030\002 \001(\005\022 \n\030builtins_overrides_count" +
+      "\030\003 \001(\005\022\032\n\022user_prompts_count\030\004 \001(\005\032;\n\006In" +
+      "voke\0221\n\tfile_type\030\002 \001(\0162\036.android_studio" +
+      ".EditorFileType\"\312\001\n\022ModelProviderEvent\0229" +
+      "\n\006update\030\001 \001(\0132).android_studio.ModelPro" +
+      "viderEvent.Update\032y\n\006Update\022#\n\033local_mod" +
+      "el_providers_count\030\001 \001(\005\022$\n\034remote_model" +
+      "_providers_count\030\002 \001(\005\022$\n\034gemini_model_p" +
+      "roviders_count\030\003 \001(\005\"\367\014\n\020SetupWizardEven" +
+      "t\022>\n\004mode\030\001 \001(\01620.android_studio.SetupWi" +
+      "zardEvent.SetupWizardMode\022L\n\021completion_" +
+      "status\030\002 \001(\01621.android_studio.SetupWizar" +
+      "dEvent.CompletionStatus\022\037\n\027time_spent_in" +
+      "_wizard_ms\030\003 \001(\003\022A\n\014wizard_steps\030\004 \003(\0132+" +
+      ".android_studio.SetupWizardEvent.WizardS" +
+      "tep\022L\n\021installation_mode\030\005 \001(\01621.android" +
+      "_studio.SetupWizardEvent.InstallationMod" +
+      "e\022Y\n\030sdk_installation_metrics\030\006 \001(\01327.an" +
+      "droid_studio.SetupWizardEvent.SdkInstall" +
+      "ationMetrics\022\034\n\024is_deprecated_wizard\030\007 \001" +
+      "(\010\032\361\002\n\nWizardStep\022T\n\020wizard_step_kind\030\001 " +
+      "\001(\0162:.android_studio.SetupWizardEvent.Wi" +
+      "zardStep.WizardStepKind\022\035\n\025time_spent_in" +
+      "_step_ms\030\002 \001(\003\"\355\001\n\016WizardStepKind\022\020\n\014UNK" +
+      "NOWN_STEP\020\000\022\013\n\007WELCOME\020\001\022\025\n\021MISSING_SDK_" +
+      "ALERT\020\002\022\020\n\014INSTALL_TYPE\020\003\022\022\n\016SDK_COMPONE" +
+      "NTS\020\004\022\023\n\017INSTALL_SUMMARY\020\005\022\025\n\021LICENSE_AG" +
+      "REEMENT\020\006\022\022\n\016LINUX_KVM_INFO\020\007\022\017\n\013INSTALL" +
+      "_SDK\020\010\022\025\n\021AEHD_INSTALL_INFO\020\t\022\027\n\023AEHD_UN" +
+      "INSTALL_INFO\020\n\032\250\004\n\026SdkInstallationMetric" +
+      "s\022$\n\034sdk_install_location_changed\030\001 \001(\010\022" +
+      "o\n\031sdk_components_to_install\030\002 \003(\0162H.and" +
+      "roid_studio.SetupWizardEvent.SdkInstalla" +
+      "tionMetrics.SdkComponentKindB\002\020\001\022n\n\027sdk_" +
+      "installation_result\030\003 \001(\0162M.android_stud" +
       "io.SetupWizardEvent.SdkInstallationMetri" +
-      "cs.SdkComponentKindB\002\020\001\022n\n\027sdk_installat" +
-      "ion_result\030\003 \001(\0162M.android_studio.SetupW" +
-      "izardEvent.SdkInstallationMetrics.SdkIns" +
-      "tallationResult\022/\n\'time_spent_installing" +
-      "_sdk_components_ms\030\004 \001(\003\"v\n\020SdkComponent" +
-      "Kind\022\025\n\021UNKNOWN_COMPONENT\020\000\022\024\n\020ANDROID_P" +
-      "LATFORM\020\001\022\017\n\013ANDROID_SDK\020\002\022\032\n\026ANDROID_VI" +
-      "RTUAL_DEVICE\020\003\022\010\n\004AEHD\020\004\"^\n\025SdkInstallat" +
-      "ionResult\022\037\n\033UNKNOWN_INSTALLATION_RESULT" +
-      "\020\000\022\013\n\007SUCCESS\020\001\022\t\n\005ERROR\020\002\022\014\n\010CANCELED\020\003" +
-      "\"z\n\017SetupWizardMode\022\020\n\014UNKNOWN_MODE\020\000\022\017\n" +
-      "\013NEW_INSTALL\020\001\022\017\n\013MISSING_SDK\020\002\022\023\n\017INSTA" +
-      "LL_HANDOFF\020\003\022\017\n\013AEHD_WIZARD\020\004\022\r\n\tSDK_SET" +
-      "UP\020\005\"B\n\020CompletionStatus\022\022\n\016UNKNOWN_STAT" +
-      "US\020\000\022\014\n\010FINISHED\020\001\022\014\n\010CANCELED\020\002\"K\n\020Inst" +
-      "allationMode\022\035\n\031UNKNOWN_INSTALLATION_MOD" +
-      "E\020\000\022\014\n\010STANDARD\020\001\022\n\n\006CUSTOM\020\002\"5\n\022Browser" +
-      "SurveyEvent\022\014\n\004name\030\001 \001(\t\022\021\n\tunique_id\030\002" +
-      " \001(\t\"\365\002\n\016Align16kbEvent\022E\n\004type\030\001 \001(\01627." +
-      "android_studio.Align16kbEvent.AlignNativ" +
-      "e16kbEventType\022\033\n\023product_cpu_abilist\030\002 " +
-      "\001(\t\022\035\n\025build_characteristics\030\003 \001(\t\"\337\001\n\030A" +
-      "lignNative16kbEventType\022\020\n\014UNKNOWN_TYPE\020" +
-      "\000\022\'\n#ALIGN_NATIVE_COMPLIANT_APP_DEPLOYED" +
-      "\020\001\022+\n\'ALIGN_NATIVE_NON_COMPLIANT_APP_DEP" +
-      "LOYED\020\002\022.\n*ALIGN_NATIVE_BUBBLE_LOAD_SECT" +
-      "IONS_DEPLOYED\020\003\022+\n\'ALIGN_NATIVE_BUBBLE_Z" +
-      "IP_OFFSET_DEPLOYED\020\004\"\217\001\n\014GcPauseEvent\022\031\n" +
-      "\021pause_duration_ms\030\001 \001(\003\0223\n\007gc_type\030\002 \001(" +
-      "\0162\".android_studio.GcPauseInfo.GcType\022\026\n" +
-      "\016used_memory_mb\030\003 \001(\003\022\027\n\017total_memory_mb" +
-      "\030\004 \001(\003\"\322\001\n\032AutoSyncSettingChangeEvent\022\r\n" +
-      "\005state\030\001 \001(\010\022N\n\rchange_source\030\002 \001(\01627.an" +
-      "droid_studio.AutoSyncSettingChangeEvent." +
-      "ChangeSource\"U\n\014ChangeSource\022\031\n\025UNKNOWN_" +
-      "CHANGE_SOURCE\020\000\022\014\n\010SETTINGS\020\001\022\n\n\006DIALOG\020" +
-      "\002\022\020\n\014NOTIFICATION\020\003\"\350\002\n\023SuppressedSyncEv" +
-      "ent\022?\n\004type\030\001 \001(\01621.android_studio.Suppr" +
-      "essedSyncEvent.IndicatorType\022>\n\006action\030\002" +
-      " \001(\0162..android_studio.SuppressedSyncEven" +
-      "t.UserAction\"`\n\rIndicatorType\022\032\n\026UNKNOWN" +
-      "_INDICATOR_TYPE\020\000\022\025\n\021HIDDEN_DUE_SNOOZE\020\001" +
-      "\022\n\n\006DIALOG\020\002\022\020\n\014NOTIFICATION\020\003\"n\n\nUserAc" +
-      "tion\022\027\n\023UNKNOWN_USER_ACTION\020\000\022\010\n\004NONE\020\001\022" +
-      "\n\n\006CLOSED\020\002\022\n\n\006SNOOZE\020\003\022\024\n\020ENABLE_AUTO_S" +
-      "YNC\020\004\022\017\n\013SINGLE_SYNC\020\005\"\333\005\n\031ResizeCompose" +
-      "PreviewEvent\022G\n\nevent_type\030\001 \001(\01623.andro" +
-      "id_studio.ResizeComposePreviewEvent.Even" +
-      "tType\022I\n\013resize_mode\030\002 \001(\01624.android_stu" +
-      "dio.ResizeComposePreviewEvent.ResizeMode" +
-      "\022 \n\024stopped_device_width\030\003 \001(\005B\002\030\001\022!\n\025st" +
-      "opped_device_height\030\004 \001(\005B\002\030\001\022\036\n\022saved_d" +
-      "evice_width\030\005 \001(\005B\002\030\001\022\037\n\023saved_device_he" +
-      "ight\030\006 \001(\005B\002\030\001\022\027\n\017device_width_dp\030\007 \001(\005\022" +
-      "\030\n\020device_height_dp\030\010 \001(\005\022\013\n\003dpi\030\t \001(\005\022M" +
-      "\n\rresize_source\030\n \001(\01626.android_studio.R" +
-      "esizeComposePreviewEvent.ResizeSource\022\021\n" +
-      "\tdevice_id\030\013 \001(\t\"^\n\tEventType\022\026\n\022UNKNOWN" +
-      "_EVENT_TYPE\020\000\022\022\n\016RESIZE_STOPPED\020\001\022\020\n\014RES" +
-      "IZE_SAVED\020\002\022\023\n\017RESIZE_REVERTED\020\003\"O\n\nResi" +
-      "zeMode\022\027\n\023UNKNOWN_RESIZE_MODE\020\000\022\021\n\rDEVIC" +
-      "E_RESIZE\020\001\022\025\n\021COMPOSABLE_RESIZE\020\002\"Q\n\014Res" +
-      "izeSource\022\031\n\025UNKNOWN_RESIZE_SOURCE\020\000\022\010\n\004" +
-      "DRAG\020\001\022\014\n\010DROPDOWN\020\002\022\016\n\nTEXT_FIELD\020\003\"\351\003\n" +
-      "\031DevServiceDeprecationInfo\022W\n\022deprecatio" +
-      "n_status\030\001 \001(\0162;.android_studio.DevServi" +
-      "ceDeprecationInfo.DeprecationStatus\022M\n\rd" +
-      "elivery_type\030\002 \001(\01626.android_studio.DevS" +
-      "erviceDeprecationInfo.DeliveryType\022\025\n\rus" +
-      "er_notified\030\003 \001(\010\022\031\n\021more_info_clicked\030\004" +
-      " \001(\010\022\026\n\016update_clicked\030\005 \001(\010\022 \n\030is_depre" +
-      "cation_unplanned\030\006 \001(\010\022\032\n\022delivery_dismi" +
-      "ssed\030\007 \001(\010\"H\n\021DeprecationStatus\022\022\n\016UNKNO" +
-      "WN_STATUS\020\000\022\017\n\013UNSUPPORTED\020\001\022\016\n\nDEPRECAT" +
-      "ED\020\002\"R\n\014DeliveryType\022\031\n\025UNKNOWN_DELIVERY" +
-      "_TYPE\020\000\022\020\n\014NOTIFICATION\020\001\022\n\n\006BANNER\020\002\022\t\n" +
-      "\005PANEL\020\003\"\272\003\n\020WifiPairingEvent\022\023\n\013adb_ver" +
-      "sion\030\001 \001(\t\0226\n\022device_api_version\030\002 \001(\0132\032" +
-      ".android_studio.ApiVersion\022F\n\016pairing_me" +
-      "thod\030\003 \001(\0162..android_studio.WifiPairingE" +
-      "vent.PairingMethod\022F\n\016pairing_result\030\004 \001" +
-      "(\0162..android_studio.WifiPairingEvent.Pai" +
-      "ringResult\022\035\n\025exception_class_names\030\005 \003(" +
-      "\t\022\027\n\017elapsed_time_ms\030\006 \001(\003\"J\n\rPairingMet" +
-      "hod\022\032\n\026UNKNOWN_PAIRING_METHOD\020\000\022\013\n\007QR_CO" +
-      "DE\020\001\022\020\n\014PAIRING_CODE\020\002\"E\n\rPairingResult\022" +
-      "\032\n\026UNKNOWN_PAIRING_RESULT\020\000\022\013\n\007SUCCESS\020\001" +
-      "\022\013\n\007FAILURE\020\002\"\266\002\n\022CommitMetricsEvent\022B\n\013" +
-      "commit_info\030\001 \003(\0132-.android_studio.Commi" +
-      "tMetricsEvent.CommitInfo\032\235\001\n\nCommitInfo\022" +
-      "\030\n\020commit_timestamp\030\001 \001(\003\022\030\n\020author_time" +
-      "stamp\030\002 \001(\003\022\027\n\017is_first_commit\030\003 \001(\010\022B\n\013" +
-      "commit_type\030\004 \001(\0162-.android_studio.Commi" +
-      "tMetricsEvent.CommitType\"<\n\nCommitType\022\027" +
-      "\n\023UNKNOWN_COMMIT_TYPE\020\000\022\t\n\005LOCAL\020\001\022\n\n\006RE" +
-      "MOTE\020\002\"\206\001\n\020UserIdResetEvent\0227\n\006reason\030\001 " +
-      "\001(\0162\'.android_studio.UserIdResetEvent.Re" +
-      "ason\"9\n\006Reason\022\013\n\007UNKNOWN\020\000\022\007\n\003NEW\020\001\022\n\n\006" +
-      "MANUAL\020\002\022\r\n\tEXCEPTION\020\003\"!\n\013K2ModeEvent\022\022" +
-      "\n\nis_enabled\030\001 \001(\010\"\252\001\n\024JourneyFinishedEv" +
-      "ent\022D\n\013test_result\030\001 \001(\0162/.android_studi" +
-      "o.JourneyFinishedEvent.TestResult\"L\n\nTes" +
-      "tResult\022\013\n\007UNKNOWN\020\000\022\n\n\006PASSED\020\001\022\n\n\006FAIL" +
-      "ED\020\002\022\013\n\007ABORTED\020\003\022\014\n\010CANCELED\020\004\"\326\003\n\027Jour" +
-      "neyEngineErrorEvent\022E\n\nerror_type\030\001 \001(\0162" +
-      "1.android_studio.JourneyEngineErrorEvent" +
-      ".ErrorType\"\363\002\n\tErrorType\022\013\n\007UNKNOWN\020\000\022\026\n" +
-      "\022ADB_INSTALL_FAILED\020\001\022\031\n\025ADB_FORWARDING_" +
-      "FAILED\020\002\022\037\n\033ROBO_PORT_EXTRACTION_FAILED\020" +
-      "\003\022\032\n\026INSTRUMENTATION_FAILED\020\004\022\027\n\023JOURNEY" +
-      "_READ_FAILED\020\005\022\031\n\025AUTHENTICATION_FAILED\020" +
-      "\006\022\021\n\rUNKNOWN_ERROR\020\007\022\025\n\021CRAWLER_TIMED_OU" +
-      "T\020\010\022\022\n\016APP_TERMINATED\020\t\022\026\n\022CRAWLER_TERMI" +
-      "NATED\020\n\022\025\n\021CRAWLER_CANCELLED\020\013\022\023\n\017AGENT_" +
-      "TIMED_OUT\020\014\022\034\n\030AGENT_RESOURCE_EXHAUSTED\020" +
-      "\r\022\025\n\021LAUNCH_APP_FAILED\020\016\"\232\004\n\022BackupAndSy" +
-      "ncEvent\022D\n\017provider_in_use\030\001 \001(\0162+.andro" +
-      "id_studio.BackupAndSyncEvent.Provider\022J\n" +
-      "\017enablement_flow\030\002 \001(\01621.android_studio." +
-      "BackupAndSyncEvent.EnablementFlow\0225\n\004typ" +
-      "e\030\003 \001(\0162\'.android_studio.BackupAndSyncEv" +
-      "ent.Type\"\211\001\n\004Type\022\020\n\014TYPE_UNKNOWN\020\000\022\r\n\tT" +
-      "YPE_SYNC\020\001\022\020\n\014TYPE_ENABLED\020\002\022\021\n\rTYPE_DIS" +
-      "ABLED\020\003\022\037\n\033TYPE_ENABLED_THROUGH_WIZARD\020\004" +
-      "\022\032\n\026TYPE_CHANGE_CATEGORIES\020\005\";\n\010Provider" +
-      "\022\024\n\020UNKNOWN_PROVIDER\020\000\022\n\n\006GOOGLE\020\001\022\r\n\tJE" +
-      "TBRAINS\020\002\"r\n\016EnablementFlow\022\020\n\014UNKNOWN_F" +
-      "LOW\020\000\022\030\n\024UNIFIED_SIGN_IN_FLOW\020\001\022\031\n\025ACCOU" +
-      "NT_SETTINGS_PAGE\020\002\022\031\n\025FEATURE_SETTINGS_P" +
-      "AGE\020\003\"\345\002\n\024SentimentSurveyEvent\022\n\n\002id\030\001 \001" +
-      "(\t\0227\n\004type\030\002 \001(\0162).android_studio.Sentim" +
-      "entSurveyEvent.Type\022D\n\013survey_type\030\003 \001(\016" +
-      "2/.android_studio.SentimentSurveyEvent.S" +
-      "urveyType\"f\n\004Type\022\020\n\014TYPE_UNKNOWN\020\000\022\022\n\016T" +
-      "YPE_SCHEDULED\020\001\022\022\n\016TYPE_DISPLAYED\020\002\022\020\n\014T" +
-      "YPE_INVOKED\020\003\022\022\n\016TYPE_CANCELLED\020\004\"Z\n\nSur" +
-      "veyType\022\027\n\023SURVEY_TYPE_UNKNOWN\020\000\022\032\n\026SURV" +
-      "EY_TYPE_IN_PRODUCT\020\001\022\027\n\023SURVEY_TYPE_BROW" +
-      "SER\020\002\"\324\004\n\025GeminiAdvertiserEvent\022>\n\007featu" +
-      "re\030\001 \001(\0162-.android_studio.GeminiAdvertis" +
-      "erEvent.Feature\022<\n\006action\030\002 \001(\0162,.androi" +
-      "d_studio.GeminiAdvertiserEvent.Action\"\370\002" +
-      "\n\007Feature\022\013\n\007UNKNOWN\020\000\022\021\n\rGENERATE_CODE\020" +
-      "\001\022\025\n\021DOCUMENT_FUNCTION\020\002\022\020\n\014EXPLAIN_CODE" +
-      "\020\003\022\030\n\024SUGGEST_IMPROVEMENTS\020\004\022\025\n\021RETHINK_" +
-      "VARIABLES\020\005\022 \n\034GENERATE_UNIT_TEST_SCENAR" +
-      "IOS\020\006\022\032\n\026SUGGEST_COMMIT_MESSAGE\020\007\022\030\n\024ANA" +
-      "LYZE_BUILD_ERRORS\020\010\022\022\n\016TRANSFORM_CODE\020\t\022" +
-      "\022\n\016PROMPT_LIBRARY\020\n\022\014\n\010JOURNEYS\020\013\022\013\n\007GEN" +
-      "ERIC\020\014\022\014\n\010UI_TOOLS\020\r\022\027\n\023UPDATE_DEPENDENC" +
-      "IES\020\016\022\030\n\024APP_QUALITY_INSIGHTS\020\017\022\027\n\023GENER" +
-      "ATE_UNIT_TESTS\020\020\"B\n\006Action\022\022\n\016UNKNOWN_AC" +
-      "TION\020\000\022\010\n\004SHOW\020\001\022\014\n\010REJECTED\020\002\022\014\n\010ACCEPT" +
-      "ED\020\003\"u\n\"StudioDeprecationNotificationEve" +
-      "nt\022O\n\034dev_service_deprecation_info\030\001 \001(\013" +
-      "2).android_studio.DevServiceDeprecationI" +
-      "nfo\"\211\002\n&AndroidViewShowBuildFilesInModul" +
-      "eEvent\022q\n\032show_build_files_in_module\030\001 \001" +
-      "(\0162M.android_studio.AndroidViewShowBuild" +
-      "FilesInModuleEvent.ShowBuildFilesInModul" +
-      "e\"l\n\026ShowBuildFilesInModule\022\013\n\007UNKNOWN\020\000" +
-      "\022\036\n\032SHOW_BUILD_FILES_IN_MODULE\020\001\022%\n!DO_N" +
-      "OT_SHOW_BUILD_FILES_IN_MODULE\020\002\"\271\001\n\033Proj" +
-      "ectViewDefaultViewEvent\022M\n\014default_view\030" +
-      "\001 \001(\01627.android_studio.ProjectViewDefaul" +
-      "tViewEvent.DefaultView\"K\n\013DefaultView\022\030\n" +
-      "\024UNKNOWN_DEFAULT_VIEW\020\000\022\020\n\014PROJECT_VIEW\020" +
-      "\001\022\020\n\014ANDROID_VIEW\020\002\"\202\002\n\031DeclarativeWatch" +
-      "FaceEvent\022<\n\004type\030\001 \001(\0162..android_studio" +
-      ".DeclarativeWatchFaceEvent.Type\022I\n\013wff_v" +
-      "ersion\030\002 \001(\01324.android_studio.Declarativ" +
-      "eWatchFaceEvent.WFFVersion\0322\n\nWFFVersion" +
-      "\022\017\n\007version\030\001 \001(\t\022\023\n\013is_fallback\030\002 \001(\010\"(" +
-      "\n\004Type\022\013\n\007UNKNOWN\020\000\022\023\n\017XML_SCHEMA_USED\020\001" +
-      "\"\321\001\n\023MarketingEmailEvent\022\020\n\010opted_in\030\001 \001" +
-      "(\010\022E\n\014event_source\030\002 \001(\0162/.android_studi" +
-      "o.MarketingEmailEvent.EventSource\022!\n\031do_" +
-      "not_show_again_clicked\030\003 \001(\010\">\n\013EventSou" +
-      "rce\022\013\n\007UNKNOWN\020\000\022\024\n\020MARKETING_DIALOG\020\001\022\014" +
-      "\n\010SETTINGS\020\002\"\302\003\n\033ServerPushNotificationE" +
-      "vent\022I\n\nevent_type\030\001 \001(\01625.android_studi" +
-      "o.ServerPushNotificationEvent.EventType\022" +
-      "\027\n\017notification_id\030\002 \001(\t\022W\n\021notification" +
-      "_type\030\003 \001(\0162<.android_studio.ServerPushN" +
-      "otificationEvent.NotificationType\022\024\n\014act" +
-      "ion_title\030\004 \001(\t\"b\n\tEventType\022\026\n\022UNKNOWN_" +
-      "EVENT_TYPE\020\000\022\t\n\005SHOWN\020\001\022\r\n\tDISMISSED\020\002\022\022" +
-      "\n\016ACTION_CLICKED\020\003\022\017\n\013IS_ELIGIBLE\020\004\"l\n\020N" +
-      "otificationType\022\035\n\031UNKNOWN_NOTIFICATION_" +
-      "TYPE\020\000\022\037\n\033GOT_IT_TOOLTIP_NOTIFICATION\020\001\022" +
-      "\030\n\024BALLOON_NOTIFICATION\020\002\"\212\002\n\024UserTierUp" +
-      "gradeEvent\022\032\n\022previous_tier_name\030\001 \001(\t\022\031" +
-      "\n\021current_tier_name\030\002 \001(\t\022F\n\014upgrade_flo" +
-      "w\030\003 \001(\01620.android_studio.UserTierUpgrade" +
-      "Event.UpgradeFlow\"s\n\013UpgradeFlow\022\030\n\024UNKN" +
-      "OWN_UPGRADE_FLOW\020\000\022\014\n\010SETTINGS\020\001\022\020\n\014MODE" +
-      "L_PICKER\020\002\022\r\n\tTIER_CHIP\020\003\022\033\n\027EXHAUSTIVE_" +
-      "NOTIFICATION\020\004\"\250\002\n\033AdvertiserNotificatio" +
-      "nEvent\022>\n\004type\030\001 \001(\01620.android_studio.Ad" +
-      "vertiserNotificationEvent.Type\022B\n\006action" +
-      "\030\002 \001(\01622.android_studio.AdvertiserNotifi" +
-      "cationEvent.Action\"2\n\004Type\022\020\n\014UNKNOWN_TY" +
-      "PE\020\000\022\030\n\024AGENT_MODE_AVAILABLE\020\001\"Q\n\006Action" +
-      "\022\013\n\007UNKNOWN\020\000\022\t\n\005SHOWN\020\001\022\010\n\004OPEN\020\002\022\016\n\nLE" +
-      "ARN_MORE\020\003\022\025\n\021DO_NOT_SHOW_AGAIN\020\004\"\374\001\n\026As" +
-      "setStudioWizardEvent\0229\n\004type\030\001 \001(\0162+.and" +
-      "roid_studio.AssetStudioWizardEvent.Type\022" +
-      "=\n\006action\030\002 \001(\0162-.android_studio.AssetSt" +
-      "udioWizardEvent.Action\"4\n\004Type\022\020\n\014UNKNOW" +
-      "N_TYPE\020\000\022\032\n\026ADAPTIVE_LAUNCHER_ICON\020\001\"2\n\006" +
-      "Action\022\013\n\007UNKNOWN\020\000\022\033\n\027MONOCHROME_ICON_C" +
-      "REATED\020\001\"\321\030\n\027NextEditPredictionEvent\022L\n\005" +
-      "shown\030\001 \001(\01327.android_studio.NextEditPre" +
-      "dictionEvent.PredictionShownB\002(\001H\000\022R\n\010ac" +
-      "cepted\030\002 \001(\0132:.android_studio.NextEditPr" +
-      "edictionEvent.PredictionAcceptedB\002(\001H\000\022R" +
-      "\n\010rejected\030\003 \001(\0132:.android_studio.NextEd" +
-      "itPredictionEvent.PredictionRejectedB\002(\001" +
-      "H\000\022S\n\016enabled_status\030\004 \001(\01325.android_stu" +
-      "dio.NextEditPredictionEvent.EnabledStatu" +
-      "sB\002(\001H\000\022P\n\007failure\030\005 \001(\01329.android_studi" +
-      "o.NextEditPredictionEvent.PredictionFail" +
-      "ureB\002(\001H\000\022F\n\007session\030\006 \001(\0132/.android_stu" +
-      "dio.NextEditPredictionEvent.SessionB\002(\001H" +
-      "\000\022O\n\014request_sent\030\007 \001(\01323.android_studio" +
-      ".NextEditPredictionEvent.RequestSentB\002(\001" +
-      "H\000\032\021\n\017PredictionShown\032\024\n\022PredictionAccep" +
-      "ted\032\024\n\022PredictionRejected\032\312\001\n\021Prediction" +
-      "Failure\022P\n\006reason\030\001 \001(\0162@.android_studio" +
-      ".NextEditPredictionEvent.PredictionFailu" +
-      "re.Reason\"c\n\006Reason\022\013\n\007UNKNOWN\020\000\022\031\n\025CONT" +
-      "ENT_LINE_MISMATCH\020\001\022\033\n\027EXPECTED_LINE_NOT" +
-      "_FOUND\020\002\022\024\n\020INVALID_RESPONSE\020\003\032\311\001\n\rEnabl" +
-      "edStatus\022L\n\006status\030\001 \001(\0162<.android_studi" +
-      "o.NextEditPredictionEvent.EnabledStatus." +
-      "Status\022\020\n\010model_id\030\002 \001(\t\022\023\n\013is_nep_lite\030" +
-      "\003 \001(\010\"C\n\006Status\022\022\n\016UNKNOWN_STATUS\020\000\022\013\n\007E" +
-      "NABLED\020\001\022\014\n\010DISABLED\020\002\022\n\n\006PAUSED\020\003\032\240\016\n\007S" +
-      "ession\022\032\n\022start_wall_time_ms\030\001 \001(\003\022\020\n\010mo" +
-      "del_id\030\002 \001(\t\022\024\n\010language\030\003 \001(\tB\002\030\001\022\016\n\006fo" +
-      "rced\030\004 \001(\010\022L\n\006events\030\005 \003(\0132<.android_stu" +
-      "dio.NextEditPredictionEvent.Session.Sess" +
-      "ionEvent\0228\n\020editor_file_type\030\006 \001(\0162\036.and" +
-      "roid_studio.EditorFileType\022\023\n\013is_nep_lit" +
-      "e\030\007 \001(\010\032\243\014\n\014SessionEvent\022T\n\004type\030\001 \001(\0162F" +
-      ".android_studio.NextEditPredictionEvent." +
-      "Session.SessionEvent.EventType\022\030\n\020relati" +
-      "ve_time_ms\030\002 \001(\003\022\022\n\006offset\030\003 \001(\005B\002\030\001\022\033\n\017" +
-      "original_length\030\004 \001(\005B\002\030\001\022\026\n\nnew_length\030" +
-      "\005 \001(\005B\002\030\001\022`\n\010metadata\030\006 \003(\0132J.android_st" +
-      "udio.NextEditPredictionEvent.Session.Ses" +
-      "sionEvent.MetadataEntryB\002\030\001\022d\n\017control_d" +
-      "etails\030\007 \001(\0132K.android_studio.NextEditPr" +
-      "edictionEvent.Session.SessionEvent.Contr" +
-      "olDetails\022d\n\017failure_details\030\010 \001(\0132K.and" +
-      "roid_studio.NextEditPredictionEvent.Sess" +
-      "ion.SessionEvent.FailureDetails\032\377\001\n\016Cont" +
-      "rolDetails\022e\n\004type\030\001 \001(\0162W.android_studi" +
-      "o.NextEditPredictionEvent.Session.Sessio" +
-      "nEvent.ControlDetails.ControlType\022\016\n\006off" +
-      "set\030\002 \001(\005\022\027\n\017original_length\030\003 \001(\005\022\022\n\nne" +
-      "w_length\030\004 \001(\005\"I\n\013ControlType\022\030\n\024UNKNOWN" +
-      "_CONTROL_TYPE\020\000\022\020\n\014MODIFICATION\020\001\022\016\n\nNAV" +
-      "IGATION\020\002\032\204\003\n\016FailureDetails\022i\n\006reason\030\001" +
-      " \001(\0162Y.android_studio.NextEditPrediction" +
-      "Event.Session.SessionEvent.FailureDetail" +
-      "s.FailureReason\"\206\002\n\rFailureReason\022\032\n\026UNK" +
-      "NOWN_FAILURE_REASON\020\000\022\016\n\nNO_HISTORY\020\001\022\017\n" +
-      "\013MODEL_ERROR\020\002\022\017\n\013PARSE_ERROR\020\003\022\020\n\014REPAI" +
-      "R_ERROR\020\004\022\017\n\013APPLY_ERROR\020\005\022\022\n\016EMPTY_RESP" +
-      "ONSE\020\006\022\031\n\025CONTENT_LINE_MISMATCH\020\007\022\033\n\027EXP" +
-      "ECTED_LINE_NOT_FOUND\020\010\022\027\n\023OUTDATED_PREDI" +
-      "CTION\020\t\022\014\n\010NO_MODEL\020\n\022\021\n\rMODEL_TIMEOUT\020\013" +
-      "\032n\n\rMetadataEntry\022\013\n\003key\030\001 \001(\t\022\026\n\014string" +
-      "_value\030\002 \001(\tH\000\022\023\n\tint_value\030\003 \001(\003H\000\022\026\n\014d" +
-      "ouble_value\030\004 \001(\001H\000:\002\030\001B\007\n\005value\"\262\002\n\tEve" +
-      "ntType\022\026\n\022UNKNOWN_EVENT_TYPE\020\000\022\020\n\014REQUES" +
-      "T_SENT\020\001\022\025\n\021RESPONSE_RECEIVED\020\002\022\024\n\020PREDI" +
-      "CTION_SHOWN\020\003\022\027\n\023PREDICTION_ACCEPTED\020\004\022\027" +
-      "\n\023PREDICTION_REJECTED\020\005\022\025\n\021SESSION_CANCE" +
-      "LLED\020\006\022\021\n\rCONTROL_SHOWN\020\007\022\024\n\020CONTROL_ACC" +
-      "EPTED\020\010\022\024\n\020CONTROL_REJECTED\020\t\022\022\n\016CONTROL" +
-      "_HIDDEN\020\n\022\025\n\021PREDICTION_FAILED\020\013\022\033\n\027CONT" +
-      "ROL_DISPOSED_UNSEEN\020\014\032\354\001\n\013RequestSent\022\020\n" +
-      "\010model_id\030\001 \001(\t\022Q\n\nmodel_type\030\002 \001(\0162=.an" +
-      "droid_studio.NextEditPredictionEvent.Req" +
-      "uestSent.ModelType\022\023\n\013is_nep_lite\030\003 \001(\010\"" +
-      "c\n\tModelType\022\013\n\007UNKNOWN\020\000\022\033\n\027DEFAULT_MOD" +
-      "EL_FREE_TIER\020\001\022\033\n\027DEFAULT_MODEL_PAID_TIE" +
-      "R\020\002\022\017\n\013OTHER_MODEL\020\003B\026\n\024next_edit_predic" +
-      "tion\"\220\001\n StudioBotToolWindowAutoOpenEven" +
-      "t\022C\n\004type\030\001 \001(\01625.android_studio.StudioB" +
-      "otToolWindowAutoOpenEvent.Type\"\'\n\004Type\022\020" +
-      "\n\014UNKNOWN_TYPE\020\000\022\r\n\tAUTO_OPEN\020\001\"\262\025\n\013Skil" +
-      "lsEvent\0229\n\010metadata\030\001 \001(\0132#.android_stud" +
-      "io.SmlResponseMetadataB\002(\001\022@\n\nactivation" +
-      "\030\002 \001(\0132&.android_studio.SkillsEvent.Acti" +
-      "vationB\002(\001H\000\022>\n\tdiscovery\030\003 \001(\0132%.androi" +
-      "d_studio.SkillsEvent.DiscoveryB\002(\001H\000\022A\n\013" +
-      "user_action\030\004 \001(\0132&.android_studio.Skill" +
-      "sEvent.UserActionB\002(\001H\000\032\304\001\n\nActivation\0223" +
-      "\n\004type\030\001 \001(\0162%.android_studio.SkillsEven" +
-      "t.SkillType\022F\n\006status\030\002 \001(\01626.android_st" +
-      "udio.SmlChatBotEvent.ToolCallResponseSta" +
-      "tus\0229\n\nskill_name\030\003 \001(\0162%.android_studio" +
-      ".SkillsEvent.SkillName\032r\n\tDiscovery\022\022\n\nl" +
-      "atency_ms\030\001 \001(\003\022\037\n\027parsed_successful_cou" +
-      "nt\030\002 \001(\005\022\033\n\023parsed_failed_count\030\003 \001(\005\022\023\n" +
-      "\013token_count\030\004 \001(\003\032\340\003\n\nUserAction\022;\n\013act" +
-      "ion_type\030\001 \001(\0162&.android_studio.SkillsEv" +
-      "ent.ActionType\0229\n\nskill_name\030\002 \001(\0162%.and" +
-      "roid_studio.SkillsEvent.SkillName\0229\n\nski" +
-      "ll_type\030\003 \001(\0162%.android_studio.SkillsEve" +
-      "nt.SkillType\0227\n\014source_scope\030\004 \001(\0162!.and" +
-      "roid_studio.SkillsEvent.Scope\0227\n\014target_" +
-      "scope\030\005 \001(\0162!.android_studio.SkillsEvent" +
-      ".Scope\022\017\n\007enabled\030\006 \001(\010\022;\n\013entry_point\030\007" +
-      " \001(\0162&.android_studio.SkillsEvent.EntryP" +
-      "oint\022\036\n\026is_conflict_resolution\030\010 \001(\010\022?\n\r" +
-      "action_status\030\t \001(\0162(.android_studio.Ski" +
-      "llsEvent.ActionStatus\"M\n\tSkillType\022\013\n\007UN" +
-      "KNOWN\020\000\022\r\n\tPRE_BUILT\020\001\022\020\n\014USER_DEFINED\020\002" +
-      "\022\022\n\016CUSTOM_CATALOG\020\003\"A\n\005Scope\022\021\n\rUNKNOWN" +
-      "_SCOPE\020\000\022\013\n\007PROJECT\020\001\022\n\n\006GLOBAL\020\002\022\014\n\010BUI" +
-      "LT_IN\020\003\"\237\001\n\nActionType\022\022\n\016UNKNOWN_ACTION" +
-      "\020\000\022\013\n\007OPEN_UI\020\001\022\021\n\rTOGGLE_ENABLE\020\002\022\020\n\014CH" +
-      "ANGE_SCOPE\020\003\022\r\n\tUNINSTALL\020\004\022\013\n\007INSTALL\020\005" +
-      "\022\n\n\006UPLOAD\020\006\022\017\n\013ADD_CATALOG\020\007\022\022\n\016REMOVE_" +
-      "CATALOG\020\010\"^\n\014ActionStatus\022\031\n\025UNKNOWN_ACT" +
-      "ION_STATUS\020\000\022\031\n\025ACTION_STATUS_SUCCESS\020\001\022" +
-      "\030\n\024ACTION_STATUS_FAILED\020\002\"}\n\nEntryPoint\022",
-      "\027\n\023UNKNOWN_ENTRY_POINT\020\000\022\016\n\nAGENT_MENU\020\001" +
-      "\022\024\n\020COMPLETION_POPUP\020\002\022\031\n\025SETTINGS_CONFI" +
-      "GURABLE\020\003\022\025\n\021SEARCH_EVERYWHERE\020\004\"\350\010\n\tSki" +
-      "llName\022\026\n\022UNKNOWN_SKILL_NAME\020\000\022\026\n\022CAMERA" +
-      "1_TO_CAMERAX\020\001\022\020\n\014APPFUNCTIONS\020\002\022\017\n\013ANDR" +
-      "OID_CLI\020\003\022\030\n\024FIREBASE_AUTH_BASICS\020\004\022\023\n\017F" +
-      "IREBASE_BASICS\020\005\022\022\n\016VERIFIED_EMAIL\020\006\022\014\n\010" +
-      "ADAPTIVE\020\007\022(\n$MIGRATE_XML_VIEWS_TO_JETPA" +
-      "CK_COMPOSE\020\010\022\n\n\006STYLES\020\t\022\017\n\013NAVIGATION3\020" +
-      "\n\022\017\n\013R8_ANALYZER\020\013\022\032\n\026ENGAGE_SDK_INTEGRA" +
-      "TION\020\014\022(\n$PLAY_BILLING_LIBRARY_VERSION_U" +
-      "PGRADE\020\r\022\020\n\014PERFETTO_SQL\020\016\022\033\n\027PERFETTO_T" +
-      "RACE_ANALYSIS\020\017\022\020\n\014EDGE_TO_EDGE\020\020\022\021\n\rTES" +
-      "TING_SETUP\020\021\0220\n,DISPLAY_GLASSES_WITH_JET" +
-      "PACK_COMPOSE_GLIMMER\020\022\022\020\n\014AGP9_UPGRADE\020\023" +
-      "\022\013\n\007CAMERAX\020\024\022\033\n\027ML_KIT_GENAI_PROMPT_API" +
-      "\020\025\022\027\n\023RESTORE_CREDENTIALS\020\026\022\033\n\027MEDIA3_CA" +
-      "ST_INTEGRATION\020\027\022\024\n\020NAVIGATION_EVENT\020\030\022\030" +
-      "\n\024PLAY_POLICY_INSIGHTS\020\031\022\024\n\020ANDROID_PROF" +
-      "ILER\020\032\022\033\n\027ANDROID_INTENT_SECURITY\020\033\022 \n\034A" +
-      "NDROID_PERMISSIONS_SECURITY\020\034\022$\n LEANBAC" +
-      "K_TO_COMPOSE_TV_MIGRATION\020\035\022\023\n\017WEAR_COMP" +
-      "OSE_M3\020\036\022#\n\037EXTENSION_TO_FUNCTIONS_CODEB" +
-      "ASE\020\037\022\034\n\030FIREBASE_AI_LOGIC_BASICS\020 \022\037\n\033F" +
-      "IREBASE_APP_HOSTING_BASICS\020!\022\030\n\024FIREBASE" +
-      "_CRASHLYTICS\020\"\022\031\n\025FIREBASE_DATA_CONNECT\020" +
-      "#\022\026\n\022FIREBASE_FIRESTORE\020$\022\033\n\027FIREBASE_HO" +
-      "STING_BASICS\020%\022!\n\035FIREBASE_REMOTE_CONFIG" +
-      "_BASICS\020&\022#\n\037FIREBASE_SECURITY_RULES_AUD" +
-      "ITOR\020\'\022\034\n\030FIRESTORE_RULES_CREATION\020(\022\027\n\023" +
-      "XCODE_PROJECT_SETUP\020)\022\024\n\020ANDROID_JOURNEY" +
-      "S\020*B\007\n\005event\"\254\002\n\'EmulatorWindowsHypervis" +
-      "orMigrationEvent\022N\n\006action\030\001 \001(\0162>.andro" +
-      "id_studio.EmulatorWindowsHypervisorMigra" +
-      "tionEvent.Action\"\260\001\n\006Action\022\022\n\016UNKNOWN_A" +
-      "CTION\020\000\022\017\n\013BANNER_SHOW\020\001\022\033\n\027WHPX_UPDATE_" +
-      "DIALOG_SHOW\020\002\022\030\n\024WHPX_UPDATE_ACCEPTED\020\003\022" +
-      "\030\n\024WHPX_UPDATE_REJECTED\020\004\022\027\n\023ENABLE_WHPX" +
-      "_SUCCESS\020\005\022\027\n\023ENABLE_WHPX_FAILURE\020\006\"\266\017\n\023" +
-      "PlayPublishingEvent\022O\n\nevent_type\030\001 \001(\0162" +
-      ";.android_studio.PlayPublishingEvent.Pla" +
-      "yPublishingEventType\022X\n\024wizard_shown_det" +
-      "ails\030\002 \001(\01326.android_studio.PlayPublishi" +
-      "ngEvent.WizardShownDetailsB\002(\001\022Z\n\025choose" +
-      "_bundle_details\030\003 \001(\01327.android_studio.P" +
-      "layPublishingEvent.ChooseBundleDetailsB\002" +
-      "(\001\022T\n\022create_app_details\030\004 \001(\01324.android" +
-      "_studio.PlayPublishingEvent.CreateAppDet" +
-      "ailsB\002(\001\022\\\n\026create_release_details\030\005 \001(\013" +
-      "28.android_studio.PlayPublishingEvent.Cr" +
-      "eateReleaseDetailsB\002(\001\032\351\001\n\022WizardShownDe" +
-      "tails\022h\n\021invocation_source\030\001 \001(\0162M.andro" +
-      "id_studio.PlayPublishingEvent.WizardShow" +
-      "nDetails.WizardInvocationSource\"i\n\026Wizar" +
-      "dInvocationSource\022\035\n\031UNKNOWN_INVOCATION_" +
-      "SOURCE\020\000\022 \n\034EXPORT_SIGNED_PACKAGE_WIZARD" +
-      "\020\001\022\016\n\nBUILD_MENU\020\002\032\231\001\n\023ChooseBundleDetai" +
-      "ls\022\032\n\022package_registered\030\001 \001(\010\022\025\n\rapp_na" +
-      "me_read\030\002 \001(\010\022\031\n\021package_name_read\030\003 \001(\010" +
-      "\022\031\n\021version_code_read\030\004 \001(\010\022\031\n\021version_n" +
-      "ame_read\030\005 \001(\010\032\247\002\n\020CreateAppDetails\022_\n\021c" +
-      "reate_app_result\030\001 \001(\0162D.android_studio." +
-      "PlayPublishingEvent.CreateAppDetails.Cre" +
-      "ateAppResult\"\261\001\n\017CreateAppResult\022\035\n\031UNKN" +
-      "OWN_CREATE_APP_RESULT\020\000\022\013\n\007SUCCESS\020\001\022%\n!" +
-      "FAILED_PACKAGE_NAME_NOT_AVAILABLE\020\002\022 \n\034F" +
-      "AILED_NO_DEVELOPER_ACCOUNTS\020\003\022)\n%FAILED_" +
-      "LIST_DEVELOPER_ACCOUNTS_FAILED\020\004\032\272\005\n\024Cre" +
-      "ateReleaseDetails\022k\n\025create_release_resu" +
-      "lt\030\001 \001(\0162L.android_studio.PlayPublishing" +
-      "Event.CreateReleaseDetails.CreateRelease" +
-      "Result\022V\n\ntrack_type\030\002 \001(\0162B.android_stu" +
-      "dio.PlayPublishingEvent.CreateReleaseDet" +
-      "ails.TrackType\022 \n\030time_to_upload_bundle_" +
-      "ms\030\003 \001(\005\"\316\002\n\023CreateReleaseResult\022!\n\035UNKN" +
-      "OWN_CREATE_RELEASE_RESULT\020\000\022\013\n\007SUCCESS\020\001" +
-      "\022\031\n\025FAILED_TO_LIST_TRACKS\020\002\022&\n\"FAILED_VE" +
-      "RSION_CODE_ALREADY_EXISTS\020\003\022\033\n\027FAILED_TO" +
-      "_UPLOAD_BUNDLE\020\004\022\'\n#FAILED_RELEASE_NOT_A" +
-      "LLOWED_ON_TRACK\020\005\022\'\n#FAILED_BUNDLE_SIGNE" +
-      "D_WITH_WRONG_KEY\020\006\022\031\n\025FAILED_USER_CANCEL" +
-      "LED\020\007\022\034\n\030FAILED_TO_CREATE_RELEASE\020\010\022\034\n\030F" +
-      "AILED_TO_COMMIT_RELEASE\020\t\"j\n\tTrackType\022\026" +
-      "\n\022UNKNOWN_TRACK_TYPE\020\000\022\024\n\020INTERNAL_TESTI" +
-      "NG\020\001\022\t\n\005ALPHA\020\002\022\010\n\004BETA\020\003\022\016\n\nPRODUCTION\020" +
-      "\004\022\n\n\006CUSTOM\020\005\"u\n\027PlayPublishingEventType" +
-      "\022\021\n\rUNKNOWN_EVENT\020\000\022\020\n\014WIZARD_SHOWN\020\001\022\021\n" +
-      "\rCHOOSE_BUNDLE\020\002\022\016\n\nCREATE_APP\020\003\022\022\n\016CREA" +
-      "TE_RELEASE\020\004\"\335\013\n\021ChangeReviewEvent\022<\n\007se" +
-      "ssion\030\001 \001(\0132).android_studio.ChangeRevie" +
-      "wEvent.SessionH\000\022?\n\tfix_batch\030\002 \001(\0132*.an" +
-      "droid_studio.ChangeReviewEvent.FixBatchH" +
-      "\000\022Q\n\022guided_walkthrough\030\003 \001(\01323.android_" +
-      "studio.ChangeReviewEvent.GuidedWalkthrou" +
-      "ghH\000\032\230\004\n\007Session\022\022\n\nsession_id\030\001 \001(\t\022A\n\013" +
-      "entry_point\030\002 \001(\0162,.android_studio.Chang" +
-      "eReviewEvent.EntryPoint\022\020\n\010model_id\030\003 \001(" +
-      "\t\0228\n\006status\030\004 \001(\0162(.android_studio.Chang" +
-      "eReviewEvent.Status\022\031\n\021total_duration_ms" +
-      "\030\005 \001(\003\022\034\n\024analysis_duration_ms\030\006 \001(\003\022\033\n\023" +
-      "summary_duration_ms\030\007 \001(\003\022\036\n\022themes_dura" +
-      "tion_ms\030\010 \001(\003B\002\030\001\022%\n\031theme_details_durat" +
-      "ion_ms\030\t \001(\003B\002\030\001\022\021\n\tnum_files\030\n \001(\005\022\022\n\nn" +
-      "um_chunks\030\013 \001(\005\022!\n\031num_suggestions_gener" +
-      "ated\030\014 \001(\005\022\032\n\016failure_reason\030\r \001(\tB\002\030\001\022#" +
-      "\n\033custom_instructions_enabled\030\016 \001(\010\022B\n\na" +
-      "gent_info\030\017 \001(\0132..android_studio.GeminiT" +
-      "elemetryEvent.AgentInfo\032\375\001\n\010FixBatch\022\022\n\n" +
-      "session_id\030\001 \001(\t\022 \n\030num_suggestions_sele" +
-      "cted\030\002 \001(\005\022&\n\032num_suggestions_successful" +
-      "\030\003 \001(\005B\002\030\001\022\"\n\026num_suggestions_failed\030\004 \001" +
-      "(\005B\002\030\001\022\031\n\021total_duration_ms\030\005 \001(\003\0228\n\006sta" +
-      "tus\030\006 \001(\0162(.android_studio.ChangeReviewE" +
-      "vent.Status\022\032\n\022num_edited_prompts\030\007 \001(\005\032" +
-      "\331\001\n\021GuidedWalkthrough\022\022\n\nsession_id\030\001 \001(" +
-      "\t\0228\n\006status\030\002 \001(\0162(.android_studio.Chang" +
-      "eReviewEvent.Status\022\031\n\021total_duration_ms" +
-      "\030\003 \001(\003\022\032\n\022themes_duration_ms\030\004 \001(\003\022!\n\031th" +
-      "eme_details_duration_ms\030\005 \001(\003\022\034\n\024num_the" +
-      "mes_generated\030\006 \001(\005\"\255\001\n\nEntryPoint\022\027\n\023UN" +
-      "KNOWN_ENTRY_POINT\020\000\022\023\n\017PENDING_CHANGES\020\001" +
-      "\022\022\n\016COMMIT_HISTORY\020\002\022\020\n\014AGENT_DRAWER\020\003\022\014" +
-      "\n\010RESTORED\020\004\022\036\n\032AGENT_CHAT_PENDING_CHANG" +
-      "ES\020\005\022\035\n\031AGENT_CHAT_COMMIT_HISTORY\020\006\"F\n\006S" +
-      "tatus\022\022\n\016UNKNOWN_STATUS\020\000\022\r\n\tCOMPLETED\020\001" +
-      "\022\n\n\006FAILED\020\002\022\r\n\tCANCELLED\020\003B\007\n\005event\"(\n\025" +
-      "MarketingMetricsEvent\022\017\n\007enabled\030\001 \001(\010\"X" +
-      "\n\034LightbuildSyncRequestedEvent\0228\n\007trigge" +
-      "r\030\001 \001(\0162\'.android_studio.GradleSyncStats" +
-      ".Trigger\"\250\003\n\033LightbuildSyncFinishedEvent" +
-      "\022D\n\007trigger\030\001 \001(\01623.android_studio.Light" +
-      "buildSyncFinishedEvent.Trigger\022B\n\006result" +
-      "\030\002 \001(\01622.android_studio.LightbuildSyncFi" +
-      "nishedEvent.Result\022\031\n\021total_duration_ms\030" +
-      "\003 \001(\003\022\025\n\rmodules_count\030\004 \001(\005\022\032\n\022dependen" +
-      "cies_count\030\005 \001(\005\"y\n\007Trigger\022\023\n\017UNKNOWN_T" +
-      "RIGGER\020\000\022\024\n\020STARTUP_ACTIVITY\020\001\022\030\n\024NEW_PR" +
-      "OJECT_EXECUTOR\020\002\022\025\n\021VFS_FILE_LISTENER\020\003\022" +
-      "\022\n\016PROJECT_SYSTEM\020\004\"6\n\006Result\022\022\n\016UNKNOWN" +
-      "_RESULT\020\000\022\013\n\007SUCCESS\020\001\022\013\n\007FAILURE\020\002\"\357\006\n\031" +
-      "LocalInferenceEngineEvent\022G\n\nevent_type\030" +
-      "\001 \001(\01623.android_studio.LocalInferenceEng" +
-      "ineEvent.EventType\022\025\n\rerror_message\030\002 \001(" +
-      "\t\022\021\n\texit_code\030\003 \001(\005\022]\n\025hardware_capabil" +
-      "ities\030\005 \001(\0132>.android_studio.LocalInfere" +
-      "nceEngineEvent.HardwareCapabilities\022O\n\016f" +
-      "ailure_reason\030\006 \001(\01627.android_studio.Loc" +
-      "alInferenceEngineEvent.FailureReason\032Y\n\024" +
-      "HardwareCapabilities\022A\n\007devices\030\001 \003(\01320." +
-      "android_studio.LocalInferenceEngineEvent" +
-      ".Device\032A\n\006Device\022\014\n\004name\030\001 \001(\t\022\024\n\014total" +
-      "_ram_mb\030\002 \001(\003\022\023\n\013free_ram_mb\030\003 \001(\003\"^\n\tEv" +
-      "entType\022\013\n\007UNKNOWN\020\000\022\030\n\024SERVER_START_SUC" +
-      "CESS\020\001\022\030\n\024SERVER_START_FAILURE\020\002\022\020\n\014SERV" +
-      "ER_CRASH\020\003\"\260\002\n\rFailureReason\022\032\n\026UNKNOWN_" +
-      "FAILURE_REASON\020\000\022\035\n\031MODEL_PATH_NOT_CONFI" +
-      "GURED\020\001\022\030\n\024MODEL_FILE_NOT_FOUND\020\002\022#\n\037MUL" +
-      "TIMODAL_MODEL_FILE_NOT_FOUND\020\003\022\033\n\027SERVER" +
-      "_BINARY_NOT_FOUND\020\004\022 \n\034SERVER_BINARY_FIL" +
-      "E_NOT_FOUND\020\005\022 \n\034SERVER_BINARY_NOT_EXECU" +
-      "TABLE\020\006\022\030\n\024HEALTH_CHECK_TIMEOUT\020\007\022\027\n\023GEN" +
-      "ERIC_START_ERROR\020\010\022\021\n\rOUT_OF_MEMORY\020\t\"\264\013" +
-      "\n\022ImportProjectEvent\022@\n\nevent_type\030\001 \001(\016" +
-      "2,.android_studio.ImportProjectEvent.Eve" +
-      "ntType\022Q\n\023source_project_type\030\002 \001(\01624.an" +
-      "droid_studio.ImportProjectEvent.SourcePr" +
-      "ojectType\022Q\n\023target_project_type\030\003 \001(\01624" +
-      ".android_studio.ImportProjectEvent.Targe" +
-      "tProjectType\022P\n\022interactivity_mode\030\004 \001(\016" +
-      "24.android_studio.ImportProjectEvent.Int" +
-      "eractivityMode\022R\n\023validation_strategy\030\005 " +
-      "\001(\01625.android_studio.ImportProjectEvent." +
-      "ValidationStrategy\022\027\n\017conversation_id\030\006 " +
-      "\001(\t\022\031\n\021wizard_session_id\030\007 \001(\t\022\020\n\010model_" +
-      "id\030\010 \001(\t\022[\n\030detection_failure_reason\030\t \001" +
-      "(\01629.android_studio.ImportProjectEvent.D" +
-      "etectionFailureReason\022S\n\024start_failure_r" +
-      "eason\030\n \001(\01625.android_studio.ImportProje" +
-      "ctEvent.StartFailureReason\022$\n\034resumed_fr" +
-      "om_conversation_id\030\013 \001(\t\022\037\n\027has_custom_i" +
-      "nstructions\030\014 \001(\010\022\036\n\026image_attachment_co" +
-      "unt\030\r \001(\005\022\030\n\020user_skill_count\030\016 \001(\005\"\247\001\n\t" +
-      "EventType\022\026\n\022UNKNOWN_EVENT_TYPE\020\000\022\022\n\016IMP" +
-      "ORT_STARTED\020\001\022\017\n\013ENTRY_SHOWN\020\002\022\023\n\017SOURCE" +
-      "_DETECTED\020\003\022\033\n\027SOURCE_DETECTION_FAILED\020\004" +
-      "\022\022\n\016IMPORT_RESUMED\020\005\022\027\n\023IMPORT_START_FAI" +
-      "LED\020\006\"\\\n\021SourceProjectType\022\037\n\033UNKNOWN_SO" +
-      "URCE_PROJECT_TYPE\020\000\022\007\n\003IOS\020\001\022\020\n\014REACT_NA" +
-      "TIVE\020\002\022\013\n\007FLUTTER\020\003\"J\n\021TargetProjectType" +
-      "\022\037\n\033UNKNOWN_TARGET_PROJECT_TYPE\020\000\022\013\n\007AND" +
-      "ROID\020\001\022\007\n\003KMP\020\002\"A\n\021InteractivityMode\022\020\n\014" +
-      "UNKNOWN_MODE\020\000\022\016\n\nAUTONOMOUS\020\001\022\n\n\006GUIDED" +
-      "\020\002\"D\n\022ValidationStrategy\022\024\n\020UNKNOWN_STRA" +
-      "TEGY\020\000\022\014\n\010JOURNEYS\020\001\022\n\n\006MANUAL\020\002\"i\n\026Dete" +
-      "ctionFailureReason\022$\n UNKNOWN_DETECTION_" +
-      "FAILURE_REASON\020\000\022\020\n\014EMPTY_FOLDER\020\001\022\027\n\023UN" +
-      "SUPPORTED_PROJECT\020\002\"O\n\022StartFailureReaso" +
-      "n\022 \n\034UNKNOWN_START_FAILURE_REASON\020\000\022\027\n\023N" +
-      "O_MODELS_AVAILABLE\020\001\"\335\001\n\032ExternalUpdateM" +
-      "anagerEvent\022a\n\027external_update_manager\030\001" +
-      " \001(\0162@.android_studio.ExternalUpdateMana" +
-      "gerEvent.ExternalUpdateManager\"\\\n\025Extern" +
-      "alUpdateManager\022\013\n\007UNKNOWN\020\000\022\010\n\004NONE\020\001\022\013" +
-      "\n\007TOOLBOX\020\002\022\010\n\004SNAP\020\003\022\013\n\007FLATPAK\020\004\022\010\n\004BR" +
-      "EW\020\005*\237\001\n\025EmulatorSnapshotFlags\022\027\n\023SNAPSH" +
-      "OT_FLAGS_NONE\020\000\022%\n!SNAPSHOT_FLAGS_RAM_CO" +
-      "MPRESSED_BIT\020\001\022*\n&SNAPSHOT_FLAGS_TEXTURE" +
-      "S_COMPRESSED_BIT\020\002\022\032\n\026SNAPSHOT_FLAGS_HDD" +
-      "_BIT\020\003*\254\002\n\031EmulatorSnapshotSaveState\022+\n\'" +
-      "EMULATOR_SNAPSHOT_SAVE_SUCCEEDED_NORMAL\020" +
-      "\000\022!\n\035EMULATOR_SNAPSHOT_SAVE_FAILED\020\001\022.\n*" +
-      "EMULATOR_SNAPSHOT_SAVE_SKIPPED_UNSUPPORT" +
-      "ED\020\002\022-\n)EMULATOR_SNAPSHOT_SAVE_SKIPPED_N" +
-      "OT_BOOTED\020\003\022.\n*EMULATOR_SNAPSHOT_SAVE_SK" +
-      "IPPED_NO_SNAPSHOT\020\004\0220\n,EMULATOR_SNAPSHOT" +
-      "_SAVE_SKIPPED_DISK_PRESSURE\020\005*\215\002\n\031Emulat" +
-      "orSnapshotLoadState\022+\n\'EMULATOR_SNAPSHOT" +
-      "_LOAD_SUCCEEDED_NORMAL\020\000\022!\n\035EMULATOR_SNA" +
-      "PSHOT_LOAD_FAILED\020\001\022.\n*EMULATOR_SNAPSHOT" +
-      "_LOAD_SKIPPED_UNSUPPORTED\020\002\022&\n\"EMULATOR_" +
-      "SNAPSHOT_LOAD_NO_SNAPSHOT\020\003\022\'\n#EMULATOR_" +
-      "SNAPSHOT_LOAD_OLD_SNAPSHOT\020\004\022\037\n\033EMULATOR" +
-      "_SNAPSHOT_LOAD_HUNG\020\005*\323\013\n\035EmulatorSnapsh" +
-      "otFailureReason\0220\n,EMULATOR_SNAPSHOT_FAI" +
-      "LURE_REASON_UNSPECIFIED\020\000\0223\n/EMULATOR_SN" +
-      "APSHOT_FAILURE_REASON_CORRUPTED_DATA\020\001\0223" +
-      "\n/EMULATOR_SNAPSHOT_FAILURE_REASON_NO_SN" +
-      "APSHOT_PB\020\002\0224\n0EMULATOR_SNAPSHOT_FAILURE" +
-      "_REASON_BAD_SNAPSHOT_PB\020\003\0229\n5EMULATOR_SN" +
-      "APSHOT_FAILURE_REASON_INCOMPATIBLE_VERSI" +
-      "ON\020\004\0220\n,EMULATOR_SNAPSHOT_FAILURE_REASON" +
-      "_NO_RAM_FILE\020\005\0225\n1EMULATOR_SNAPSHOT_FAIL" +
-      "URE_REASON_NO_TEXTURES_FILE\020\006\022<\n8EMULATO" +
-      "R_SNAPSHOT_FAILURE_REASON_SNAPSHOTS_NOT_" +
-      "SUPPORTED\020\007\022?\n:EMULATOR_SNAPSHOT_FAILURE" +
-      "_REASON_UNRECOVERABLE_ERROR_LIMIT\020\220N\022:\n5" +
-      "EMULATOR_SNAPSHOT_FAILURE_REASON_NO_SNAP" +
-      "SHOT_IN_IMAGE\020\221N\022E\n@EMULATOR_SNAPSHOT_FA" +
-      "ILURE_REASON_CONFIG_MISMATCH_HOST_HYPERV" +
-      "ISOR\020\222N\022>\n9EMULATOR_SNAPSHOT_FAILURE_REA" +
-      "SON_CONFIG_MISMATCH_HOST_GPU\020\223N\022>\n9EMULA" +
-      "TOR_SNAPSHOT_FAILURE_REASON_CONFIG_MISMA" +
-      "TCH_RENDERER\020\224N\022>\n9EMULATOR_SNAPSHOT_FAI" +
-      "LURE_REASON_CONFIG_MISMATCH_FEATURES\020\225N\022" +
-      "9\n4EMULATOR_SNAPSHOT_FAILURE_REASON_CONF" +
-      "IG_MISMATCH_AVD\020\226N\022:\n5EMULATOR_SNAPSHOT_" +
-      "FAILURE_REASON_SYSTEM_IMAGE_CHANGED\020\227N\022=" +
-      "\n7EMULATOR_SNAPSHOT_FAILURE_REASON_VALID" +
-      "ATION_ERROR_LIMIT\020\240\234\001\0225\n/EMULATOR_SNAPSH" +
-      "OT_FAILURE_REASON_INTERNAL_ERROR\020\241\234\001\022>\n8" +
-      "EMULATOR_SNAPSHOT_FAILURE_REASON_EMULATI" +
-      "ON_ENGINE_FAILED\020\242\234\001\0221\n+EMULATOR_SNAPSHO" +
-      "T_FAILURE_REASON_RAM_FAILED\020\243\234\001\0226\n0EMULA" +
-      "TOR_SNAPSHOT_FAILURE_REASON_TEXTURES_FAI" +
-      "LED\020\244\234\001\0222\n,EMULATOR_SNAPSHOT_FAILURE_REA" +
-      "SON_ADB_OFFLINE\020\245\234\001\0229\n3EMULATOR_SNAPSHOT" +
-      "_FAILURE_REASON_UNSUPPORTED_VK_APP\020\246\234\001\0229" +
-      "\n3EMULATOR_SNAPSHOT_FAILURE_REASON_UNSUP" +
-      "PORTED_VK_API\020\247\234\001\0228\n2EMULATOR_SNAPSHOT_F" +
-      "AILURE_REASON_IN_PROGRESS_LIMIT\020\260\352\001*[\n\014S" +
-      "earchOption\022\031\n\025UNKNOWN_SEARCH_OPTION\020\000\022\010" +
-      "\n\004NONE\020\001\022\024\n\020MULTIPLE_MATCHES\020\002\022\020\n\014SINGLE" +
-      "_MATCH\020\003*\306\004\n\016EditorFileType\022\013\n\007UNKNOWN\020\000" +
-      "\022\010\n\004JAVA\020\001\022\n\n\006KOTLIN\020\002\022\007\n\003XML\020\003\022\n\n\006GROOV" +
-      "Y\020\004\022\016\n\nPROPERTIES\020\005\022\010\n\004JSON\020\006\022\021\n\rKOTLIN_" +
-      "SCRIPT\020\007\022\n\n\006NATIVE\020\010\022\020\n\014XML_MANIFEST\020\t\022\020" +
-      "\n\014XML_RES_ANIM\020\n\022\024\n\020XML_RES_ANIMATOR\020\013\022\021" +
-      "\n\rXML_RES_COLOR\020\014\022\024\n\020XML_RES_DRAWABLE\020\r\022" +
-      "\020\n\014XML_RES_FONT\020\016\022\030\n\024XML_RES_INTERPOLATO" +
-      "R\020\017\022\022\n\016XML_RES_LAYOUT\020\020\022\020\n\014XML_RES_MENU\020" +
-      "\021\022\022\n\016XML_RES_MIPMAP\020\022\022\026\n\022XML_RES_NAVIGAT" +
-      "ION\020\023\022\017\n\013XML_RES_RAW\020\024\022\026\n\022XML_RES_TRANSI" +
-      "TION\020\025\022\022\n\016XML_RES_VALUES\020\026\022\017\n\013XML_RES_XM" +
-      "L\020\027\022\022\n\016KOTLIN_COMPOSE\020\030\022\010\n\004TOML\020\031\022\t\n\005CMA" +
-      "KE\020\032\022\t\n\005PROTO\020\033\022\030\n\024PROTO_WITHOUT_PLUGIN\020" +
-      "\034\022\010\n\004DART\020\035\022\n\n\006PYTHON\020\036\022\006\n\002GO\020\037\022\010\n\004RUST\020" +
-      " \022\016\n\nTYPESCRIPT\020!\022\016\n\nJAVASCRIPT\020\"*\250\001\n\014Sm" +
-      "lAgentType\022\032\n\026AGENT_TYPE_UNSPECIFIED\020\000\022\026" +
-      "\n\022AGENT_TYPE_GENERIC\020\001\022\034\n\030AGENT_TYPE_UPG" +
-      "RADE_AGENT\020\002\022 \n\034AGENT_TYPE_NEW_PROJECT_A" +
-      "GENT\020\003\022$\n AGENT_TYPE_DEEP_LINK_LOGIC_AGE" +
-      "NT\020\004B=\n%com.google.wireless.android.sdk." +
-      "statsB\022AndroidStudioStatsP\001"
+      "cs.SdkInstallationResult\022/\n\'time_spent_i" +
+      "nstalling_sdk_components_ms\030\004 \001(\003\"v\n\020Sdk" +
+      "ComponentKind\022\025\n\021UNKNOWN_COMPONENT\020\000\022\024\n\020" +
+      "ANDROID_PLATFORM\020\001\022\017\n\013ANDROID_SDK\020\002\022\032\n\026A" +
+      "NDROID_VIRTUAL_DEVICE\020\003\022\010\n\004AEHD\020\004\"^\n\025Sdk" +
+      "InstallationResult\022\037\n\033UNKNOWN_INSTALLATI" +
+      "ON_RESULT\020\000\022\013\n\007SUCCESS\020\001\022\t\n\005ERROR\020\002\022\014\n\010C" +
+      "ANCELED\020\003\"z\n\017SetupWizardMode\022\020\n\014UNKNOWN_" +
+      "MODE\020\000\022\017\n\013NEW_INSTALL\020\001\022\017\n\013MISSING_SDK\020\002" +
+      "\022\023\n\017INSTALL_HANDOFF\020\003\022\017\n\013AEHD_WIZARD\020\004\022\r" +
+      "\n\tSDK_SETUP\020\005\"B\n\020CompletionStatus\022\022\n\016UNK" +
+      "NOWN_STATUS\020\000\022\014\n\010FINISHED\020\001\022\014\n\010CANCELED\020" +
+      "\002\"K\n\020InstallationMode\022\035\n\031UNKNOWN_INSTALL" +
+      "ATION_MODE\020\000\022\014\n\010STANDARD\020\001\022\n\n\006CUSTOM\020\002\"5" +
+      "\n\022BrowserSurveyEvent\022\014\n\004name\030\001 \001(\t\022\021\n\tun" +
+      "ique_id\030\002 \001(\t\"\365\002\n\016Align16kbEvent\022E\n\004type" +
+      "\030\001 \001(\01627.android_studio.Align16kbEvent.A" +
+      "lignNative16kbEventType\022\033\n\023product_cpu_a" +
+      "bilist\030\002 \001(\t\022\035\n\025build_characteristics\030\003 " +
+      "\001(\t\"\337\001\n\030AlignNative16kbEventType\022\020\n\014UNKN" +
+      "OWN_TYPE\020\000\022\'\n#ALIGN_NATIVE_COMPLIANT_APP" +
+      "_DEPLOYED\020\001\022+\n\'ALIGN_NATIVE_NON_COMPLIAN" +
+      "T_APP_DEPLOYED\020\002\022.\n*ALIGN_NATIVE_BUBBLE_" +
+      "LOAD_SECTIONS_DEPLOYED\020\003\022+\n\'ALIGN_NATIVE" +
+      "_BUBBLE_ZIP_OFFSET_DEPLOYED\020\004\"\217\001\n\014GcPaus" +
+      "eEvent\022\031\n\021pause_duration_ms\030\001 \001(\003\0223\n\007gc_" +
+      "type\030\002 \001(\0162\".android_studio.GcPauseInfo." +
+      "GcType\022\026\n\016used_memory_mb\030\003 \001(\003\022\027\n\017total_" +
+      "memory_mb\030\004 \001(\003\"\322\001\n\032AutoSyncSettingChang" +
+      "eEvent\022\r\n\005state\030\001 \001(\010\022N\n\rchange_source\030\002" +
+      " \001(\01627.android_studio.AutoSyncSettingCha" +
+      "ngeEvent.ChangeSource\"U\n\014ChangeSource\022\031\n" +
+      "\025UNKNOWN_CHANGE_SOURCE\020\000\022\014\n\010SETTINGS\020\001\022\n" +
+      "\n\006DIALOG\020\002\022\020\n\014NOTIFICATION\020\003\"\350\002\n\023Suppres" +
+      "sedSyncEvent\022?\n\004type\030\001 \001(\01621.android_stu" +
+      "dio.SuppressedSyncEvent.IndicatorType\022>\n" +
+      "\006action\030\002 \001(\0162..android_studio.Suppresse" +
+      "dSyncEvent.UserAction\"`\n\rIndicatorType\022\032" +
+      "\n\026UNKNOWN_INDICATOR_TYPE\020\000\022\025\n\021HIDDEN_DUE" +
+      "_SNOOZE\020\001\022\n\n\006DIALOG\020\002\022\020\n\014NOTIFICATION\020\003\"" +
+      "n\n\nUserAction\022\027\n\023UNKNOWN_USER_ACTION\020\000\022\010" +
+      "\n\004NONE\020\001\022\n\n\006CLOSED\020\002\022\n\n\006SNOOZE\020\003\022\024\n\020ENAB" +
+      "LE_AUTO_SYNC\020\004\022\017\n\013SINGLE_SYNC\020\005\"\333\005\n\031Resi" +
+      "zeComposePreviewEvent\022G\n\nevent_type\030\001 \001(" +
+      "\01623.android_studio.ResizeComposePreviewE" +
+      "vent.EventType\022I\n\013resize_mode\030\002 \001(\01624.an" +
+      "droid_studio.ResizeComposePreviewEvent.R" +
+      "esizeMode\022 \n\024stopped_device_width\030\003 \001(\005B" +
+      "\002\030\001\022!\n\025stopped_device_height\030\004 \001(\005B\002\030\001\022\036" +
+      "\n\022saved_device_width\030\005 \001(\005B\002\030\001\022\037\n\023saved_" +
+      "device_height\030\006 \001(\005B\002\030\001\022\027\n\017device_width_" +
+      "dp\030\007 \001(\005\022\030\n\020device_height_dp\030\010 \001(\005\022\013\n\003dp" +
+      "i\030\t \001(\005\022M\n\rresize_source\030\n \001(\01626.android" +
+      "_studio.ResizeComposePreviewEvent.Resize" +
+      "Source\022\021\n\tdevice_id\030\013 \001(\t\"^\n\tEventType\022\026" +
+      "\n\022UNKNOWN_EVENT_TYPE\020\000\022\022\n\016RESIZE_STOPPED" +
+      "\020\001\022\020\n\014RESIZE_SAVED\020\002\022\023\n\017RESIZE_REVERTED\020" +
+      "\003\"O\n\nResizeMode\022\027\n\023UNKNOWN_RESIZE_MODE\020\000" +
+      "\022\021\n\rDEVICE_RESIZE\020\001\022\025\n\021COMPOSABLE_RESIZE" +
+      "\020\002\"Q\n\014ResizeSource\022\031\n\025UNKNOWN_RESIZE_SOU" +
+      "RCE\020\000\022\010\n\004DRAG\020\001\022\014\n\010DROPDOWN\020\002\022\016\n\nTEXT_FI" +
+      "ELD\020\003\"\351\003\n\031DevServiceDeprecationInfo\022W\n\022d" +
+      "eprecation_status\030\001 \001(\0162;.android_studio" +
+      ".DevServiceDeprecationInfo.DeprecationSt" +
+      "atus\022M\n\rdelivery_type\030\002 \001(\01626.android_st" +
+      "udio.DevServiceDeprecationInfo.DeliveryT" +
+      "ype\022\025\n\ruser_notified\030\003 \001(\010\022\031\n\021more_info_" +
+      "clicked\030\004 \001(\010\022\026\n\016update_clicked\030\005 \001(\010\022 \n" +
+      "\030is_deprecation_unplanned\030\006 \001(\010\022\032\n\022deliv" +
+      "ery_dismissed\030\007 \001(\010\"H\n\021DeprecationStatus" +
+      "\022\022\n\016UNKNOWN_STATUS\020\000\022\017\n\013UNSUPPORTED\020\001\022\016\n" +
+      "\nDEPRECATED\020\002\"R\n\014DeliveryType\022\031\n\025UNKNOWN" +
+      "_DELIVERY_TYPE\020\000\022\020\n\014NOTIFICATION\020\001\022\n\n\006BA" +
+      "NNER\020\002\022\t\n\005PANEL\020\003\"\272\003\n\020WifiPairingEvent\022\023" +
+      "\n\013adb_version\030\001 \001(\t\0226\n\022device_api_versio" +
+      "n\030\002 \001(\0132\032.android_studio.ApiVersion\022F\n\016p" +
+      "airing_method\030\003 \001(\0162..android_studio.Wif" +
+      "iPairingEvent.PairingMethod\022F\n\016pairing_r" +
+      "esult\030\004 \001(\0162..android_studio.WifiPairing" +
+      "Event.PairingResult\022\035\n\025exception_class_n" +
+      "ames\030\005 \003(\t\022\027\n\017elapsed_time_ms\030\006 \001(\003\"J\n\rP" +
+      "airingMethod\022\032\n\026UNKNOWN_PAIRING_METHOD\020\000" +
+      "\022\013\n\007QR_CODE\020\001\022\020\n\014PAIRING_CODE\020\002\"E\n\rPairi" +
+      "ngResult\022\032\n\026UNKNOWN_PAIRING_RESULT\020\000\022\013\n\007" +
+      "SUCCESS\020\001\022\013\n\007FAILURE\020\002\"\266\002\n\022CommitMetrics" +
+      "Event\022B\n\013commit_info\030\001 \003(\0132-.android_stu" +
+      "dio.CommitMetricsEvent.CommitInfo\032\235\001\n\nCo" +
+      "mmitInfo\022\030\n\020commit_timestamp\030\001 \001(\003\022\030\n\020au" +
+      "thor_timestamp\030\002 \001(\003\022\027\n\017is_first_commit\030" +
+      "\003 \001(\010\022B\n\013commit_type\030\004 \001(\0162-.android_stu" +
+      "dio.CommitMetricsEvent.CommitType\"<\n\nCom" +
+      "mitType\022\027\n\023UNKNOWN_COMMIT_TYPE\020\000\022\t\n\005LOCA" +
+      "L\020\001\022\n\n\006REMOTE\020\002\"\206\001\n\020UserIdResetEvent\0227\n\006" +
+      "reason\030\001 \001(\0162\'.android_studio.UserIdRese" +
+      "tEvent.Reason\"9\n\006Reason\022\013\n\007UNKNOWN\020\000\022\007\n\003" +
+      "NEW\020\001\022\n\n\006MANUAL\020\002\022\r\n\tEXCEPTION\020\003\"!\n\013K2Mo" +
+      "deEvent\022\022\n\nis_enabled\030\001 \001(\010\"\252\001\n\024JourneyF" +
+      "inishedEvent\022D\n\013test_result\030\001 \001(\0162/.andr" +
+      "oid_studio.JourneyFinishedEvent.TestResu" +
+      "lt\"L\n\nTestResult\022\013\n\007UNKNOWN\020\000\022\n\n\006PASSED\020" +
+      "\001\022\n\n\006FAILED\020\002\022\013\n\007ABORTED\020\003\022\014\n\010CANCELED\020\004" +
+      "\"\326\003\n\027JourneyEngineErrorEvent\022E\n\nerror_ty" +
+      "pe\030\001 \001(\01621.android_studio.JourneyEngineE" +
+      "rrorEvent.ErrorType\"\363\002\n\tErrorType\022\013\n\007UNK" +
+      "NOWN\020\000\022\026\n\022ADB_INSTALL_FAILED\020\001\022\031\n\025ADB_FO" +
+      "RWARDING_FAILED\020\002\022\037\n\033ROBO_PORT_EXTRACTIO" +
+      "N_FAILED\020\003\022\032\n\026INSTRUMENTATION_FAILED\020\004\022\027" +
+      "\n\023JOURNEY_READ_FAILED\020\005\022\031\n\025AUTHENTICATIO" +
+      "N_FAILED\020\006\022\021\n\rUNKNOWN_ERROR\020\007\022\025\n\021CRAWLER" +
+      "_TIMED_OUT\020\010\022\022\n\016APP_TERMINATED\020\t\022\026\n\022CRAW" +
+      "LER_TERMINATED\020\n\022\025\n\021CRAWLER_CANCELLED\020\013\022" +
+      "\023\n\017AGENT_TIMED_OUT\020\014\022\034\n\030AGENT_RESOURCE_E" +
+      "XHAUSTED\020\r\022\025\n\021LAUNCH_APP_FAILED\020\016\"\232\004\n\022Ba" +
+      "ckupAndSyncEvent\022D\n\017provider_in_use\030\001 \001(" +
+      "\0162+.android_studio.BackupAndSyncEvent.Pr" +
+      "ovider\022J\n\017enablement_flow\030\002 \001(\01621.androi" +
+      "d_studio.BackupAndSyncEvent.EnablementFl" +
+      "ow\0225\n\004type\030\003 \001(\0162\'.android_studio.Backup" +
+      "AndSyncEvent.Type\"\211\001\n\004Type\022\020\n\014TYPE_UNKNO" +
+      "WN\020\000\022\r\n\tTYPE_SYNC\020\001\022\020\n\014TYPE_ENABLED\020\002\022\021\n" +
+      "\rTYPE_DISABLED\020\003\022\037\n\033TYPE_ENABLED_THROUGH" +
+      "_WIZARD\020\004\022\032\n\026TYPE_CHANGE_CATEGORIES\020\005\";\n" +
+      "\010Provider\022\024\n\020UNKNOWN_PROVIDER\020\000\022\n\n\006GOOGL" +
+      "E\020\001\022\r\n\tJETBRAINS\020\002\"r\n\016EnablementFlow\022\020\n\014" +
+      "UNKNOWN_FLOW\020\000\022\030\n\024UNIFIED_SIGN_IN_FLOW\020\001" +
+      "\022\031\n\025ACCOUNT_SETTINGS_PAGE\020\002\022\031\n\025FEATURE_S" +
+      "ETTINGS_PAGE\020\003\"\345\002\n\024SentimentSurveyEvent\022" +
+      "\n\n\002id\030\001 \001(\t\0227\n\004type\030\002 \001(\0162).android_stud" +
+      "io.SentimentSurveyEvent.Type\022D\n\013survey_t" +
+      "ype\030\003 \001(\0162/.android_studio.SentimentSurv" +
+      "eyEvent.SurveyType\"f\n\004Type\022\020\n\014TYPE_UNKNO" +
+      "WN\020\000\022\022\n\016TYPE_SCHEDULED\020\001\022\022\n\016TYPE_DISPLAY" +
+      "ED\020\002\022\020\n\014TYPE_INVOKED\020\003\022\022\n\016TYPE_CANCELLED" +
+      "\020\004\"Z\n\nSurveyType\022\027\n\023SURVEY_TYPE_UNKNOWN\020" +
+      "\000\022\032\n\026SURVEY_TYPE_IN_PRODUCT\020\001\022\027\n\023SURVEY_" +
+      "TYPE_BROWSER\020\002\"\324\004\n\025GeminiAdvertiserEvent" +
+      "\022>\n\007feature\030\001 \001(\0162-.android_studio.Gemin" +
+      "iAdvertiserEvent.Feature\022<\n\006action\030\002 \001(\016" +
+      "2,.android_studio.GeminiAdvertiserEvent." +
+      "Action\"\370\002\n\007Feature\022\013\n\007UNKNOWN\020\000\022\021\n\rGENER" +
+      "ATE_CODE\020\001\022\025\n\021DOCUMENT_FUNCTION\020\002\022\020\n\014EXP" +
+      "LAIN_CODE\020\003\022\030\n\024SUGGEST_IMPROVEMENTS\020\004\022\025\n" +
+      "\021RETHINK_VARIABLES\020\005\022 \n\034GENERATE_UNIT_TE" +
+      "ST_SCENARIOS\020\006\022\032\n\026SUGGEST_COMMIT_MESSAGE" +
+      "\020\007\022\030\n\024ANALYZE_BUILD_ERRORS\020\010\022\022\n\016TRANSFOR" +
+      "M_CODE\020\t\022\022\n\016PROMPT_LIBRARY\020\n\022\014\n\010JOURNEYS" +
+      "\020\013\022\013\n\007GENERIC\020\014\022\014\n\010UI_TOOLS\020\r\022\027\n\023UPDATE_" +
+      "DEPENDENCIES\020\016\022\030\n\024APP_QUALITY_INSIGHTS\020\017" +
+      "\022\027\n\023GENERATE_UNIT_TESTS\020\020\"B\n\006Action\022\022\n\016U" +
+      "NKNOWN_ACTION\020\000\022\010\n\004SHOW\020\001\022\014\n\010REJECTED\020\002\022" +
+      "\014\n\010ACCEPTED\020\003\"u\n\"StudioDeprecationNotifi" +
+      "cationEvent\022O\n\034dev_service_deprecation_i" +
+      "nfo\030\001 \001(\0132).android_studio.DevServiceDep" +
+      "recationInfo\"\211\002\n&AndroidViewShowBuildFil" +
+      "esInModuleEvent\022q\n\032show_build_files_in_m" +
+      "odule\030\001 \001(\0162M.android_studio.AndroidView" +
+      "ShowBuildFilesInModuleEvent.ShowBuildFil" +
+      "esInModule\"l\n\026ShowBuildFilesInModule\022\013\n\007" +
+      "UNKNOWN\020\000\022\036\n\032SHOW_BUILD_FILES_IN_MODULE\020" +
+      "\001\022%\n!DO_NOT_SHOW_BUILD_FILES_IN_MODULE\020\002" +
+      "\"\271\001\n\033ProjectViewDefaultViewEvent\022M\n\014defa" +
+      "ult_view\030\001 \001(\01627.android_studio.ProjectV" +
+      "iewDefaultViewEvent.DefaultView\"K\n\013Defau" +
+      "ltView\022\030\n\024UNKNOWN_DEFAULT_VIEW\020\000\022\020\n\014PROJ" +
+      "ECT_VIEW\020\001\022\020\n\014ANDROID_VIEW\020\002\"\202\002\n\031Declara" +
+      "tiveWatchFaceEvent\022<\n\004type\030\001 \001(\0162..andro" +
+      "id_studio.DeclarativeWatchFaceEvent.Type" +
+      "\022I\n\013wff_version\030\002 \001(\01324.android_studio.D" +
+      "eclarativeWatchFaceEvent.WFFVersion\0322\n\nW" +
+      "FFVersion\022\017\n\007version\030\001 \001(\t\022\023\n\013is_fallbac" +
+      "k\030\002 \001(\010\"(\n\004Type\022\013\n\007UNKNOWN\020\000\022\023\n\017XML_SCHE" +
+      "MA_USED\020\001\"\321\001\n\023MarketingEmailEvent\022\020\n\010opt" +
+      "ed_in\030\001 \001(\010\022E\n\014event_source\030\002 \001(\0162/.andr" +
+      "oid_studio.MarketingEmailEvent.EventSour" +
+      "ce\022!\n\031do_not_show_again_clicked\030\003 \001(\010\">\n" +
+      "\013EventSource\022\013\n\007UNKNOWN\020\000\022\024\n\020MARKETING_D" +
+      "IALOG\020\001\022\014\n\010SETTINGS\020\002\"\302\003\n\033ServerPushNoti" +
+      "ficationEvent\022I\n\nevent_type\030\001 \001(\01625.andr" +
+      "oid_studio.ServerPushNotificationEvent.E" +
+      "ventType\022\027\n\017notification_id\030\002 \001(\t\022W\n\021not" +
+      "ification_type\030\003 \001(\0162<.android_studio.Se" +
+      "rverPushNotificationEvent.NotificationTy" +
+      "pe\022\024\n\014action_title\030\004 \001(\t\"b\n\tEventType\022\026\n" +
+      "\022UNKNOWN_EVENT_TYPE\020\000\022\t\n\005SHOWN\020\001\022\r\n\tDISM" +
+      "ISSED\020\002\022\022\n\016ACTION_CLICKED\020\003\022\017\n\013IS_ELIGIB" +
+      "LE\020\004\"l\n\020NotificationType\022\035\n\031UNKNOWN_NOTI" +
+      "FICATION_TYPE\020\000\022\037\n\033GOT_IT_TOOLTIP_NOTIFI" +
+      "CATION\020\001\022\030\n\024BALLOON_NOTIFICATION\020\002\"\212\002\n\024U" +
+      "serTierUpgradeEvent\022\032\n\022previous_tier_nam" +
+      "e\030\001 \001(\t\022\031\n\021current_tier_name\030\002 \001(\t\022F\n\014up" +
+      "grade_flow\030\003 \001(\01620.android_studio.UserTi" +
+      "erUpgradeEvent.UpgradeFlow\"s\n\013UpgradeFlo" +
+      "w\022\030\n\024UNKNOWN_UPGRADE_FLOW\020\000\022\014\n\010SETTINGS\020" +
+      "\001\022\020\n\014MODEL_PICKER\020\002\022\r\n\tTIER_CHIP\020\003\022\033\n\027EX" +
+      "HAUSTIVE_NOTIFICATION\020\004\"\250\002\n\033AdvertiserNo" +
+      "tificationEvent\022>\n\004type\030\001 \001(\01620.android_" +
+      "studio.AdvertiserNotificationEvent.Type\022" +
+      "B\n\006action\030\002 \001(\01622.android_studio.Adverti" +
+      "serNotificationEvent.Action\"2\n\004Type\022\020\n\014U" +
+      "NKNOWN_TYPE\020\000\022\030\n\024AGENT_MODE_AVAILABLE\020\001\"" +
+      "Q\n\006Action\022\013\n\007UNKNOWN\020\000\022\t\n\005SHOWN\020\001\022\010\n\004OPE" +
+      "N\020\002\022\016\n\nLEARN_MORE\020\003\022\025\n\021DO_NOT_SHOW_AGAIN" +
+      "\020\004\"\374\001\n\026AssetStudioWizardEvent\0229\n\004type\030\001 " +
+      "\001(\0162+.android_studio.AssetStudioWizardEv" +
+      "ent.Type\022=\n\006action\030\002 \001(\0162-.android_studi" +
+      "o.AssetStudioWizardEvent.Action\"4\n\004Type\022" +
+      "\020\n\014UNKNOWN_TYPE\020\000\022\032\n\026ADAPTIVE_LAUNCHER_I" +
+      "CON\020\001\"2\n\006Action\022\013\n\007UNKNOWN\020\000\022\033\n\027MONOCHRO" +
+      "ME_ICON_CREATED\020\001\"\321\030\n\027NextEditPrediction" +
+      "Event\022L\n\005shown\030\001 \001(\01327.android_studio.Ne" +
+      "xtEditPredictionEvent.PredictionShownB\002(" +
+      "\001H\000\022R\n\010accepted\030\002 \001(\0132:.android_studio.N" +
+      "extEditPredictionEvent.PredictionAccepte" +
+      "dB\002(\001H\000\022R\n\010rejected\030\003 \001(\0132:.android_stud" +
+      "io.NextEditPredictionEvent.PredictionRej" +
+      "ectedB\002(\001H\000\022S\n\016enabled_status\030\004 \001(\01325.an" +
+      "droid_studio.NextEditPredictionEvent.Ena" +
+      "bledStatusB\002(\001H\000\022P\n\007failure\030\005 \001(\01329.andr" +
+      "oid_studio.NextEditPredictionEvent.Predi" +
+      "ctionFailureB\002(\001H\000\022F\n\007session\030\006 \001(\0132/.an" +
+      "droid_studio.NextEditPredictionEvent.Ses" +
+      "sionB\002(\001H\000\022O\n\014request_sent\030\007 \001(\01323.andro" +
+      "id_studio.NextEditPredictionEvent.Reques" +
+      "tSentB\002(\001H\000\032\021\n\017PredictionShown\032\024\n\022Predic" +
+      "tionAccepted\032\024\n\022PredictionRejected\032\312\001\n\021P" +
+      "redictionFailure\022P\n\006reason\030\001 \001(\0162@.andro" +
+      "id_studio.NextEditPredictionEvent.Predic" +
+      "tionFailure.Reason\"c\n\006Reason\022\013\n\007UNKNOWN\020" +
+      "\000\022\031\n\025CONTENT_LINE_MISMATCH\020\001\022\033\n\027EXPECTED" +
+      "_LINE_NOT_FOUND\020\002\022\024\n\020INVALID_RESPONSE\020\003\032" +
+      "\311\001\n\rEnabledStatus\022L\n\006status\030\001 \001(\0162<.andr" +
+      "oid_studio.NextEditPredictionEvent.Enabl" +
+      "edStatus.Status\022\020\n\010model_id\030\002 \001(\t\022\023\n\013is_" +
+      "nep_lite\030\003 \001(\010\"C\n\006Status\022\022\n\016UNKNOWN_STAT" +
+      "US\020\000\022\013\n\007ENABLED\020\001\022\014\n\010DISABLED\020\002\022\n\n\006PAUSE" +
+      "D\020\003\032\240\016\n\007Session\022\032\n\022start_wall_time_ms\030\001 " +
+      "\001(\003\022\020\n\010model_id\030\002 \001(\t\022\024\n\010language\030\003 \001(\tB" +
+      "\002\030\001\022\016\n\006forced\030\004 \001(\010\022L\n\006events\030\005 \003(\0132<.an" +
+      "droid_studio.NextEditPredictionEvent.Ses" +
+      "sion.SessionEvent\0228\n\020editor_file_type\030\006 " +
+      "\001(\0162\036.android_studio.EditorFileType\022\023\n\013i" +
+      "s_nep_lite\030\007 \001(\010\032\243\014\n\014SessionEvent\022T\n\004typ" +
+      "e\030\001 \001(\0162F.android_studio.NextEditPredict" +
+      "ionEvent.Session.SessionEvent.EventType\022" +
+      "\030\n\020relative_time_ms\030\002 \001(\003\022\022\n\006offset\030\003 \001(" +
+      "\005B\002\030\001\022\033\n\017original_length\030\004 \001(\005B\002\030\001\022\026\n\nne" +
+      "w_length\030\005 \001(\005B\002\030\001\022`\n\010metadata\030\006 \003(\0132J.a" +
+      "ndroid_studio.NextEditPredictionEvent.Se" +
+      "ssion.SessionEvent.MetadataEntryB\002\030\001\022d\n\017" +
+      "control_details\030\007 \001(\0132K.android_studio.N" +
+      "extEditPredictionEvent.Session.SessionEv" +
+      "ent.ControlDetails\022d\n\017failure_details\030\010 " +
+      "\001(\0132K.android_studio.NextEditPredictionE" +
+      "vent.Session.SessionEvent.FailureDetails" +
+      "\032\377\001\n\016ControlDetails\022e\n\004type\030\001 \001(\0162W.andr" +
+      "oid_studio.NextEditPredictionEvent.Sessi" +
+      "on.SessionEvent.ControlDetails.ControlTy" +
+      "pe\022\016\n\006offset\030\002 \001(\005\022\027\n\017original_length\030\003 " +
+      "\001(\005\022\022\n\nnew_length\030\004 \001(\005\"I\n\013ControlType\022\030" +
+      "\n\024UNKNOWN_CONTROL_TYPE\020\000\022\020\n\014MODIFICATION" +
+      "\020\001\022\016\n\nNAVIGATION\020\002\032\204\003\n\016FailureDetails\022i\n" +
+      "\006reason\030\001 \001(\0162Y.android_studio.NextEditP" +
+      "redictionEvent.Session.SessionEvent.Fail" +
+      "ureDetails.FailureReason\"\206\002\n\rFailureReas" +
+      "on\022\032\n\026UNKNOWN_FAILURE_REASON\020\000\022\016\n\nNO_HIS" +
+      "TORY\020\001\022\017\n\013MODEL_ERROR\020\002\022\017\n\013PARSE_ERROR\020\003" +
+      "\022\020\n\014REPAIR_ERROR\020\004\022\017\n\013APPLY_ERROR\020\005\022\022\n\016E" +
+      "MPTY_RESPONSE\020\006\022\031\n\025CONTENT_LINE_MISMATCH" +
+      "\020\007\022\033\n\027EXPECTED_LINE_NOT_FOUND\020\010\022\027\n\023OUTDA" +
+      "TED_PREDICTION\020\t\022\014\n\010NO_MODEL\020\n\022\021\n\rMODEL_" +
+      "TIMEOUT\020\013\032n\n\rMetadataEntry\022\013\n\003key\030\001 \001(\t\022" +
+      "\026\n\014string_value\030\002 \001(\tH\000\022\023\n\tint_value\030\003 \001" +
+      "(\003H\000\022\026\n\014double_value\030\004 \001(\001H\000:\002\030\001B\007\n\005valu" +
+      "e\"\262\002\n\tEventType\022\026\n\022UNKNOWN_EVENT_TYPE\020\000\022" +
+      "\020\n\014REQUEST_SENT\020\001\022\025\n\021RESPONSE_RECEIVED\020\002" +
+      "\022\024\n\020PREDICTION_SHOWN\020\003\022\027\n\023PREDICTION_ACC" +
+      "EPTED\020\004\022\027\n\023PREDICTION_REJECTED\020\005\022\025\n\021SESS" +
+      "ION_CANCELLED\020\006\022\021\n\rCONTROL_SHOWN\020\007\022\024\n\020CO" +
+      "NTROL_ACCEPTED\020\010\022\024\n\020CONTROL_REJECTED\020\t\022\022" +
+      "\n\016CONTROL_HIDDEN\020\n\022\025\n\021PREDICTION_FAILED\020" +
+      "\013\022\033\n\027CONTROL_DISPOSED_UNSEEN\020\014\032\354\001\n\013Reque" +
+      "stSent\022\020\n\010model_id\030\001 \001(\t\022Q\n\nmodel_type\030\002" +
+      " \001(\0162=.android_studio.NextEditPrediction" +
+      "Event.RequestSent.ModelType\022\023\n\013is_nep_li" +
+      "te\030\003 \001(\010\"c\n\tModelType\022\013\n\007UNKNOWN\020\000\022\033\n\027DE" +
+      "FAULT_MODEL_FREE_TIER\020\001\022\033\n\027DEFAULT_MODEL" +
+      "_PAID_TIER\020\002\022\017\n\013OTHER_MODEL\020\003B\026\n\024next_ed" +
+      "it_prediction\"\220\001\n StudioBotToolWindowAut" +
+      "oOpenEvent\022C\n\004type\030\001 \001(\01625.android_studi" +
+      "o.StudioBotToolWindowAutoOpenEvent.Type\"" +
+      "\'\n\004Type\022\020\n\014UNKNOWN_TYPE\020\000\022\r\n\tAUTO_OPEN\020\001" +
+      "\"\220\027\n\013SkillsEvent\0229\n\010metadata\030\001 \001(\0132#.and" +
+      "roid_studio.SmlResponseMetadataB\002(\001\022@\n\na" +
+      "ctivation\030\002 \001(\0132&.android_studio.SkillsE" +
+      "vent.ActivationB\002(\001H\000\022>\n\tdiscovery\030\003 \001(\013" +
+      "2%.android_studio.SkillsEvent.DiscoveryB" +
+      "\002(\001H\000\022A\n\013user_action\030\004 \001(\0132&.android_stu" +
+      "dio.SkillsEvent.UserActionB\002(\001H\000\032\304\001\n\nAct" +
+      "ivation\0223\n\004type\030\001 \001(\0162%.android_studio.S" +
+      "killsEvent.SkillType\022F\n\006status\030\002 \001(\01626.a" +
+      "ndroid_studio.SmlChatBotEvent.ToolCallRe" +
+      "sponseStatus\0229\n\nskill_name\030\003 \001(\0162%.andro" +
+      "id_studio.SkillsEvent.SkillName\032r\n\tDisco" +
+      "very\022\022\n\nlatency_ms\030\001 \001(\003\022\037\n\027parsed_succe" +
+      "ssful_count\030\002 \001(\005\022\033\n\023parsed_failed_count" +
+      "\030\003 \001(\005\022\023\n\013token_count\030\004 \001(\003\032\340\003\n\nUserActi",
+      "on\022;\n\013action_type\030\001 \001(\0162&.android_studio" +
+      ".SkillsEvent.ActionType\0229\n\nskill_name\030\002 " +
+      "\001(\0162%.android_studio.SkillsEvent.SkillNa" +
+      "me\0229\n\nskill_type\030\003 \001(\0162%.android_studio." +
+      "SkillsEvent.SkillType\0227\n\014source_scope\030\004 " +
+      "\001(\0162!.android_studio.SkillsEvent.Scope\0227" +
+      "\n\014target_scope\030\005 \001(\0162!.android_studio.Sk" +
+      "illsEvent.Scope\022\017\n\007enabled\030\006 \001(\010\022;\n\013entr" +
+      "y_point\030\007 \001(\0162&.android_studio.SkillsEve" +
+      "nt.EntryPoint\022\036\n\026is_conflict_resolution\030" +
+      "\010 \001(\010\022?\n\raction_status\030\t \001(\0162(.android_s" +
+      "tudio.SkillsEvent.ActionStatus\"M\n\tSkillT" +
+      "ype\022\013\n\007UNKNOWN\020\000\022\r\n\tPRE_BUILT\020\001\022\020\n\014USER_" +
+      "DEFINED\020\002\022\022\n\016CUSTOM_CATALOG\020\003\"A\n\005Scope\022\021" +
+      "\n\rUNKNOWN_SCOPE\020\000\022\013\n\007PROJECT\020\001\022\n\n\006GLOBAL" +
+      "\020\002\022\014\n\010BUILT_IN\020\003\"\237\001\n\nActionType\022\022\n\016UNKNO" +
+      "WN_ACTION\020\000\022\013\n\007OPEN_UI\020\001\022\021\n\rTOGGLE_ENABL" +
+      "E\020\002\022\020\n\014CHANGE_SCOPE\020\003\022\r\n\tUNINSTALL\020\004\022\013\n\007" +
+      "INSTALL\020\005\022\n\n\006UPLOAD\020\006\022\017\n\013ADD_CATALOG\020\007\022\022" +
+      "\n\016REMOVE_CATALOG\020\010\"^\n\014ActionStatus\022\031\n\025UN" +
+      "KNOWN_ACTION_STATUS\020\000\022\031\n\025ACTION_STATUS_S" +
+      "UCCESS\020\001\022\030\n\024ACTION_STATUS_FAILED\020\002\"}\n\nEn" +
+      "tryPoint\022\027\n\023UNKNOWN_ENTRY_POINT\020\000\022\016\n\nAGE" +
+      "NT_MENU\020\001\022\024\n\020COMPLETION_POPUP\020\002\022\031\n\025SETTI" +
+      "NGS_CONFIGURABLE\020\003\022\025\n\021SEARCH_EVERYWHERE\020" +
+      "\004\"\306\n\n\tSkillName\022\026\n\022UNKNOWN_SKILL_NAME\020\000\022" +
+      "\026\n\022CAMERA1_TO_CAMERAX\020\001\022\020\n\014APPFUNCTIONS\020" +
+      "\002\022\017\n\013ANDROID_CLI\020\003\022\030\n\024FIREBASE_AUTH_BASI" +
+      "CS\020\004\022\023\n\017FIREBASE_BASICS\020\005\022\022\n\016VERIFIED_EM" +
+      "AIL\020\006\022\014\n\010ADAPTIVE\020\007\022(\n$MIGRATE_XML_VIEWS" +
+      "_TO_JETPACK_COMPOSE\020\010\022\n\n\006STYLES\020\t\022\017\n\013NAV" +
+      "IGATION3\020\n\022\017\n\013R8_ANALYZER\020\013\022\032\n\026ENGAGE_SD" +
+      "K_INTEGRATION\020\014\022(\n$PLAY_BILLING_LIBRARY_" +
+      "VERSION_UPGRADE\020\r\022\020\n\014PERFETTO_SQL\020\016\022\033\n\027P" +
+      "ERFETTO_TRACE_ANALYSIS\020\017\022\020\n\014EDGE_TO_EDGE" +
+      "\020\020\022\021\n\rTESTING_SETUP\020\021\0220\n,DISPLAY_GLASSES" +
+      "_WITH_JETPACK_COMPOSE_GLIMMER\020\022\022\020\n\014AGP9_" +
+      "UPGRADE\020\023\022\013\n\007CAMERAX\020\024\022\033\n\027ML_KIT_GENAI_P" +
+      "ROMPT_API\020\025\022\027\n\023RESTORE_CREDENTIALS\020\026\022\033\n\027" +
+      "MEDIA3_CAST_INTEGRATION\020\027\022\024\n\020NAVIGATION_" +
+      "EVENT\020\030\022\030\n\024PLAY_POLICY_INSIGHTS\020\031\022\024\n\020AND" +
+      "ROID_PROFILER\020\032\022\033\n\027ANDROID_INTENT_SECURI" +
+      "TY\020\033\022 \n\034ANDROID_PERMISSIONS_SECURITY\020\034\022$" +
+      "\n LEANBACK_TO_COMPOSE_TV_MIGRATION\020\035\022\023\n\017" +
+      "WEAR_COMPOSE_M3\020\036\022#\n\037EXTENSION_TO_FUNCTI" +
+      "ONS_CODEBASE\020\037\022\034\n\030FIREBASE_AI_LOGIC_BASI" +
+      "CS\020 \022\037\n\033FIREBASE_APP_HOSTING_BASICS\020!\022\030\n" +
+      "\024FIREBASE_CRASHLYTICS\020\"\022\031\n\025FIREBASE_DATA" +
+      "_CONNECT\020#\022\026\n\022FIREBASE_FIRESTORE\020$\022\033\n\027FI" +
+      "REBASE_HOSTING_BASICS\020%\022!\n\035FIREBASE_REMO" +
+      "TE_CONFIG_BASICS\020&\022#\n\037FIREBASE_SECURITY_" +
+      "RULES_AUDITOR\020\'\022\034\n\030FIRESTORE_RULES_CREAT" +
+      "ION\020(\022\027\n\023XCODE_PROJECT_SETUP\020)\022\024\n\020ANDROI" +
+      "D_JOURNEYS\020*\022\025\n\021CHANGE_COMPOSE_UI\020+\022\034\n\030C" +
+      "OMPOSE_CODING_STANDARDS\020,\022\031\n\025COMPOSE_IMA" +
+      "GE_TO_CODE\020-\022\035\n\031COMPOSE_PREVIEW_GENERATO" +
+      "R\020.\022\036\n\032FIX_COMPOSE_PREVIEW_ISSUES\020/\022\031\n\025W" +
+      "EAR_OS_RESPONSIVE_UI\0200\022\032\n\026MIGRATE_XML_TO" +
+      "_COMPOSE\0201\022\026\n\022ANDROID_UI_TESTING\0202B\007\n\005ev" +
+      "ent\"\254\002\n\'EmulatorWindowsHypervisorMigrati" +
+      "onEvent\022N\n\006action\030\001 \001(\0162>.android_studio" +
+      ".EmulatorWindowsHypervisorMigrationEvent" +
+      ".Action\"\260\001\n\006Action\022\022\n\016UNKNOWN_ACTION\020\000\022\017" +
+      "\n\013BANNER_SHOW\020\001\022\033\n\027WHPX_UPDATE_DIALOG_SH" +
+      "OW\020\002\022\030\n\024WHPX_UPDATE_ACCEPTED\020\003\022\030\n\024WHPX_U" +
+      "PDATE_REJECTED\020\004\022\027\n\023ENABLE_WHPX_SUCCESS\020" +
+      "\005\022\027\n\023ENABLE_WHPX_FAILURE\020\006\"\266\017\n\023PlayPubli" +
+      "shingEvent\022O\n\nevent_type\030\001 \001(\0162;.android" +
+      "_studio.PlayPublishingEvent.PlayPublishi" +
+      "ngEventType\022X\n\024wizard_shown_details\030\002 \001(" +
+      "\01326.android_studio.PlayPublishingEvent.W" +
+      "izardShownDetailsB\002(\001\022Z\n\025choose_bundle_d" +
+      "etails\030\003 \001(\01327.android_studio.PlayPublis" +
+      "hingEvent.ChooseBundleDetailsB\002(\001\022T\n\022cre" +
+      "ate_app_details\030\004 \001(\01324.android_studio.P" +
+      "layPublishingEvent.CreateAppDetailsB\002(\001\022" +
+      "\\\n\026create_release_details\030\005 \001(\01328.androi" +
+      "d_studio.PlayPublishingEvent.CreateRelea" +
+      "seDetailsB\002(\001\032\351\001\n\022WizardShownDetails\022h\n\021" +
+      "invocation_source\030\001 \001(\0162M.android_studio" +
+      ".PlayPublishingEvent.WizardShownDetails." +
+      "WizardInvocationSource\"i\n\026WizardInvocati" +
+      "onSource\022\035\n\031UNKNOWN_INVOCATION_SOURCE\020\000\022" +
+      " \n\034EXPORT_SIGNED_PACKAGE_WIZARD\020\001\022\016\n\nBUI" +
+      "LD_MENU\020\002\032\231\001\n\023ChooseBundleDetails\022\032\n\022pac" +
+      "kage_registered\030\001 \001(\010\022\025\n\rapp_name_read\030\002" +
+      " \001(\010\022\031\n\021package_name_read\030\003 \001(\010\022\031\n\021versi" +
+      "on_code_read\030\004 \001(\010\022\031\n\021version_name_read\030" +
+      "\005 \001(\010\032\247\002\n\020CreateAppDetails\022_\n\021create_app" +
+      "_result\030\001 \001(\0162D.android_studio.PlayPubli" +
+      "shingEvent.CreateAppDetails.CreateAppRes" +
+      "ult\"\261\001\n\017CreateAppResult\022\035\n\031UNKNOWN_CREAT" +
+      "E_APP_RESULT\020\000\022\013\n\007SUCCESS\020\001\022%\n!FAILED_PA" +
+      "CKAGE_NAME_NOT_AVAILABLE\020\002\022 \n\034FAILED_NO_" +
+      "DEVELOPER_ACCOUNTS\020\003\022)\n%FAILED_LIST_DEVE" +
+      "LOPER_ACCOUNTS_FAILED\020\004\032\272\005\n\024CreateReleas" +
+      "eDetails\022k\n\025create_release_result\030\001 \001(\0162" +
+      "L.android_studio.PlayPublishingEvent.Cre" +
+      "ateReleaseDetails.CreateReleaseResult\022V\n" +
+      "\ntrack_type\030\002 \001(\0162B.android_studio.PlayP" +
+      "ublishingEvent.CreateReleaseDetails.Trac" +
+      "kType\022 \n\030time_to_upload_bundle_ms\030\003 \001(\005\"" +
+      "\316\002\n\023CreateReleaseResult\022!\n\035UNKNOWN_CREAT" +
+      "E_RELEASE_RESULT\020\000\022\013\n\007SUCCESS\020\001\022\031\n\025FAILE" +
+      "D_TO_LIST_TRACKS\020\002\022&\n\"FAILED_VERSION_COD" +
+      "E_ALREADY_EXISTS\020\003\022\033\n\027FAILED_TO_UPLOAD_B" +
+      "UNDLE\020\004\022\'\n#FAILED_RELEASE_NOT_ALLOWED_ON" +
+      "_TRACK\020\005\022\'\n#FAILED_BUNDLE_SIGNED_WITH_WR" +
+      "ONG_KEY\020\006\022\031\n\025FAILED_USER_CANCELLED\020\007\022\034\n\030" +
+      "FAILED_TO_CREATE_RELEASE\020\010\022\034\n\030FAILED_TO_" +
+      "COMMIT_RELEASE\020\t\"j\n\tTrackType\022\026\n\022UNKNOWN" +
+      "_TRACK_TYPE\020\000\022\024\n\020INTERNAL_TESTING\020\001\022\t\n\005A" +
+      "LPHA\020\002\022\010\n\004BETA\020\003\022\016\n\nPRODUCTION\020\004\022\n\n\006CUST" +
+      "OM\020\005\"u\n\027PlayPublishingEventType\022\021\n\rUNKNO" +
+      "WN_EVENT\020\000\022\020\n\014WIZARD_SHOWN\020\001\022\021\n\rCHOOSE_B" +
+      "UNDLE\020\002\022\016\n\nCREATE_APP\020\003\022\022\n\016CREATE_RELEAS" +
+      "E\020\004\"\335\013\n\021ChangeReviewEvent\022<\n\007session\030\001 \001" +
+      "(\0132).android_studio.ChangeReviewEvent.Se" +
+      "ssionH\000\022?\n\tfix_batch\030\002 \001(\0132*.android_stu" +
+      "dio.ChangeReviewEvent.FixBatchH\000\022Q\n\022guid" +
+      "ed_walkthrough\030\003 \001(\01323.android_studio.Ch" +
+      "angeReviewEvent.GuidedWalkthroughH\000\032\230\004\n\007" +
+      "Session\022\022\n\nsession_id\030\001 \001(\t\022A\n\013entry_poi" +
+      "nt\030\002 \001(\0162,.android_studio.ChangeReviewEv" +
+      "ent.EntryPoint\022\020\n\010model_id\030\003 \001(\t\0228\n\006stat" +
+      "us\030\004 \001(\0162(.android_studio.ChangeReviewEv" +
+      "ent.Status\022\031\n\021total_duration_ms\030\005 \001(\003\022\034\n" +
+      "\024analysis_duration_ms\030\006 \001(\003\022\033\n\023summary_d" +
+      "uration_ms\030\007 \001(\003\022\036\n\022themes_duration_ms\030\010" +
+      " \001(\003B\002\030\001\022%\n\031theme_details_duration_ms\030\t " +
+      "\001(\003B\002\030\001\022\021\n\tnum_files\030\n \001(\005\022\022\n\nnum_chunks" +
+      "\030\013 \001(\005\022!\n\031num_suggestions_generated\030\014 \001(" +
+      "\005\022\032\n\016failure_reason\030\r \001(\tB\002\030\001\022#\n\033custom_" +
+      "instructions_enabled\030\016 \001(\010\022B\n\nagent_info" +
+      "\030\017 \001(\0132..android_studio.GeminiTelemetryE" +
+      "vent.AgentInfo\032\375\001\n\010FixBatch\022\022\n\nsession_i" +
+      "d\030\001 \001(\t\022 \n\030num_suggestions_selected\030\002 \001(" +
+      "\005\022&\n\032num_suggestions_successful\030\003 \001(\005B\002\030" +
+      "\001\022\"\n\026num_suggestions_failed\030\004 \001(\005B\002\030\001\022\031\n" +
+      "\021total_duration_ms\030\005 \001(\003\0228\n\006status\030\006 \001(\016" +
+      "2(.android_studio.ChangeReviewEvent.Stat" +
+      "us\022\032\n\022num_edited_prompts\030\007 \001(\005\032\331\001\n\021Guide" +
+      "dWalkthrough\022\022\n\nsession_id\030\001 \001(\t\0228\n\006stat" +
+      "us\030\002 \001(\0162(.android_studio.ChangeReviewEv" +
+      "ent.Status\022\031\n\021total_duration_ms\030\003 \001(\003\022\032\n" +
+      "\022themes_duration_ms\030\004 \001(\003\022!\n\031theme_detai" +
+      "ls_duration_ms\030\005 \001(\003\022\034\n\024num_themes_gener" +
+      "ated\030\006 \001(\005\"\255\001\n\nEntryPoint\022\027\n\023UNKNOWN_ENT" +
+      "RY_POINT\020\000\022\023\n\017PENDING_CHANGES\020\001\022\022\n\016COMMI" +
+      "T_HISTORY\020\002\022\020\n\014AGENT_DRAWER\020\003\022\014\n\010RESTORE" +
+      "D\020\004\022\036\n\032AGENT_CHAT_PENDING_CHANGES\020\005\022\035\n\031A" +
+      "GENT_CHAT_COMMIT_HISTORY\020\006\"F\n\006Status\022\022\n\016" +
+      "UNKNOWN_STATUS\020\000\022\r\n\tCOMPLETED\020\001\022\n\n\006FAILE" +
+      "D\020\002\022\r\n\tCANCELLED\020\003B\007\n\005event\"(\n\025Marketing" +
+      "MetricsEvent\022\017\n\007enabled\030\001 \001(\010\"X\n\034Lightbu" +
+      "ildSyncRequestedEvent\0228\n\007trigger\030\001 \001(\0162\'" +
+      ".android_studio.GradleSyncStats.Trigger\"" +
+      "\250\003\n\033LightbuildSyncFinishedEvent\022D\n\007trigg" +
+      "er\030\001 \001(\01623.android_studio.LightbuildSync" +
+      "FinishedEvent.Trigger\022B\n\006result\030\002 \001(\01622." +
+      "android_studio.LightbuildSyncFinishedEve" +
+      "nt.Result\022\031\n\021total_duration_ms\030\003 \001(\003\022\025\n\r" +
+      "modules_count\030\004 \001(\005\022\032\n\022dependencies_coun" +
+      "t\030\005 \001(\005\"y\n\007Trigger\022\023\n\017UNKNOWN_TRIGGER\020\000\022" +
+      "\024\n\020STARTUP_ACTIVITY\020\001\022\030\n\024NEW_PROJECT_EXE" +
+      "CUTOR\020\002\022\025\n\021VFS_FILE_LISTENER\020\003\022\022\n\016PROJEC" +
+      "T_SYSTEM\020\004\"6\n\006Result\022\022\n\016UNKNOWN_RESULT\020\000" +
+      "\022\013\n\007SUCCESS\020\001\022\013\n\007FAILURE\020\002\"\357\006\n\031LocalInfe" +
+      "renceEngineEvent\022G\n\nevent_type\030\001 \001(\01623.a" +
+      "ndroid_studio.LocalInferenceEngineEvent." +
+      "EventType\022\025\n\rerror_message\030\002 \001(\t\022\021\n\texit" +
+      "_code\030\003 \001(\005\022]\n\025hardware_capabilities\030\005 \001" +
+      "(\0132>.android_studio.LocalInferenceEngine" +
+      "Event.HardwareCapabilities\022O\n\016failure_re" +
+      "ason\030\006 \001(\01627.android_studio.LocalInferen" +
+      "ceEngineEvent.FailureReason\032Y\n\024HardwareC" +
+      "apabilities\022A\n\007devices\030\001 \003(\01320.android_s" +
+      "tudio.LocalInferenceEngineEvent.Device\032A" +
+      "\n\006Device\022\014\n\004name\030\001 \001(\t\022\024\n\014total_ram_mb\030\002" +
+      " \001(\003\022\023\n\013free_ram_mb\030\003 \001(\003\"^\n\tEventType\022\013" +
+      "\n\007UNKNOWN\020\000\022\030\n\024SERVER_START_SUCCESS\020\001\022\030\n" +
+      "\024SERVER_START_FAILURE\020\002\022\020\n\014SERVER_CRASH\020" +
+      "\003\"\260\002\n\rFailureReason\022\032\n\026UNKNOWN_FAILURE_R" +
+      "EASON\020\000\022\035\n\031MODEL_PATH_NOT_CONFIGURED\020\001\022\030" +
+      "\n\024MODEL_FILE_NOT_FOUND\020\002\022#\n\037MULTIMODAL_M" +
+      "ODEL_FILE_NOT_FOUND\020\003\022\033\n\027SERVER_BINARY_N" +
+      "OT_FOUND\020\004\022 \n\034SERVER_BINARY_FILE_NOT_FOU" +
+      "ND\020\005\022 \n\034SERVER_BINARY_NOT_EXECUTABLE\020\006\022\030" +
+      "\n\024HEALTH_CHECK_TIMEOUT\020\007\022\027\n\023GENERIC_STAR" +
+      "T_ERROR\020\010\022\021\n\rOUT_OF_MEMORY\020\t\"\264\013\n\022ImportP" +
+      "rojectEvent\022@\n\nevent_type\030\001 \001(\0162,.androi" +
+      "d_studio.ImportProjectEvent.EventType\022Q\n" +
+      "\023source_project_type\030\002 \001(\01624.android_stu" +
+      "dio.ImportProjectEvent.SourceProjectType" +
+      "\022Q\n\023target_project_type\030\003 \001(\01624.android_" +
+      "studio.ImportProjectEvent.TargetProjectT" +
+      "ype\022P\n\022interactivity_mode\030\004 \001(\01624.androi" +
+      "d_studio.ImportProjectEvent.Interactivit" +
+      "yMode\022R\n\023validation_strategy\030\005 \001(\01625.and" +
+      "roid_studio.ImportProjectEvent.Validatio" +
+      "nStrategy\022\027\n\017conversation_id\030\006 \001(\t\022\031\n\021wi" +
+      "zard_session_id\030\007 \001(\t\022\020\n\010model_id\030\010 \001(\t\022" +
+      "[\n\030detection_failure_reason\030\t \001(\01629.andr" +
+      "oid_studio.ImportProjectEvent.DetectionF" +
+      "ailureReason\022S\n\024start_failure_reason\030\n \001" +
+      "(\01625.android_studio.ImportProjectEvent.S" +
+      "tartFailureReason\022$\n\034resumed_from_conver" +
+      "sation_id\030\013 \001(\t\022\037\n\027has_custom_instructio" +
+      "ns\030\014 \001(\010\022\036\n\026image_attachment_count\030\r \001(\005" +
+      "\022\030\n\020user_skill_count\030\016 \001(\005\"\247\001\n\tEventType" +
+      "\022\026\n\022UNKNOWN_EVENT_TYPE\020\000\022\022\n\016IMPORT_START" +
+      "ED\020\001\022\017\n\013ENTRY_SHOWN\020\002\022\023\n\017SOURCE_DETECTED" +
+      "\020\003\022\033\n\027SOURCE_DETECTION_FAILED\020\004\022\022\n\016IMPOR" +
+      "T_RESUMED\020\005\022\027\n\023IMPORT_START_FAILED\020\006\"\\\n\021" +
+      "SourceProjectType\022\037\n\033UNKNOWN_SOURCE_PROJ" +
+      "ECT_TYPE\020\000\022\007\n\003IOS\020\001\022\020\n\014REACT_NATIVE\020\002\022\013\n" +
+      "\007FLUTTER\020\003\"J\n\021TargetProjectType\022\037\n\033UNKNO" +
+      "WN_TARGET_PROJECT_TYPE\020\000\022\013\n\007ANDROID\020\001\022\007\n" +
+      "\003KMP\020\002\"A\n\021InteractivityMode\022\020\n\014UNKNOWN_M" +
+      "ODE\020\000\022\016\n\nAUTONOMOUS\020\001\022\n\n\006GUIDED\020\002\"D\n\022Val" +
+      "idationStrategy\022\024\n\020UNKNOWN_STRATEGY\020\000\022\014\n" +
+      "\010JOURNEYS\020\001\022\n\n\006MANUAL\020\002\"i\n\026DetectionFail" +
+      "ureReason\022$\n UNKNOWN_DETECTION_FAILURE_R" +
+      "EASON\020\000\022\020\n\014EMPTY_FOLDER\020\001\022\027\n\023UNSUPPORTED" +
+      "_PROJECT\020\002\"O\n\022StartFailureReason\022 \n\034UNKN" +
+      "OWN_START_FAILURE_REASON\020\000\022\027\n\023NO_MODELS_" +
+      "AVAILABLE\020\001\"\335\001\n\032ExternalUpdateManagerEve" +
+      "nt\022a\n\027external_update_manager\030\001 \001(\0162@.an" +
+      "droid_studio.ExternalUpdateManagerEvent." +
+      "ExternalUpdateManager\"\\\n\025ExternalUpdateM" +
+      "anager\022\013\n\007UNKNOWN\020\000\022\010\n\004NONE\020\001\022\013\n\007TOOLBOX" +
+      "\020\002\022\010\n\004SNAP\020\003\022\013\n\007FLATPAK\020\004\022\010\n\004BREW\020\005*\237\001\n\025" +
+      "EmulatorSnapshotFlags\022\027\n\023SNAPSHOT_FLAGS_" +
+      "NONE\020\000\022%\n!SNAPSHOT_FLAGS_RAM_COMPRESSED_" +
+      "BIT\020\001\022*\n&SNAPSHOT_FLAGS_TEXTURES_COMPRES" +
+      "SED_BIT\020\002\022\032\n\026SNAPSHOT_FLAGS_HDD_BIT\020\003*\254\002" +
+      "\n\031EmulatorSnapshotSaveState\022+\n\'EMULATOR_" +
+      "SNAPSHOT_SAVE_SUCCEEDED_NORMAL\020\000\022!\n\035EMUL" +
+      "ATOR_SNAPSHOT_SAVE_FAILED\020\001\022.\n*EMULATOR_" +
+      "SNAPSHOT_SAVE_SKIPPED_UNSUPPORTED\020\002\022-\n)E" +
+      "MULATOR_SNAPSHOT_SAVE_SKIPPED_NOT_BOOTED" +
+      "\020\003\022.\n*EMULATOR_SNAPSHOT_SAVE_SKIPPED_NO_" +
+      "SNAPSHOT\020\004\0220\n,EMULATOR_SNAPSHOT_SAVE_SKI" +
+      "PPED_DISK_PRESSURE\020\005*\215\002\n\031EmulatorSnapsho" +
+      "tLoadState\022+\n\'EMULATOR_SNAPSHOT_LOAD_SUC" +
+      "CEEDED_NORMAL\020\000\022!\n\035EMULATOR_SNAPSHOT_LOA" +
+      "D_FAILED\020\001\022.\n*EMULATOR_SNAPSHOT_LOAD_SKI" +
+      "PPED_UNSUPPORTED\020\002\022&\n\"EMULATOR_SNAPSHOT_" +
+      "LOAD_NO_SNAPSHOT\020\003\022\'\n#EMULATOR_SNAPSHOT_" +
+      "LOAD_OLD_SNAPSHOT\020\004\022\037\n\033EMULATOR_SNAPSHOT" +
+      "_LOAD_HUNG\020\005*\323\013\n\035EmulatorSnapshotFailure" +
+      "Reason\0220\n,EMULATOR_SNAPSHOT_FAILURE_REAS" +
+      "ON_UNSPECIFIED\020\000\0223\n/EMULATOR_SNAPSHOT_FA" +
+      "ILURE_REASON_CORRUPTED_DATA\020\001\0223\n/EMULATO" +
+      "R_SNAPSHOT_FAILURE_REASON_NO_SNAPSHOT_PB" +
+      "\020\002\0224\n0EMULATOR_SNAPSHOT_FAILURE_REASON_B" +
+      "AD_SNAPSHOT_PB\020\003\0229\n5EMULATOR_SNAPSHOT_FA" +
+      "ILURE_REASON_INCOMPATIBLE_VERSION\020\004\0220\n,E" +
+      "MULATOR_SNAPSHOT_FAILURE_REASON_NO_RAM_F" +
+      "ILE\020\005\0225\n1EMULATOR_SNAPSHOT_FAILURE_REASO" +
+      "N_NO_TEXTURES_FILE\020\006\022<\n8EMULATOR_SNAPSHO" +
+      "T_FAILURE_REASON_SNAPSHOTS_NOT_SUPPORTED" +
+      "\020\007\022?\n:EMULATOR_SNAPSHOT_FAILURE_REASON_U" +
+      "NRECOVERABLE_ERROR_LIMIT\020\220N\022:\n5EMULATOR_" +
+      "SNAPSHOT_FAILURE_REASON_NO_SNAPSHOT_IN_I" +
+      "MAGE\020\221N\022E\n@EMULATOR_SNAPSHOT_FAILURE_REA" +
+      "SON_CONFIG_MISMATCH_HOST_HYPERVISOR\020\222N\022>" +
+      "\n9EMULATOR_SNAPSHOT_FAILURE_REASON_CONFI" +
+      "G_MISMATCH_HOST_GPU\020\223N\022>\n9EMULATOR_SNAPS" +
+      "HOT_FAILURE_REASON_CONFIG_MISMATCH_RENDE" +
+      "RER\020\224N\022>\n9EMULATOR_SNAPSHOT_FAILURE_REAS" +
+      "ON_CONFIG_MISMATCH_FEATURES\020\225N\0229\n4EMULAT" +
+      "OR_SNAPSHOT_FAILURE_REASON_CONFIG_MISMAT" +
+      "CH_AVD\020\226N\022:\n5EMULATOR_SNAPSHOT_FAILURE_R" +
+      "EASON_SYSTEM_IMAGE_CHANGED\020\227N\022=\n7EMULATO" +
+      "R_SNAPSHOT_FAILURE_REASON_VALIDATION_ERR" +
+      "OR_LIMIT\020\240\234\001\0225\n/EMULATOR_SNAPSHOT_FAILUR" +
+      "E_REASON_INTERNAL_ERROR\020\241\234\001\022>\n8EMULATOR_" +
+      "SNAPSHOT_FAILURE_REASON_EMULATION_ENGINE" +
+      "_FAILED\020\242\234\001\0221\n+EMULATOR_SNAPSHOT_FAILURE" +
+      "_REASON_RAM_FAILED\020\243\234\001\0226\n0EMULATOR_SNAPS" +
+      "HOT_FAILURE_REASON_TEXTURES_FAILED\020\244\234\001\0222" +
+      "\n,EMULATOR_SNAPSHOT_FAILURE_REASON_ADB_O" +
+      "FFLINE\020\245\234\001\0229\n3EMULATOR_SNAPSHOT_FAILURE_" +
+      "REASON_UNSUPPORTED_VK_APP\020\246\234\001\0229\n3EMULATO" +
+      "R_SNAPSHOT_FAILURE_REASON_UNSUPPORTED_VK" +
+      "_API\020\247\234\001\0228\n2EMULATOR_SNAPSHOT_FAILURE_RE" +
+      "ASON_IN_PROGRESS_LIMIT\020\260\352\001*[\n\014SearchOpti" +
+      "on\022\031\n\025UNKNOWN_SEARCH_OPTION\020\000\022\010\n\004NONE\020\001\022" +
+      "\024\n\020MULTIPLE_MATCHES\020\002\022\020\n\014SINGLE_MATCH\020\003*" +
+      "\306\004\n\016EditorFileType\022\013\n\007UNKNOWN\020\000\022\010\n\004JAVA\020" +
+      "\001\022\n\n\006KOTLIN\020\002\022\007\n\003XML\020\003\022\n\n\006GROOVY\020\004\022\016\n\nPR" +
+      "OPERTIES\020\005\022\010\n\004JSON\020\006\022\021\n\rKOTLIN_SCRIPT\020\007\022" +
+      "\n\n\006NATIVE\020\010\022\020\n\014XML_MANIFEST\020\t\022\020\n\014XML_RES" +
+      "_ANIM\020\n\022\024\n\020XML_RES_ANIMATOR\020\013\022\021\n\rXML_RES" +
+      "_COLOR\020\014\022\024\n\020XML_RES_DRAWABLE\020\r\022\020\n\014XML_RE" +
+      "S_FONT\020\016\022\030\n\024XML_RES_INTERPOLATOR\020\017\022\022\n\016XM" +
+      "L_RES_LAYOUT\020\020\022\020\n\014XML_RES_MENU\020\021\022\022\n\016XML_" +
+      "RES_MIPMAP\020\022\022\026\n\022XML_RES_NAVIGATION\020\023\022\017\n\013" +
+      "XML_RES_RAW\020\024\022\026\n\022XML_RES_TRANSITION\020\025\022\022\n" +
+      "\016XML_RES_VALUES\020\026\022\017\n\013XML_RES_XML\020\027\022\022\n\016KO" +
+      "TLIN_COMPOSE\020\030\022\010\n\004TOML\020\031\022\t\n\005CMAKE\020\032\022\t\n\005P" +
+      "ROTO\020\033\022\030\n\024PROTO_WITHOUT_PLUGIN\020\034\022\010\n\004DART" +
+      "\020\035\022\n\n\006PYTHON\020\036\022\006\n\002GO\020\037\022\010\n\004RUST\020 \022\016\n\nTYPE" +
+      "SCRIPT\020!\022\016\n\nJAVASCRIPT\020\"*\250\001\n\014SmlAgentTyp" +
+      "e\022\032\n\026AGENT_TYPE_UNSPECIFIED\020\000\022\026\n\022AGENT_T" +
+      "YPE_GENERIC\020\001\022\034\n\030AGENT_TYPE_UPGRADE_AGEN" +
+      "T\020\002\022 \n\034AGENT_TYPE_NEW_PROJECT_AGENT\020\003\022$\n" +
+      " AGENT_TYPE_DEEP_LINK_LOGIC_AGENT\020\004B=\n%c" +
+      "om.google.wireless.android.sdk.statsB\022An" +
+      "droidStudioStatsP\001"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -14722,7 +14755,13 @@ public final class AndroidStudioStats {
     internal_static_android_studio_PreviewRefreshEvent_SinglePreviewRender_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_android_studio_PreviewRefreshEvent_SinglePreviewRender_descriptor,
-        new java.lang.String[] { "Result", "Inflate", "RenderQuality", "RenderTimeMillis", "RenderExceptionSimpleName", });
+        new java.lang.String[] { "Result", "Inflate", "RenderQuality", "RenderTimeMillis", "RenderExceptionSimpleName", "DeviceSpecRenderInfo", });
+    internal_static_android_studio_PreviewRefreshEvent_SinglePreviewRender_DeviceSpecRenderInfo_descriptor =
+      internal_static_android_studio_PreviewRefreshEvent_SinglePreviewRender_descriptor.getNestedTypes().get(0);
+    internal_static_android_studio_PreviewRefreshEvent_SinglePreviewRender_DeviceSpecRenderInfo_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_android_studio_PreviewRefreshEvent_SinglePreviewRender_DeviceSpecRenderInfo_descriptor,
+        new java.lang.String[] { "ExpandAxis", "HasCustomMaxSize", "ScrollTo", "HitExpandSizeCap", "HitMaxImageSizeLimit", "UnsupportedUiToolingFallback", });
     internal_static_android_studio_ComposeDeployEvent_descriptor =
       getDescriptor().getMessageTypes().get(225);
     internal_static_android_studio_ComposeDeployEvent_fieldAccessorTable = new
@@ -15617,6 +15656,9 @@ public final class AndroidStudioStats {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_android_studio_FastPreviewEvent_CompilationResult_descriptor,
         new java.lang.String[] { "Status", "CompiledFiles", "CompileDurationMs", "RefreshDurationMs", });
+    _clinit_autosplit_dinit_1();
+  }
+  private static void _clinit_autosplit_dinit_1() {
     internal_static_android_studio_MemoryUsageReportEvent_descriptor =
       getDescriptor().getMessageTypes().get(305);
     internal_static_android_studio_MemoryUsageReportEvent_fieldAccessorTable = new
@@ -15665,9 +15707,6 @@ public final class AndroidStudioStats {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_android_studio_MemoryUsageReportEvent_MemoryUsageCollectionMetadata_descriptor,
         new java.lang.String[] { "StatusCode", "TotalHeapObjectsStats", "FieldCacheCountPeak", "ObjectQueueLengthPeak", "GarbageCollectedBefore2PassCount", "CollectionTimeSeconds", "IsInPowerSaveMode", "UnsuccessfulFieldAccessesCount", "CollectionStartTimestampSeconds", "CollectionIteration", "IsInEssentialsMode", });
-    _clinit_autosplit_dinit_1();
-  }
-  private static void _clinit_autosplit_dinit_1() {
     internal_static_android_studio_ManifestMergerStats_descriptor =
       getDescriptor().getMessageTypes().get(306);
     internal_static_android_studio_ManifestMergerStats_fieldAccessorTable = new

@@ -1009,6 +1009,10 @@ public enum BooleanOption
    * <code>ENABLE_SHARED_LIBRARIES = 246;</code>
    */
   ENABLE_SHARED_LIBRARIES(246),
+  /**
+   * <code>R8_IGNORE_VERSION_COMPATIBILITY_CHECK = 247;</code>
+   */
+  R8_IGNORE_VERSION_COMPATIBILITY_CHECK(247),
   UNRECOGNIZED(-1),
   ;
 
@@ -2000,6 +2004,10 @@ public enum BooleanOption
    * <code>ENABLE_SHARED_LIBRARIES = 246;</code>
    */
   public static final int ENABLE_SHARED_LIBRARIES_VALUE = 246;
+  /**
+   * <code>R8_IGNORE_VERSION_COMPATIBILITY_CHECK = 247;</code>
+   */
+  public static final int R8_IGNORE_VERSION_COMPATIBILITY_CHECK_VALUE = 247;
 
 
   public final int getNumber() {
@@ -2273,6 +2281,7 @@ public enum BooleanOption
       case 244: return SCREENSHOT_TEST_USE_SOURCE_REFERENCE_DIRECTORIES;
       case 245: return ENABLE_MARKDOWN_TEST_REPORT;
       case 246: return ENABLE_SHARED_LIBRARIES;
+      case 247: return R8_IGNORE_VERSION_COMPATIBILITY_CHECK;
       default: return null;
     }
   }

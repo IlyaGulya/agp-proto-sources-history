@@ -25,6 +25,11 @@ public final class AndroidCliStats {
   static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_android_studio_AndroidCliInvocation_Arg_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_android_studio_AndroidCliInvocation_PreviewRenderStats_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_android_studio_AndroidCliInvocation_PreviewRenderStats_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -35,18 +40,28 @@ public final class AndroidCliStats {
   static {
     java.lang.String[] descriptorData = {
       "\n\027android_cli_stats.proto\022\016android_studi" +
-      "o\"\247\003\n\024AndroidCliInvocation\022\030\n\014command_na" +
+      "o\"\243\006\n\024AndroidCliInvocation\022\030\n\014command_na" +
       "me\030\001 \001(\tB\002\030\001\022\034\n\020sub_command_name\030\002 \001(\tB\002" +
       "\030\001\022\030\n\014global_flags\030\003 \003(\tB\002\030\001\022\021\n\005flags\030\004 " +
       "\003(\tB\002\030\001\022>\n\nagent_name\030\005 \001(\0162*.android_st" +
       "udio.AndroidCliInvocation.Agent\0226\n\004args\030" +
       "\006 \003(\0132(.android_studio.AndroidCliInvocat" +
-      "ion.Arg\022\025\n\renv_var_names\030\007 \003(\t\032\"\n\003Arg\022\014\n" +
-      "\004flag\030\001 \001(\t\022\r\n\005value\030\002 \001(\t\"w\n\005Agent\022\013\n\007U" +
-      "NKNOWN\020\000\022\007\n\003AGY\020\001\022\016\n\nGEMINI_CLI\020\002\022\017\n\013CLA" +
-      "UDE_CODE\020\003\022\022\n\016ANDROID_STUDIO\020\004\022\t\n\005OTHER\020" +
-      "\005\022\t\n\005CODEX\020\006\022\r\n\tAI_STUDIO\020\007B)\n%com.googl" +
-      "e.wireless.android.sdk.statsP\001"
+      "ion.Arg\022\025\n\renv_var_names\030\007 \003(\t\022U\n\024previe" +
+      "w_render_stats\030\010 \001(\01327.android_studio.An" +
+      "droidCliInvocation.PreviewRenderStats\032\"\n" +
+      "\003Arg\022\014\n\004flag\030\001 \001(\t\022\r\n\005value\030\002 \001(\t\032\242\002\n\022Pr" +
+      "eviewRenderStats\022\026\n\016total_previews\030\001 \001(\005" +
+      "\022\035\n\025expand_vertical_count\030\002 \001(\005\022\037\n\027expan" +
+      "d_horizontal_count\030\003 \001(\005\022\035\n\025custom_max_s" +
+      "ize_count\030\004 \001(\005\022\033\n\023scroll_to_end_count\030\005" +
+      " \001(\005\022!\n\031hit_expand_size_cap_count\030\006 \001(\005\022" +
+      "&\n\036hit_max_image_size_limit_count\030\007 \001(\005\022" +
+      "-\n%unsupported_ui_tooling_fallback_count" +
+      "\030\010 \001(\005\"w\n\005Agent\022\013\n\007UNKNOWN\020\000\022\007\n\003AGY\020\001\022\016\n" +
+      "\nGEMINI_CLI\020\002\022\017\n\013CLAUDE_CODE\020\003\022\022\n\016ANDROI" +
+      "D_STUDIO\020\004\022\t\n\005OTHER\020\005\022\t\n\005CODEX\020\006\022\r\n\tAI_S" +
+      "TUDIO\020\007B)\n%com.google.wireless.android.s" +
+      "dk.statsP\001"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -57,13 +72,19 @@ public final class AndroidCliStats {
     internal_static_android_studio_AndroidCliInvocation_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_android_studio_AndroidCliInvocation_descriptor,
-        new java.lang.String[] { "CommandName", "SubCommandName", "GlobalFlags", "Flags", "AgentName", "Args", "EnvVarNames", });
+        new java.lang.String[] { "CommandName", "SubCommandName", "GlobalFlags", "Flags", "AgentName", "Args", "EnvVarNames", "PreviewRenderStats", });
     internal_static_android_studio_AndroidCliInvocation_Arg_descriptor =
       internal_static_android_studio_AndroidCliInvocation_descriptor.getNestedTypes().get(0);
     internal_static_android_studio_AndroidCliInvocation_Arg_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_android_studio_AndroidCliInvocation_Arg_descriptor,
         new java.lang.String[] { "Flag", "Value", });
+    internal_static_android_studio_AndroidCliInvocation_PreviewRenderStats_descriptor =
+      internal_static_android_studio_AndroidCliInvocation_descriptor.getNestedTypes().get(1);
+    internal_static_android_studio_AndroidCliInvocation_PreviewRenderStats_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_android_studio_AndroidCliInvocation_PreviewRenderStats_descriptor,
+        new java.lang.String[] { "TotalPreviews", "ExpandVerticalCount", "ExpandHorizontalCount", "CustomMaxSizeCount", "ScrollToEndCount", "HitExpandSizeCapCount", "HitMaxImageSizeLimitCount", "UnsupportedUiToolingFallbackCount", });
   }
 
   // @@protoc_insertion_point(outer_class_scope)

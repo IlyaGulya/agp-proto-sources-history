@@ -414,6 +414,21 @@ private static final long serialVersionUID = 0L;
      */
     com.google.protobuf.ByteString
         getRenderExceptionSimpleNameBytes();
+
+    /**
+     * <code>optional .android_studio.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo device_spec_render_info = 6;</code>
+     * @return Whether the deviceSpecRenderInfo field is set.
+     */
+    boolean hasDeviceSpecRenderInfo();
+    /**
+     * <code>optional .android_studio.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo device_spec_render_info = 6;</code>
+     * @return The deviceSpecRenderInfo.
+     */
+    com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo getDeviceSpecRenderInfo();
+    /**
+     * <code>optional .android_studio.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo device_spec_render_info = 6;</code>
+     */
+    com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfoOrBuilder getDeviceSpecRenderInfoOrBuilder();
   }
   /**
    * Protobuf type {@code android_studio.PreviewRefreshEvent.SinglePreviewRender}
@@ -555,6 +570,1390 @@ private static final long serialVersionUID = 0L;
       }
 
       // @@protoc_insertion_point(enum_scope:android_studio.PreviewRefreshEvent.SinglePreviewRender.RenderResult)
+    }
+
+    public interface DeviceSpecRenderInfoOrBuilder extends
+        // @@protoc_insertion_point(interface_extends:android_studio.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo)
+        com.google.protobuf.MessageOrBuilder {
+
+      /**
+       * <code>optional .android_studio.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.ExpandAxis expand_axis = 1;</code>
+       * @return Whether the expandAxis field is set.
+       */
+      boolean hasExpandAxis();
+      /**
+       * <code>optional .android_studio.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.ExpandAxis expand_axis = 1;</code>
+       * @return The expandAxis.
+       */
+      com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.ExpandAxis getExpandAxis();
+
+      /**
+       * <pre>
+       * True if maxHeight or maxWidth was explicitly set in the device spec.
+       * </pre>
+       *
+       * <code>optional bool has_custom_max_size = 2;</code>
+       * @return Whether the hasCustomMaxSize field is set.
+       */
+      boolean hasHasCustomMaxSize();
+      /**
+       * <pre>
+       * True if maxHeight or maxWidth was explicitly set in the device spec.
+       * </pre>
+       *
+       * <code>optional bool has_custom_max_size = 2;</code>
+       * @return The hasCustomMaxSize.
+       */
+      boolean getHasCustomMaxSize();
+
+      /**
+       * <code>optional .android_studio.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.ScrollTo scroll_to = 3;</code>
+       * @return Whether the scrollTo field is set.
+       */
+      boolean hasScrollTo();
+      /**
+       * <code>optional .android_studio.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.ScrollTo scroll_to = 3;</code>
+       * @return The scrollTo.
+       */
+      com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.ScrollTo getScrollTo();
+
+      /**
+       * <pre>
+       * True if an expanded render reached the effective maxHeight/maxWidth cap
+       * (or the default 4096px cap).
+       * </pre>
+       *
+       * <code>optional bool hit_expand_size_cap = 4;</code>
+       * @return Whether the hitExpandSizeCap field is set.
+       */
+      boolean hasHitExpandSizeCap();
+      /**
+       * <pre>
+       * True if an expanded render reached the effective maxHeight/maxWidth cap
+       * (or the default 4096px cap).
+       * </pre>
+       *
+       * <code>optional bool hit_expand_size_cap = 4;</code>
+       * @return The hitExpandSizeCap.
+       */
+      boolean getHitExpandSizeCap();
+
+      /**
+       * <pre>
+       * True if the measured layout exceeded RenderTask.MAX_IMAGE_SIZE (8 MP)
+       * and the rendered bitmap was downscaled.
+       * </pre>
+       *
+       * <code>optional bool hit_max_image_size_limit = 5;</code>
+       * @return Whether the hitMaxImageSizeLimit field is set.
+       */
+      boolean hasHitMaxImageSizeLimit();
+      /**
+       * <pre>
+       * True if the measured layout exceeded RenderTask.MAX_IMAGE_SIZE (8 MP)
+       * and the rendered bitmap was downscaled.
+       * </pre>
+       *
+       * <code>optional bool hit_max_image_size_limit = 5;</code>
+       * @return The hitMaxImageSizeLimit.
+       */
+      boolean getHitMaxImageSizeLimit();
+
+      /**
+       * <pre>
+       * True if the project's ui-tooling did not support the requested
+       * expand/scrollTo parameter(s) and triggered the fallback warning.
+       * </pre>
+       *
+       * <code>optional bool unsupported_ui_tooling_fallback = 6;</code>
+       * @return Whether the unsupportedUiToolingFallback field is set.
+       */
+      boolean hasUnsupportedUiToolingFallback();
+      /**
+       * <pre>
+       * True if the project's ui-tooling did not support the requested
+       * expand/scrollTo parameter(s) and triggered the fallback warning.
+       * </pre>
+       *
+       * <code>optional bool unsupported_ui_tooling_fallback = 6;</code>
+       * @return The unsupportedUiToolingFallback.
+       */
+      boolean getUnsupportedUiToolingFallback();
+    }
+    /**
+     * <pre>
+     * Expand/scrollTo device spec usage and limit diagnostics for this render.
+     * Only set when the preview uses expand, maxHeight/maxWidth, or scrollTo.
+     * </pre>
+     *
+     * Protobuf type {@code android_studio.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo}
+     */
+    public static final class DeviceSpecRenderInfo extends
+        com.google.protobuf.GeneratedMessageV3 implements
+        // @@protoc_insertion_point(message_implements:android_studio.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo)
+        DeviceSpecRenderInfoOrBuilder {
+    private static final long serialVersionUID = 0L;
+      // Use DeviceSpecRenderInfo.newBuilder() to construct.
+      private DeviceSpecRenderInfo(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+        super(builder);
+      }
+      private DeviceSpecRenderInfo() {
+        expandAxis_ = 0;
+        scrollTo_ = 0;
+      }
+
+      @java.lang.Override
+      @SuppressWarnings({"unused"})
+      protected java.lang.Object newInstance(
+          UnusedPrivateParameter unused) {
+        return new DeviceSpecRenderInfo();
+      }
+
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return com.google.wireless.android.sdk.stats.AndroidStudioStats.internal_static_android_studio_PreviewRefreshEvent_SinglePreviewRender_DeviceSpecRenderInfo_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return com.google.wireless.android.sdk.stats.AndroidStudioStats.internal_static_android_studio_PreviewRefreshEvent_SinglePreviewRender_DeviceSpecRenderInfo_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.class, com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.Builder.class);
+      }
+
+      /**
+       * Protobuf enum {@code android_studio.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.ExpandAxis}
+       */
+      public enum ExpandAxis
+          implements com.google.protobuf.ProtocolMessageEnum {
+        /**
+         * <code>EXPAND_AXIS_UNSPECIFIED = 0;</code>
+         */
+        EXPAND_AXIS_UNSPECIFIED(0),
+        /**
+         * <code>VERTICAL = 1;</code>
+         */
+        VERTICAL(1),
+        /**
+         * <code>HORIZONTAL = 2;</code>
+         */
+        HORIZONTAL(2),
+        ;
+
+        /**
+         * <code>EXPAND_AXIS_UNSPECIFIED = 0;</code>
+         */
+        public static final int EXPAND_AXIS_UNSPECIFIED_VALUE = 0;
+        /**
+         * <code>VERTICAL = 1;</code>
+         */
+        public static final int VERTICAL_VALUE = 1;
+        /**
+         * <code>HORIZONTAL = 2;</code>
+         */
+        public static final int HORIZONTAL_VALUE = 2;
+
+
+        public final int getNumber() {
+          return value;
+        }
+
+        /**
+         * @param value The numeric wire value of the corresponding enum entry.
+         * @return The enum associated with the given numeric wire value.
+         * @deprecated Use {@link #forNumber(int)} instead.
+         */
+        @java.lang.Deprecated
+        public static ExpandAxis valueOf(int value) {
+          return forNumber(value);
+        }
+
+        /**
+         * @param value The numeric wire value of the corresponding enum entry.
+         * @return The enum associated with the given numeric wire value.
+         */
+        public static ExpandAxis forNumber(int value) {
+          switch (value) {
+            case 0: return EXPAND_AXIS_UNSPECIFIED;
+            case 1: return VERTICAL;
+            case 2: return HORIZONTAL;
+            default: return null;
+          }
+        }
+
+        public static com.google.protobuf.Internal.EnumLiteMap<ExpandAxis>
+            internalGetValueMap() {
+          return internalValueMap;
+        }
+        private static final com.google.protobuf.Internal.EnumLiteMap<
+            ExpandAxis> internalValueMap =
+              new com.google.protobuf.Internal.EnumLiteMap<ExpandAxis>() {
+                public ExpandAxis findValueByNumber(int number) {
+                  return ExpandAxis.forNumber(number);
+                }
+              };
+
+        public final com.google.protobuf.Descriptors.EnumValueDescriptor
+            getValueDescriptor() {
+          return getDescriptor().getValues().get(ordinal());
+        }
+        public final com.google.protobuf.Descriptors.EnumDescriptor
+            getDescriptorForType() {
+          return getDescriptor();
+        }
+        public static final com.google.protobuf.Descriptors.EnumDescriptor
+            getDescriptor() {
+          return com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.getDescriptor().getEnumTypes().get(0);
+        }
+
+        private static final ExpandAxis[] VALUES = values();
+
+        public static ExpandAxis valueOf(
+            com.google.protobuf.Descriptors.EnumValueDescriptor desc) {
+          if (desc.getType() != getDescriptor()) {
+            throw new java.lang.IllegalArgumentException(
+              "EnumValueDescriptor is not for this type.");
+          }
+          return VALUES[desc.getIndex()];
+        }
+
+        private final int value;
+
+        private ExpandAxis(int value) {
+          this.value = value;
+        }
+
+        // @@protoc_insertion_point(enum_scope:android_studio.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.ExpandAxis)
+      }
+
+      /**
+       * Protobuf enum {@code android_studio.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.ScrollTo}
+       */
+      public enum ScrollTo
+          implements com.google.protobuf.ProtocolMessageEnum {
+        /**
+         * <code>SCROLL_TO_UNSPECIFIED = 0;</code>
+         */
+        SCROLL_TO_UNSPECIFIED(0),
+        /**
+         * <code>END = 1;</code>
+         */
+        END(1),
+        ;
+
+        /**
+         * <code>SCROLL_TO_UNSPECIFIED = 0;</code>
+         */
+        public static final int SCROLL_TO_UNSPECIFIED_VALUE = 0;
+        /**
+         * <code>END = 1;</code>
+         */
+        public static final int END_VALUE = 1;
+
+
+        public final int getNumber() {
+          return value;
+        }
+
+        /**
+         * @param value The numeric wire value of the corresponding enum entry.
+         * @return The enum associated with the given numeric wire value.
+         * @deprecated Use {@link #forNumber(int)} instead.
+         */
+        @java.lang.Deprecated
+        public static ScrollTo valueOf(int value) {
+          return forNumber(value);
+        }
+
+        /**
+         * @param value The numeric wire value of the corresponding enum entry.
+         * @return The enum associated with the given numeric wire value.
+         */
+        public static ScrollTo forNumber(int value) {
+          switch (value) {
+            case 0: return SCROLL_TO_UNSPECIFIED;
+            case 1: return END;
+            default: return null;
+          }
+        }
+
+        public static com.google.protobuf.Internal.EnumLiteMap<ScrollTo>
+            internalGetValueMap() {
+          return internalValueMap;
+        }
+        private static final com.google.protobuf.Internal.EnumLiteMap<
+            ScrollTo> internalValueMap =
+              new com.google.protobuf.Internal.EnumLiteMap<ScrollTo>() {
+                public ScrollTo findValueByNumber(int number) {
+                  return ScrollTo.forNumber(number);
+                }
+              };
+
+        public final com.google.protobuf.Descriptors.EnumValueDescriptor
+            getValueDescriptor() {
+          return getDescriptor().getValues().get(ordinal());
+        }
+        public final com.google.protobuf.Descriptors.EnumDescriptor
+            getDescriptorForType() {
+          return getDescriptor();
+        }
+        public static final com.google.protobuf.Descriptors.EnumDescriptor
+            getDescriptor() {
+          return com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.getDescriptor().getEnumTypes().get(1);
+        }
+
+        private static final ScrollTo[] VALUES = values();
+
+        public static ScrollTo valueOf(
+            com.google.protobuf.Descriptors.EnumValueDescriptor desc) {
+          if (desc.getType() != getDescriptor()) {
+            throw new java.lang.IllegalArgumentException(
+              "EnumValueDescriptor is not for this type.");
+          }
+          return VALUES[desc.getIndex()];
+        }
+
+        private final int value;
+
+        private ScrollTo(int value) {
+          this.value = value;
+        }
+
+        // @@protoc_insertion_point(enum_scope:android_studio.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.ScrollTo)
+      }
+
+      private int bitField0_;
+      public static final int EXPAND_AXIS_FIELD_NUMBER = 1;
+      private int expandAxis_ = 0;
+      /**
+       * <code>optional .android_studio.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.ExpandAxis expand_axis = 1;</code>
+       * @return Whether the expandAxis field is set.
+       */
+      @java.lang.Override public boolean hasExpandAxis() {
+        return ((bitField0_ & 0x00000001) != 0);
+      }
+      /**
+       * <code>optional .android_studio.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.ExpandAxis expand_axis = 1;</code>
+       * @return The expandAxis.
+       */
+      @java.lang.Override public com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.ExpandAxis getExpandAxis() {
+        com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.ExpandAxis result = com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.ExpandAxis.forNumber(expandAxis_);
+        return result == null ? com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.ExpandAxis.EXPAND_AXIS_UNSPECIFIED : result;
+      }
+
+      public static final int HAS_CUSTOM_MAX_SIZE_FIELD_NUMBER = 2;
+      private boolean hasCustomMaxSize_ = false;
+      /**
+       * <pre>
+       * True if maxHeight or maxWidth was explicitly set in the device spec.
+       * </pre>
+       *
+       * <code>optional bool has_custom_max_size = 2;</code>
+       * @return Whether the hasCustomMaxSize field is set.
+       */
+      @java.lang.Override
+      public boolean hasHasCustomMaxSize() {
+        return ((bitField0_ & 0x00000002) != 0);
+      }
+      /**
+       * <pre>
+       * True if maxHeight or maxWidth was explicitly set in the device spec.
+       * </pre>
+       *
+       * <code>optional bool has_custom_max_size = 2;</code>
+       * @return The hasCustomMaxSize.
+       */
+      @java.lang.Override
+      public boolean getHasCustomMaxSize() {
+        return hasCustomMaxSize_;
+      }
+
+      public static final int SCROLL_TO_FIELD_NUMBER = 3;
+      private int scrollTo_ = 0;
+      /**
+       * <code>optional .android_studio.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.ScrollTo scroll_to = 3;</code>
+       * @return Whether the scrollTo field is set.
+       */
+      @java.lang.Override public boolean hasScrollTo() {
+        return ((bitField0_ & 0x00000004) != 0);
+      }
+      /**
+       * <code>optional .android_studio.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.ScrollTo scroll_to = 3;</code>
+       * @return The scrollTo.
+       */
+      @java.lang.Override public com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.ScrollTo getScrollTo() {
+        com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.ScrollTo result = com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.ScrollTo.forNumber(scrollTo_);
+        return result == null ? com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.ScrollTo.SCROLL_TO_UNSPECIFIED : result;
+      }
+
+      public static final int HIT_EXPAND_SIZE_CAP_FIELD_NUMBER = 4;
+      private boolean hitExpandSizeCap_ = false;
+      /**
+       * <pre>
+       * True if an expanded render reached the effective maxHeight/maxWidth cap
+       * (or the default 4096px cap).
+       * </pre>
+       *
+       * <code>optional bool hit_expand_size_cap = 4;</code>
+       * @return Whether the hitExpandSizeCap field is set.
+       */
+      @java.lang.Override
+      public boolean hasHitExpandSizeCap() {
+        return ((bitField0_ & 0x00000008) != 0);
+      }
+      /**
+       * <pre>
+       * True if an expanded render reached the effective maxHeight/maxWidth cap
+       * (or the default 4096px cap).
+       * </pre>
+       *
+       * <code>optional bool hit_expand_size_cap = 4;</code>
+       * @return The hitExpandSizeCap.
+       */
+      @java.lang.Override
+      public boolean getHitExpandSizeCap() {
+        return hitExpandSizeCap_;
+      }
+
+      public static final int HIT_MAX_IMAGE_SIZE_LIMIT_FIELD_NUMBER = 5;
+      private boolean hitMaxImageSizeLimit_ = false;
+      /**
+       * <pre>
+       * True if the measured layout exceeded RenderTask.MAX_IMAGE_SIZE (8 MP)
+       * and the rendered bitmap was downscaled.
+       * </pre>
+       *
+       * <code>optional bool hit_max_image_size_limit = 5;</code>
+       * @return Whether the hitMaxImageSizeLimit field is set.
+       */
+      @java.lang.Override
+      public boolean hasHitMaxImageSizeLimit() {
+        return ((bitField0_ & 0x00000010) != 0);
+      }
+      /**
+       * <pre>
+       * True if the measured layout exceeded RenderTask.MAX_IMAGE_SIZE (8 MP)
+       * and the rendered bitmap was downscaled.
+       * </pre>
+       *
+       * <code>optional bool hit_max_image_size_limit = 5;</code>
+       * @return The hitMaxImageSizeLimit.
+       */
+      @java.lang.Override
+      public boolean getHitMaxImageSizeLimit() {
+        return hitMaxImageSizeLimit_;
+      }
+
+      public static final int UNSUPPORTED_UI_TOOLING_FALLBACK_FIELD_NUMBER = 6;
+      private boolean unsupportedUiToolingFallback_ = false;
+      /**
+       * <pre>
+       * True if the project's ui-tooling did not support the requested
+       * expand/scrollTo parameter(s) and triggered the fallback warning.
+       * </pre>
+       *
+       * <code>optional bool unsupported_ui_tooling_fallback = 6;</code>
+       * @return Whether the unsupportedUiToolingFallback field is set.
+       */
+      @java.lang.Override
+      public boolean hasUnsupportedUiToolingFallback() {
+        return ((bitField0_ & 0x00000020) != 0);
+      }
+      /**
+       * <pre>
+       * True if the project's ui-tooling did not support the requested
+       * expand/scrollTo parameter(s) and triggered the fallback warning.
+       * </pre>
+       *
+       * <code>optional bool unsupported_ui_tooling_fallback = 6;</code>
+       * @return The unsupportedUiToolingFallback.
+       */
+      @java.lang.Override
+      public boolean getUnsupportedUiToolingFallback() {
+        return unsupportedUiToolingFallback_;
+      }
+
+      private byte memoizedIsInitialized = -1;
+      @java.lang.Override
+      public final boolean isInitialized() {
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        memoizedIsInitialized = 1;
+        return true;
+      }
+
+      @java.lang.Override
+      public void writeTo(com.google.protobuf.CodedOutputStream output)
+                          throws java.io.IOException {
+        if (((bitField0_ & 0x00000001) != 0)) {
+          output.writeEnum(1, expandAxis_);
+        }
+        if (((bitField0_ & 0x00000002) != 0)) {
+          output.writeBool(2, hasCustomMaxSize_);
+        }
+        if (((bitField0_ & 0x00000004) != 0)) {
+          output.writeEnum(3, scrollTo_);
+        }
+        if (((bitField0_ & 0x00000008) != 0)) {
+          output.writeBool(4, hitExpandSizeCap_);
+        }
+        if (((bitField0_ & 0x00000010) != 0)) {
+          output.writeBool(5, hitMaxImageSizeLimit_);
+        }
+        if (((bitField0_ & 0x00000020) != 0)) {
+          output.writeBool(6, unsupportedUiToolingFallback_);
+        }
+        getUnknownFields().writeTo(output);
+      }
+
+      @java.lang.Override
+      public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
+
+        size = 0;
+        if (((bitField0_ & 0x00000001) != 0)) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeEnumSize(1, expandAxis_);
+        }
+        if (((bitField0_ & 0x00000002) != 0)) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeBoolSize(2, hasCustomMaxSize_);
+        }
+        if (((bitField0_ & 0x00000004) != 0)) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeEnumSize(3, scrollTo_);
+        }
+        if (((bitField0_ & 0x00000008) != 0)) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeBoolSize(4, hitExpandSizeCap_);
+        }
+        if (((bitField0_ & 0x00000010) != 0)) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeBoolSize(5, hitMaxImageSizeLimit_);
+        }
+        if (((bitField0_ & 0x00000020) != 0)) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeBoolSize(6, unsupportedUiToolingFallback_);
+        }
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+      }
+
+      @java.lang.Override
+      public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+         return true;
+        }
+        if (!(obj instanceof com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo)) {
+          return super.equals(obj);
+        }
+        com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo other = (com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo) obj;
+
+        if (hasExpandAxis() != other.hasExpandAxis()) return false;
+        if (hasExpandAxis()) {
+          if (expandAxis_ != other.expandAxis_) return false;
+        }
+        if (hasHasCustomMaxSize() != other.hasHasCustomMaxSize()) return false;
+        if (hasHasCustomMaxSize()) {
+          if (getHasCustomMaxSize()
+              != other.getHasCustomMaxSize()) return false;
+        }
+        if (hasScrollTo() != other.hasScrollTo()) return false;
+        if (hasScrollTo()) {
+          if (scrollTo_ != other.scrollTo_) return false;
+        }
+        if (hasHitExpandSizeCap() != other.hasHitExpandSizeCap()) return false;
+        if (hasHitExpandSizeCap()) {
+          if (getHitExpandSizeCap()
+              != other.getHitExpandSizeCap()) return false;
+        }
+        if (hasHitMaxImageSizeLimit() != other.hasHitMaxImageSizeLimit()) return false;
+        if (hasHitMaxImageSizeLimit()) {
+          if (getHitMaxImageSizeLimit()
+              != other.getHitMaxImageSizeLimit()) return false;
+        }
+        if (hasUnsupportedUiToolingFallback() != other.hasUnsupportedUiToolingFallback()) return false;
+        if (hasUnsupportedUiToolingFallback()) {
+          if (getUnsupportedUiToolingFallback()
+              != other.getUnsupportedUiToolingFallback()) return false;
+        }
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+      }
+
+      @java.lang.Override
+      public int hashCode() {
+        if (memoizedHashCode != 0) {
+          return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        if (hasExpandAxis()) {
+          hash = (37 * hash) + EXPAND_AXIS_FIELD_NUMBER;
+          hash = (53 * hash) + expandAxis_;
+        }
+        if (hasHasCustomMaxSize()) {
+          hash = (37 * hash) + HAS_CUSTOM_MAX_SIZE_FIELD_NUMBER;
+          hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+              getHasCustomMaxSize());
+        }
+        if (hasScrollTo()) {
+          hash = (37 * hash) + SCROLL_TO_FIELD_NUMBER;
+          hash = (53 * hash) + scrollTo_;
+        }
+        if (hasHitExpandSizeCap()) {
+          hash = (37 * hash) + HIT_EXPAND_SIZE_CAP_FIELD_NUMBER;
+          hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+              getHitExpandSizeCap());
+        }
+        if (hasHitMaxImageSizeLimit()) {
+          hash = (37 * hash) + HIT_MAX_IMAGE_SIZE_LIMIT_FIELD_NUMBER;
+          hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+              getHitMaxImageSizeLimit());
+        }
+        if (hasUnsupportedUiToolingFallback()) {
+          hash = (37 * hash) + UNSUPPORTED_UI_TOOLING_FALLBACK_FIELD_NUMBER;
+          hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+              getUnsupportedUiToolingFallback());
+        }
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+      }
+
+      public static com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo parseFrom(
+          java.nio.ByteBuffer data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo parseFrom(
+          java.nio.ByteBuffer data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo parseFrom(
+          com.google.protobuf.ByteString data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo parseFrom(
+          com.google.protobuf.ByteString data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo parseFrom(byte[] data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo parseFrom(
+          byte[] data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo parseFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseWithIOException(PARSER, input);
+      }
+      public static com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo parseFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      public static com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo parseDelimitedFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseDelimitedWithIOException(PARSER, input);
+      }
+
+      public static com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo parseDelimitedFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+      }
+      public static com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo parseFrom(
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseWithIOException(PARSER, input);
+      }
+      public static com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo parseFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      @java.lang.Override
+      public Builder newBuilderForType() { return newBuilder(); }
+      public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+      }
+      public static Builder newBuilder(com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+      }
+      @java.lang.Override
+      public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+            ? new Builder() : new Builder().mergeFrom(this);
+      }
+
+      @java.lang.Override
+      protected Builder newBuilderForType(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+      }
+      /**
+       * <pre>
+       * Expand/scrollTo device spec usage and limit diagnostics for this render.
+       * Only set when the preview uses expand, maxHeight/maxWidth, or scrollTo.
+       * </pre>
+       *
+       * Protobuf type {@code android_studio.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo}
+       */
+      public static final class Builder extends
+          com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+          // @@protoc_insertion_point(builder_implements:android_studio.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo)
+          com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfoOrBuilder {
+        public static final com.google.protobuf.Descriptors.Descriptor
+            getDescriptor() {
+          return com.google.wireless.android.sdk.stats.AndroidStudioStats.internal_static_android_studio_PreviewRefreshEvent_SinglePreviewRender_DeviceSpecRenderInfo_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+            internalGetFieldAccessorTable() {
+          return com.google.wireless.android.sdk.stats.AndroidStudioStats.internal_static_android_studio_PreviewRefreshEvent_SinglePreviewRender_DeviceSpecRenderInfo_fieldAccessorTable
+              .ensureFieldAccessorsInitialized(
+                  com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.class, com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.Builder.class);
+        }
+
+        // Construct using com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.newBuilder()
+        private Builder() {
+
+        }
+
+        private Builder(
+            com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+          super(parent);
+
+        }
+        @java.lang.Override
+        public Builder clear() {
+          super.clear();
+          bitField0_ = 0;
+          expandAxis_ = 0;
+          hasCustomMaxSize_ = false;
+          scrollTo_ = 0;
+          hitExpandSizeCap_ = false;
+          hitMaxImageSizeLimit_ = false;
+          unsupportedUiToolingFallback_ = false;
+          return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+            getDescriptorForType() {
+          return com.google.wireless.android.sdk.stats.AndroidStudioStats.internal_static_android_studio_PreviewRefreshEvent_SinglePreviewRender_DeviceSpecRenderInfo_descriptor;
+        }
+
+        @java.lang.Override
+        public com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo getDefaultInstanceForType() {
+          return com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo build() {
+          com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo result = buildPartial();
+          if (!result.isInitialized()) {
+            throw newUninitializedMessageException(result);
+          }
+          return result;
+        }
+
+        @java.lang.Override
+        public com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo buildPartial() {
+          com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo result = new com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo(this);
+          if (bitField0_ != 0) { buildPartial0(result); }
+          onBuilt();
+          return result;
+        }
+
+        private void buildPartial0(com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo result) {
+          int from_bitField0_ = bitField0_;
+          int to_bitField0_ = 0;
+          if (((from_bitField0_ & 0x00000001) != 0)) {
+            result.expandAxis_ = expandAxis_;
+            to_bitField0_ |= 0x00000001;
+          }
+          if (((from_bitField0_ & 0x00000002) != 0)) {
+            result.hasCustomMaxSize_ = hasCustomMaxSize_;
+            to_bitField0_ |= 0x00000002;
+          }
+          if (((from_bitField0_ & 0x00000004) != 0)) {
+            result.scrollTo_ = scrollTo_;
+            to_bitField0_ |= 0x00000004;
+          }
+          if (((from_bitField0_ & 0x00000008) != 0)) {
+            result.hitExpandSizeCap_ = hitExpandSizeCap_;
+            to_bitField0_ |= 0x00000008;
+          }
+          if (((from_bitField0_ & 0x00000010) != 0)) {
+            result.hitMaxImageSizeLimit_ = hitMaxImageSizeLimit_;
+            to_bitField0_ |= 0x00000010;
+          }
+          if (((from_bitField0_ & 0x00000020) != 0)) {
+            result.unsupportedUiToolingFallback_ = unsupportedUiToolingFallback_;
+            to_bitField0_ |= 0x00000020;
+          }
+          result.bitField0_ |= to_bitField0_;
+        }
+
+        @java.lang.Override
+        public Builder clone() {
+          return super.clone();
+        }
+        @java.lang.Override
+        public Builder setField(
+            com.google.protobuf.Descriptors.FieldDescriptor field,
+            java.lang.Object value) {
+          return super.setField(field, value);
+        }
+        @java.lang.Override
+        public Builder clearField(
+            com.google.protobuf.Descriptors.FieldDescriptor field) {
+          return super.clearField(field);
+        }
+        @java.lang.Override
+        public Builder clearOneof(
+            com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+          return super.clearOneof(oneof);
+        }
+        @java.lang.Override
+        public Builder setRepeatedField(
+            com.google.protobuf.Descriptors.FieldDescriptor field,
+            int index, java.lang.Object value) {
+          return super.setRepeatedField(field, index, value);
+        }
+        @java.lang.Override
+        public Builder addRepeatedField(
+            com.google.protobuf.Descriptors.FieldDescriptor field,
+            java.lang.Object value) {
+          return super.addRepeatedField(field, value);
+        }
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+          if (other instanceof com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo) {
+            return mergeFrom((com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo)other);
+          } else {
+            super.mergeFrom(other);
+            return this;
+          }
+        }
+
+        public Builder mergeFrom(com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo other) {
+          if (other == com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.getDefaultInstance()) return this;
+          if (other.hasExpandAxis()) {
+            setExpandAxis(other.getExpandAxis());
+          }
+          if (other.hasHasCustomMaxSize()) {
+            setHasCustomMaxSize(other.getHasCustomMaxSize());
+          }
+          if (other.hasScrollTo()) {
+            setScrollTo(other.getScrollTo());
+          }
+          if (other.hasHitExpandSizeCap()) {
+            setHitExpandSizeCap(other.getHitExpandSizeCap());
+          }
+          if (other.hasHitMaxImageSizeLimit()) {
+            setHitMaxImageSizeLimit(other.getHitMaxImageSizeLimit());
+          }
+          if (other.hasUnsupportedUiToolingFallback()) {
+            setUnsupportedUiToolingFallback(other.getUnsupportedUiToolingFallback());
+          }
+          this.mergeUnknownFields(other.getUnknownFields());
+          onChanged();
+          return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+          return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+          if (extensionRegistry == null) {
+            throw new java.lang.NullPointerException();
+          }
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 8: {
+                  int tmpRaw = input.readEnum();
+                  com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.ExpandAxis tmpValue =
+                      com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.ExpandAxis.forNumber(tmpRaw);
+                  if (tmpValue == null) {
+                    mergeUnknownVarintField(1, tmpRaw);
+                  } else {
+                    expandAxis_ = tmpRaw;
+                    bitField0_ |= 0x00000001;
+                  }
+                  break;
+                } // case 8
+                case 16: {
+                  hasCustomMaxSize_ = input.readBool();
+                  bitField0_ |= 0x00000002;
+                  break;
+                } // case 16
+                case 24: {
+                  int tmpRaw = input.readEnum();
+                  com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.ScrollTo tmpValue =
+                      com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.ScrollTo.forNumber(tmpRaw);
+                  if (tmpValue == null) {
+                    mergeUnknownVarintField(3, tmpRaw);
+                  } else {
+                    scrollTo_ = tmpRaw;
+                    bitField0_ |= 0x00000004;
+                  }
+                  break;
+                } // case 24
+                case 32: {
+                  hitExpandSizeCap_ = input.readBool();
+                  bitField0_ |= 0x00000008;
+                  break;
+                } // case 32
+                case 40: {
+                  hitMaxImageSizeLimit_ = input.readBool();
+                  bitField0_ |= 0x00000010;
+                  break;
+                } // case 40
+                case 48: {
+                  unsupportedUiToolingFallback_ = input.readBool();
+                  bitField0_ |= 0x00000020;
+                  break;
+                } // case 48
+                default: {
+                  if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                    done = true; // was an endgroup tag
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.unwrapIOException();
+          } finally {
+            onChanged();
+          } // finally
+          return this;
+        }
+        private int bitField0_;
+
+        private int expandAxis_ = 0;
+        /**
+         * <code>optional .android_studio.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.ExpandAxis expand_axis = 1;</code>
+         * @return Whether the expandAxis field is set.
+         */
+        @java.lang.Override public boolean hasExpandAxis() {
+          return ((bitField0_ & 0x00000001) != 0);
+        }
+        /**
+         * <code>optional .android_studio.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.ExpandAxis expand_axis = 1;</code>
+         * @return The expandAxis.
+         */
+        @java.lang.Override
+        public com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.ExpandAxis getExpandAxis() {
+          com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.ExpandAxis result = com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.ExpandAxis.forNumber(expandAxis_);
+          return result == null ? com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.ExpandAxis.EXPAND_AXIS_UNSPECIFIED : result;
+        }
+        /**
+         * <code>optional .android_studio.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.ExpandAxis expand_axis = 1;</code>
+         * @param value The expandAxis to set.
+         * @return This builder for chaining.
+         */
+        public Builder setExpandAxis(com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.ExpandAxis value) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          bitField0_ |= 0x00000001;
+          expandAxis_ = value.getNumber();
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>optional .android_studio.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.ExpandAxis expand_axis = 1;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearExpandAxis() {
+          bitField0_ = (bitField0_ & ~0x00000001);
+          expandAxis_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private boolean hasCustomMaxSize_ ;
+        /**
+         * <pre>
+         * True if maxHeight or maxWidth was explicitly set in the device spec.
+         * </pre>
+         *
+         * <code>optional bool has_custom_max_size = 2;</code>
+         * @return Whether the hasCustomMaxSize field is set.
+         */
+        @java.lang.Override
+        public boolean hasHasCustomMaxSize() {
+          return ((bitField0_ & 0x00000002) != 0);
+        }
+        /**
+         * <pre>
+         * True if maxHeight or maxWidth was explicitly set in the device spec.
+         * </pre>
+         *
+         * <code>optional bool has_custom_max_size = 2;</code>
+         * @return The hasCustomMaxSize.
+         */
+        @java.lang.Override
+        public boolean getHasCustomMaxSize() {
+          return hasCustomMaxSize_;
+        }
+        /**
+         * <pre>
+         * True if maxHeight or maxWidth was explicitly set in the device spec.
+         * </pre>
+         *
+         * <code>optional bool has_custom_max_size = 2;</code>
+         * @param value The hasCustomMaxSize to set.
+         * @return This builder for chaining.
+         */
+        public Builder setHasCustomMaxSize(boolean value) {
+
+          hasCustomMaxSize_ = value;
+          bitField0_ |= 0x00000002;
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         * True if maxHeight or maxWidth was explicitly set in the device spec.
+         * </pre>
+         *
+         * <code>optional bool has_custom_max_size = 2;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearHasCustomMaxSize() {
+          bitField0_ = (bitField0_ & ~0x00000002);
+          hasCustomMaxSize_ = false;
+          onChanged();
+          return this;
+        }
+
+        private int scrollTo_ = 0;
+        /**
+         * <code>optional .android_studio.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.ScrollTo scroll_to = 3;</code>
+         * @return Whether the scrollTo field is set.
+         */
+        @java.lang.Override public boolean hasScrollTo() {
+          return ((bitField0_ & 0x00000004) != 0);
+        }
+        /**
+         * <code>optional .android_studio.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.ScrollTo scroll_to = 3;</code>
+         * @return The scrollTo.
+         */
+        @java.lang.Override
+        public com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.ScrollTo getScrollTo() {
+          com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.ScrollTo result = com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.ScrollTo.forNumber(scrollTo_);
+          return result == null ? com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.ScrollTo.SCROLL_TO_UNSPECIFIED : result;
+        }
+        /**
+         * <code>optional .android_studio.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.ScrollTo scroll_to = 3;</code>
+         * @param value The scrollTo to set.
+         * @return This builder for chaining.
+         */
+        public Builder setScrollTo(com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.ScrollTo value) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          bitField0_ |= 0x00000004;
+          scrollTo_ = value.getNumber();
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>optional .android_studio.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.ScrollTo scroll_to = 3;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearScrollTo() {
+          bitField0_ = (bitField0_ & ~0x00000004);
+          scrollTo_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private boolean hitExpandSizeCap_ ;
+        /**
+         * <pre>
+         * True if an expanded render reached the effective maxHeight/maxWidth cap
+         * (or the default 4096px cap).
+         * </pre>
+         *
+         * <code>optional bool hit_expand_size_cap = 4;</code>
+         * @return Whether the hitExpandSizeCap field is set.
+         */
+        @java.lang.Override
+        public boolean hasHitExpandSizeCap() {
+          return ((bitField0_ & 0x00000008) != 0);
+        }
+        /**
+         * <pre>
+         * True if an expanded render reached the effective maxHeight/maxWidth cap
+         * (or the default 4096px cap).
+         * </pre>
+         *
+         * <code>optional bool hit_expand_size_cap = 4;</code>
+         * @return The hitExpandSizeCap.
+         */
+        @java.lang.Override
+        public boolean getHitExpandSizeCap() {
+          return hitExpandSizeCap_;
+        }
+        /**
+         * <pre>
+         * True if an expanded render reached the effective maxHeight/maxWidth cap
+         * (or the default 4096px cap).
+         * </pre>
+         *
+         * <code>optional bool hit_expand_size_cap = 4;</code>
+         * @param value The hitExpandSizeCap to set.
+         * @return This builder for chaining.
+         */
+        public Builder setHitExpandSizeCap(boolean value) {
+
+          hitExpandSizeCap_ = value;
+          bitField0_ |= 0x00000008;
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         * True if an expanded render reached the effective maxHeight/maxWidth cap
+         * (or the default 4096px cap).
+         * </pre>
+         *
+         * <code>optional bool hit_expand_size_cap = 4;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearHitExpandSizeCap() {
+          bitField0_ = (bitField0_ & ~0x00000008);
+          hitExpandSizeCap_ = false;
+          onChanged();
+          return this;
+        }
+
+        private boolean hitMaxImageSizeLimit_ ;
+        /**
+         * <pre>
+         * True if the measured layout exceeded RenderTask.MAX_IMAGE_SIZE (8 MP)
+         * and the rendered bitmap was downscaled.
+         * </pre>
+         *
+         * <code>optional bool hit_max_image_size_limit = 5;</code>
+         * @return Whether the hitMaxImageSizeLimit field is set.
+         */
+        @java.lang.Override
+        public boolean hasHitMaxImageSizeLimit() {
+          return ((bitField0_ & 0x00000010) != 0);
+        }
+        /**
+         * <pre>
+         * True if the measured layout exceeded RenderTask.MAX_IMAGE_SIZE (8 MP)
+         * and the rendered bitmap was downscaled.
+         * </pre>
+         *
+         * <code>optional bool hit_max_image_size_limit = 5;</code>
+         * @return The hitMaxImageSizeLimit.
+         */
+        @java.lang.Override
+        public boolean getHitMaxImageSizeLimit() {
+          return hitMaxImageSizeLimit_;
+        }
+        /**
+         * <pre>
+         * True if the measured layout exceeded RenderTask.MAX_IMAGE_SIZE (8 MP)
+         * and the rendered bitmap was downscaled.
+         * </pre>
+         *
+         * <code>optional bool hit_max_image_size_limit = 5;</code>
+         * @param value The hitMaxImageSizeLimit to set.
+         * @return This builder for chaining.
+         */
+        public Builder setHitMaxImageSizeLimit(boolean value) {
+
+          hitMaxImageSizeLimit_ = value;
+          bitField0_ |= 0x00000010;
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         * True if the measured layout exceeded RenderTask.MAX_IMAGE_SIZE (8 MP)
+         * and the rendered bitmap was downscaled.
+         * </pre>
+         *
+         * <code>optional bool hit_max_image_size_limit = 5;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearHitMaxImageSizeLimit() {
+          bitField0_ = (bitField0_ & ~0x00000010);
+          hitMaxImageSizeLimit_ = false;
+          onChanged();
+          return this;
+        }
+
+        private boolean unsupportedUiToolingFallback_ ;
+        /**
+         * <pre>
+         * True if the project's ui-tooling did not support the requested
+         * expand/scrollTo parameter(s) and triggered the fallback warning.
+         * </pre>
+         *
+         * <code>optional bool unsupported_ui_tooling_fallback = 6;</code>
+         * @return Whether the unsupportedUiToolingFallback field is set.
+         */
+        @java.lang.Override
+        public boolean hasUnsupportedUiToolingFallback() {
+          return ((bitField0_ & 0x00000020) != 0);
+        }
+        /**
+         * <pre>
+         * True if the project's ui-tooling did not support the requested
+         * expand/scrollTo parameter(s) and triggered the fallback warning.
+         * </pre>
+         *
+         * <code>optional bool unsupported_ui_tooling_fallback = 6;</code>
+         * @return The unsupportedUiToolingFallback.
+         */
+        @java.lang.Override
+        public boolean getUnsupportedUiToolingFallback() {
+          return unsupportedUiToolingFallback_;
+        }
+        /**
+         * <pre>
+         * True if the project's ui-tooling did not support the requested
+         * expand/scrollTo parameter(s) and triggered the fallback warning.
+         * </pre>
+         *
+         * <code>optional bool unsupported_ui_tooling_fallback = 6;</code>
+         * @param value The unsupportedUiToolingFallback to set.
+         * @return This builder for chaining.
+         */
+        public Builder setUnsupportedUiToolingFallback(boolean value) {
+
+          unsupportedUiToolingFallback_ = value;
+          bitField0_ |= 0x00000020;
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         * True if the project's ui-tooling did not support the requested
+         * expand/scrollTo parameter(s) and triggered the fallback warning.
+         * </pre>
+         *
+         * <code>optional bool unsupported_ui_tooling_fallback = 6;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearUnsupportedUiToolingFallback() {
+          bitField0_ = (bitField0_ & ~0x00000020);
+          unsupportedUiToolingFallback_ = false;
+          onChanged();
+          return this;
+        }
+        @java.lang.Override
+        public final Builder setUnknownFields(
+            final com.google.protobuf.UnknownFieldSet unknownFields) {
+          return super.setUnknownFields(unknownFields);
+        }
+
+        @java.lang.Override
+        public final Builder mergeUnknownFields(
+            final com.google.protobuf.UnknownFieldSet unknownFields) {
+          return super.mergeUnknownFields(unknownFields);
+        }
+
+
+        // @@protoc_insertion_point(builder_scope:android_studio.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo)
+      }
+
+      // @@protoc_insertion_point(class_scope:android_studio.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo)
+      private static final com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo DEFAULT_INSTANCE;
+      static {
+        DEFAULT_INSTANCE = new com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo();
+      }
+
+      public static com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+      }
+
+      @java.lang.Deprecated public static final com.google.protobuf.Parser<DeviceSpecRenderInfo>
+          PARSER = new com.google.protobuf.AbstractParser<DeviceSpecRenderInfo>() {
+        @java.lang.Override
+        public DeviceSpecRenderInfo parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.setUnfinishedMessage(builder.buildPartial());
+          } catch (com.google.protobuf.UninitializedMessageException e) {
+            throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+          } catch (java.io.IOException e) {
+            throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                .setUnfinishedMessage(builder.buildPartial());
+          }
+          return builder.buildPartial();
+        }
+      };
+
+      public static com.google.protobuf.Parser<DeviceSpecRenderInfo> parser() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Parser<DeviceSpecRenderInfo> getParserForType() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+      }
+
     }
 
     private int bitField0_;
@@ -721,6 +2120,32 @@ private static final long serialVersionUID = 0L;
       }
     }
 
+    public static final int DEVICE_SPEC_RENDER_INFO_FIELD_NUMBER = 6;
+    private com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo deviceSpecRenderInfo_;
+    /**
+     * <code>optional .android_studio.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo device_spec_render_info = 6;</code>
+     * @return Whether the deviceSpecRenderInfo field is set.
+     */
+    @java.lang.Override
+    public boolean hasDeviceSpecRenderInfo() {
+      return ((bitField0_ & 0x00000020) != 0);
+    }
+    /**
+     * <code>optional .android_studio.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo device_spec_render_info = 6;</code>
+     * @return The deviceSpecRenderInfo.
+     */
+    @java.lang.Override
+    public com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo getDeviceSpecRenderInfo() {
+      return deviceSpecRenderInfo_ == null ? com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.getDefaultInstance() : deviceSpecRenderInfo_;
+    }
+    /**
+     * <code>optional .android_studio.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo device_spec_render_info = 6;</code>
+     */
+    @java.lang.Override
+    public com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfoOrBuilder getDeviceSpecRenderInfoOrBuilder() {
+      return deviceSpecRenderInfo_ == null ? com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.getDefaultInstance() : deviceSpecRenderInfo_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -750,6 +2175,9 @@ private static final long serialVersionUID = 0L;
       if (((bitField0_ & 0x00000010) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 5, renderExceptionSimpleName_);
       }
+      if (((bitField0_ & 0x00000020) != 0)) {
+        output.writeMessage(6, getDeviceSpecRenderInfo());
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -777,6 +2205,10 @@ private static final long serialVersionUID = 0L;
       }
       if (((bitField0_ & 0x00000010) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, renderExceptionSimpleName_);
+      }
+      if (((bitField0_ & 0x00000020) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(6, getDeviceSpecRenderInfo());
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -818,6 +2250,11 @@ private static final long serialVersionUID = 0L;
         if (!getRenderExceptionSimpleName()
             .equals(other.getRenderExceptionSimpleName())) return false;
       }
+      if (hasDeviceSpecRenderInfo() != other.hasDeviceSpecRenderInfo()) return false;
+      if (hasDeviceSpecRenderInfo()) {
+        if (!getDeviceSpecRenderInfo()
+            .equals(other.getDeviceSpecRenderInfo())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -850,6 +2287,10 @@ private static final long serialVersionUID = 0L;
       if (hasRenderExceptionSimpleName()) {
         hash = (37 * hash) + RENDER_EXCEPTION_SIMPLE_NAME_FIELD_NUMBER;
         hash = (53 * hash) + getRenderExceptionSimpleName().hashCode();
+      }
+      if (hasDeviceSpecRenderInfo()) {
+        hash = (37 * hash) + DEVICE_SPEC_RENDER_INFO_FIELD_NUMBER;
+        hash = (53 * hash) + getDeviceSpecRenderInfo().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -970,13 +2411,19 @@ private static final long serialVersionUID = 0L;
 
       // Construct using com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.newBuilder()
       private Builder() {
-
+        maybeForceBuilderInitialization();
       }
 
       private Builder(
           com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
         super(parent);
-
+        maybeForceBuilderInitialization();
+      }
+      private void maybeForceBuilderInitialization() {
+        if (com.google.protobuf.GeneratedMessageV3
+                .alwaysUseFieldBuilders) {
+          getDeviceSpecRenderInfoFieldBuilder();
+        }
       }
       @java.lang.Override
       public Builder clear() {
@@ -987,6 +2434,11 @@ private static final long serialVersionUID = 0L;
         renderQuality_ = 0F;
         renderTimeMillis_ = 0;
         renderExceptionSimpleName_ = "";
+        deviceSpecRenderInfo_ = null;
+        if (deviceSpecRenderInfoBuilder_ != null) {
+          deviceSpecRenderInfoBuilder_.dispose();
+          deviceSpecRenderInfoBuilder_ = null;
+        }
         return this;
       }
 
@@ -1040,6 +2492,12 @@ private static final long serialVersionUID = 0L;
         if (((from_bitField0_ & 0x00000010) != 0)) {
           result.renderExceptionSimpleName_ = renderExceptionSimpleName_;
           to_bitField0_ |= 0x00000010;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.deviceSpecRenderInfo_ = deviceSpecRenderInfoBuilder_ == null
+              ? deviceSpecRenderInfo_
+              : deviceSpecRenderInfoBuilder_.build();
+          to_bitField0_ |= 0x00000020;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -1105,6 +2563,9 @@ private static final long serialVersionUID = 0L;
           bitField0_ |= 0x00000010;
           onChanged();
         }
+        if (other.hasDeviceSpecRenderInfo()) {
+          mergeDeviceSpecRenderInfo(other.getDeviceSpecRenderInfo());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -1163,6 +2624,13 @@ private static final long serialVersionUID = 0L;
                 bitField0_ |= 0x00000010;
                 break;
               } // case 42
+              case 50: {
+                input.readMessage(
+                    getDeviceSpecRenderInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 50
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1498,6 +2966,127 @@ private static final long serialVersionUID = 0L;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
+      }
+
+      private com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo deviceSpecRenderInfo_;
+      private com.google.protobuf.SingleFieldBuilderV3<
+          com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo, com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.Builder, com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfoOrBuilder> deviceSpecRenderInfoBuilder_;
+      /**
+       * <code>optional .android_studio.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo device_spec_render_info = 6;</code>
+       * @return Whether the deviceSpecRenderInfo field is set.
+       */
+      public boolean hasDeviceSpecRenderInfo() {
+        return ((bitField0_ & 0x00000020) != 0);
+      }
+      /**
+       * <code>optional .android_studio.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo device_spec_render_info = 6;</code>
+       * @return The deviceSpecRenderInfo.
+       */
+      public com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo getDeviceSpecRenderInfo() {
+        if (deviceSpecRenderInfoBuilder_ == null) {
+          return deviceSpecRenderInfo_ == null ? com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.getDefaultInstance() : deviceSpecRenderInfo_;
+        } else {
+          return deviceSpecRenderInfoBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>optional .android_studio.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo device_spec_render_info = 6;</code>
+       */
+      public Builder setDeviceSpecRenderInfo(com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo value) {
+        if (deviceSpecRenderInfoBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          deviceSpecRenderInfo_ = value;
+        } else {
+          deviceSpecRenderInfoBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>optional .android_studio.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo device_spec_render_info = 6;</code>
+       */
+      public Builder setDeviceSpecRenderInfo(
+          com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.Builder builderForValue) {
+        if (deviceSpecRenderInfoBuilder_ == null) {
+          deviceSpecRenderInfo_ = builderForValue.build();
+        } else {
+          deviceSpecRenderInfoBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>optional .android_studio.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo device_spec_render_info = 6;</code>
+       */
+      public Builder mergeDeviceSpecRenderInfo(com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo value) {
+        if (deviceSpecRenderInfoBuilder_ == null) {
+          if (((bitField0_ & 0x00000020) != 0) &&
+            deviceSpecRenderInfo_ != null &&
+            deviceSpecRenderInfo_ != com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.getDefaultInstance()) {
+            getDeviceSpecRenderInfoBuilder().mergeFrom(value);
+          } else {
+            deviceSpecRenderInfo_ = value;
+          }
+        } else {
+          deviceSpecRenderInfoBuilder_.mergeFrom(value);
+        }
+        if (deviceSpecRenderInfo_ != null) {
+          bitField0_ |= 0x00000020;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>optional .android_studio.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo device_spec_render_info = 6;</code>
+       */
+      public Builder clearDeviceSpecRenderInfo() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        deviceSpecRenderInfo_ = null;
+        if (deviceSpecRenderInfoBuilder_ != null) {
+          deviceSpecRenderInfoBuilder_.dispose();
+          deviceSpecRenderInfoBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>optional .android_studio.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo device_spec_render_info = 6;</code>
+       */
+      public com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.Builder getDeviceSpecRenderInfoBuilder() {
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return getDeviceSpecRenderInfoFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>optional .android_studio.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo device_spec_render_info = 6;</code>
+       */
+      public com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfoOrBuilder getDeviceSpecRenderInfoOrBuilder() {
+        if (deviceSpecRenderInfoBuilder_ != null) {
+          return deviceSpecRenderInfoBuilder_.getMessageOrBuilder();
+        } else {
+          return deviceSpecRenderInfo_ == null ?
+              com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.getDefaultInstance() : deviceSpecRenderInfo_;
+        }
+      }
+      /**
+       * <code>optional .android_studio.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo device_spec_render_info = 6;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilderV3<
+          com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo, com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.Builder, com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfoOrBuilder> 
+          getDeviceSpecRenderInfoFieldBuilder() {
+        if (deviceSpecRenderInfoBuilder_ == null) {
+          deviceSpecRenderInfoBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo, com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfo.Builder, com.google.wireless.android.sdk.stats.PreviewRefreshEvent.SinglePreviewRender.DeviceSpecRenderInfoOrBuilder>(
+                  getDeviceSpecRenderInfo(),
+                  getParentForChildren(),
+                  isClean());
+          deviceSpecRenderInfo_ = null;
+        }
+        return deviceSpecRenderInfoBuilder_;
       }
       @java.lang.Override
       public final Builder setUnknownFields(

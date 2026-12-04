@@ -899,6 +899,47 @@ private static final long serialVersionUID = 0L;
      * <code>ANDROID_JOURNEYS = 42;</code>
      */
     ANDROID_JOURNEYS(42),
+    /**
+     * <pre>
+     * UI skills bundled with the Android Studio AI plugin: Compose Preview.
+     * </pre>
+     *
+     * <code>CHANGE_COMPOSE_UI = 43;</code>
+     */
+    CHANGE_COMPOSE_UI(43),
+    /**
+     * <code>COMPOSE_CODING_STANDARDS = 44;</code>
+     */
+    COMPOSE_CODING_STANDARDS(44),
+    /**
+     * <code>COMPOSE_IMAGE_TO_CODE = 45;</code>
+     */
+    COMPOSE_IMAGE_TO_CODE(45),
+    /**
+     * <code>COMPOSE_PREVIEW_GENERATOR = 46;</code>
+     */
+    COMPOSE_PREVIEW_GENERATOR(46),
+    /**
+     * <code>FIX_COMPOSE_PREVIEW_ISSUES = 47;</code>
+     */
+    FIX_COMPOSE_PREVIEW_ISSUES(47),
+    /**
+     * <code>WEAR_OS_RESPONSIVE_UI = 48;</code>
+     */
+    WEAR_OS_RESPONSIVE_UI(48),
+    /**
+     * <pre>
+     * UI skills bundled with the Android Studio AI plugin: XML Views to Compose
+     * migration and UI testing.
+     * </pre>
+     *
+     * <code>MIGRATE_XML_TO_COMPOSE = 49;</code>
+     */
+    MIGRATE_XML_TO_COMPOSE(49),
+    /**
+     * <code>ANDROID_UI_TESTING = 50;</code>
+     */
+    ANDROID_UI_TESTING(50),
     ;
 
     /**
@@ -1073,6 +1114,47 @@ private static final long serialVersionUID = 0L;
      * <code>ANDROID_JOURNEYS = 42;</code>
      */
     public static final int ANDROID_JOURNEYS_VALUE = 42;
+    /**
+     * <pre>
+     * UI skills bundled with the Android Studio AI plugin: Compose Preview.
+     * </pre>
+     *
+     * <code>CHANGE_COMPOSE_UI = 43;</code>
+     */
+    public static final int CHANGE_COMPOSE_UI_VALUE = 43;
+    /**
+     * <code>COMPOSE_CODING_STANDARDS = 44;</code>
+     */
+    public static final int COMPOSE_CODING_STANDARDS_VALUE = 44;
+    /**
+     * <code>COMPOSE_IMAGE_TO_CODE = 45;</code>
+     */
+    public static final int COMPOSE_IMAGE_TO_CODE_VALUE = 45;
+    /**
+     * <code>COMPOSE_PREVIEW_GENERATOR = 46;</code>
+     */
+    public static final int COMPOSE_PREVIEW_GENERATOR_VALUE = 46;
+    /**
+     * <code>FIX_COMPOSE_PREVIEW_ISSUES = 47;</code>
+     */
+    public static final int FIX_COMPOSE_PREVIEW_ISSUES_VALUE = 47;
+    /**
+     * <code>WEAR_OS_RESPONSIVE_UI = 48;</code>
+     */
+    public static final int WEAR_OS_RESPONSIVE_UI_VALUE = 48;
+    /**
+     * <pre>
+     * UI skills bundled with the Android Studio AI plugin: XML Views to Compose
+     * migration and UI testing.
+     * </pre>
+     *
+     * <code>MIGRATE_XML_TO_COMPOSE = 49;</code>
+     */
+    public static final int MIGRATE_XML_TO_COMPOSE_VALUE = 49;
+    /**
+     * <code>ANDROID_UI_TESTING = 50;</code>
+     */
+    public static final int ANDROID_UI_TESTING_VALUE = 50;
 
 
     public final int getNumber() {
@@ -1138,6 +1220,14 @@ private static final long serialVersionUID = 0L;
         case 40: return FIRESTORE_RULES_CREATION;
         case 41: return XCODE_PROJECT_SETUP;
         case 42: return ANDROID_JOURNEYS;
+        case 43: return CHANGE_COMPOSE_UI;
+        case 44: return COMPOSE_CODING_STANDARDS;
+        case 45: return COMPOSE_IMAGE_TO_CODE;
+        case 46: return COMPOSE_PREVIEW_GENERATOR;
+        case 47: return FIX_COMPOSE_PREVIEW_ISSUES;
+        case 48: return WEAR_OS_RESPONSIVE_UI;
+        case 49: return MIGRATE_XML_TO_COMPOSE;
+        case 50: return ANDROID_UI_TESTING;
         default: return null;
       }
     }
