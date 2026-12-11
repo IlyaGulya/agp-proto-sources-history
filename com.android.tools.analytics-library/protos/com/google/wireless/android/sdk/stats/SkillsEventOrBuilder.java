@@ -80,5 +80,20 @@ public interface SkillsEventOrBuilder extends
    */
   com.google.wireless.android.sdk.stats.SkillsEvent.UserActionOrBuilder getUserActionOrBuilder();
 
+  /**
+   * <code>.android_studio.SkillsEvent.DuplicateSkillDetection duplicate_skill_detection = 5 [lazy = true];</code>
+   * @return Whether the duplicateSkillDetection field is set.
+   */
+  boolean hasDuplicateSkillDetection();
+  /**
+   * <code>.android_studio.SkillsEvent.DuplicateSkillDetection duplicate_skill_detection = 5 [lazy = true];</code>
+   * @return The duplicateSkillDetection.
+   */
+  com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection getDuplicateSkillDetection();
+  /**
+   * <code>.android_studio.SkillsEvent.DuplicateSkillDetection duplicate_skill_detection = 5 [lazy = true];</code>
+   */
+  com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetectionOrBuilder getDuplicateSkillDetectionOrBuilder();
+
   com.google.wireless.android.sdk.stats.SkillsEvent.EventCase getEventCase();
 }

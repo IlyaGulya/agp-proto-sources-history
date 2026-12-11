@@ -1818,6 +1818,1289 @@ private static final long serialVersionUID = 0L;
 
   }
 
+  public interface WarningOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:android_studio.LeakCanaryTaskMetadata.Warning)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>optional .android_studio.LeakCanaryTaskMetadata.Warning.WarningCode code = 1;</code>
+     * @return Whether the code field is set.
+     */
+    boolean hasCode();
+    /**
+     * <code>optional .android_studio.LeakCanaryTaskMetadata.Warning.WarningCode code = 1;</code>
+     * @return The code.
+     */
+    com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning.WarningCode getCode();
+  }
+  /**
+   * Protobuf type {@code android_studio.LeakCanaryTaskMetadata.Warning}
+   */
+  public static final class Warning extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:android_studio.LeakCanaryTaskMetadata.Warning)
+      WarningOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use Warning.newBuilder() to construct.
+    private Warning(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private Warning() {
+      code_ = 0;
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new Warning();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return com.google.wireless.android.sdk.stats.AndroidStudioStats.internal_static_android_studio_LeakCanaryTaskMetadata_Warning_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return com.google.wireless.android.sdk.stats.AndroidStudioStats.internal_static_android_studio_LeakCanaryTaskMetadata_Warning_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning.class, com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning.Builder.class);
+    }
+
+    /**
+     * Protobuf enum {@code android_studio.LeakCanaryTaskMetadata.Warning.WarningCode}
+     */
+    public enum WarningCode
+        implements com.google.protobuf.ProtocolMessageEnum {
+      /**
+       * <code>UNKNOWN_WARNING = 0;</code>
+       */
+      UNKNOWN_WARNING(0),
+      /**
+       * <code>ON_DEVICE_HEAP_DUMP_FAILED = 1;</code>
+       */
+      ON_DEVICE_HEAP_DUMP_FAILED(1),
+      /**
+       * <code>ON_DEVICE_SAVE_FAILED = 2;</code>
+       */
+      ON_DEVICE_SAVE_FAILED(2),
+      /**
+       * <code>ON_DEVICE_RESULT_READ_FAILED = 3;</code>
+       */
+      ON_DEVICE_RESULT_READ_FAILED(3),
+      ;
+
+      /**
+       * <code>UNKNOWN_WARNING = 0;</code>
+       */
+      public static final int UNKNOWN_WARNING_VALUE = 0;
+      /**
+       * <code>ON_DEVICE_HEAP_DUMP_FAILED = 1;</code>
+       */
+      public static final int ON_DEVICE_HEAP_DUMP_FAILED_VALUE = 1;
+      /**
+       * <code>ON_DEVICE_SAVE_FAILED = 2;</code>
+       */
+      public static final int ON_DEVICE_SAVE_FAILED_VALUE = 2;
+      /**
+       * <code>ON_DEVICE_RESULT_READ_FAILED = 3;</code>
+       */
+      public static final int ON_DEVICE_RESULT_READ_FAILED_VALUE = 3;
+
+
+      public final int getNumber() {
+        return value;
+      }
+
+      /**
+       * @param value The numeric wire value of the corresponding enum entry.
+       * @return The enum associated with the given numeric wire value.
+       * @deprecated Use {@link #forNumber(int)} instead.
+       */
+      @java.lang.Deprecated
+      public static WarningCode valueOf(int value) {
+        return forNumber(value);
+      }
+
+      /**
+       * @param value The numeric wire value of the corresponding enum entry.
+       * @return The enum associated with the given numeric wire value.
+       */
+      public static WarningCode forNumber(int value) {
+        switch (value) {
+          case 0: return UNKNOWN_WARNING;
+          case 1: return ON_DEVICE_HEAP_DUMP_FAILED;
+          case 2: return ON_DEVICE_SAVE_FAILED;
+          case 3: return ON_DEVICE_RESULT_READ_FAILED;
+          default: return null;
+        }
+      }
+
+      public static com.google.protobuf.Internal.EnumLiteMap<WarningCode>
+          internalGetValueMap() {
+        return internalValueMap;
+      }
+      private static final com.google.protobuf.Internal.EnumLiteMap<
+          WarningCode> internalValueMap =
+            new com.google.protobuf.Internal.EnumLiteMap<WarningCode>() {
+              public WarningCode findValueByNumber(int number) {
+                return WarningCode.forNumber(number);
+              }
+            };
+
+      public final com.google.protobuf.Descriptors.EnumValueDescriptor
+          getValueDescriptor() {
+        return getDescriptor().getValues().get(ordinal());
+      }
+      public final com.google.protobuf.Descriptors.EnumDescriptor
+          getDescriptorForType() {
+        return getDescriptor();
+      }
+      public static final com.google.protobuf.Descriptors.EnumDescriptor
+          getDescriptor() {
+        return com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning.getDescriptor().getEnumTypes().get(0);
+      }
+
+      private static final WarningCode[] VALUES = values();
+
+      public static WarningCode valueOf(
+          com.google.protobuf.Descriptors.EnumValueDescriptor desc) {
+        if (desc.getType() != getDescriptor()) {
+          throw new java.lang.IllegalArgumentException(
+            "EnumValueDescriptor is not for this type.");
+        }
+        return VALUES[desc.getIndex()];
+      }
+
+      private final int value;
+
+      private WarningCode(int value) {
+        this.value = value;
+      }
+
+      // @@protoc_insertion_point(enum_scope:android_studio.LeakCanaryTaskMetadata.Warning.WarningCode)
+    }
+
+    private int bitField0_;
+    public static final int CODE_FIELD_NUMBER = 1;
+    private int code_ = 0;
+    /**
+     * <code>optional .android_studio.LeakCanaryTaskMetadata.Warning.WarningCode code = 1;</code>
+     * @return Whether the code field is set.
+     */
+    @java.lang.Override public boolean hasCode() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <code>optional .android_studio.LeakCanaryTaskMetadata.Warning.WarningCode code = 1;</code>
+     * @return The code.
+     */
+    @java.lang.Override public com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning.WarningCode getCode() {
+      com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning.WarningCode result = com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning.WarningCode.forNumber(code_);
+      return result == null ? com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning.WarningCode.UNKNOWN_WARNING : result;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeEnum(1, code_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(1, code_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning)) {
+        return super.equals(obj);
+      }
+      com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning other = (com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning) obj;
+
+      if (hasCode() != other.hasCode()) return false;
+      if (hasCode()) {
+        if (code_ != other.code_) return false;
+      }
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (hasCode()) {
+        hash = (37 * hash) + CODE_FIELD_NUMBER;
+        hash = (53 * hash) + code_;
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code android_studio.LeakCanaryTaskMetadata.Warning}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:android_studio.LeakCanaryTaskMetadata.Warning)
+        com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.WarningOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return com.google.wireless.android.sdk.stats.AndroidStudioStats.internal_static_android_studio_LeakCanaryTaskMetadata_Warning_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return com.google.wireless.android.sdk.stats.AndroidStudioStats.internal_static_android_studio_LeakCanaryTaskMetadata_Warning_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning.class, com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning.Builder.class);
+      }
+
+      // Construct using com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        code_ = 0;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return com.google.wireless.android.sdk.stats.AndroidStudioStats.internal_static_android_studio_LeakCanaryTaskMetadata_Warning_descriptor;
+      }
+
+      @java.lang.Override
+      public com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning getDefaultInstanceForType() {
+        return com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning build() {
+        com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning buildPartial() {
+        com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning result = new com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning result) {
+        int from_bitField0_ = bitField0_;
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.code_ = code_;
+          to_bitField0_ |= 0x00000001;
+        }
+        result.bitField0_ |= to_bitField0_;
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning) {
+          return mergeFrom((com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning other) {
+        if (other == com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning.getDefaultInstance()) return this;
+        if (other.hasCode()) {
+          setCode(other.getCode());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                int tmpRaw = input.readEnum();
+                com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning.WarningCode tmpValue =
+                    com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning.WarningCode.forNumber(tmpRaw);
+                if (tmpValue == null) {
+                  mergeUnknownVarintField(1, tmpRaw);
+                } else {
+                  code_ = tmpRaw;
+                  bitField0_ |= 0x00000001;
+                }
+                break;
+              } // case 8
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private int code_ = 0;
+      /**
+       * <code>optional .android_studio.LeakCanaryTaskMetadata.Warning.WarningCode code = 1;</code>
+       * @return Whether the code field is set.
+       */
+      @java.lang.Override public boolean hasCode() {
+        return ((bitField0_ & 0x00000001) != 0);
+      }
+      /**
+       * <code>optional .android_studio.LeakCanaryTaskMetadata.Warning.WarningCode code = 1;</code>
+       * @return The code.
+       */
+      @java.lang.Override
+      public com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning.WarningCode getCode() {
+        com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning.WarningCode result = com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning.WarningCode.forNumber(code_);
+        return result == null ? com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning.WarningCode.UNKNOWN_WARNING : result;
+      }
+      /**
+       * <code>optional .android_studio.LeakCanaryTaskMetadata.Warning.WarningCode code = 1;</code>
+       * @param value The code to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCode(com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning.WarningCode value) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        bitField0_ |= 0x00000001;
+        code_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>optional .android_studio.LeakCanaryTaskMetadata.Warning.WarningCode code = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCode() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        code_ = 0;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:android_studio.LeakCanaryTaskMetadata.Warning)
+    }
+
+    // @@protoc_insertion_point(class_scope:android_studio.LeakCanaryTaskMetadata.Warning)
+    private static final com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning();
+    }
+
+    public static com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    @java.lang.Deprecated public static final com.google.protobuf.Parser<Warning>
+        PARSER = new com.google.protobuf.AbstractParser<Warning>() {
+      @java.lang.Override
+      public Warning parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<Warning> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<Warning> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface PreStartCheckOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:android_studio.LeakCanaryTaskMetadata.PreStartCheck)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>optional .android_studio.LeakCanaryTaskMetadata.PreStartCheck.CheckResult result = 1;</code>
+     * @return Whether the result field is set.
+     */
+    boolean hasResult();
+    /**
+     * <code>optional .android_studio.LeakCanaryTaskMetadata.PreStartCheck.CheckResult result = 1;</code>
+     * @return The result.
+     */
+    com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck.CheckResult getResult();
+  }
+  /**
+   * Protobuf type {@code android_studio.LeakCanaryTaskMetadata.PreStartCheck}
+   */
+  public static final class PreStartCheck extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:android_studio.LeakCanaryTaskMetadata.PreStartCheck)
+      PreStartCheckOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use PreStartCheck.newBuilder() to construct.
+    private PreStartCheck(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private PreStartCheck() {
+      result_ = 0;
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new PreStartCheck();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return com.google.wireless.android.sdk.stats.AndroidStudioStats.internal_static_android_studio_LeakCanaryTaskMetadata_PreStartCheck_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return com.google.wireless.android.sdk.stats.AndroidStudioStats.internal_static_android_studio_LeakCanaryTaskMetadata_PreStartCheck_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck.class, com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck.Builder.class);
+    }
+
+    /**
+     * Protobuf enum {@code android_studio.LeakCanaryTaskMetadata.PreStartCheck.CheckResult}
+     */
+    public enum CheckResult
+        implements com.google.protobuf.ProtocolMessageEnum {
+      /**
+       * <code>UNKNOWN_CHECK_RESULT = 0;</code>
+       */
+      UNKNOWN_CHECK_RESULT(0),
+      /**
+       * <code>AGENT_ATTACH_FAILED = 1;</code>
+       */
+      AGENT_ATTACH_FAILED(1),
+      /**
+       * <code>TRANSPORT_TIMEOUT = 2;</code>
+       */
+      TRANSPORT_TIMEOUT(2),
+      /**
+       * <code>LIBRARY_NOT_INSTALLED_TIMEOUT = 3;</code>
+       */
+      LIBRARY_NOT_INSTALLED_TIMEOUT(3),
+      /**
+       * <code>LIBRARY_REFLECTION_FAILED = 4;</code>
+       */
+      LIBRARY_REFLECTION_FAILED(4),
+      /**
+       * <code>COMMAND_SEND_FAILED = 5;</code>
+       */
+      COMMAND_SEND_FAILED(5),
+      /**
+       * <code>PASSED = 6;</code>
+       */
+      PASSED(6),
+      ;
+
+      /**
+       * <code>UNKNOWN_CHECK_RESULT = 0;</code>
+       */
+      public static final int UNKNOWN_CHECK_RESULT_VALUE = 0;
+      /**
+       * <code>AGENT_ATTACH_FAILED = 1;</code>
+       */
+      public static final int AGENT_ATTACH_FAILED_VALUE = 1;
+      /**
+       * <code>TRANSPORT_TIMEOUT = 2;</code>
+       */
+      public static final int TRANSPORT_TIMEOUT_VALUE = 2;
+      /**
+       * <code>LIBRARY_NOT_INSTALLED_TIMEOUT = 3;</code>
+       */
+      public static final int LIBRARY_NOT_INSTALLED_TIMEOUT_VALUE = 3;
+      /**
+       * <code>LIBRARY_REFLECTION_FAILED = 4;</code>
+       */
+      public static final int LIBRARY_REFLECTION_FAILED_VALUE = 4;
+      /**
+       * <code>COMMAND_SEND_FAILED = 5;</code>
+       */
+      public static final int COMMAND_SEND_FAILED_VALUE = 5;
+      /**
+       * <code>PASSED = 6;</code>
+       */
+      public static final int PASSED_VALUE = 6;
+
+
+      public final int getNumber() {
+        return value;
+      }
+
+      /**
+       * @param value The numeric wire value of the corresponding enum entry.
+       * @return The enum associated with the given numeric wire value.
+       * @deprecated Use {@link #forNumber(int)} instead.
+       */
+      @java.lang.Deprecated
+      public static CheckResult valueOf(int value) {
+        return forNumber(value);
+      }
+
+      /**
+       * @param value The numeric wire value of the corresponding enum entry.
+       * @return The enum associated with the given numeric wire value.
+       */
+      public static CheckResult forNumber(int value) {
+        switch (value) {
+          case 0: return UNKNOWN_CHECK_RESULT;
+          case 1: return AGENT_ATTACH_FAILED;
+          case 2: return TRANSPORT_TIMEOUT;
+          case 3: return LIBRARY_NOT_INSTALLED_TIMEOUT;
+          case 4: return LIBRARY_REFLECTION_FAILED;
+          case 5: return COMMAND_SEND_FAILED;
+          case 6: return PASSED;
+          default: return null;
+        }
+      }
+
+      public static com.google.protobuf.Internal.EnumLiteMap<CheckResult>
+          internalGetValueMap() {
+        return internalValueMap;
+      }
+      private static final com.google.protobuf.Internal.EnumLiteMap<
+          CheckResult> internalValueMap =
+            new com.google.protobuf.Internal.EnumLiteMap<CheckResult>() {
+              public CheckResult findValueByNumber(int number) {
+                return CheckResult.forNumber(number);
+              }
+            };
+
+      public final com.google.protobuf.Descriptors.EnumValueDescriptor
+          getValueDescriptor() {
+        return getDescriptor().getValues().get(ordinal());
+      }
+      public final com.google.protobuf.Descriptors.EnumDescriptor
+          getDescriptorForType() {
+        return getDescriptor();
+      }
+      public static final com.google.protobuf.Descriptors.EnumDescriptor
+          getDescriptor() {
+        return com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck.getDescriptor().getEnumTypes().get(0);
+      }
+
+      private static final CheckResult[] VALUES = values();
+
+      public static CheckResult valueOf(
+          com.google.protobuf.Descriptors.EnumValueDescriptor desc) {
+        if (desc.getType() != getDescriptor()) {
+          throw new java.lang.IllegalArgumentException(
+            "EnumValueDescriptor is not for this type.");
+        }
+        return VALUES[desc.getIndex()];
+      }
+
+      private final int value;
+
+      private CheckResult(int value) {
+        this.value = value;
+      }
+
+      // @@protoc_insertion_point(enum_scope:android_studio.LeakCanaryTaskMetadata.PreStartCheck.CheckResult)
+    }
+
+    private int bitField0_;
+    public static final int RESULT_FIELD_NUMBER = 1;
+    private int result_ = 0;
+    /**
+     * <code>optional .android_studio.LeakCanaryTaskMetadata.PreStartCheck.CheckResult result = 1;</code>
+     * @return Whether the result field is set.
+     */
+    @java.lang.Override public boolean hasResult() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <code>optional .android_studio.LeakCanaryTaskMetadata.PreStartCheck.CheckResult result = 1;</code>
+     * @return The result.
+     */
+    @java.lang.Override public com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck.CheckResult getResult() {
+      com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck.CheckResult result = com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck.CheckResult.forNumber(result_);
+      return result == null ? com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck.CheckResult.UNKNOWN_CHECK_RESULT : result;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeEnum(1, result_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(1, result_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck)) {
+        return super.equals(obj);
+      }
+      com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck other = (com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck) obj;
+
+      if (hasResult() != other.hasResult()) return false;
+      if (hasResult()) {
+        if (result_ != other.result_) return false;
+      }
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (hasResult()) {
+        hash = (37 * hash) + RESULT_FIELD_NUMBER;
+        hash = (53 * hash) + result_;
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code android_studio.LeakCanaryTaskMetadata.PreStartCheck}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:android_studio.LeakCanaryTaskMetadata.PreStartCheck)
+        com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheckOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return com.google.wireless.android.sdk.stats.AndroidStudioStats.internal_static_android_studio_LeakCanaryTaskMetadata_PreStartCheck_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return com.google.wireless.android.sdk.stats.AndroidStudioStats.internal_static_android_studio_LeakCanaryTaskMetadata_PreStartCheck_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck.class, com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck.Builder.class);
+      }
+
+      // Construct using com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        result_ = 0;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return com.google.wireless.android.sdk.stats.AndroidStudioStats.internal_static_android_studio_LeakCanaryTaskMetadata_PreStartCheck_descriptor;
+      }
+
+      @java.lang.Override
+      public com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck getDefaultInstanceForType() {
+        return com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck build() {
+        com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck buildPartial() {
+        com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck result = new com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck result) {
+        int from_bitField0_ = bitField0_;
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.result_ = result_;
+          to_bitField0_ |= 0x00000001;
+        }
+        result.bitField0_ |= to_bitField0_;
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck) {
+          return mergeFrom((com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck other) {
+        if (other == com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck.getDefaultInstance()) return this;
+        if (other.hasResult()) {
+          setResult(other.getResult());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                int tmpRaw = input.readEnum();
+                com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck.CheckResult tmpValue =
+                    com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck.CheckResult.forNumber(tmpRaw);
+                if (tmpValue == null) {
+                  mergeUnknownVarintField(1, tmpRaw);
+                } else {
+                  result_ = tmpRaw;
+                  bitField0_ |= 0x00000001;
+                }
+                break;
+              } // case 8
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private int result_ = 0;
+      /**
+       * <code>optional .android_studio.LeakCanaryTaskMetadata.PreStartCheck.CheckResult result = 1;</code>
+       * @return Whether the result field is set.
+       */
+      @java.lang.Override public boolean hasResult() {
+        return ((bitField0_ & 0x00000001) != 0);
+      }
+      /**
+       * <code>optional .android_studio.LeakCanaryTaskMetadata.PreStartCheck.CheckResult result = 1;</code>
+       * @return The result.
+       */
+      @java.lang.Override
+      public com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck.CheckResult getResult() {
+        com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck.CheckResult result = com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck.CheckResult.forNumber(result_);
+        return result == null ? com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck.CheckResult.UNKNOWN_CHECK_RESULT : result;
+      }
+      /**
+       * <code>optional .android_studio.LeakCanaryTaskMetadata.PreStartCheck.CheckResult result = 1;</code>
+       * @param value The result to set.
+       * @return This builder for chaining.
+       */
+      public Builder setResult(com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck.CheckResult value) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        bitField0_ |= 0x00000001;
+        result_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>optional .android_studio.LeakCanaryTaskMetadata.PreStartCheck.CheckResult result = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearResult() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        result_ = 0;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:android_studio.LeakCanaryTaskMetadata.PreStartCheck)
+    }
+
+    // @@protoc_insertion_point(class_scope:android_studio.LeakCanaryTaskMetadata.PreStartCheck)
+    private static final com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck();
+    }
+
+    public static com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    @java.lang.Deprecated public static final com.google.protobuf.Parser<PreStartCheck>
+        PARSER = new com.google.protobuf.AbstractParser<PreStartCheck>() {
+      @java.lang.Override
+      public PreStartCheck parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<PreStartCheck> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<PreStartCheck> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   private int bitField0_;
   public static final int TASK_ID_FIELD_NUMBER = 1;
   private long taskId_ = 0L;
@@ -1901,6 +3184,77 @@ private static final long serialVersionUID = 0L;
     return leakAnalysis_ == null ? com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.LeakAnalysis.getDefaultInstance() : leakAnalysis_;
   }
 
+  public static final int WARNING_FIELD_NUMBER = 5;
+  private com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning warning_;
+  /**
+   * <code>optional .android_studio.LeakCanaryTaskMetadata.Warning warning = 5;</code>
+   * @return Whether the warning field is set.
+   */
+  @java.lang.Override
+  public boolean hasWarning() {
+    return ((bitField0_ & 0x00000010) != 0);
+  }
+  /**
+   * <code>optional .android_studio.LeakCanaryTaskMetadata.Warning warning = 5;</code>
+   * @return The warning.
+   */
+  @java.lang.Override
+  public com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning getWarning() {
+    return warning_ == null ? com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning.getDefaultInstance() : warning_;
+  }
+  /**
+   * <code>optional .android_studio.LeakCanaryTaskMetadata.Warning warning = 5;</code>
+   */
+  @java.lang.Override
+  public com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.WarningOrBuilder getWarningOrBuilder() {
+    return warning_ == null ? com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning.getDefaultInstance() : warning_;
+  }
+
+  public static final int PRE_START_CHECK_FIELD_NUMBER = 6;
+  private com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck preStartCheck_;
+  /**
+   * <code>optional .android_studio.LeakCanaryTaskMetadata.PreStartCheck pre_start_check = 6;</code>
+   * @return Whether the preStartCheck field is set.
+   */
+  @java.lang.Override
+  public boolean hasPreStartCheck() {
+    return ((bitField0_ & 0x00000020) != 0);
+  }
+  /**
+   * <code>optional .android_studio.LeakCanaryTaskMetadata.PreStartCheck pre_start_check = 6;</code>
+   * @return The preStartCheck.
+   */
+  @java.lang.Override
+  public com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck getPreStartCheck() {
+    return preStartCheck_ == null ? com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck.getDefaultInstance() : preStartCheck_;
+  }
+  /**
+   * <code>optional .android_studio.LeakCanaryTaskMetadata.PreStartCheck pre_start_check = 6;</code>
+   */
+  @java.lang.Override
+  public com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheckOrBuilder getPreStartCheckOrBuilder() {
+    return preStartCheck_ == null ? com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck.getDefaultInstance() : preStartCheck_;
+  }
+
+  public static final int MANUAL_TRACE_RECEIVED_FIELD_NUMBER = 7;
+  private boolean manualTraceReceived_ = false;
+  /**
+   * <code>optional bool manual_trace_received = 7;</code>
+   * @return Whether the manualTraceReceived field is set.
+   */
+  @java.lang.Override
+  public boolean hasManualTraceReceived() {
+    return ((bitField0_ & 0x00000040) != 0);
+  }
+  /**
+   * <code>optional bool manual_trace_received = 7;</code>
+   * @return The manualTraceReceived.
+   */
+  @java.lang.Override
+  public boolean getManualTraceReceived() {
+    return manualTraceReceived_;
+  }
+
   private byte memoizedIsInitialized = -1;
   @java.lang.Override
   public final boolean isInitialized() {
@@ -1927,6 +3281,15 @@ private static final long serialVersionUID = 0L;
     if (((bitField0_ & 0x00000008) != 0)) {
       output.writeMessage(4, getLeakAnalysis());
     }
+    if (((bitField0_ & 0x00000010) != 0)) {
+      output.writeMessage(5, getWarning());
+    }
+    if (((bitField0_ & 0x00000020) != 0)) {
+      output.writeMessage(6, getPreStartCheck());
+    }
+    if (((bitField0_ & 0x00000040) != 0)) {
+      output.writeBool(7, manualTraceReceived_);
+    }
     getUnknownFields().writeTo(output);
   }
 
@@ -1951,6 +3314,18 @@ private static final long serialVersionUID = 0L;
     if (((bitField0_ & 0x00000008) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(4, getLeakAnalysis());
+    }
+    if (((bitField0_ & 0x00000010) != 0)) {
+      size += com.google.protobuf.CodedOutputStream
+        .computeMessageSize(5, getWarning());
+    }
+    if (((bitField0_ & 0x00000020) != 0)) {
+      size += com.google.protobuf.CodedOutputStream
+        .computeMessageSize(6, getPreStartCheck());
+    }
+    if (((bitField0_ & 0x00000040) != 0)) {
+      size += com.google.protobuf.CodedOutputStream
+        .computeBoolSize(7, manualTraceReceived_);
     }
     size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
@@ -1986,6 +3361,21 @@ private static final long serialVersionUID = 0L;
       if (!getLeakAnalysis()
           .equals(other.getLeakAnalysis())) return false;
     }
+    if (hasWarning() != other.hasWarning()) return false;
+    if (hasWarning()) {
+      if (!getWarning()
+          .equals(other.getWarning())) return false;
+    }
+    if (hasPreStartCheck() != other.hasPreStartCheck()) return false;
+    if (hasPreStartCheck()) {
+      if (!getPreStartCheck()
+          .equals(other.getPreStartCheck())) return false;
+    }
+    if (hasManualTraceReceived() != other.hasManualTraceReceived()) return false;
+    if (hasManualTraceReceived()) {
+      if (getManualTraceReceived()
+          != other.getManualTraceReceived()) return false;
+    }
     if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
@@ -2014,6 +3404,19 @@ private static final long serialVersionUID = 0L;
     if (hasLeakAnalysis()) {
       hash = (37 * hash) + LEAK_ANALYSIS_FIELD_NUMBER;
       hash = (53 * hash) + getLeakAnalysis().hashCode();
+    }
+    if (hasWarning()) {
+      hash = (37 * hash) + WARNING_FIELD_NUMBER;
+      hash = (53 * hash) + getWarning().hashCode();
+    }
+    if (hasPreStartCheck()) {
+      hash = (37 * hash) + PRE_START_CHECK_FIELD_NUMBER;
+      hash = (53 * hash) + getPreStartCheck().hashCode();
+    }
+    if (hasManualTraceReceived()) {
+      hash = (37 * hash) + MANUAL_TRACE_RECEIVED_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getManualTraceReceived());
     }
     hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
@@ -2146,6 +3549,8 @@ private static final long serialVersionUID = 0L;
       if (com.google.protobuf.GeneratedMessageV3
               .alwaysUseFieldBuilders) {
         getLeakAnalysisFieldBuilder();
+        getWarningFieldBuilder();
+        getPreStartCheckFieldBuilder();
       }
     }
     @java.lang.Override
@@ -2160,6 +3565,17 @@ private static final long serialVersionUID = 0L;
         leakAnalysisBuilder_.dispose();
         leakAnalysisBuilder_ = null;
       }
+      warning_ = null;
+      if (warningBuilder_ != null) {
+        warningBuilder_.dispose();
+        warningBuilder_ = null;
+      }
+      preStartCheck_ = null;
+      if (preStartCheckBuilder_ != null) {
+        preStartCheckBuilder_.dispose();
+        preStartCheckBuilder_ = null;
+      }
+      manualTraceReceived_ = false;
       return this;
     }
 
@@ -2211,6 +3627,22 @@ private static final long serialVersionUID = 0L;
             ? leakAnalysis_
             : leakAnalysisBuilder_.build();
         to_bitField0_ |= 0x00000008;
+      }
+      if (((from_bitField0_ & 0x00000010) != 0)) {
+        result.warning_ = warningBuilder_ == null
+            ? warning_
+            : warningBuilder_.build();
+        to_bitField0_ |= 0x00000010;
+      }
+      if (((from_bitField0_ & 0x00000020) != 0)) {
+        result.preStartCheck_ = preStartCheckBuilder_ == null
+            ? preStartCheck_
+            : preStartCheckBuilder_.build();
+        to_bitField0_ |= 0x00000020;
+      }
+      if (((from_bitField0_ & 0x00000040) != 0)) {
+        result.manualTraceReceived_ = manualTraceReceived_;
+        to_bitField0_ |= 0x00000040;
       }
       result.bitField0_ |= to_bitField0_;
     }
@@ -2271,6 +3703,15 @@ private static final long serialVersionUID = 0L;
       if (other.hasLeakAnalysis()) {
         mergeLeakAnalysis(other.getLeakAnalysis());
       }
+      if (other.hasWarning()) {
+        mergeWarning(other.getWarning());
+      }
+      if (other.hasPreStartCheck()) {
+        mergePreStartCheck(other.getPreStartCheck());
+      }
+      if (other.hasManualTraceReceived()) {
+        setManualTraceReceived(other.getManualTraceReceived());
+      }
       this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
       return this;
@@ -2326,6 +3767,25 @@ private static final long serialVersionUID = 0L;
               bitField0_ |= 0x00000008;
               break;
             } // case 34
+            case 42: {
+              input.readMessage(
+                  getWarningFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000010;
+              break;
+            } // case 42
+            case 50: {
+              input.readMessage(
+                  getPreStartCheckFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00000020;
+              break;
+            } // case 50
+            case 56: {
+              manualTraceReceived_ = input.readBool();
+              bitField0_ |= 0x00000040;
+              break;
+            } // case 56
             default: {
               if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                 done = true; // was an endgroup tag
@@ -2584,6 +4044,288 @@ private static final long serialVersionUID = 0L;
         leakAnalysis_ = null;
       }
       return leakAnalysisBuilder_;
+    }
+
+    private com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning warning_;
+    private com.google.protobuf.SingleFieldBuilderV3<
+        com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning, com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning.Builder, com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.WarningOrBuilder> warningBuilder_;
+    /**
+     * <code>optional .android_studio.LeakCanaryTaskMetadata.Warning warning = 5;</code>
+     * @return Whether the warning field is set.
+     */
+    public boolean hasWarning() {
+      return ((bitField0_ & 0x00000010) != 0);
+    }
+    /**
+     * <code>optional .android_studio.LeakCanaryTaskMetadata.Warning warning = 5;</code>
+     * @return The warning.
+     */
+    public com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning getWarning() {
+      if (warningBuilder_ == null) {
+        return warning_ == null ? com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning.getDefaultInstance() : warning_;
+      } else {
+        return warningBuilder_.getMessage();
+      }
+    }
+    /**
+     * <code>optional .android_studio.LeakCanaryTaskMetadata.Warning warning = 5;</code>
+     */
+    public Builder setWarning(com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning value) {
+      if (warningBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        warning_ = value;
+      } else {
+        warningBuilder_.setMessage(value);
+      }
+      bitField0_ |= 0x00000010;
+      onChanged();
+      return this;
+    }
+    /**
+     * <code>optional .android_studio.LeakCanaryTaskMetadata.Warning warning = 5;</code>
+     */
+    public Builder setWarning(
+        com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning.Builder builderForValue) {
+      if (warningBuilder_ == null) {
+        warning_ = builderForValue.build();
+      } else {
+        warningBuilder_.setMessage(builderForValue.build());
+      }
+      bitField0_ |= 0x00000010;
+      onChanged();
+      return this;
+    }
+    /**
+     * <code>optional .android_studio.LeakCanaryTaskMetadata.Warning warning = 5;</code>
+     */
+    public Builder mergeWarning(com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning value) {
+      if (warningBuilder_ == null) {
+        if (((bitField0_ & 0x00000010) != 0) &&
+          warning_ != null &&
+          warning_ != com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning.getDefaultInstance()) {
+          getWarningBuilder().mergeFrom(value);
+        } else {
+          warning_ = value;
+        }
+      } else {
+        warningBuilder_.mergeFrom(value);
+      }
+      if (warning_ != null) {
+        bitField0_ |= 0x00000010;
+        onChanged();
+      }
+      return this;
+    }
+    /**
+     * <code>optional .android_studio.LeakCanaryTaskMetadata.Warning warning = 5;</code>
+     */
+    public Builder clearWarning() {
+      bitField0_ = (bitField0_ & ~0x00000010);
+      warning_ = null;
+      if (warningBuilder_ != null) {
+        warningBuilder_.dispose();
+        warningBuilder_ = null;
+      }
+      onChanged();
+      return this;
+    }
+    /**
+     * <code>optional .android_studio.LeakCanaryTaskMetadata.Warning warning = 5;</code>
+     */
+    public com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning.Builder getWarningBuilder() {
+      bitField0_ |= 0x00000010;
+      onChanged();
+      return getWarningFieldBuilder().getBuilder();
+    }
+    /**
+     * <code>optional .android_studio.LeakCanaryTaskMetadata.Warning warning = 5;</code>
+     */
+    public com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.WarningOrBuilder getWarningOrBuilder() {
+      if (warningBuilder_ != null) {
+        return warningBuilder_.getMessageOrBuilder();
+      } else {
+        return warning_ == null ?
+            com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning.getDefaultInstance() : warning_;
+      }
+    }
+    /**
+     * <code>optional .android_studio.LeakCanaryTaskMetadata.Warning warning = 5;</code>
+     */
+    private com.google.protobuf.SingleFieldBuilderV3<
+        com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning, com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning.Builder, com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.WarningOrBuilder> 
+        getWarningFieldBuilder() {
+      if (warningBuilder_ == null) {
+        warningBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning, com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning.Builder, com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.WarningOrBuilder>(
+                getWarning(),
+                getParentForChildren(),
+                isClean());
+        warning_ = null;
+      }
+      return warningBuilder_;
+    }
+
+    private com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck preStartCheck_;
+    private com.google.protobuf.SingleFieldBuilderV3<
+        com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck, com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck.Builder, com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheckOrBuilder> preStartCheckBuilder_;
+    /**
+     * <code>optional .android_studio.LeakCanaryTaskMetadata.PreStartCheck pre_start_check = 6;</code>
+     * @return Whether the preStartCheck field is set.
+     */
+    public boolean hasPreStartCheck() {
+      return ((bitField0_ & 0x00000020) != 0);
+    }
+    /**
+     * <code>optional .android_studio.LeakCanaryTaskMetadata.PreStartCheck pre_start_check = 6;</code>
+     * @return The preStartCheck.
+     */
+    public com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck getPreStartCheck() {
+      if (preStartCheckBuilder_ == null) {
+        return preStartCheck_ == null ? com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck.getDefaultInstance() : preStartCheck_;
+      } else {
+        return preStartCheckBuilder_.getMessage();
+      }
+    }
+    /**
+     * <code>optional .android_studio.LeakCanaryTaskMetadata.PreStartCheck pre_start_check = 6;</code>
+     */
+    public Builder setPreStartCheck(com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck value) {
+      if (preStartCheckBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        preStartCheck_ = value;
+      } else {
+        preStartCheckBuilder_.setMessage(value);
+      }
+      bitField0_ |= 0x00000020;
+      onChanged();
+      return this;
+    }
+    /**
+     * <code>optional .android_studio.LeakCanaryTaskMetadata.PreStartCheck pre_start_check = 6;</code>
+     */
+    public Builder setPreStartCheck(
+        com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck.Builder builderForValue) {
+      if (preStartCheckBuilder_ == null) {
+        preStartCheck_ = builderForValue.build();
+      } else {
+        preStartCheckBuilder_.setMessage(builderForValue.build());
+      }
+      bitField0_ |= 0x00000020;
+      onChanged();
+      return this;
+    }
+    /**
+     * <code>optional .android_studio.LeakCanaryTaskMetadata.PreStartCheck pre_start_check = 6;</code>
+     */
+    public Builder mergePreStartCheck(com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck value) {
+      if (preStartCheckBuilder_ == null) {
+        if (((bitField0_ & 0x00000020) != 0) &&
+          preStartCheck_ != null &&
+          preStartCheck_ != com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck.getDefaultInstance()) {
+          getPreStartCheckBuilder().mergeFrom(value);
+        } else {
+          preStartCheck_ = value;
+        }
+      } else {
+        preStartCheckBuilder_.mergeFrom(value);
+      }
+      if (preStartCheck_ != null) {
+        bitField0_ |= 0x00000020;
+        onChanged();
+      }
+      return this;
+    }
+    /**
+     * <code>optional .android_studio.LeakCanaryTaskMetadata.PreStartCheck pre_start_check = 6;</code>
+     */
+    public Builder clearPreStartCheck() {
+      bitField0_ = (bitField0_ & ~0x00000020);
+      preStartCheck_ = null;
+      if (preStartCheckBuilder_ != null) {
+        preStartCheckBuilder_.dispose();
+        preStartCheckBuilder_ = null;
+      }
+      onChanged();
+      return this;
+    }
+    /**
+     * <code>optional .android_studio.LeakCanaryTaskMetadata.PreStartCheck pre_start_check = 6;</code>
+     */
+    public com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck.Builder getPreStartCheckBuilder() {
+      bitField0_ |= 0x00000020;
+      onChanged();
+      return getPreStartCheckFieldBuilder().getBuilder();
+    }
+    /**
+     * <code>optional .android_studio.LeakCanaryTaskMetadata.PreStartCheck pre_start_check = 6;</code>
+     */
+    public com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheckOrBuilder getPreStartCheckOrBuilder() {
+      if (preStartCheckBuilder_ != null) {
+        return preStartCheckBuilder_.getMessageOrBuilder();
+      } else {
+        return preStartCheck_ == null ?
+            com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck.getDefaultInstance() : preStartCheck_;
+      }
+    }
+    /**
+     * <code>optional .android_studio.LeakCanaryTaskMetadata.PreStartCheck pre_start_check = 6;</code>
+     */
+    private com.google.protobuf.SingleFieldBuilderV3<
+        com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck, com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck.Builder, com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheckOrBuilder> 
+        getPreStartCheckFieldBuilder() {
+      if (preStartCheckBuilder_ == null) {
+        preStartCheckBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck, com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck.Builder, com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheckOrBuilder>(
+                getPreStartCheck(),
+                getParentForChildren(),
+                isClean());
+        preStartCheck_ = null;
+      }
+      return preStartCheckBuilder_;
+    }
+
+    private boolean manualTraceReceived_ ;
+    /**
+     * <code>optional bool manual_trace_received = 7;</code>
+     * @return Whether the manualTraceReceived field is set.
+     */
+    @java.lang.Override
+    public boolean hasManualTraceReceived() {
+      return ((bitField0_ & 0x00000040) != 0);
+    }
+    /**
+     * <code>optional bool manual_trace_received = 7;</code>
+     * @return The manualTraceReceived.
+     */
+    @java.lang.Override
+    public boolean getManualTraceReceived() {
+      return manualTraceReceived_;
+    }
+    /**
+     * <code>optional bool manual_trace_received = 7;</code>
+     * @param value The manualTraceReceived to set.
+     * @return This builder for chaining.
+     */
+    public Builder setManualTraceReceived(boolean value) {
+
+      manualTraceReceived_ = value;
+      bitField0_ |= 0x00000040;
+      onChanged();
+      return this;
+    }
+    /**
+     * <code>optional bool manual_trace_received = 7;</code>
+     * @return This builder for chaining.
+     */
+    public Builder clearManualTraceReceived() {
+      bitField0_ = (bitField0_ & ~0x00000040);
+      manualTraceReceived_ = false;
+      onChanged();
+      return this;
     }
     @java.lang.Override
     public final Builder setUnknownFields(

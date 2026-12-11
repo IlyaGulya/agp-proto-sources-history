@@ -55,4 +55,45 @@ public interface LeakCanaryTaskMetadataOrBuilder extends
    * <code>optional .android_studio.LeakCanaryTaskMetadata.LeakAnalysis leak_analysis = 4;</code>
    */
   com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.LeakAnalysisOrBuilder getLeakAnalysisOrBuilder();
+
+  /**
+   * <code>optional .android_studio.LeakCanaryTaskMetadata.Warning warning = 5;</code>
+   * @return Whether the warning field is set.
+   */
+  boolean hasWarning();
+  /**
+   * <code>optional .android_studio.LeakCanaryTaskMetadata.Warning warning = 5;</code>
+   * @return The warning.
+   */
+  com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.Warning getWarning();
+  /**
+   * <code>optional .android_studio.LeakCanaryTaskMetadata.Warning warning = 5;</code>
+   */
+  com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.WarningOrBuilder getWarningOrBuilder();
+
+  /**
+   * <code>optional .android_studio.LeakCanaryTaskMetadata.PreStartCheck pre_start_check = 6;</code>
+   * @return Whether the preStartCheck field is set.
+   */
+  boolean hasPreStartCheck();
+  /**
+   * <code>optional .android_studio.LeakCanaryTaskMetadata.PreStartCheck pre_start_check = 6;</code>
+   * @return The preStartCheck.
+   */
+  com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheck getPreStartCheck();
+  /**
+   * <code>optional .android_studio.LeakCanaryTaskMetadata.PreStartCheck pre_start_check = 6;</code>
+   */
+  com.google.wireless.android.sdk.stats.LeakCanaryTaskMetadata.PreStartCheckOrBuilder getPreStartCheckOrBuilder();
+
+  /**
+   * <code>optional bool manual_trace_received = 7;</code>
+   * @return Whether the manualTraceReceived field is set.
+   */
+  boolean hasManualTraceReceived();
+  /**
+   * <code>optional bool manual_trace_received = 7;</code>
+   * @return The manualTraceReceived.
+   */
+  boolean getManualTraceReceived();
 }

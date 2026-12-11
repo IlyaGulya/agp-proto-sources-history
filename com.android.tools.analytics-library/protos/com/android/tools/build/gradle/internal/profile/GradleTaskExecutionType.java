@@ -1509,6 +1509,10 @@ public enum GradleTaskExecutionType
    * <code>COVERAGE_CLASS_LIST = 372;</code>
    */
   COVERAGE_CLASS_LIST(372),
+  /**
+   * <code>COVERAGE_METADATA = 373;</code>
+   */
+  COVERAGE_METADATA(373),
   UNRECOGNIZED(-1),
   ;
 
@@ -3004,6 +3008,10 @@ public enum GradleTaskExecutionType
    * <code>COVERAGE_CLASS_LIST = 372;</code>
    */
   public static final int COVERAGE_CLASS_LIST_VALUE = 372;
+  /**
+   * <code>COVERAGE_METADATA = 373;</code>
+   */
+  public static final int COVERAGE_METADATA_VALUE = 373;
 
 
   public final int getNumber() {
@@ -3403,6 +3411,7 @@ public enum GradleTaskExecutionType
       case 370: return GENERATE_COMPOSE_PREVIEW_RUNFILES;
       case 371: return EXTRACT_JAVA_RES;
       case 372: return COVERAGE_CLASS_LIST;
+      case 373: return COVERAGE_METADATA;
       default: return null;
     }
   }

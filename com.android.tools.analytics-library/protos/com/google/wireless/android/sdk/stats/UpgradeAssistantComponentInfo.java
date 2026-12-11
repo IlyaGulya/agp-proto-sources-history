@@ -179,9 +179,8 @@ private static final long serialVersionUID = 0L;
      */
     USE_ANDROIDX_DEFAULT(32),
     /**
-     * <code>EXCLUDE_LIBRARY_COMPONENTS_FROM_CONSTRAINTS_DEFAULT = 33 [deprecated = true];</code>
+     * <code>EXCLUDE_LIBRARY_COMPONENTS_FROM_CONSTRAINTS_DEFAULT = 33;</code>
      */
-    @java.lang.Deprecated
     EXCLUDE_LIBRARY_COMPONENTS_FROM_CONSTRAINTS_DEFAULT(33),
     /**
      * <code>RES_VALUES_DEFAULT = 34;</code>
@@ -313,6 +312,14 @@ private static final long serialVersionUID = 0L;
      * <code>DYNAMIC_FEATURE_CONSUMER_PROGUARD_FILES = 65;</code>
      */
     DYNAMIC_FEATURE_CONSUMER_PROGUARD_FILES(65),
+    /**
+     * <code>BLOCK_USE_ANDROIDX_PROPERTY_PRESENT = 66;</code>
+     */
+    BLOCK_USE_ANDROIDX_PROPERTY_PRESENT(66),
+    /**
+     * <code>REMOVE_RENDER_SCRIPT_DSL = 67;</code>
+     */
+    REMOVE_RENDER_SCRIPT_DSL(67),
     ;
 
     /**
@@ -448,9 +455,9 @@ private static final long serialVersionUID = 0L;
      */
     public static final int USE_ANDROIDX_DEFAULT_VALUE = 32;
     /**
-     * <code>EXCLUDE_LIBRARY_COMPONENTS_FROM_CONSTRAINTS_DEFAULT = 33 [deprecated = true];</code>
+     * <code>EXCLUDE_LIBRARY_COMPONENTS_FROM_CONSTRAINTS_DEFAULT = 33;</code>
      */
-    @java.lang.Deprecated public static final int EXCLUDE_LIBRARY_COMPONENTS_FROM_CONSTRAINTS_DEFAULT_VALUE = 33;
+    public static final int EXCLUDE_LIBRARY_COMPONENTS_FROM_CONSTRAINTS_DEFAULT_VALUE = 33;
     /**
      * <code>RES_VALUES_DEFAULT = 34;</code>
      */
@@ -579,6 +586,14 @@ private static final long serialVersionUID = 0L;
      * <code>DYNAMIC_FEATURE_CONSUMER_PROGUARD_FILES = 65;</code>
      */
     public static final int DYNAMIC_FEATURE_CONSUMER_PROGUARD_FILES_VALUE = 65;
+    /**
+     * <code>BLOCK_USE_ANDROIDX_PROPERTY_PRESENT = 66;</code>
+     */
+    public static final int BLOCK_USE_ANDROIDX_PROPERTY_PRESENT_VALUE = 66;
+    /**
+     * <code>REMOVE_RENDER_SCRIPT_DSL = 67;</code>
+     */
+    public static final int REMOVE_RENDER_SCRIPT_DSL_VALUE = 67;
 
 
     public final int getNumber() {
@@ -667,6 +682,8 @@ private static final long serialVersionUID = 0L;
         case 63: return KOTLIN20_COMPOSE;
         case 64: return REMOVE_EMULATOR_SNAPSHOTS;
         case 65: return DYNAMIC_FEATURE_CONSUMER_PROGUARD_FILES;
+        case 66: return BLOCK_USE_ANDROIDX_PROPERTY_PRESENT;
+        case 67: return REMOVE_RENDER_SCRIPT_DSL;
         default: return null;
       }
     }

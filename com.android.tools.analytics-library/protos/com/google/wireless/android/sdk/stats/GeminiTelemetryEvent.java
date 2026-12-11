@@ -249,7 +249,7 @@ private static final long serialVersionUID = 0L;
      *
      * <code>optional string model_id = 8 [deprecated = true];</code>
      * @deprecated android_studio.GeminiTelemetryEvent.EventEnvelope.model_id is deprecated.
-     *     See studio_stats.proto;l=18412
+     *     See studio_stats.proto;l=18443
      * @return Whether the modelId field is set.
      */
     @java.lang.Deprecated boolean hasModelId();
@@ -260,7 +260,7 @@ private static final long serialVersionUID = 0L;
      *
      * <code>optional string model_id = 8 [deprecated = true];</code>
      * @deprecated android_studio.GeminiTelemetryEvent.EventEnvelope.model_id is deprecated.
-     *     See studio_stats.proto;l=18412
+     *     See studio_stats.proto;l=18443
      * @return The modelId.
      */
     @java.lang.Deprecated java.lang.String getModelId();
@@ -271,7 +271,7 @@ private static final long serialVersionUID = 0L;
      *
      * <code>optional string model_id = 8 [deprecated = true];</code>
      * @deprecated android_studio.GeminiTelemetryEvent.EventEnvelope.model_id is deprecated.
-     *     See studio_stats.proto;l=18412
+     *     See studio_stats.proto;l=18443
      * @return The bytes for modelId.
      */
     @java.lang.Deprecated com.google.protobuf.ByteString
@@ -1219,7 +1219,7 @@ private static final long serialVersionUID = 0L;
      *
      * <code>optional string model_id = 8 [deprecated = true];</code>
      * @deprecated android_studio.GeminiTelemetryEvent.EventEnvelope.model_id is deprecated.
-     *     See studio_stats.proto;l=18412
+     *     See studio_stats.proto;l=18443
      * @return Whether the modelId field is set.
      */
     @java.lang.Override
@@ -1233,7 +1233,7 @@ private static final long serialVersionUID = 0L;
      *
      * <code>optional string model_id = 8 [deprecated = true];</code>
      * @deprecated android_studio.GeminiTelemetryEvent.EventEnvelope.model_id is deprecated.
-     *     See studio_stats.proto;l=18412
+     *     See studio_stats.proto;l=18443
      * @return The modelId.
      */
     @java.lang.Override
@@ -1258,7 +1258,7 @@ private static final long serialVersionUID = 0L;
      *
      * <code>optional string model_id = 8 [deprecated = true];</code>
      * @deprecated android_studio.GeminiTelemetryEvent.EventEnvelope.model_id is deprecated.
-     *     See studio_stats.proto;l=18412
+     *     See studio_stats.proto;l=18443
      * @return The bytes for modelId.
      */
     @java.lang.Override
@@ -2982,7 +2982,7 @@ private static final long serialVersionUID = 0L;
        *
        * <code>optional string model_id = 8 [deprecated = true];</code>
        * @deprecated android_studio.GeminiTelemetryEvent.EventEnvelope.model_id is deprecated.
-       *     See studio_stats.proto;l=18412
+       *     See studio_stats.proto;l=18443
        * @return Whether the modelId field is set.
        */
       @java.lang.Deprecated public boolean hasModelId() {
@@ -2995,7 +2995,7 @@ private static final long serialVersionUID = 0L;
        *
        * <code>optional string model_id = 8 [deprecated = true];</code>
        * @deprecated android_studio.GeminiTelemetryEvent.EventEnvelope.model_id is deprecated.
-       *     See studio_stats.proto;l=18412
+       *     See studio_stats.proto;l=18443
        * @return The modelId.
        */
       @java.lang.Deprecated public java.lang.String getModelId() {
@@ -3019,7 +3019,7 @@ private static final long serialVersionUID = 0L;
        *
        * <code>optional string model_id = 8 [deprecated = true];</code>
        * @deprecated android_studio.GeminiTelemetryEvent.EventEnvelope.model_id is deprecated.
-       *     See studio_stats.proto;l=18412
+       *     See studio_stats.proto;l=18443
        * @return The bytes for modelId.
        */
       @java.lang.Deprecated public com.google.protobuf.ByteString
@@ -3042,7 +3042,7 @@ private static final long serialVersionUID = 0L;
        *
        * <code>optional string model_id = 8 [deprecated = true];</code>
        * @deprecated android_studio.GeminiTelemetryEvent.EventEnvelope.model_id is deprecated.
-       *     See studio_stats.proto;l=18412
+       *     See studio_stats.proto;l=18443
        * @param value The modelId to set.
        * @return This builder for chaining.
        */
@@ -3061,7 +3061,7 @@ private static final long serialVersionUID = 0L;
        *
        * <code>optional string model_id = 8 [deprecated = true];</code>
        * @deprecated android_studio.GeminiTelemetryEvent.EventEnvelope.model_id is deprecated.
-       *     See studio_stats.proto;l=18412
+       *     See studio_stats.proto;l=18443
        * @return This builder for chaining.
        */
       @java.lang.Deprecated public Builder clearModelId() {
@@ -3077,7 +3077,7 @@ private static final long serialVersionUID = 0L;
        *
        * <code>optional string model_id = 8 [deprecated = true];</code>
        * @deprecated android_studio.GeminiTelemetryEvent.EventEnvelope.model_id is deprecated.
-       *     See studio_stats.proto;l=18412
+       *     See studio_stats.proto;l=18443
        * @param value The bytes for modelId to set.
        * @return This builder for chaining.
        */
@@ -5955,7 +5955,7 @@ private static final long serialVersionUID = 0L;
        *
        * <code>optional string actual_model_id = 8 [deprecated = true];</code>
        * @deprecated android_studio.GeminiTelemetryEvent.ServerEvent.ResponseEvent.actual_model_id is deprecated.
-       *     See studio_stats.proto;l=18567
+       *     See studio_stats.proto;l=18598
        * @return Whether the actualModelId field is set.
        */
       @java.lang.Deprecated boolean hasActualModelId();
@@ -5967,7 +5967,7 @@ private static final long serialVersionUID = 0L;
        *
        * <code>optional string actual_model_id = 8 [deprecated = true];</code>
        * @deprecated android_studio.GeminiTelemetryEvent.ServerEvent.ResponseEvent.actual_model_id is deprecated.
-       *     See studio_stats.proto;l=18567
+       *     See studio_stats.proto;l=18598
        * @return The actualModelId.
        */
       @java.lang.Deprecated java.lang.String getActualModelId();
@@ -5979,7 +5979,7 @@ private static final long serialVersionUID = 0L;
        *
        * <code>optional string actual_model_id = 8 [deprecated = true];</code>
        * @deprecated android_studio.GeminiTelemetryEvent.ServerEvent.ResponseEvent.actual_model_id is deprecated.
-       *     See studio_stats.proto;l=18567
+       *     See studio_stats.proto;l=18598
        * @return The bytes for actualModelId.
        */
       @java.lang.Deprecated com.google.protobuf.ByteString
@@ -7793,7 +7793,7 @@ private static final long serialVersionUID = 0L;
        *
        * <code>optional string actual_model_id = 8 [deprecated = true];</code>
        * @deprecated android_studio.GeminiTelemetryEvent.ServerEvent.ResponseEvent.actual_model_id is deprecated.
-       *     See studio_stats.proto;l=18567
+       *     See studio_stats.proto;l=18598
        * @return Whether the actualModelId field is set.
        */
       @java.lang.Override
@@ -7808,7 +7808,7 @@ private static final long serialVersionUID = 0L;
        *
        * <code>optional string actual_model_id = 8 [deprecated = true];</code>
        * @deprecated android_studio.GeminiTelemetryEvent.ServerEvent.ResponseEvent.actual_model_id is deprecated.
-       *     See studio_stats.proto;l=18567
+       *     See studio_stats.proto;l=18598
        * @return The actualModelId.
        */
       @java.lang.Override
@@ -7834,7 +7834,7 @@ private static final long serialVersionUID = 0L;
        *
        * <code>optional string actual_model_id = 8 [deprecated = true];</code>
        * @deprecated android_studio.GeminiTelemetryEvent.ServerEvent.ResponseEvent.actual_model_id is deprecated.
-       *     See studio_stats.proto;l=18567
+       *     See studio_stats.proto;l=18598
        * @return The bytes for actualModelId.
        */
       @java.lang.Override
@@ -9063,7 +9063,7 @@ private static final long serialVersionUID = 0L;
          *
          * <code>optional string actual_model_id = 8 [deprecated = true];</code>
          * @deprecated android_studio.GeminiTelemetryEvent.ServerEvent.ResponseEvent.actual_model_id is deprecated.
-         *     See studio_stats.proto;l=18567
+         *     See studio_stats.proto;l=18598
          * @return Whether the actualModelId field is set.
          */
         @java.lang.Deprecated public boolean hasActualModelId() {
@@ -9077,7 +9077,7 @@ private static final long serialVersionUID = 0L;
          *
          * <code>optional string actual_model_id = 8 [deprecated = true];</code>
          * @deprecated android_studio.GeminiTelemetryEvent.ServerEvent.ResponseEvent.actual_model_id is deprecated.
-         *     See studio_stats.proto;l=18567
+         *     See studio_stats.proto;l=18598
          * @return The actualModelId.
          */
         @java.lang.Deprecated public java.lang.String getActualModelId() {
@@ -9102,7 +9102,7 @@ private static final long serialVersionUID = 0L;
          *
          * <code>optional string actual_model_id = 8 [deprecated = true];</code>
          * @deprecated android_studio.GeminiTelemetryEvent.ServerEvent.ResponseEvent.actual_model_id is deprecated.
-         *     See studio_stats.proto;l=18567
+         *     See studio_stats.proto;l=18598
          * @return The bytes for actualModelId.
          */
         @java.lang.Deprecated public com.google.protobuf.ByteString
@@ -9126,7 +9126,7 @@ private static final long serialVersionUID = 0L;
          *
          * <code>optional string actual_model_id = 8 [deprecated = true];</code>
          * @deprecated android_studio.GeminiTelemetryEvent.ServerEvent.ResponseEvent.actual_model_id is deprecated.
-         *     See studio_stats.proto;l=18567
+         *     See studio_stats.proto;l=18598
          * @param value The actualModelId to set.
          * @return This builder for chaining.
          */
@@ -9146,7 +9146,7 @@ private static final long serialVersionUID = 0L;
          *
          * <code>optional string actual_model_id = 8 [deprecated = true];</code>
          * @deprecated android_studio.GeminiTelemetryEvent.ServerEvent.ResponseEvent.actual_model_id is deprecated.
-         *     See studio_stats.proto;l=18567
+         *     See studio_stats.proto;l=18598
          * @return This builder for chaining.
          */
         @java.lang.Deprecated public Builder clearActualModelId() {
@@ -9163,7 +9163,7 @@ private static final long serialVersionUID = 0L;
          *
          * <code>optional string actual_model_id = 8 [deprecated = true];</code>
          * @deprecated android_studio.GeminiTelemetryEvent.ServerEvent.ResponseEvent.actual_model_id is deprecated.
-         *     See studio_stats.proto;l=18567
+         *     See studio_stats.proto;l=18598
          * @param value The bytes for actualModelId to set.
          * @return This builder for chaining.
          */
@@ -13071,8 +13071,9 @@ private static final long serialVersionUID = 0L;
 
       /**
        * <pre>
-       * JSON-RPC error code returned by an ACP agent when the query failed
-       * (e.g., -32000, -32603). Unset otherwise.
+       * More granular JSON-RPC error code from the cause chain of
+       * `exception_class_name` when an ACP agent fails a query (e.g., -32000,
+       * -32603). Only set alongside `exception_class_name`, never on its own.
        * </pre>
        *
        * <code>optional int32 json_rpc_error_code = 5;</code>
@@ -13081,8 +13082,9 @@ private static final long serialVersionUID = 0L;
       boolean hasJsonRpcErrorCode();
       /**
        * <pre>
-       * JSON-RPC error code returned by an ACP agent when the query failed
-       * (e.g., -32000, -32603). Unset otherwise.
+       * More granular JSON-RPC error code from the cause chain of
+       * `exception_class_name` when an ACP agent fails a query (e.g., -32000,
+       * -32603). Only set alongside `exception_class_name`, never on its own.
        * </pre>
        *
        * <code>optional int32 json_rpc_error_code = 5;</code>
@@ -13322,8 +13324,9 @@ private static final long serialVersionUID = 0L;
       private int jsonRpcErrorCode_ = 0;
       /**
        * <pre>
-       * JSON-RPC error code returned by an ACP agent when the query failed
-       * (e.g., -32000, -32603). Unset otherwise.
+       * More granular JSON-RPC error code from the cause chain of
+       * `exception_class_name` when an ACP agent fails a query (e.g., -32000,
+       * -32603). Only set alongside `exception_class_name`, never on its own.
        * </pre>
        *
        * <code>optional int32 json_rpc_error_code = 5;</code>
@@ -13335,8 +13338,9 @@ private static final long serialVersionUID = 0L;
       }
       /**
        * <pre>
-       * JSON-RPC error code returned by an ACP agent when the query failed
-       * (e.g., -32000, -32603). Unset otherwise.
+       * More granular JSON-RPC error code from the cause chain of
+       * `exception_class_name` when an ACP agent fails a query (e.g., -32000,
+       * -32603). Only set alongside `exception_class_name`, never on its own.
        * </pre>
        *
        * <code>optional int32 json_rpc_error_code = 5;</code>
@@ -14151,8 +14155,9 @@ private static final long serialVersionUID = 0L;
         private int jsonRpcErrorCode_ ;
         /**
          * <pre>
-         * JSON-RPC error code returned by an ACP agent when the query failed
-         * (e.g., -32000, -32603). Unset otherwise.
+         * More granular JSON-RPC error code from the cause chain of
+         * `exception_class_name` when an ACP agent fails a query (e.g., -32000,
+         * -32603). Only set alongside `exception_class_name`, never on its own.
          * </pre>
          *
          * <code>optional int32 json_rpc_error_code = 5;</code>
@@ -14164,8 +14169,9 @@ private static final long serialVersionUID = 0L;
         }
         /**
          * <pre>
-         * JSON-RPC error code returned by an ACP agent when the query failed
-         * (e.g., -32000, -32603). Unset otherwise.
+         * More granular JSON-RPC error code from the cause chain of
+         * `exception_class_name` when an ACP agent fails a query (e.g., -32000,
+         * -32603). Only set alongside `exception_class_name`, never on its own.
          * </pre>
          *
          * <code>optional int32 json_rpc_error_code = 5;</code>
@@ -14177,8 +14183,9 @@ private static final long serialVersionUID = 0L;
         }
         /**
          * <pre>
-         * JSON-RPC error code returned by an ACP agent when the query failed
-         * (e.g., -32000, -32603). Unset otherwise.
+         * More granular JSON-RPC error code from the cause chain of
+         * `exception_class_name` when an ACP agent fails a query (e.g., -32000,
+         * -32603). Only set alongside `exception_class_name`, never on its own.
          * </pre>
          *
          * <code>optional int32 json_rpc_error_code = 5;</code>
@@ -14194,8 +14201,9 @@ private static final long serialVersionUID = 0L;
         }
         /**
          * <pre>
-         * JSON-RPC error code returned by an ACP agent when the query failed
-         * (e.g., -32000, -32603). Unset otherwise.
+         * More granular JSON-RPC error code from the cause chain of
+         * `exception_class_name` when an ACP agent fails a query (e.g., -32000,
+         * -32603). Only set alongside `exception_class_name`, never on its own.
          * </pre>
          *
          * <code>optional int32 json_rpc_error_code = 5;</code>

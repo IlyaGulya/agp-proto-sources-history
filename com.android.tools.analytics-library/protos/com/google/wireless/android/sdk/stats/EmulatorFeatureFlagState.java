@@ -603,13 +603,17 @@ private static final long serialVersionUID = 0L;
      */
     XR_STATUS_LED(142),
     /**
-     * <pre>
-     * Next tag: 144
-     * </pre>
-     *
      * <code>VULKAN_USE_DEDICATED_AHB_MEMORY_TYPE = 143;</code>
      */
     VULKAN_USE_DEDICATED_AHB_MEMORY_TYPE(143),
+    /**
+     * <pre>
+     * Next tag: 145
+     * </pre>
+     *
+     * <code>VULKAN_PROCESS_ISOLATION = 144;</code>
+     */
+    VULKAN_PROCESS_ISOLATION(144),
     ;
 
     /**
@@ -1157,13 +1161,17 @@ private static final long serialVersionUID = 0L;
      */
     public static final int XR_STATUS_LED_VALUE = 142;
     /**
-     * <pre>
-     * Next tag: 144
-     * </pre>
-     *
      * <code>VULKAN_USE_DEDICATED_AHB_MEMORY_TYPE = 143;</code>
      */
     public static final int VULKAN_USE_DEDICATED_AHB_MEMORY_TYPE_VALUE = 143;
+    /**
+     * <pre>
+     * Next tag: 145
+     * </pre>
+     *
+     * <code>VULKAN_PROCESS_ISOLATION = 144;</code>
+     */
+    public static final int VULKAN_PROCESS_ISOLATION_VALUE = 144;
 
 
     public final int getNumber() {
@@ -1320,6 +1328,7 @@ private static final long serialVersionUID = 0L;
         case 141: return XR_HAND_AND_EYE_POINTERS;
         case 142: return XR_STATUS_LED;
         case 143: return VULKAN_USE_DEDICATED_AHB_MEMORY_TYPE;
+        case 144: return VULKAN_PROCESS_ISOLATION;
         default: return null;
       }
     }

@@ -593,6 +593,150 @@ private static final long serialVersionUID = 0L;
 
   /**
    * <pre>
+   * Source of a duplicate skill name detection.
+   * </pre>
+   *
+   * Protobuf enum {@code android_studio.SkillsEvent.DuplicateSource}
+   */
+  public enum DuplicateSource
+      implements com.google.protobuf.ProtocolMessageEnum {
+    /**
+     * <code>UNKNOWN_DUPLICATE_SOURCE = 0;</code>
+     */
+    UNKNOWN_DUPLICATE_SOURCE(0),
+    /**
+     * <pre>
+     * Multiple catalogs expose skills with the same name.
+     * </pre>
+     *
+     * <code>DUPLICATE_SOURCE_CROSS_CATALOG = 1;</code>
+     */
+    DUPLICATE_SOURCE_CROSS_CATALOG(1),
+    /**
+     * <pre>
+     * A catalog skill shares a name with an already-installed skill from
+     * another catalog or local source.
+     * </pre>
+     *
+     * <code>DUPLICATE_SOURCE_INSTALLED_CONFLICT = 2;</code>
+     */
+    DUPLICATE_SOURCE_INSTALLED_CONFLICT(2),
+    /**
+     * <pre>
+     * A single catalog repository declares multiple skills with the same name.
+     * </pre>
+     *
+     * <code>DUPLICATE_SOURCE_INTRA_CATALOG = 3;</code>
+     */
+    DUPLICATE_SOURCE_INTRA_CATALOG(3),
+    ;
+
+    /**
+     * <code>UNKNOWN_DUPLICATE_SOURCE = 0;</code>
+     */
+    public static final int UNKNOWN_DUPLICATE_SOURCE_VALUE = 0;
+    /**
+     * <pre>
+     * Multiple catalogs expose skills with the same name.
+     * </pre>
+     *
+     * <code>DUPLICATE_SOURCE_CROSS_CATALOG = 1;</code>
+     */
+    public static final int DUPLICATE_SOURCE_CROSS_CATALOG_VALUE = 1;
+    /**
+     * <pre>
+     * A catalog skill shares a name with an already-installed skill from
+     * another catalog or local source.
+     * </pre>
+     *
+     * <code>DUPLICATE_SOURCE_INSTALLED_CONFLICT = 2;</code>
+     */
+    public static final int DUPLICATE_SOURCE_INSTALLED_CONFLICT_VALUE = 2;
+    /**
+     * <pre>
+     * A single catalog repository declares multiple skills with the same name.
+     * </pre>
+     *
+     * <code>DUPLICATE_SOURCE_INTRA_CATALOG = 3;</code>
+     */
+    public static final int DUPLICATE_SOURCE_INTRA_CATALOG_VALUE = 3;
+
+
+    public final int getNumber() {
+      return value;
+    }
+
+    /**
+     * @param value The numeric wire value of the corresponding enum entry.
+     * @return The enum associated with the given numeric wire value.
+     * @deprecated Use {@link #forNumber(int)} instead.
+     */
+    @java.lang.Deprecated
+    public static DuplicateSource valueOf(int value) {
+      return forNumber(value);
+    }
+
+    /**
+     * @param value The numeric wire value of the corresponding enum entry.
+     * @return The enum associated with the given numeric wire value.
+     */
+    public static DuplicateSource forNumber(int value) {
+      switch (value) {
+        case 0: return UNKNOWN_DUPLICATE_SOURCE;
+        case 1: return DUPLICATE_SOURCE_CROSS_CATALOG;
+        case 2: return DUPLICATE_SOURCE_INSTALLED_CONFLICT;
+        case 3: return DUPLICATE_SOURCE_INTRA_CATALOG;
+        default: return null;
+      }
+    }
+
+    public static com.google.protobuf.Internal.EnumLiteMap<DuplicateSource>
+        internalGetValueMap() {
+      return internalValueMap;
+    }
+    private static final com.google.protobuf.Internal.EnumLiteMap<
+        DuplicateSource> internalValueMap =
+          new com.google.protobuf.Internal.EnumLiteMap<DuplicateSource>() {
+            public DuplicateSource findValueByNumber(int number) {
+              return DuplicateSource.forNumber(number);
+            }
+          };
+
+    public final com.google.protobuf.Descriptors.EnumValueDescriptor
+        getValueDescriptor() {
+      return getDescriptor().getValues().get(ordinal());
+    }
+    public final com.google.protobuf.Descriptors.EnumDescriptor
+        getDescriptorForType() {
+      return getDescriptor();
+    }
+    public static final com.google.protobuf.Descriptors.EnumDescriptor
+        getDescriptor() {
+      return com.google.wireless.android.sdk.stats.SkillsEvent.getDescriptor().getEnumTypes().get(4);
+    }
+
+    private static final DuplicateSource[] VALUES = values();
+
+    public static DuplicateSource valueOf(
+        com.google.protobuf.Descriptors.EnumValueDescriptor desc) {
+      if (desc.getType() != getDescriptor()) {
+        throw new java.lang.IllegalArgumentException(
+          "EnumValueDescriptor is not for this type.");
+      }
+      return VALUES[desc.getIndex()];
+    }
+
+    private final int value;
+
+    private DuplicateSource(int value) {
+      this.value = value;
+    }
+
+    // @@protoc_insertion_point(enum_scope:android_studio.SkillsEvent.DuplicateSource)
+  }
+
+  /**
+   * <pre>
    * Entry points from which the Skills Manager UX is opened.
    * </pre>
    *
@@ -695,7 +839,7 @@ private static final long serialVersionUID = 0L;
     }
     public static final com.google.protobuf.Descriptors.EnumDescriptor
         getDescriptor() {
-      return com.google.wireless.android.sdk.stats.SkillsEvent.getDescriptor().getEnumTypes().get(4);
+      return com.google.wireless.android.sdk.stats.SkillsEvent.getDescriptor().getEnumTypes().get(5);
     }
 
     private static final EntryPoint[] VALUES = values();
@@ -1254,7 +1398,7 @@ private static final long serialVersionUID = 0L;
     }
     public static final com.google.protobuf.Descriptors.EnumDescriptor
         getDescriptor() {
-      return com.google.wireless.android.sdk.stats.SkillsEvent.getDescriptor().getEnumTypes().get(5);
+      return com.google.wireless.android.sdk.stats.SkillsEvent.getDescriptor().getEnumTypes().get(6);
     }
 
     private static final SkillName[] VALUES = values();
@@ -4488,6 +4632,691 @@ private static final long serialVersionUID = 0L;
 
   }
 
+  public interface DuplicateSkillDetectionOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:android_studio.SkillsEvent.DuplicateSkillDetection)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * The context in which duplicate skill names were detected.
+     * </pre>
+     *
+     * <code>optional .android_studio.SkillsEvent.DuplicateSource source = 1;</code>
+     * @return Whether the source field is set.
+     */
+    boolean hasSource();
+    /**
+     * <pre>
+     * The context in which duplicate skill names were detected.
+     * </pre>
+     *
+     * <code>optional .android_studio.SkillsEvent.DuplicateSource source = 1;</code>
+     * @return The source.
+     */
+    com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSource getSource();
+
+    /**
+     * <pre>
+     * Number of distinct skill names with duplicates detected.
+     * </pre>
+     *
+     * <code>optional int32 duplicate_count = 2;</code>
+     * @return Whether the duplicateCount field is set.
+     */
+    boolean hasDuplicateCount();
+    /**
+     * <pre>
+     * Number of distinct skill names with duplicates detected.
+     * </pre>
+     *
+     * <code>optional int32 duplicate_count = 2;</code>
+     * @return The duplicateCount.
+     */
+    int getDuplicateCount();
+  }
+  /**
+   * <pre>
+   * Metrics for detecting duplicate skill names across or within catalogs.
+   * </pre>
+   *
+   * Protobuf type {@code android_studio.SkillsEvent.DuplicateSkillDetection}
+   */
+  public static final class DuplicateSkillDetection extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:android_studio.SkillsEvent.DuplicateSkillDetection)
+      DuplicateSkillDetectionOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use DuplicateSkillDetection.newBuilder() to construct.
+    private DuplicateSkillDetection(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private DuplicateSkillDetection() {
+      source_ = 0;
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new DuplicateSkillDetection();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return com.google.wireless.android.sdk.stats.AndroidStudioStats.internal_static_android_studio_SkillsEvent_DuplicateSkillDetection_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return com.google.wireless.android.sdk.stats.AndroidStudioStats.internal_static_android_studio_SkillsEvent_DuplicateSkillDetection_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection.class, com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection.Builder.class);
+    }
+
+    private int bitField0_;
+    public static final int SOURCE_FIELD_NUMBER = 1;
+    private int source_ = 0;
+    /**
+     * <pre>
+     * The context in which duplicate skill names were detected.
+     * </pre>
+     *
+     * <code>optional .android_studio.SkillsEvent.DuplicateSource source = 1;</code>
+     * @return Whether the source field is set.
+     */
+    @java.lang.Override public boolean hasSource() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <pre>
+     * The context in which duplicate skill names were detected.
+     * </pre>
+     *
+     * <code>optional .android_studio.SkillsEvent.DuplicateSource source = 1;</code>
+     * @return The source.
+     */
+    @java.lang.Override public com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSource getSource() {
+      com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSource result = com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSource.forNumber(source_);
+      return result == null ? com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSource.UNKNOWN_DUPLICATE_SOURCE : result;
+    }
+
+    public static final int DUPLICATE_COUNT_FIELD_NUMBER = 2;
+    private int duplicateCount_ = 0;
+    /**
+     * <pre>
+     * Number of distinct skill names with duplicates detected.
+     * </pre>
+     *
+     * <code>optional int32 duplicate_count = 2;</code>
+     * @return Whether the duplicateCount field is set.
+     */
+    @java.lang.Override
+    public boolean hasDuplicateCount() {
+      return ((bitField0_ & 0x00000002) != 0);
+    }
+    /**
+     * <pre>
+     * Number of distinct skill names with duplicates detected.
+     * </pre>
+     *
+     * <code>optional int32 duplicate_count = 2;</code>
+     * @return The duplicateCount.
+     */
+    @java.lang.Override
+    public int getDuplicateCount() {
+      return duplicateCount_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeEnum(1, source_);
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        output.writeInt32(2, duplicateCount_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(1, source_);
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(2, duplicateCount_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection)) {
+        return super.equals(obj);
+      }
+      com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection other = (com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection) obj;
+
+      if (hasSource() != other.hasSource()) return false;
+      if (hasSource()) {
+        if (source_ != other.source_) return false;
+      }
+      if (hasDuplicateCount() != other.hasDuplicateCount()) return false;
+      if (hasDuplicateCount()) {
+        if (getDuplicateCount()
+            != other.getDuplicateCount()) return false;
+      }
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (hasSource()) {
+        hash = (37 * hash) + SOURCE_FIELD_NUMBER;
+        hash = (53 * hash) + source_;
+      }
+      if (hasDuplicateCount()) {
+        hash = (37 * hash) + DUPLICATE_COUNT_FIELD_NUMBER;
+        hash = (53 * hash) + getDuplicateCount();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * <pre>
+     * Metrics for detecting duplicate skill names across or within catalogs.
+     * </pre>
+     *
+     * Protobuf type {@code android_studio.SkillsEvent.DuplicateSkillDetection}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:android_studio.SkillsEvent.DuplicateSkillDetection)
+        com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetectionOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return com.google.wireless.android.sdk.stats.AndroidStudioStats.internal_static_android_studio_SkillsEvent_DuplicateSkillDetection_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return com.google.wireless.android.sdk.stats.AndroidStudioStats.internal_static_android_studio_SkillsEvent_DuplicateSkillDetection_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection.class, com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection.Builder.class);
+      }
+
+      // Construct using com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        source_ = 0;
+        duplicateCount_ = 0;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return com.google.wireless.android.sdk.stats.AndroidStudioStats.internal_static_android_studio_SkillsEvent_DuplicateSkillDetection_descriptor;
+      }
+
+      @java.lang.Override
+      public com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection getDefaultInstanceForType() {
+        return com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection build() {
+        com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection buildPartial() {
+        com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection result = new com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection result) {
+        int from_bitField0_ = bitField0_;
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.source_ = source_;
+          to_bitField0_ |= 0x00000001;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.duplicateCount_ = duplicateCount_;
+          to_bitField0_ |= 0x00000002;
+        }
+        result.bitField0_ |= to_bitField0_;
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection) {
+          return mergeFrom((com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection other) {
+        if (other == com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection.getDefaultInstance()) return this;
+        if (other.hasSource()) {
+          setSource(other.getSource());
+        }
+        if (other.hasDuplicateCount()) {
+          setDuplicateCount(other.getDuplicateCount());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                int tmpRaw = input.readEnum();
+                com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSource tmpValue =
+                    com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSource.forNumber(tmpRaw);
+                if (tmpValue == null) {
+                  mergeUnknownVarintField(1, tmpRaw);
+                } else {
+                  source_ = tmpRaw;
+                  bitField0_ |= 0x00000001;
+                }
+                break;
+              } // case 8
+              case 16: {
+                duplicateCount_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private int source_ = 0;
+      /**
+       * <pre>
+       * The context in which duplicate skill names were detected.
+       * </pre>
+       *
+       * <code>optional .android_studio.SkillsEvent.DuplicateSource source = 1;</code>
+       * @return Whether the source field is set.
+       */
+      @java.lang.Override public boolean hasSource() {
+        return ((bitField0_ & 0x00000001) != 0);
+      }
+      /**
+       * <pre>
+       * The context in which duplicate skill names were detected.
+       * </pre>
+       *
+       * <code>optional .android_studio.SkillsEvent.DuplicateSource source = 1;</code>
+       * @return The source.
+       */
+      @java.lang.Override
+      public com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSource getSource() {
+        com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSource result = com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSource.forNumber(source_);
+        return result == null ? com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSource.UNKNOWN_DUPLICATE_SOURCE : result;
+      }
+      /**
+       * <pre>
+       * The context in which duplicate skill names were detected.
+       * </pre>
+       *
+       * <code>optional .android_studio.SkillsEvent.DuplicateSource source = 1;</code>
+       * @param value The source to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSource(com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSource value) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        bitField0_ |= 0x00000001;
+        source_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * The context in which duplicate skill names were detected.
+       * </pre>
+       *
+       * <code>optional .android_studio.SkillsEvent.DuplicateSource source = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSource() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        source_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int duplicateCount_ ;
+      /**
+       * <pre>
+       * Number of distinct skill names with duplicates detected.
+       * </pre>
+       *
+       * <code>optional int32 duplicate_count = 2;</code>
+       * @return Whether the duplicateCount field is set.
+       */
+      @java.lang.Override
+      public boolean hasDuplicateCount() {
+        return ((bitField0_ & 0x00000002) != 0);
+      }
+      /**
+       * <pre>
+       * Number of distinct skill names with duplicates detected.
+       * </pre>
+       *
+       * <code>optional int32 duplicate_count = 2;</code>
+       * @return The duplicateCount.
+       */
+      @java.lang.Override
+      public int getDuplicateCount() {
+        return duplicateCount_;
+      }
+      /**
+       * <pre>
+       * Number of distinct skill names with duplicates detected.
+       * </pre>
+       *
+       * <code>optional int32 duplicate_count = 2;</code>
+       * @param value The duplicateCount to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDuplicateCount(int value) {
+
+        duplicateCount_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * Number of distinct skill names with duplicates detected.
+       * </pre>
+       *
+       * <code>optional int32 duplicate_count = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDuplicateCount() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        duplicateCount_ = 0;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:android_studio.SkillsEvent.DuplicateSkillDetection)
+    }
+
+    // @@protoc_insertion_point(class_scope:android_studio.SkillsEvent.DuplicateSkillDetection)
+    private static final com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection();
+    }
+
+    public static com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    @java.lang.Deprecated public static final com.google.protobuf.Parser<DuplicateSkillDetection>
+        PARSER = new com.google.protobuf.AbstractParser<DuplicateSkillDetection>() {
+      @java.lang.Override
+      public DuplicateSkillDetection parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<DuplicateSkillDetection> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<DuplicateSkillDetection> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   private int bitField0_;
   private int eventCase_ = 0;
   @SuppressWarnings("serial")
@@ -4498,6 +5327,7 @@ private static final long serialVersionUID = 0L;
     ACTIVATION(2),
     DISCOVERY(3),
     USER_ACTION(4),
+    DUPLICATE_SKILL_DETECTION(5),
     EVENT_NOT_SET(0);
     private final int value;
     private EventCase(int value) {
@@ -4518,6 +5348,7 @@ private static final long serialVersionUID = 0L;
         case 2: return ACTIVATION;
         case 3: return DISCOVERY;
         case 4: return USER_ACTION;
+        case 5: return DUPLICATE_SKILL_DETECTION;
         case 0: return EVENT_NOT_SET;
         default: return null;
       }
@@ -4664,6 +5495,37 @@ private static final long serialVersionUID = 0L;
     return com.google.wireless.android.sdk.stats.SkillsEvent.UserAction.getDefaultInstance();
   }
 
+  public static final int DUPLICATE_SKILL_DETECTION_FIELD_NUMBER = 5;
+  /**
+   * <code>.android_studio.SkillsEvent.DuplicateSkillDetection duplicate_skill_detection = 5 [lazy = true];</code>
+   * @return Whether the duplicateSkillDetection field is set.
+   */
+  @java.lang.Override
+  public boolean hasDuplicateSkillDetection() {
+    return eventCase_ == 5;
+  }
+  /**
+   * <code>.android_studio.SkillsEvent.DuplicateSkillDetection duplicate_skill_detection = 5 [lazy = true];</code>
+   * @return The duplicateSkillDetection.
+   */
+  @java.lang.Override
+  public com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection getDuplicateSkillDetection() {
+    if (eventCase_ == 5) {
+       return (com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection) event_;
+    }
+    return com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection.getDefaultInstance();
+  }
+  /**
+   * <code>.android_studio.SkillsEvent.DuplicateSkillDetection duplicate_skill_detection = 5 [lazy = true];</code>
+   */
+  @java.lang.Override
+  public com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetectionOrBuilder getDuplicateSkillDetectionOrBuilder() {
+    if (eventCase_ == 5) {
+       return (com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection) event_;
+    }
+    return com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection.getDefaultInstance();
+  }
+
   private byte memoizedIsInitialized = -1;
   @java.lang.Override
   public final boolean isInitialized() {
@@ -4690,6 +5552,9 @@ private static final long serialVersionUID = 0L;
     if (eventCase_ == 4) {
       output.writeMessage(4, (com.google.wireless.android.sdk.stats.SkillsEvent.UserAction) event_);
     }
+    if (eventCase_ == 5) {
+      output.writeMessage(5, (com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection) event_);
+    }
     getUnknownFields().writeTo(output);
   }
 
@@ -4714,6 +5579,10 @@ private static final long serialVersionUID = 0L;
     if (eventCase_ == 4) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(4, (com.google.wireless.android.sdk.stats.SkillsEvent.UserAction) event_);
+    }
+    if (eventCase_ == 5) {
+      size += com.google.protobuf.CodedOutputStream
+        .computeMessageSize(5, (com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection) event_);
     }
     size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
@@ -4749,6 +5618,10 @@ private static final long serialVersionUID = 0L;
         if (!getUserAction()
             .equals(other.getUserAction())) return false;
         break;
+      case 5:
+        if (!getDuplicateSkillDetection()
+            .equals(other.getDuplicateSkillDetection())) return false;
+        break;
       case 0:
       default:
     }
@@ -4779,6 +5652,10 @@ private static final long serialVersionUID = 0L;
       case 4:
         hash = (37 * hash) + USER_ACTION_FIELD_NUMBER;
         hash = (53 * hash) + getUserAction().hashCode();
+        break;
+      case 5:
+        hash = (37 * hash) + DUPLICATE_SKILL_DETECTION_FIELD_NUMBER;
+        hash = (53 * hash) + getDuplicateSkillDetection().hashCode();
         break;
       case 0:
       default:
@@ -4938,6 +5815,9 @@ private static final long serialVersionUID = 0L;
       if (userActionBuilder_ != null) {
         userActionBuilder_.clear();
       }
+      if (duplicateSkillDetectionBuilder_ != null) {
+        duplicateSkillDetectionBuilder_.clear();
+      }
       eventCase_ = 0;
       event_ = null;
       return this;
@@ -4998,6 +5878,10 @@ private static final long serialVersionUID = 0L;
       if (eventCase_ == 4 &&
           userActionBuilder_ != null) {
         result.event_ = userActionBuilder_.build();
+      }
+      if (eventCase_ == 5 &&
+          duplicateSkillDetectionBuilder_ != null) {
+        result.event_ = duplicateSkillDetectionBuilder_.build();
       }
     }
 
@@ -5061,6 +5945,10 @@ private static final long serialVersionUID = 0L;
           mergeUserAction(other.getUserAction());
           break;
         }
+        case DUPLICATE_SKILL_DETECTION: {
+          mergeDuplicateSkillDetection(other.getDuplicateSkillDetection());
+          break;
+        }
         case EVENT_NOT_SET: {
           break;
         }
@@ -5119,6 +6007,13 @@ private static final long serialVersionUID = 0L;
               eventCase_ = 4;
               break;
             } // case 34
+            case 42: {
+              input.readMessage(
+                  getDuplicateSkillDetectionFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              eventCase_ = 5;
+              break;
+            } // case 42
             default: {
               if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                 done = true; // was an endgroup tag
@@ -5732,6 +6627,148 @@ private static final long serialVersionUID = 0L;
       eventCase_ = 4;
       onChanged();
       return userActionBuilder_;
+    }
+
+    private com.google.protobuf.SingleFieldBuilderV3<
+        com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection, com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection.Builder, com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetectionOrBuilder> duplicateSkillDetectionBuilder_;
+    /**
+     * <code>.android_studio.SkillsEvent.DuplicateSkillDetection duplicate_skill_detection = 5 [lazy = true];</code>
+     * @return Whether the duplicateSkillDetection field is set.
+     */
+    @java.lang.Override
+    public boolean hasDuplicateSkillDetection() {
+      return eventCase_ == 5;
+    }
+    /**
+     * <code>.android_studio.SkillsEvent.DuplicateSkillDetection duplicate_skill_detection = 5 [lazy = true];</code>
+     * @return The duplicateSkillDetection.
+     */
+    @java.lang.Override
+    public com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection getDuplicateSkillDetection() {
+      if (duplicateSkillDetectionBuilder_ == null) {
+        if (eventCase_ == 5) {
+          return (com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection) event_;
+        }
+        return com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection.getDefaultInstance();
+      } else {
+        if (eventCase_ == 5) {
+          return duplicateSkillDetectionBuilder_.getMessage();
+        }
+        return com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection.getDefaultInstance();
+      }
+    }
+    /**
+     * <code>.android_studio.SkillsEvent.DuplicateSkillDetection duplicate_skill_detection = 5 [lazy = true];</code>
+     */
+    public Builder setDuplicateSkillDetection(com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection value) {
+      if (duplicateSkillDetectionBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        event_ = value;
+        onChanged();
+      } else {
+        duplicateSkillDetectionBuilder_.setMessage(value);
+      }
+      eventCase_ = 5;
+      return this;
+    }
+    /**
+     * <code>.android_studio.SkillsEvent.DuplicateSkillDetection duplicate_skill_detection = 5 [lazy = true];</code>
+     */
+    public Builder setDuplicateSkillDetection(
+        com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection.Builder builderForValue) {
+      if (duplicateSkillDetectionBuilder_ == null) {
+        event_ = builderForValue.build();
+        onChanged();
+      } else {
+        duplicateSkillDetectionBuilder_.setMessage(builderForValue.build());
+      }
+      eventCase_ = 5;
+      return this;
+    }
+    /**
+     * <code>.android_studio.SkillsEvent.DuplicateSkillDetection duplicate_skill_detection = 5 [lazy = true];</code>
+     */
+    public Builder mergeDuplicateSkillDetection(com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection value) {
+      if (duplicateSkillDetectionBuilder_ == null) {
+        if (eventCase_ == 5 &&
+            event_ != com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection.getDefaultInstance()) {
+          event_ = com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection.newBuilder((com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection) event_)
+              .mergeFrom(value).buildPartial();
+        } else {
+          event_ = value;
+        }
+        onChanged();
+      } else {
+        if (eventCase_ == 5) {
+          duplicateSkillDetectionBuilder_.mergeFrom(value);
+        } else {
+          duplicateSkillDetectionBuilder_.setMessage(value);
+        }
+      }
+      eventCase_ = 5;
+      return this;
+    }
+    /**
+     * <code>.android_studio.SkillsEvent.DuplicateSkillDetection duplicate_skill_detection = 5 [lazy = true];</code>
+     */
+    public Builder clearDuplicateSkillDetection() {
+      if (duplicateSkillDetectionBuilder_ == null) {
+        if (eventCase_ == 5) {
+          eventCase_ = 0;
+          event_ = null;
+          onChanged();
+        }
+      } else {
+        if (eventCase_ == 5) {
+          eventCase_ = 0;
+          event_ = null;
+        }
+        duplicateSkillDetectionBuilder_.clear();
+      }
+      return this;
+    }
+    /**
+     * <code>.android_studio.SkillsEvent.DuplicateSkillDetection duplicate_skill_detection = 5 [lazy = true];</code>
+     */
+    public com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection.Builder getDuplicateSkillDetectionBuilder() {
+      return getDuplicateSkillDetectionFieldBuilder().getBuilder();
+    }
+    /**
+     * <code>.android_studio.SkillsEvent.DuplicateSkillDetection duplicate_skill_detection = 5 [lazy = true];</code>
+     */
+    @java.lang.Override
+    public com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetectionOrBuilder getDuplicateSkillDetectionOrBuilder() {
+      if ((eventCase_ == 5) && (duplicateSkillDetectionBuilder_ != null)) {
+        return duplicateSkillDetectionBuilder_.getMessageOrBuilder();
+      } else {
+        if (eventCase_ == 5) {
+          return (com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection) event_;
+        }
+        return com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection.getDefaultInstance();
+      }
+    }
+    /**
+     * <code>.android_studio.SkillsEvent.DuplicateSkillDetection duplicate_skill_detection = 5 [lazy = true];</code>
+     */
+    private com.google.protobuf.SingleFieldBuilderV3<
+        com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection, com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection.Builder, com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetectionOrBuilder> 
+        getDuplicateSkillDetectionFieldBuilder() {
+      if (duplicateSkillDetectionBuilder_ == null) {
+        if (!(eventCase_ == 5)) {
+          event_ = com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection.getDefaultInstance();
+        }
+        duplicateSkillDetectionBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection, com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection.Builder, com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetectionOrBuilder>(
+                (com.google.wireless.android.sdk.stats.SkillsEvent.DuplicateSkillDetection) event_,
+                getParentForChildren(),
+                isClean());
+        event_ = null;
+      }
+      eventCase_ = 5;
+      onChanged();
+      return duplicateSkillDetectionBuilder_;
     }
     @java.lang.Override
     public final Builder setUnknownFields(

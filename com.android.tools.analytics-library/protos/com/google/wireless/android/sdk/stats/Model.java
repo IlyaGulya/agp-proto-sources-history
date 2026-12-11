@@ -142,6 +142,58 @@ public enum Model
    */
   MODEL_ANTHROPIC_CLAUDE37_SONNET(1211),
   /**
+   * <code>MODEL_ANTHROPIC_CLAUDE_OPUS48 = 1212;</code>
+   */
+  MODEL_ANTHROPIC_CLAUDE_OPUS48(1212),
+  /**
+   * <code>MODEL_ANTHROPIC_CLAUDE_OPUS5 = 1213;</code>
+   */
+  MODEL_ANTHROPIC_CLAUDE_OPUS5(1213),
+  /**
+   * <code>MODEL_ANTHROPIC_CLAUDE_OPUS55 = 1214;</code>
+   */
+  MODEL_ANTHROPIC_CLAUDE_OPUS55(1214),
+  /**
+   * <code>MODEL_ANTHROPIC_CLAUDE_SONNET5 = 1215;</code>
+   */
+  MODEL_ANTHROPIC_CLAUDE_SONNET5(1215),
+  /**
+   * <code>MODEL_ANTHROPIC_CLAUDE_SONNET55 = 1216;</code>
+   */
+  MODEL_ANTHROPIC_CLAUDE_SONNET55(1216),
+  /**
+   * <code>MODEL_ANTHROPIC_CLAUDE_HAIKU55 = 1217;</code>
+   */
+  MODEL_ANTHROPIC_CLAUDE_HAIKU55(1217),
+  /**
+   * <code>MODEL_ANTHROPIC_CLAUDE_FABLE5 = 1218;</code>
+   */
+  MODEL_ANTHROPIC_CLAUDE_FABLE5(1218),
+  /**
+   * <code>MODEL_ANTHROPIC_CLAUDE_FABLE51 = 1219;</code>
+   */
+  MODEL_ANTHROPIC_CLAUDE_FABLE51(1219),
+  /**
+   * <code>MODEL_ANTHROPIC_CLAUDE_FABLE52 = 1220;</code>
+   */
+  MODEL_ANTHROPIC_CLAUDE_FABLE52(1220),
+  /**
+   * <code>MODEL_ANTHROPIC_CLAUDE_OPUS = 1221;</code>
+   */
+  MODEL_ANTHROPIC_CLAUDE_OPUS(1221),
+  /**
+   * <code>MODEL_ANTHROPIC_CLAUDE_SONNET = 1222;</code>
+   */
+  MODEL_ANTHROPIC_CLAUDE_SONNET(1222),
+  /**
+   * <code>MODEL_ANTHROPIC_CLAUDE_HAIKU = 1223;</code>
+   */
+  MODEL_ANTHROPIC_CLAUDE_HAIKU(1223),
+  /**
+   * <code>MODEL_ANTHROPIC_CLAUDE_FABLE = 1224;</code>
+   */
+  MODEL_ANTHROPIC_CLAUDE_FABLE(1224),
+  /**
    * <pre>
    * Arcee AI (1300 - 1399)
    * </pre>
@@ -457,6 +509,34 @@ public enum Model
    * <code>MODEL_GOOGLE_GEMINI35_FLASH_LITE = 1828;</code>
    */
   MODEL_GOOGLE_GEMINI35_FLASH_LITE(1828),
+  /**
+   * <code>MODEL_GOOGLE_GEMINI4_ARGON = 1829;</code>
+   */
+  MODEL_GOOGLE_GEMINI4_ARGON(1829),
+  /**
+   * <code>MODEL_GOOGLE_GEMINI4_CARBON = 1830;</code>
+   */
+  MODEL_GOOGLE_GEMINI4_CARBON(1830),
+  /**
+   * <code>MODEL_GOOGLE_GEMINI4_HYDROGEN = 1831;</code>
+   */
+  MODEL_GOOGLE_GEMINI4_HYDROGEN(1831),
+  /**
+   * <code>MODEL_GOOGLE_GEMINI4_NEON = 1832;</code>
+   */
+  MODEL_GOOGLE_GEMINI4_NEON(1832),
+  /**
+   * <code>MODEL_GOOGLE_GEMINI_FLASH_LATEST = 1833;</code>
+   */
+  MODEL_GOOGLE_GEMINI_FLASH_LATEST(1833),
+  /**
+   * <code>MODEL_GOOGLE_GEMINI_PRO_LATEST = 1834;</code>
+   */
+  MODEL_GOOGLE_GEMINI_PRO_LATEST(1834),
+  /**
+   * <code>MODEL_GOOGLE_GEMINI_FLASH_LITE_LATEST = 1835;</code>
+   */
+  MODEL_GOOGLE_GEMINI_FLASH_LITE_LATEST(1835),
   /**
    * <pre>
    * LiquidAI (1900 - 1999)
@@ -853,6 +933,54 @@ public enum Model
    * <code>MODEL_OPENAI_O3_MINI = 2545;</code>
    */
   MODEL_OPENAI_O3_MINI(2545),
+  /**
+   * <code>MODEL_OPENAI_GPT6_ASTRA = 2546;</code>
+   */
+  MODEL_OPENAI_GPT6_ASTRA(2546),
+  /**
+   * <code>MODEL_OPENAI_GPT6_SOL = 2547;</code>
+   */
+  MODEL_OPENAI_GPT6_SOL(2547),
+  /**
+   * <code>MODEL_OPENAI_GPT6_LUNA = 2548;</code>
+   */
+  MODEL_OPENAI_GPT6_LUNA(2548),
+  /**
+   * <code>MODEL_OPENAI_GPT61_SOL = 2549;</code>
+   */
+  MODEL_OPENAI_GPT61_SOL(2549),
+  /**
+   * <code>MODEL_OPENAI_GPT55 = 2550;</code>
+   */
+  MODEL_OPENAI_GPT55(2550),
+  /**
+   * <code>MODEL_OPENAI_GPT56_LUNA = 2551;</code>
+   */
+  MODEL_OPENAI_GPT56_LUNA(2551),
+  /**
+   * <code>MODEL_OPENAI_GPT56_SOL = 2552;</code>
+   */
+  MODEL_OPENAI_GPT56_SOL(2552),
+  /**
+   * <code>MODEL_OPENAI_GPT56_TERRA = 2553;</code>
+   */
+  MODEL_OPENAI_GPT56_TERRA(2553),
+  /**
+   * <code>MODEL_OPENAI_GPT61_TERRA = 2554;</code>
+   */
+  MODEL_OPENAI_GPT61_TERRA(2554),
+  /**
+   * <code>MODEL_OPENAI_GPT62_ASTRA = 2555;</code>
+   */
+  MODEL_OPENAI_GPT62_ASTRA(2555),
+  /**
+   * <code>MODEL_OPENAI_GPT62_SOL = 2556;</code>
+   */
+  MODEL_OPENAI_GPT62_SOL(2556),
+  /**
+   * <code>MODEL_OPENAI_GPT55_PRO = 2557;</code>
+   */
+  MODEL_OPENAI_GPT55_PRO(2557),
   /**
    * <pre>
    * Perplexity (2600 - 2699)
@@ -1364,6 +1492,58 @@ public enum Model
    */
   public static final int MODEL_ANTHROPIC_CLAUDE37_SONNET_VALUE = 1211;
   /**
+   * <code>MODEL_ANTHROPIC_CLAUDE_OPUS48 = 1212;</code>
+   */
+  public static final int MODEL_ANTHROPIC_CLAUDE_OPUS48_VALUE = 1212;
+  /**
+   * <code>MODEL_ANTHROPIC_CLAUDE_OPUS5 = 1213;</code>
+   */
+  public static final int MODEL_ANTHROPIC_CLAUDE_OPUS5_VALUE = 1213;
+  /**
+   * <code>MODEL_ANTHROPIC_CLAUDE_OPUS55 = 1214;</code>
+   */
+  public static final int MODEL_ANTHROPIC_CLAUDE_OPUS55_VALUE = 1214;
+  /**
+   * <code>MODEL_ANTHROPIC_CLAUDE_SONNET5 = 1215;</code>
+   */
+  public static final int MODEL_ANTHROPIC_CLAUDE_SONNET5_VALUE = 1215;
+  /**
+   * <code>MODEL_ANTHROPIC_CLAUDE_SONNET55 = 1216;</code>
+   */
+  public static final int MODEL_ANTHROPIC_CLAUDE_SONNET55_VALUE = 1216;
+  /**
+   * <code>MODEL_ANTHROPIC_CLAUDE_HAIKU55 = 1217;</code>
+   */
+  public static final int MODEL_ANTHROPIC_CLAUDE_HAIKU55_VALUE = 1217;
+  /**
+   * <code>MODEL_ANTHROPIC_CLAUDE_FABLE5 = 1218;</code>
+   */
+  public static final int MODEL_ANTHROPIC_CLAUDE_FABLE5_VALUE = 1218;
+  /**
+   * <code>MODEL_ANTHROPIC_CLAUDE_FABLE51 = 1219;</code>
+   */
+  public static final int MODEL_ANTHROPIC_CLAUDE_FABLE51_VALUE = 1219;
+  /**
+   * <code>MODEL_ANTHROPIC_CLAUDE_FABLE52 = 1220;</code>
+   */
+  public static final int MODEL_ANTHROPIC_CLAUDE_FABLE52_VALUE = 1220;
+  /**
+   * <code>MODEL_ANTHROPIC_CLAUDE_OPUS = 1221;</code>
+   */
+  public static final int MODEL_ANTHROPIC_CLAUDE_OPUS_VALUE = 1221;
+  /**
+   * <code>MODEL_ANTHROPIC_CLAUDE_SONNET = 1222;</code>
+   */
+  public static final int MODEL_ANTHROPIC_CLAUDE_SONNET_VALUE = 1222;
+  /**
+   * <code>MODEL_ANTHROPIC_CLAUDE_HAIKU = 1223;</code>
+   */
+  public static final int MODEL_ANTHROPIC_CLAUDE_HAIKU_VALUE = 1223;
+  /**
+   * <code>MODEL_ANTHROPIC_CLAUDE_FABLE = 1224;</code>
+   */
+  public static final int MODEL_ANTHROPIC_CLAUDE_FABLE_VALUE = 1224;
+  /**
    * <pre>
    * Arcee AI (1300 - 1399)
    * </pre>
@@ -1679,6 +1859,34 @@ public enum Model
    * <code>MODEL_GOOGLE_GEMINI35_FLASH_LITE = 1828;</code>
    */
   public static final int MODEL_GOOGLE_GEMINI35_FLASH_LITE_VALUE = 1828;
+  /**
+   * <code>MODEL_GOOGLE_GEMINI4_ARGON = 1829;</code>
+   */
+  public static final int MODEL_GOOGLE_GEMINI4_ARGON_VALUE = 1829;
+  /**
+   * <code>MODEL_GOOGLE_GEMINI4_CARBON = 1830;</code>
+   */
+  public static final int MODEL_GOOGLE_GEMINI4_CARBON_VALUE = 1830;
+  /**
+   * <code>MODEL_GOOGLE_GEMINI4_HYDROGEN = 1831;</code>
+   */
+  public static final int MODEL_GOOGLE_GEMINI4_HYDROGEN_VALUE = 1831;
+  /**
+   * <code>MODEL_GOOGLE_GEMINI4_NEON = 1832;</code>
+   */
+  public static final int MODEL_GOOGLE_GEMINI4_NEON_VALUE = 1832;
+  /**
+   * <code>MODEL_GOOGLE_GEMINI_FLASH_LATEST = 1833;</code>
+   */
+  public static final int MODEL_GOOGLE_GEMINI_FLASH_LATEST_VALUE = 1833;
+  /**
+   * <code>MODEL_GOOGLE_GEMINI_PRO_LATEST = 1834;</code>
+   */
+  public static final int MODEL_GOOGLE_GEMINI_PRO_LATEST_VALUE = 1834;
+  /**
+   * <code>MODEL_GOOGLE_GEMINI_FLASH_LITE_LATEST = 1835;</code>
+   */
+  public static final int MODEL_GOOGLE_GEMINI_FLASH_LITE_LATEST_VALUE = 1835;
   /**
    * <pre>
    * LiquidAI (1900 - 1999)
@@ -2075,6 +2283,54 @@ public enum Model
    * <code>MODEL_OPENAI_O3_MINI = 2545;</code>
    */
   public static final int MODEL_OPENAI_O3_MINI_VALUE = 2545;
+  /**
+   * <code>MODEL_OPENAI_GPT6_ASTRA = 2546;</code>
+   */
+  public static final int MODEL_OPENAI_GPT6_ASTRA_VALUE = 2546;
+  /**
+   * <code>MODEL_OPENAI_GPT6_SOL = 2547;</code>
+   */
+  public static final int MODEL_OPENAI_GPT6_SOL_VALUE = 2547;
+  /**
+   * <code>MODEL_OPENAI_GPT6_LUNA = 2548;</code>
+   */
+  public static final int MODEL_OPENAI_GPT6_LUNA_VALUE = 2548;
+  /**
+   * <code>MODEL_OPENAI_GPT61_SOL = 2549;</code>
+   */
+  public static final int MODEL_OPENAI_GPT61_SOL_VALUE = 2549;
+  /**
+   * <code>MODEL_OPENAI_GPT55 = 2550;</code>
+   */
+  public static final int MODEL_OPENAI_GPT55_VALUE = 2550;
+  /**
+   * <code>MODEL_OPENAI_GPT56_LUNA = 2551;</code>
+   */
+  public static final int MODEL_OPENAI_GPT56_LUNA_VALUE = 2551;
+  /**
+   * <code>MODEL_OPENAI_GPT56_SOL = 2552;</code>
+   */
+  public static final int MODEL_OPENAI_GPT56_SOL_VALUE = 2552;
+  /**
+   * <code>MODEL_OPENAI_GPT56_TERRA = 2553;</code>
+   */
+  public static final int MODEL_OPENAI_GPT56_TERRA_VALUE = 2553;
+  /**
+   * <code>MODEL_OPENAI_GPT61_TERRA = 2554;</code>
+   */
+  public static final int MODEL_OPENAI_GPT61_TERRA_VALUE = 2554;
+  /**
+   * <code>MODEL_OPENAI_GPT62_ASTRA = 2555;</code>
+   */
+  public static final int MODEL_OPENAI_GPT62_ASTRA_VALUE = 2555;
+  /**
+   * <code>MODEL_OPENAI_GPT62_SOL = 2556;</code>
+   */
+  public static final int MODEL_OPENAI_GPT62_SOL_VALUE = 2556;
+  /**
+   * <code>MODEL_OPENAI_GPT55_PRO = 2557;</code>
+   */
+  public static final int MODEL_OPENAI_GPT55_PRO_VALUE = 2557;
   /**
    * <pre>
    * Perplexity (2600 - 2699)
@@ -2506,6 +2762,19 @@ public enum Model
       case 1209: return MODEL_ANTHROPIC_CLAUDE_OPUS4;
       case 1210: return MODEL_ANTHROPIC_CLAUDE_SONNET4;
       case 1211: return MODEL_ANTHROPIC_CLAUDE37_SONNET;
+      case 1212: return MODEL_ANTHROPIC_CLAUDE_OPUS48;
+      case 1213: return MODEL_ANTHROPIC_CLAUDE_OPUS5;
+      case 1214: return MODEL_ANTHROPIC_CLAUDE_OPUS55;
+      case 1215: return MODEL_ANTHROPIC_CLAUDE_SONNET5;
+      case 1216: return MODEL_ANTHROPIC_CLAUDE_SONNET55;
+      case 1217: return MODEL_ANTHROPIC_CLAUDE_HAIKU55;
+      case 1218: return MODEL_ANTHROPIC_CLAUDE_FABLE5;
+      case 1219: return MODEL_ANTHROPIC_CLAUDE_FABLE51;
+      case 1220: return MODEL_ANTHROPIC_CLAUDE_FABLE52;
+      case 1221: return MODEL_ANTHROPIC_CLAUDE_OPUS;
+      case 1222: return MODEL_ANTHROPIC_CLAUDE_SONNET;
+      case 1223: return MODEL_ANTHROPIC_CLAUDE_HAIKU;
+      case 1224: return MODEL_ANTHROPIC_CLAUDE_FABLE;
       case 1300: return MODEL_ARCEE_AI_UNKNOWN;
       case 1301: return MODEL_ARCEE_AI_TRINITY_LARGE_THINKING;
       case 1302: return MODEL_ARCEE_AI_TRINITY_MINI;
@@ -2579,6 +2848,13 @@ public enum Model
       case 1826: return MODEL_GOOGLE_GEMINI37_FLASH;
       case 1827: return MODEL_GOOGLE_GEMINI38_FLASH;
       case 1828: return MODEL_GOOGLE_GEMINI35_FLASH_LITE;
+      case 1829: return MODEL_GOOGLE_GEMINI4_ARGON;
+      case 1830: return MODEL_GOOGLE_GEMINI4_CARBON;
+      case 1831: return MODEL_GOOGLE_GEMINI4_HYDROGEN;
+      case 1832: return MODEL_GOOGLE_GEMINI4_NEON;
+      case 1833: return MODEL_GOOGLE_GEMINI_FLASH_LATEST;
+      case 1834: return MODEL_GOOGLE_GEMINI_PRO_LATEST;
+      case 1835: return MODEL_GOOGLE_GEMINI_FLASH_LITE_LATEST;
       case 1900: return MODEL_LIQUID_AI_UNKNOWN;
       case 1901: return MODEL_LIQUID_AI_LFM224B_A2B;
       case 1902: return MODEL_LIQUID_AI_LFM28B_A1B;
@@ -2671,6 +2947,18 @@ public enum Model
       case 2543: return MODEL_OPENAI_O1_PRO;
       case 2544: return MODEL_OPENAI_O3_MINI_HIGH;
       case 2545: return MODEL_OPENAI_O3_MINI;
+      case 2546: return MODEL_OPENAI_GPT6_ASTRA;
+      case 2547: return MODEL_OPENAI_GPT6_SOL;
+      case 2548: return MODEL_OPENAI_GPT6_LUNA;
+      case 2549: return MODEL_OPENAI_GPT61_SOL;
+      case 2550: return MODEL_OPENAI_GPT55;
+      case 2551: return MODEL_OPENAI_GPT56_LUNA;
+      case 2552: return MODEL_OPENAI_GPT56_SOL;
+      case 2553: return MODEL_OPENAI_GPT56_TERRA;
+      case 2554: return MODEL_OPENAI_GPT61_TERRA;
+      case 2555: return MODEL_OPENAI_GPT62_ASTRA;
+      case 2556: return MODEL_OPENAI_GPT62_SOL;
+      case 2557: return MODEL_OPENAI_GPT55_PRO;
       case 2600: return MODEL_PERPLEXITY_UNKNOWN;
       case 2601: return MODEL_PERPLEXITY_EMBED_V14B;
       case 2602: return MODEL_PERPLEXITY_EMBED_V106B;

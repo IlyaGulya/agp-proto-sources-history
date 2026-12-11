@@ -141,6 +141,10 @@ public enum VariantApiArtifactType
    * <code>R8_REPORT_PB = 31;</code>
    */
   R8_REPORT_PB(31),
+  /**
+   * <code>R8_METADATA = 32;</code>
+   */
+  R8_METADATA(32),
   UNRECOGNIZED(-1),
   ;
 
@@ -276,6 +280,10 @@ public enum VariantApiArtifactType
    * <code>R8_REPORT_PB = 31;</code>
    */
   public static final int R8_REPORT_PB_VALUE = 31;
+  /**
+   * <code>R8_METADATA = 32;</code>
+   */
+  public static final int R8_METADATA_VALUE = 32;
 
 
   public final int getNumber() {
@@ -334,6 +342,7 @@ public enum VariantApiArtifactType
       case 29: return TEST_SUITE_RESULT_FILE;
       case 30: return R8_REPORT_HTML;
       case 31: return R8_REPORT_PB;
+      case 32: return R8_METADATA;
       default: return null;
     }
   }

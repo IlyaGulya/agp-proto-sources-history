@@ -3569,6 +3569,14 @@ private static final long serialVersionUID = 0L;
        * <code>TRANSPORT_TIMEOUT = 4;</code>
        */
       TRANSPORT_TIMEOUT(4),
+      /**
+       * <code>LIBRARY_REFLECTION_FAILED = 5;</code>
+       */
+      LIBRARY_REFLECTION_FAILED(5),
+      /**
+       * <code>COMMAND_SEND_FAILED = 6;</code>
+       */
+      COMMAND_SEND_FAILED(6),
       ;
 
       /**
@@ -3591,6 +3599,14 @@ private static final long serialVersionUID = 0L;
        * <code>TRANSPORT_TIMEOUT = 4;</code>
        */
       public static final int TRANSPORT_TIMEOUT_VALUE = 4;
+      /**
+       * <code>LIBRARY_REFLECTION_FAILED = 5;</code>
+       */
+      public static final int LIBRARY_REFLECTION_FAILED_VALUE = 5;
+      /**
+       * <code>COMMAND_SEND_FAILED = 6;</code>
+       */
+      public static final int COMMAND_SEND_FAILED_VALUE = 6;
 
 
       public final int getNumber() {
@@ -3618,6 +3634,8 @@ private static final long serialVersionUID = 0L;
           case 2: return APP_CONTEXT_NULL;
           case 3: return LIBRARY_NOT_INSTALLED_TIMEOUT;
           case 4: return TRANSPORT_TIMEOUT;
+          case 5: return LIBRARY_REFLECTION_FAILED;
+          case 6: return COMMAND_SEND_FAILED;
           default: return null;
         }
       }

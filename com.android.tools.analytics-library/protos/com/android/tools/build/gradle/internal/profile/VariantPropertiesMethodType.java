@@ -850,6 +850,10 @@ public enum VariantPropertiesMethodType
    * <code>WITH_TEST_TASK_PROVIDER = 197;</code>
    */
   WITH_TEST_TASK_PROVIDER(197),
+  /**
+   * <code>DYNAMIC_FEATURE_CLASSES = 198;</code>
+   */
+  DYNAMIC_FEATURE_CLASSES(198),
   UNRECOGNIZED(-1),
   ;
 
@@ -1693,6 +1697,10 @@ public enum VariantPropertiesMethodType
    * <code>WITH_TEST_TASK_PROVIDER = 197;</code>
    */
   public static final int WITH_TEST_TASK_PROVIDER_VALUE = 197;
+  /**
+   * <code>DYNAMIC_FEATURE_CLASSES = 198;</code>
+   */
+  public static final int DYNAMIC_FEATURE_CLASSES_VALUE = 198;
 
 
   public final int getNumber() {
@@ -1917,6 +1925,7 @@ public enum VariantPropertiesMethodType
       case 195: return SIGNING_CONFIG_FROM_CONFIG_PROVIDER;
       case 196: return TEST_SUITE_REQUIRES_UPDATE_TASK;
       case 197: return WITH_TEST_TASK_PROVIDER;
+      case 198: return DYNAMIC_FEATURE_CLASSES;
       default: return null;
     }
   }
