@@ -1013,6 +1013,10 @@ public enum BooleanOption
    * <code>R8_IGNORE_VERSION_COMPATIBILITY_CHECK = 247;</code>
    */
   R8_IGNORE_VERSION_COMPATIBILITY_CHECK(247),
+  /**
+   * <code>ENABLE_RESOURCE_FEATURE_FLAGS = 248;</code>
+   */
+  ENABLE_RESOURCE_FEATURE_FLAGS(248),
   UNRECOGNIZED(-1),
   ;
 
@@ -2008,6 +2012,10 @@ public enum BooleanOption
    * <code>R8_IGNORE_VERSION_COMPATIBILITY_CHECK = 247;</code>
    */
   public static final int R8_IGNORE_VERSION_COMPATIBILITY_CHECK_VALUE = 247;
+  /**
+   * <code>ENABLE_RESOURCE_FEATURE_FLAGS = 248;</code>
+   */
+  public static final int ENABLE_RESOURCE_FEATURE_FLAGS_VALUE = 248;
 
 
   public final int getNumber() {
@@ -2282,6 +2290,7 @@ public enum BooleanOption
       case 245: return ENABLE_MARKDOWN_TEST_REPORT;
       case 246: return ENABLE_SHARED_LIBRARIES;
       case 247: return R8_IGNORE_VERSION_COMPATIBILITY_CHECK;
+      case 248: return ENABLE_RESOURCE_FEATURE_FLAGS;
       default: return null;
     }
   }

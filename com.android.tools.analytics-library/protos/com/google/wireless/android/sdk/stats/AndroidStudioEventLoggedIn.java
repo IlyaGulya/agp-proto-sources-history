@@ -560,6 +560,32 @@ private static final long serialVersionUID = 0L;
     return skillsEvent_ == null ? com.google.wireless.android.sdk.stats.SkillsEventLoggedIn.getDefaultInstance() : skillsEvent_;
   }
 
+  public static final int GEMINI_TELEMETRY_EVENT_FIELD_NUMBER = 255;
+  private com.google.wireless.android.sdk.stats.GeminiTelemetryEventLoggedIn geminiTelemetryEvent_;
+  /**
+   * <code>optional .android_studio.GeminiTelemetryEventLoggedIn gemini_telemetry_event = 255 [lazy = true];</code>
+   * @return Whether the geminiTelemetryEvent field is set.
+   */
+  @java.lang.Override
+  public boolean hasGeminiTelemetryEvent() {
+    return ((bitField0_ & 0x00100000) != 0);
+  }
+  /**
+   * <code>optional .android_studio.GeminiTelemetryEventLoggedIn gemini_telemetry_event = 255 [lazy = true];</code>
+   * @return The geminiTelemetryEvent.
+   */
+  @java.lang.Override
+  public com.google.wireless.android.sdk.stats.GeminiTelemetryEventLoggedIn getGeminiTelemetryEvent() {
+    return geminiTelemetryEvent_ == null ? com.google.wireless.android.sdk.stats.GeminiTelemetryEventLoggedIn.getDefaultInstance() : geminiTelemetryEvent_;
+  }
+  /**
+   * <code>optional .android_studio.GeminiTelemetryEventLoggedIn gemini_telemetry_event = 255 [lazy = true];</code>
+   */
+  @java.lang.Override
+  public com.google.wireless.android.sdk.stats.GeminiTelemetryEventLoggedInOrBuilder getGeminiTelemetryEventOrBuilder() {
+    return geminiTelemetryEvent_ == null ? com.google.wireless.android.sdk.stats.GeminiTelemetryEventLoggedIn.getDefaultInstance() : geminiTelemetryEvent_;
+  }
+
   private byte memoizedIsInitialized = -1;
   @java.lang.Override
   public final boolean isInitialized() {
@@ -633,6 +659,9 @@ private static final long serialVersionUID = 0L;
     }
     if (((bitField0_ & 0x00080000) != 0)) {
       output.writeMessage(249, getSkillsEvent());
+    }
+    if (((bitField0_ & 0x00100000) != 0)) {
+      output.writeMessage(255, getGeminiTelemetryEvent());
     }
     getUnknownFields().writeTo(output);
   }
@@ -722,6 +751,10 @@ private static final long serialVersionUID = 0L;
     if (((bitField0_ & 0x00080000) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(249, getSkillsEvent());
+    }
+    if (((bitField0_ & 0x00100000) != 0)) {
+      size += com.google.protobuf.CodedOutputStream
+        .computeMessageSize(255, getGeminiTelemetryEvent());
     }
     size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
@@ -838,6 +871,11 @@ private static final long serialVersionUID = 0L;
       if (!getSkillsEvent()
           .equals(other.getSkillsEvent())) return false;
     }
+    if (hasGeminiTelemetryEvent() != other.hasGeminiTelemetryEvent()) return false;
+    if (hasGeminiTelemetryEvent()) {
+      if (!getGeminiTelemetryEvent()
+          .equals(other.getGeminiTelemetryEvent())) return false;
+    }
     if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
@@ -928,6 +966,10 @@ private static final long serialVersionUID = 0L;
     if (hasSkillsEvent()) {
       hash = (37 * hash) + SKILLS_EVENT_FIELD_NUMBER;
       hash = (53 * hash) + getSkillsEvent().hashCode();
+    }
+    if (hasGeminiTelemetryEvent()) {
+      hash = (37 * hash) + GEMINI_TELEMETRY_EVENT_FIELD_NUMBER;
+      hash = (53 * hash) + getGeminiTelemetryEvent().hashCode();
     }
     hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
@@ -1079,6 +1121,7 @@ private static final long serialVersionUID = 0L;
         getModelProviderEventFieldBuilder();
         getNextEditPredictionEventFieldBuilder();
         getSkillsEventFieldBuilder();
+        getGeminiTelemetryEventFieldBuilder();
       }
     }
     @java.lang.Override
@@ -1184,6 +1227,11 @@ private static final long serialVersionUID = 0L;
       if (skillsEventBuilder_ != null) {
         skillsEventBuilder_.dispose();
         skillsEventBuilder_ = null;
+      }
+      geminiTelemetryEvent_ = null;
+      if (geminiTelemetryEventBuilder_ != null) {
+        geminiTelemetryEventBuilder_.dispose();
+        geminiTelemetryEventBuilder_ = null;
       }
       return this;
     }
@@ -1339,6 +1387,12 @@ private static final long serialVersionUID = 0L;
             : skillsEventBuilder_.build();
         to_bitField0_ |= 0x00080000;
       }
+      if (((from_bitField0_ & 0x00100000) != 0)) {
+        result.geminiTelemetryEvent_ = geminiTelemetryEventBuilder_ == null
+            ? geminiTelemetryEvent_
+            : geminiTelemetryEventBuilder_.build();
+        to_bitField0_ |= 0x00100000;
+      }
       result.bitField0_ |= to_bitField0_;
     }
 
@@ -1445,6 +1499,9 @@ private static final long serialVersionUID = 0L;
       }
       if (other.hasSkillsEvent()) {
         mergeSkillsEvent(other.getSkillsEvent());
+      }
+      if (other.hasGeminiTelemetryEvent()) {
+        mergeGeminiTelemetryEvent(other.getGeminiTelemetryEvent());
       }
       this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
@@ -1612,6 +1669,13 @@ private static final long serialVersionUID = 0L;
               bitField0_ |= 0x00080000;
               break;
             } // case 1994
+            case 2042: {
+              input.readMessage(
+                  getGeminiTelemetryEventFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField0_ |= 0x00100000;
+              break;
+            } // case 2042
             default: {
               if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                 done = true; // was an endgroup tag
@@ -4047,6 +4111,127 @@ private static final long serialVersionUID = 0L;
         skillsEvent_ = null;
       }
       return skillsEventBuilder_;
+    }
+
+    private com.google.wireless.android.sdk.stats.GeminiTelemetryEventLoggedIn geminiTelemetryEvent_;
+    private com.google.protobuf.SingleFieldBuilderV3<
+        com.google.wireless.android.sdk.stats.GeminiTelemetryEventLoggedIn, com.google.wireless.android.sdk.stats.GeminiTelemetryEventLoggedIn.Builder, com.google.wireless.android.sdk.stats.GeminiTelemetryEventLoggedInOrBuilder> geminiTelemetryEventBuilder_;
+    /**
+     * <code>optional .android_studio.GeminiTelemetryEventLoggedIn gemini_telemetry_event = 255 [lazy = true];</code>
+     * @return Whether the geminiTelemetryEvent field is set.
+     */
+    public boolean hasGeminiTelemetryEvent() {
+      return ((bitField0_ & 0x00100000) != 0);
+    }
+    /**
+     * <code>optional .android_studio.GeminiTelemetryEventLoggedIn gemini_telemetry_event = 255 [lazy = true];</code>
+     * @return The geminiTelemetryEvent.
+     */
+    public com.google.wireless.android.sdk.stats.GeminiTelemetryEventLoggedIn getGeminiTelemetryEvent() {
+      if (geminiTelemetryEventBuilder_ == null) {
+        return geminiTelemetryEvent_ == null ? com.google.wireless.android.sdk.stats.GeminiTelemetryEventLoggedIn.getDefaultInstance() : geminiTelemetryEvent_;
+      } else {
+        return geminiTelemetryEventBuilder_.getMessage();
+      }
+    }
+    /**
+     * <code>optional .android_studio.GeminiTelemetryEventLoggedIn gemini_telemetry_event = 255 [lazy = true];</code>
+     */
+    public Builder setGeminiTelemetryEvent(com.google.wireless.android.sdk.stats.GeminiTelemetryEventLoggedIn value) {
+      if (geminiTelemetryEventBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        geminiTelemetryEvent_ = value;
+      } else {
+        geminiTelemetryEventBuilder_.setMessage(value);
+      }
+      bitField0_ |= 0x00100000;
+      onChanged();
+      return this;
+    }
+    /**
+     * <code>optional .android_studio.GeminiTelemetryEventLoggedIn gemini_telemetry_event = 255 [lazy = true];</code>
+     */
+    public Builder setGeminiTelemetryEvent(
+        com.google.wireless.android.sdk.stats.GeminiTelemetryEventLoggedIn.Builder builderForValue) {
+      if (geminiTelemetryEventBuilder_ == null) {
+        geminiTelemetryEvent_ = builderForValue.build();
+      } else {
+        geminiTelemetryEventBuilder_.setMessage(builderForValue.build());
+      }
+      bitField0_ |= 0x00100000;
+      onChanged();
+      return this;
+    }
+    /**
+     * <code>optional .android_studio.GeminiTelemetryEventLoggedIn gemini_telemetry_event = 255 [lazy = true];</code>
+     */
+    public Builder mergeGeminiTelemetryEvent(com.google.wireless.android.sdk.stats.GeminiTelemetryEventLoggedIn value) {
+      if (geminiTelemetryEventBuilder_ == null) {
+        if (((bitField0_ & 0x00100000) != 0) &&
+          geminiTelemetryEvent_ != null &&
+          geminiTelemetryEvent_ != com.google.wireless.android.sdk.stats.GeminiTelemetryEventLoggedIn.getDefaultInstance()) {
+          getGeminiTelemetryEventBuilder().mergeFrom(value);
+        } else {
+          geminiTelemetryEvent_ = value;
+        }
+      } else {
+        geminiTelemetryEventBuilder_.mergeFrom(value);
+      }
+      if (geminiTelemetryEvent_ != null) {
+        bitField0_ |= 0x00100000;
+        onChanged();
+      }
+      return this;
+    }
+    /**
+     * <code>optional .android_studio.GeminiTelemetryEventLoggedIn gemini_telemetry_event = 255 [lazy = true];</code>
+     */
+    public Builder clearGeminiTelemetryEvent() {
+      bitField0_ = (bitField0_ & ~0x00100000);
+      geminiTelemetryEvent_ = null;
+      if (geminiTelemetryEventBuilder_ != null) {
+        geminiTelemetryEventBuilder_.dispose();
+        geminiTelemetryEventBuilder_ = null;
+      }
+      onChanged();
+      return this;
+    }
+    /**
+     * <code>optional .android_studio.GeminiTelemetryEventLoggedIn gemini_telemetry_event = 255 [lazy = true];</code>
+     */
+    public com.google.wireless.android.sdk.stats.GeminiTelemetryEventLoggedIn.Builder getGeminiTelemetryEventBuilder() {
+      bitField0_ |= 0x00100000;
+      onChanged();
+      return getGeminiTelemetryEventFieldBuilder().getBuilder();
+    }
+    /**
+     * <code>optional .android_studio.GeminiTelemetryEventLoggedIn gemini_telemetry_event = 255 [lazy = true];</code>
+     */
+    public com.google.wireless.android.sdk.stats.GeminiTelemetryEventLoggedInOrBuilder getGeminiTelemetryEventOrBuilder() {
+      if (geminiTelemetryEventBuilder_ != null) {
+        return geminiTelemetryEventBuilder_.getMessageOrBuilder();
+      } else {
+        return geminiTelemetryEvent_ == null ?
+            com.google.wireless.android.sdk.stats.GeminiTelemetryEventLoggedIn.getDefaultInstance() : geminiTelemetryEvent_;
+      }
+    }
+    /**
+     * <code>optional .android_studio.GeminiTelemetryEventLoggedIn gemini_telemetry_event = 255 [lazy = true];</code>
+     */
+    private com.google.protobuf.SingleFieldBuilderV3<
+        com.google.wireless.android.sdk.stats.GeminiTelemetryEventLoggedIn, com.google.wireless.android.sdk.stats.GeminiTelemetryEventLoggedIn.Builder, com.google.wireless.android.sdk.stats.GeminiTelemetryEventLoggedInOrBuilder> 
+        getGeminiTelemetryEventFieldBuilder() {
+      if (geminiTelemetryEventBuilder_ == null) {
+        geminiTelemetryEventBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            com.google.wireless.android.sdk.stats.GeminiTelemetryEventLoggedIn, com.google.wireless.android.sdk.stats.GeminiTelemetryEventLoggedIn.Builder, com.google.wireless.android.sdk.stats.GeminiTelemetryEventLoggedInOrBuilder>(
+                getGeminiTelemetryEvent(),
+                getParentForChildren(),
+                isClean());
+        geminiTelemetryEvent_ = null;
+      }
+      return geminiTelemetryEventBuilder_;
     }
     @java.lang.Override
     public final Builder setUnknownFields(

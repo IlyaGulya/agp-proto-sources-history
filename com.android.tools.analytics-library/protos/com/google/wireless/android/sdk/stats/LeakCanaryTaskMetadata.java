@@ -78,8 +78,9 @@ private static final long serialVersionUID = 0L;
      */
     NEW_LEAK_SELECTED(7),
     /**
-     * <code>CANCELLED_DURING_ANALYSIS = 8;</code>
+     * <code>CANCELLED_DURING_ANALYSIS = 8 [deprecated = true];</code>
      */
+    @java.lang.Deprecated
     CANCELLED_DURING_ANALYSIS(8),
     /**
      * <code>INSIGHT_PANEL_OPENED = 9;</code>
@@ -168,9 +169,9 @@ private static final long serialVersionUID = 0L;
      */
     public static final int NEW_LEAK_SELECTED_VALUE = 7;
     /**
-     * <code>CANCELLED_DURING_ANALYSIS = 8;</code>
+     * <code>CANCELLED_DURING_ANALYSIS = 8 [deprecated = true];</code>
      */
-    public static final int CANCELLED_DURING_ANALYSIS_VALUE = 8;
+    @java.lang.Deprecated public static final int CANCELLED_DURING_ANALYSIS_VALUE = 8;
     /**
      * <code>INSIGHT_PANEL_OPENED = 9;</code>
      */
@@ -1890,6 +1891,14 @@ private static final long serialVersionUID = 0L;
        * <code>ON_DEVICE_RESULT_READ_FAILED = 3;</code>
        */
       ON_DEVICE_RESULT_READ_FAILED(3),
+      /**
+       * <code>FORCE_DUMP_TIMEOUT = 4;</code>
+       */
+      FORCE_DUMP_TIMEOUT(4),
+      /**
+       * <code>STOP_RECORDING_TIMEOUT = 5;</code>
+       */
+      STOP_RECORDING_TIMEOUT(5),
       ;
 
       /**
@@ -1908,6 +1917,14 @@ private static final long serialVersionUID = 0L;
        * <code>ON_DEVICE_RESULT_READ_FAILED = 3;</code>
        */
       public static final int ON_DEVICE_RESULT_READ_FAILED_VALUE = 3;
+      /**
+       * <code>FORCE_DUMP_TIMEOUT = 4;</code>
+       */
+      public static final int FORCE_DUMP_TIMEOUT_VALUE = 4;
+      /**
+       * <code>STOP_RECORDING_TIMEOUT = 5;</code>
+       */
+      public static final int STOP_RECORDING_TIMEOUT_VALUE = 5;
 
 
       public final int getNumber() {
@@ -1934,6 +1951,8 @@ private static final long serialVersionUID = 0L;
           case 1: return ON_DEVICE_HEAP_DUMP_FAILED;
           case 2: return ON_DEVICE_SAVE_FAILED;
           case 3: return ON_DEVICE_RESULT_READ_FAILED;
+          case 4: return FORCE_DUMP_TIMEOUT;
+          case 5: return STOP_RECORDING_TIMEOUT;
           default: return null;
         }
       }

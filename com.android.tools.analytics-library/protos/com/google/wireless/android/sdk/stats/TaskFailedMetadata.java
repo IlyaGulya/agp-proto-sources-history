@@ -4237,12 +4237,14 @@ private static final long serialVersionUID = 0L;
        */
       UNSUPPORTED_LEAKCANARY_VERSION(7),
       /**
-       * <code>ON_DEVICE_SAVE_FAILED = 8;</code>
+       * <code>ON_DEVICE_SAVE_FAILED = 8 [deprecated = true];</code>
        */
+      @java.lang.Deprecated
       ON_DEVICE_SAVE_FAILED(8),
       /**
-       * <code>ON_DEVICE_RESULT_READ_FAILED = 9;</code>
+       * <code>ON_DEVICE_RESULT_READ_FAILED = 9 [deprecated = true];</code>
        */
+      @java.lang.Deprecated
       ON_DEVICE_RESULT_READ_FAILED(9),
       ;
 
@@ -4279,13 +4281,13 @@ private static final long serialVersionUID = 0L;
        */
       public static final int UNSUPPORTED_LEAKCANARY_VERSION_VALUE = 7;
       /**
-       * <code>ON_DEVICE_SAVE_FAILED = 8;</code>
+       * <code>ON_DEVICE_SAVE_FAILED = 8 [deprecated = true];</code>
        */
-      public static final int ON_DEVICE_SAVE_FAILED_VALUE = 8;
+      @java.lang.Deprecated public static final int ON_DEVICE_SAVE_FAILED_VALUE = 8;
       /**
-       * <code>ON_DEVICE_RESULT_READ_FAILED = 9;</code>
+       * <code>ON_DEVICE_RESULT_READ_FAILED = 9 [deprecated = true];</code>
        */
-      public static final int ON_DEVICE_RESULT_READ_FAILED_VALUE = 9;
+      @java.lang.Deprecated public static final int ON_DEVICE_RESULT_READ_FAILED_VALUE = 9;
 
 
       public final int getNumber() {

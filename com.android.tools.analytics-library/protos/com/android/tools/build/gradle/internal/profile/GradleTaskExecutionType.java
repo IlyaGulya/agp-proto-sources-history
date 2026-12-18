@@ -1513,6 +1513,10 @@ public enum GradleTaskExecutionType
    * <code>COVERAGE_METADATA = 373;</code>
    */
   COVERAGE_METADATA(373),
+  /**
+   * <code>COLLECT_JACOCO_CLASSPATH = 374;</code>
+   */
+  COLLECT_JACOCO_CLASSPATH(374),
   UNRECOGNIZED(-1),
   ;
 
@@ -3012,6 +3016,10 @@ public enum GradleTaskExecutionType
    * <code>COVERAGE_METADATA = 373;</code>
    */
   public static final int COVERAGE_METADATA_VALUE = 373;
+  /**
+   * <code>COLLECT_JACOCO_CLASSPATH = 374;</code>
+   */
+  public static final int COLLECT_JACOCO_CLASSPATH_VALUE = 374;
 
 
   public final int getNumber() {
@@ -3412,6 +3420,7 @@ public enum GradleTaskExecutionType
       case 371: return EXTRACT_JAVA_RES;
       case 372: return COVERAGE_CLASS_LIST;
       case 373: return COVERAGE_METADATA;
+      case 374: return COLLECT_JACOCO_CLASSPATH;
       default: return null;
     }
   }

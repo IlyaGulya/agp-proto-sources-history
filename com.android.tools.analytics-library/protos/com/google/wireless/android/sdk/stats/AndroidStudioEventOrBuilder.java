@@ -7456,4 +7456,58 @@ public interface AndroidStudioEventOrBuilder extends
    * <code>optional .android_studio.InMemoryComposePreviewToolEvent in_memory_compose_preview_tool_event = 267 [lazy = true];</code>
    */
   com.google.wireless.android.sdk.stats.InMemoryComposePreviewToolEventOrBuilder getInMemoryComposePreviewToolEventOrBuilder();
+
+  /**
+   * <pre>
+   * set when kind = STUDIO_ACTIVE_PERIOD_EVENT
+   * </pre>
+   *
+   * <code>optional .android_studio.StudioActivePeriodEvent studio_active_period_event = 268 [lazy = true];</code>
+   * @return Whether the studioActivePeriodEvent field is set.
+   */
+  boolean hasStudioActivePeriodEvent();
+  /**
+   * <pre>
+   * set when kind = STUDIO_ACTIVE_PERIOD_EVENT
+   * </pre>
+   *
+   * <code>optional .android_studio.StudioActivePeriodEvent studio_active_period_event = 268 [lazy = true];</code>
+   * @return The studioActivePeriodEvent.
+   */
+  com.google.wireless.android.sdk.stats.StudioActivePeriodEvent getStudioActivePeriodEvent();
+  /**
+   * <pre>
+   * set when kind = STUDIO_ACTIVE_PERIOD_EVENT
+   * </pre>
+   *
+   * <code>optional .android_studio.StudioActivePeriodEvent studio_active_period_event = 268 [lazy = true];</code>
+   */
+  com.google.wireless.android.sdk.stats.StudioActivePeriodEventOrBuilder getStudioActivePeriodEventOrBuilder();
+
+  /**
+   * <pre>
+   * set when kind = STUDIO_TOOL_WINDOW_USAGE_STATS
+   * </pre>
+   *
+   * <code>optional .android_studio.StudioToolWindowUsageStats studio_tool_window_usage_stats = 269 [lazy = true];</code>
+   * @return Whether the studioToolWindowUsageStats field is set.
+   */
+  boolean hasStudioToolWindowUsageStats();
+  /**
+   * <pre>
+   * set when kind = STUDIO_TOOL_WINDOW_USAGE_STATS
+   * </pre>
+   *
+   * <code>optional .android_studio.StudioToolWindowUsageStats studio_tool_window_usage_stats = 269 [lazy = true];</code>
+   * @return The studioToolWindowUsageStats.
+   */
+  com.google.wireless.android.sdk.stats.StudioToolWindowUsageStats getStudioToolWindowUsageStats();
+  /**
+   * <pre>
+   * set when kind = STUDIO_TOOL_WINDOW_USAGE_STATS
+   * </pre>
+   *
+   * <code>optional .android_studio.StudioToolWindowUsageStats studio_tool_window_usage_stats = 269 [lazy = true];</code>
+   */
+  com.google.wireless.android.sdk.stats.StudioToolWindowUsageStatsOrBuilder getStudioToolWindowUsageStatsOrBuilder();
 }

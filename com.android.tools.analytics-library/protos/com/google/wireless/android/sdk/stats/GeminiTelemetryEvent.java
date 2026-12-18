@@ -249,7 +249,7 @@ private static final long serialVersionUID = 0L;
      *
      * <code>optional string model_id = 8 [deprecated = true];</code>
      * @deprecated android_studio.GeminiTelemetryEvent.EventEnvelope.model_id is deprecated.
-     *     See studio_stats.proto;l=18443
+     *     See studio_stats.proto;l=18557
      * @return Whether the modelId field is set.
      */
     @java.lang.Deprecated boolean hasModelId();
@@ -260,7 +260,7 @@ private static final long serialVersionUID = 0L;
      *
      * <code>optional string model_id = 8 [deprecated = true];</code>
      * @deprecated android_studio.GeminiTelemetryEvent.EventEnvelope.model_id is deprecated.
-     *     See studio_stats.proto;l=18443
+     *     See studio_stats.proto;l=18557
      * @return The modelId.
      */
     @java.lang.Deprecated java.lang.String getModelId();
@@ -271,7 +271,7 @@ private static final long serialVersionUID = 0L;
      *
      * <code>optional string model_id = 8 [deprecated = true];</code>
      * @deprecated android_studio.GeminiTelemetryEvent.EventEnvelope.model_id is deprecated.
-     *     See studio_stats.proto;l=18443
+     *     See studio_stats.proto;l=18557
      * @return The bytes for modelId.
      */
     @java.lang.Deprecated com.google.protobuf.ByteString
@@ -1219,7 +1219,7 @@ private static final long serialVersionUID = 0L;
      *
      * <code>optional string model_id = 8 [deprecated = true];</code>
      * @deprecated android_studio.GeminiTelemetryEvent.EventEnvelope.model_id is deprecated.
-     *     See studio_stats.proto;l=18443
+     *     See studio_stats.proto;l=18557
      * @return Whether the modelId field is set.
      */
     @java.lang.Override
@@ -1233,7 +1233,7 @@ private static final long serialVersionUID = 0L;
      *
      * <code>optional string model_id = 8 [deprecated = true];</code>
      * @deprecated android_studio.GeminiTelemetryEvent.EventEnvelope.model_id is deprecated.
-     *     See studio_stats.proto;l=18443
+     *     See studio_stats.proto;l=18557
      * @return The modelId.
      */
     @java.lang.Override
@@ -1258,7 +1258,7 @@ private static final long serialVersionUID = 0L;
      *
      * <code>optional string model_id = 8 [deprecated = true];</code>
      * @deprecated android_studio.GeminiTelemetryEvent.EventEnvelope.model_id is deprecated.
-     *     See studio_stats.proto;l=18443
+     *     See studio_stats.proto;l=18557
      * @return The bytes for modelId.
      */
     @java.lang.Override
@@ -2982,7 +2982,7 @@ private static final long serialVersionUID = 0L;
        *
        * <code>optional string model_id = 8 [deprecated = true];</code>
        * @deprecated android_studio.GeminiTelemetryEvent.EventEnvelope.model_id is deprecated.
-       *     See studio_stats.proto;l=18443
+       *     See studio_stats.proto;l=18557
        * @return Whether the modelId field is set.
        */
       @java.lang.Deprecated public boolean hasModelId() {
@@ -2995,7 +2995,7 @@ private static final long serialVersionUID = 0L;
        *
        * <code>optional string model_id = 8 [deprecated = true];</code>
        * @deprecated android_studio.GeminiTelemetryEvent.EventEnvelope.model_id is deprecated.
-       *     See studio_stats.proto;l=18443
+       *     See studio_stats.proto;l=18557
        * @return The modelId.
        */
       @java.lang.Deprecated public java.lang.String getModelId() {
@@ -3019,7 +3019,7 @@ private static final long serialVersionUID = 0L;
        *
        * <code>optional string model_id = 8 [deprecated = true];</code>
        * @deprecated android_studio.GeminiTelemetryEvent.EventEnvelope.model_id is deprecated.
-       *     See studio_stats.proto;l=18443
+       *     See studio_stats.proto;l=18557
        * @return The bytes for modelId.
        */
       @java.lang.Deprecated public com.google.protobuf.ByteString
@@ -3042,7 +3042,7 @@ private static final long serialVersionUID = 0L;
        *
        * <code>optional string model_id = 8 [deprecated = true];</code>
        * @deprecated android_studio.GeminiTelemetryEvent.EventEnvelope.model_id is deprecated.
-       *     See studio_stats.proto;l=18443
+       *     See studio_stats.proto;l=18557
        * @param value The modelId to set.
        * @return This builder for chaining.
        */
@@ -3061,7 +3061,7 @@ private static final long serialVersionUID = 0L;
        *
        * <code>optional string model_id = 8 [deprecated = true];</code>
        * @deprecated android_studio.GeminiTelemetryEvent.EventEnvelope.model_id is deprecated.
-       *     See studio_stats.proto;l=18443
+       *     See studio_stats.proto;l=18557
        * @return This builder for chaining.
        */
       @java.lang.Deprecated public Builder clearModelId() {
@@ -3077,7 +3077,7 @@ private static final long serialVersionUID = 0L;
        *
        * <code>optional string model_id = 8 [deprecated = true];</code>
        * @deprecated android_studio.GeminiTelemetryEvent.EventEnvelope.model_id is deprecated.
-       *     See studio_stats.proto;l=18443
+       *     See studio_stats.proto;l=18557
        * @param value The bytes for modelId to set.
        * @return This builder for chaining.
        */
@@ -5955,7 +5955,7 @@ private static final long serialVersionUID = 0L;
        *
        * <code>optional string actual_model_id = 8 [deprecated = true];</code>
        * @deprecated android_studio.GeminiTelemetryEvent.ServerEvent.ResponseEvent.actual_model_id is deprecated.
-       *     See studio_stats.proto;l=18598
+       *     See studio_stats.proto;l=18712
        * @return Whether the actualModelId field is set.
        */
       @java.lang.Deprecated boolean hasActualModelId();
@@ -5967,7 +5967,7 @@ private static final long serialVersionUID = 0L;
        *
        * <code>optional string actual_model_id = 8 [deprecated = true];</code>
        * @deprecated android_studio.GeminiTelemetryEvent.ServerEvent.ResponseEvent.actual_model_id is deprecated.
-       *     See studio_stats.proto;l=18598
+       *     See studio_stats.proto;l=18712
        * @return The actualModelId.
        */
       @java.lang.Deprecated java.lang.String getActualModelId();
@@ -5979,7 +5979,7 @@ private static final long serialVersionUID = 0L;
        *
        * <code>optional string actual_model_id = 8 [deprecated = true];</code>
        * @deprecated android_studio.GeminiTelemetryEvent.ServerEvent.ResponseEvent.actual_model_id is deprecated.
-       *     See studio_stats.proto;l=18598
+       *     See studio_stats.proto;l=18712
        * @return The bytes for actualModelId.
        */
       @java.lang.Deprecated com.google.protobuf.ByteString
@@ -7793,7 +7793,7 @@ private static final long serialVersionUID = 0L;
        *
        * <code>optional string actual_model_id = 8 [deprecated = true];</code>
        * @deprecated android_studio.GeminiTelemetryEvent.ServerEvent.ResponseEvent.actual_model_id is deprecated.
-       *     See studio_stats.proto;l=18598
+       *     See studio_stats.proto;l=18712
        * @return Whether the actualModelId field is set.
        */
       @java.lang.Override
@@ -7808,7 +7808,7 @@ private static final long serialVersionUID = 0L;
        *
        * <code>optional string actual_model_id = 8 [deprecated = true];</code>
        * @deprecated android_studio.GeminiTelemetryEvent.ServerEvent.ResponseEvent.actual_model_id is deprecated.
-       *     See studio_stats.proto;l=18598
+       *     See studio_stats.proto;l=18712
        * @return The actualModelId.
        */
       @java.lang.Override
@@ -7834,7 +7834,7 @@ private static final long serialVersionUID = 0L;
        *
        * <code>optional string actual_model_id = 8 [deprecated = true];</code>
        * @deprecated android_studio.GeminiTelemetryEvent.ServerEvent.ResponseEvent.actual_model_id is deprecated.
-       *     See studio_stats.proto;l=18598
+       *     See studio_stats.proto;l=18712
        * @return The bytes for actualModelId.
        */
       @java.lang.Override
@@ -9063,7 +9063,7 @@ private static final long serialVersionUID = 0L;
          *
          * <code>optional string actual_model_id = 8 [deprecated = true];</code>
          * @deprecated android_studio.GeminiTelemetryEvent.ServerEvent.ResponseEvent.actual_model_id is deprecated.
-         *     See studio_stats.proto;l=18598
+         *     See studio_stats.proto;l=18712
          * @return Whether the actualModelId field is set.
          */
         @java.lang.Deprecated public boolean hasActualModelId() {
@@ -9077,7 +9077,7 @@ private static final long serialVersionUID = 0L;
          *
          * <code>optional string actual_model_id = 8 [deprecated = true];</code>
          * @deprecated android_studio.GeminiTelemetryEvent.ServerEvent.ResponseEvent.actual_model_id is deprecated.
-         *     See studio_stats.proto;l=18598
+         *     See studio_stats.proto;l=18712
          * @return The actualModelId.
          */
         @java.lang.Deprecated public java.lang.String getActualModelId() {
@@ -9102,7 +9102,7 @@ private static final long serialVersionUID = 0L;
          *
          * <code>optional string actual_model_id = 8 [deprecated = true];</code>
          * @deprecated android_studio.GeminiTelemetryEvent.ServerEvent.ResponseEvent.actual_model_id is deprecated.
-         *     See studio_stats.proto;l=18598
+         *     See studio_stats.proto;l=18712
          * @return The bytes for actualModelId.
          */
         @java.lang.Deprecated public com.google.protobuf.ByteString
@@ -9126,7 +9126,7 @@ private static final long serialVersionUID = 0L;
          *
          * <code>optional string actual_model_id = 8 [deprecated = true];</code>
          * @deprecated android_studio.GeminiTelemetryEvent.ServerEvent.ResponseEvent.actual_model_id is deprecated.
-         *     See studio_stats.proto;l=18598
+         *     See studio_stats.proto;l=18712
          * @param value The actualModelId to set.
          * @return This builder for chaining.
          */
@@ -9146,7 +9146,7 @@ private static final long serialVersionUID = 0L;
          *
          * <code>optional string actual_model_id = 8 [deprecated = true];</code>
          * @deprecated android_studio.GeminiTelemetryEvent.ServerEvent.ResponseEvent.actual_model_id is deprecated.
-         *     See studio_stats.proto;l=18598
+         *     See studio_stats.proto;l=18712
          * @return This builder for chaining.
          */
         @java.lang.Deprecated public Builder clearActualModelId() {
@@ -9163,7 +9163,7 @@ private static final long serialVersionUID = 0L;
          *
          * <code>optional string actual_model_id = 8 [deprecated = true];</code>
          * @deprecated android_studio.GeminiTelemetryEvent.ServerEvent.ResponseEvent.actual_model_id is deprecated.
-         *     See studio_stats.proto;l=18598
+         *     See studio_stats.proto;l=18712
          * @param value The bytes for actualModelId to set.
          * @return This builder for chaining.
          */
@@ -10479,6 +10479,21 @@ private static final long serialVersionUID = 0L;
      * <code>.android_studio.GeminiTelemetryEvent.UiEvent.ThinkingLevelPickerEvent thinking_level_picker_event = 6;</code>
      */
     com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ThinkingLevelPickerEventOrBuilder getThinkingLevelPickerEventOrBuilder();
+
+    /**
+     * <code>.android_studio.GeminiTelemetryEvent.UiEvent.ConversationForkEvent conversation_fork_event = 7;</code>
+     * @return Whether the conversationForkEvent field is set.
+     */
+    boolean hasConversationForkEvent();
+    /**
+     * <code>.android_studio.GeminiTelemetryEvent.UiEvent.ConversationForkEvent conversation_fork_event = 7;</code>
+     * @return The conversationForkEvent.
+     */
+    com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent getConversationForkEvent();
+    /**
+     * <code>.android_studio.GeminiTelemetryEvent.UiEvent.ConversationForkEvent conversation_fork_event = 7;</code>
+     */
+    com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEventOrBuilder getConversationForkEventOrBuilder();
 
     com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.EventCase getEventCase();
   }
@@ -16484,6 +16499,1263 @@ private static final long serialVersionUID = 0L;
 
     }
 
+    public interface ConversationForkEventOrBuilder extends
+        // @@protoc_insertion_point(interface_extends:android_studio.GeminiTelemetryEvent.UiEvent.ConversationForkEvent)
+        com.google.protobuf.MessageOrBuilder {
+
+      /**
+       * <pre>
+       * Agent the forked conversation continues with. Unknown or custom agents
+       * map to OTHER.
+       * </pre>
+       *
+       * <code>optional .android_studio.GeminiTelemetryEvent.AgentInfo.AgentType target_agent_type = 1;</code>
+       * @return Whether the targetAgentType field is set.
+       */
+      boolean hasTargetAgentType();
+      /**
+       * <pre>
+       * Agent the forked conversation continues with. Unknown or custom agents
+       * map to OTHER.
+       * </pre>
+       *
+       * <code>optional .android_studio.GeminiTelemetryEvent.AgentInfo.AgentType target_agent_type = 1;</code>
+       * @return The targetAgentType.
+       */
+      com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.AgentInfo.AgentType getTargetAgentType();
+
+      /**
+       * <pre>
+       * 0-based index of the last step copied into the fork in the source
+       * trajectory. Equal to total_step_count - 1 for a whole-conversation
+       * fork; unset if the checkpoint step cannot be determined or the
+       * trajectory has no steps.
+       * </pre>
+       *
+       * <code>optional int32 checkpoint_step_index = 2;</code>
+       * @return Whether the checkpointStepIndex field is set.
+       */
+      boolean hasCheckpointStepIndex();
+      /**
+       * <pre>
+       * 0-based index of the last step copied into the fork in the source
+       * trajectory. Equal to total_step_count - 1 for a whole-conversation
+       * fork; unset if the checkpoint step cannot be determined or the
+       * trajectory has no steps.
+       * </pre>
+       *
+       * <code>optional int32 checkpoint_step_index = 2;</code>
+       * @return The checkpointStepIndex.
+       */
+      int getCheckpointStepIndex();
+
+      /**
+       * <pre>
+       * Total number of steps in the source conversation trajectory at fork
+       * time.
+       * </pre>
+       *
+       * <code>optional int32 total_step_count = 3;</code>
+       * @return Whether the totalStepCount field is set.
+       */
+      boolean hasTotalStepCount();
+      /**
+       * <pre>
+       * Total number of steps in the source conversation trajectory at fork
+       * time.
+       * </pre>
+       *
+       * <code>optional int32 total_step_count = 3;</code>
+       * @return The totalStepCount.
+       */
+      int getTotalStepCount();
+
+      /**
+       * <pre>
+       * Trajectory ID of the newly created forked conversation (the source
+       * conversation is in EventEnvelope.trajectory_id). Unset if the fork
+       * failed.
+       * </pre>
+       *
+       * <code>optional string forked_trajectory_id = 4;</code>
+       * @return Whether the forkedTrajectoryId field is set.
+       */
+      boolean hasForkedTrajectoryId();
+      /**
+       * <pre>
+       * Trajectory ID of the newly created forked conversation (the source
+       * conversation is in EventEnvelope.trajectory_id). Unset if the fork
+       * failed.
+       * </pre>
+       *
+       * <code>optional string forked_trajectory_id = 4;</code>
+       * @return The forkedTrajectoryId.
+       */
+      java.lang.String getForkedTrajectoryId();
+      /**
+       * <pre>
+       * Trajectory ID of the newly created forked conversation (the source
+       * conversation is in EventEnvelope.trajectory_id). Unset if the fork
+       * failed.
+       * </pre>
+       *
+       * <code>optional string forked_trajectory_id = 4;</code>
+       * @return The bytes for forkedTrajectoryId.
+       */
+      com.google.protobuf.ByteString
+          getForkedTrajectoryIdBytes();
+
+      /**
+       * <pre>
+       * Elapsed time of the fork operation (hydrating, copying blobs, and
+       * persisting the forked conversation) in milliseconds. Excludes any
+       * subsequent target agent installation.
+       * </pre>
+       *
+       * <code>optional int64 latency_ms = 5;</code>
+       * @return Whether the latencyMs field is set.
+       */
+      boolean hasLatencyMs();
+      /**
+       * <pre>
+       * Elapsed time of the fork operation (hydrating, copying blobs, and
+       * persisting the forked conversation) in milliseconds. Excludes any
+       * subsequent target agent installation.
+       * </pre>
+       *
+       * <code>optional int64 latency_ms = 5;</code>
+       * @return The latencyMs.
+       */
+      long getLatencyMs();
+    }
+    /**
+     * <pre>
+     * Logged when the user forks a conversation from the Fork button.
+     * EventEnvelope.trajectory_id maps to the source conversation (its agent
+     * and activity_surface are also on EventEnvelope).
+     * </pre>
+     *
+     * Protobuf type {@code android_studio.GeminiTelemetryEvent.UiEvent.ConversationForkEvent}
+     */
+    public static final class ConversationForkEvent extends
+        com.google.protobuf.GeneratedMessageV3 implements
+        // @@protoc_insertion_point(message_implements:android_studio.GeminiTelemetryEvent.UiEvent.ConversationForkEvent)
+        ConversationForkEventOrBuilder {
+    private static final long serialVersionUID = 0L;
+      // Use ConversationForkEvent.newBuilder() to construct.
+      private ConversationForkEvent(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+        super(builder);
+      }
+      private ConversationForkEvent() {
+        targetAgentType_ = 0;
+        forkedTrajectoryId_ = "";
+      }
+
+      @java.lang.Override
+      @SuppressWarnings({"unused"})
+      protected java.lang.Object newInstance(
+          UnusedPrivateParameter unused) {
+        return new ConversationForkEvent();
+      }
+
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return com.google.wireless.android.sdk.stats.AndroidStudioStats.internal_static_android_studio_GeminiTelemetryEvent_UiEvent_ConversationForkEvent_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return com.google.wireless.android.sdk.stats.AndroidStudioStats.internal_static_android_studio_GeminiTelemetryEvent_UiEvent_ConversationForkEvent_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent.class, com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent.Builder.class);
+      }
+
+      private int bitField0_;
+      public static final int TARGET_AGENT_TYPE_FIELD_NUMBER = 1;
+      private int targetAgentType_ = 0;
+      /**
+       * <pre>
+       * Agent the forked conversation continues with. Unknown or custom agents
+       * map to OTHER.
+       * </pre>
+       *
+       * <code>optional .android_studio.GeminiTelemetryEvent.AgentInfo.AgentType target_agent_type = 1;</code>
+       * @return Whether the targetAgentType field is set.
+       */
+      @java.lang.Override public boolean hasTargetAgentType() {
+        return ((bitField0_ & 0x00000001) != 0);
+      }
+      /**
+       * <pre>
+       * Agent the forked conversation continues with. Unknown or custom agents
+       * map to OTHER.
+       * </pre>
+       *
+       * <code>optional .android_studio.GeminiTelemetryEvent.AgentInfo.AgentType target_agent_type = 1;</code>
+       * @return The targetAgentType.
+       */
+      @java.lang.Override public com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.AgentInfo.AgentType getTargetAgentType() {
+        com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.AgentInfo.AgentType result = com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.AgentInfo.AgentType.forNumber(targetAgentType_);
+        return result == null ? com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.AgentInfo.AgentType.AGENT_TYPE_UNSPECIFIED : result;
+      }
+
+      public static final int CHECKPOINT_STEP_INDEX_FIELD_NUMBER = 2;
+      private int checkpointStepIndex_ = 0;
+      /**
+       * <pre>
+       * 0-based index of the last step copied into the fork in the source
+       * trajectory. Equal to total_step_count - 1 for a whole-conversation
+       * fork; unset if the checkpoint step cannot be determined or the
+       * trajectory has no steps.
+       * </pre>
+       *
+       * <code>optional int32 checkpoint_step_index = 2;</code>
+       * @return Whether the checkpointStepIndex field is set.
+       */
+      @java.lang.Override
+      public boolean hasCheckpointStepIndex() {
+        return ((bitField0_ & 0x00000002) != 0);
+      }
+      /**
+       * <pre>
+       * 0-based index of the last step copied into the fork in the source
+       * trajectory. Equal to total_step_count - 1 for a whole-conversation
+       * fork; unset if the checkpoint step cannot be determined or the
+       * trajectory has no steps.
+       * </pre>
+       *
+       * <code>optional int32 checkpoint_step_index = 2;</code>
+       * @return The checkpointStepIndex.
+       */
+      @java.lang.Override
+      public int getCheckpointStepIndex() {
+        return checkpointStepIndex_;
+      }
+
+      public static final int TOTAL_STEP_COUNT_FIELD_NUMBER = 3;
+      private int totalStepCount_ = 0;
+      /**
+       * <pre>
+       * Total number of steps in the source conversation trajectory at fork
+       * time.
+       * </pre>
+       *
+       * <code>optional int32 total_step_count = 3;</code>
+       * @return Whether the totalStepCount field is set.
+       */
+      @java.lang.Override
+      public boolean hasTotalStepCount() {
+        return ((bitField0_ & 0x00000004) != 0);
+      }
+      /**
+       * <pre>
+       * Total number of steps in the source conversation trajectory at fork
+       * time.
+       * </pre>
+       *
+       * <code>optional int32 total_step_count = 3;</code>
+       * @return The totalStepCount.
+       */
+      @java.lang.Override
+      public int getTotalStepCount() {
+        return totalStepCount_;
+      }
+
+      public static final int FORKED_TRAJECTORY_ID_FIELD_NUMBER = 4;
+      @SuppressWarnings("serial")
+      private volatile java.lang.Object forkedTrajectoryId_ = "";
+      /**
+       * <pre>
+       * Trajectory ID of the newly created forked conversation (the source
+       * conversation is in EventEnvelope.trajectory_id). Unset if the fork
+       * failed.
+       * </pre>
+       *
+       * <code>optional string forked_trajectory_id = 4;</code>
+       * @return Whether the forkedTrajectoryId field is set.
+       */
+      @java.lang.Override
+      public boolean hasForkedTrajectoryId() {
+        return ((bitField0_ & 0x00000008) != 0);
+      }
+      /**
+       * <pre>
+       * Trajectory ID of the newly created forked conversation (the source
+       * conversation is in EventEnvelope.trajectory_id). Unset if the fork
+       * failed.
+       * </pre>
+       *
+       * <code>optional string forked_trajectory_id = 4;</code>
+       * @return The forkedTrajectoryId.
+       */
+      @java.lang.Override
+      public java.lang.String getForkedTrajectoryId() {
+        java.lang.Object ref = forkedTrajectoryId_;
+        if (ref instanceof java.lang.String) {
+          return (java.lang.String) ref;
+        } else {
+          com.google.protobuf.ByteString bs = 
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          if (bs.isValidUtf8()) {
+            forkedTrajectoryId_ = s;
+          }
+          return s;
+        }
+      }
+      /**
+       * <pre>
+       * Trajectory ID of the newly created forked conversation (the source
+       * conversation is in EventEnvelope.trajectory_id). Unset if the fork
+       * failed.
+       * </pre>
+       *
+       * <code>optional string forked_trajectory_id = 4;</code>
+       * @return The bytes for forkedTrajectoryId.
+       */
+      @java.lang.Override
+      public com.google.protobuf.ByteString
+          getForkedTrajectoryIdBytes() {
+        java.lang.Object ref = forkedTrajectoryId_;
+        if (ref instanceof java.lang.String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          forkedTrajectoryId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+
+      public static final int LATENCY_MS_FIELD_NUMBER = 5;
+      private long latencyMs_ = 0L;
+      /**
+       * <pre>
+       * Elapsed time of the fork operation (hydrating, copying blobs, and
+       * persisting the forked conversation) in milliseconds. Excludes any
+       * subsequent target agent installation.
+       * </pre>
+       *
+       * <code>optional int64 latency_ms = 5;</code>
+       * @return Whether the latencyMs field is set.
+       */
+      @java.lang.Override
+      public boolean hasLatencyMs() {
+        return ((bitField0_ & 0x00000010) != 0);
+      }
+      /**
+       * <pre>
+       * Elapsed time of the fork operation (hydrating, copying blobs, and
+       * persisting the forked conversation) in milliseconds. Excludes any
+       * subsequent target agent installation.
+       * </pre>
+       *
+       * <code>optional int64 latency_ms = 5;</code>
+       * @return The latencyMs.
+       */
+      @java.lang.Override
+      public long getLatencyMs() {
+        return latencyMs_;
+      }
+
+      private byte memoizedIsInitialized = -1;
+      @java.lang.Override
+      public final boolean isInitialized() {
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        memoizedIsInitialized = 1;
+        return true;
+      }
+
+      @java.lang.Override
+      public void writeTo(com.google.protobuf.CodedOutputStream output)
+                          throws java.io.IOException {
+        if (((bitField0_ & 0x00000001) != 0)) {
+          output.writeEnum(1, targetAgentType_);
+        }
+        if (((bitField0_ & 0x00000002) != 0)) {
+          output.writeInt32(2, checkpointStepIndex_);
+        }
+        if (((bitField0_ & 0x00000004) != 0)) {
+          output.writeInt32(3, totalStepCount_);
+        }
+        if (((bitField0_ & 0x00000008) != 0)) {
+          com.google.protobuf.GeneratedMessageV3.writeString(output, 4, forkedTrajectoryId_);
+        }
+        if (((bitField0_ & 0x00000010) != 0)) {
+          output.writeInt64(5, latencyMs_);
+        }
+        getUnknownFields().writeTo(output);
+      }
+
+      @java.lang.Override
+      public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
+
+        size = 0;
+        if (((bitField0_ & 0x00000001) != 0)) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeEnumSize(1, targetAgentType_);
+        }
+        if (((bitField0_ & 0x00000002) != 0)) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeInt32Size(2, checkpointStepIndex_);
+        }
+        if (((bitField0_ & 0x00000004) != 0)) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeInt32Size(3, totalStepCount_);
+        }
+        if (((bitField0_ & 0x00000008) != 0)) {
+          size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, forkedTrajectoryId_);
+        }
+        if (((bitField0_ & 0x00000010) != 0)) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeInt64Size(5, latencyMs_);
+        }
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+      }
+
+      @java.lang.Override
+      public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+         return true;
+        }
+        if (!(obj instanceof com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent)) {
+          return super.equals(obj);
+        }
+        com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent other = (com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent) obj;
+
+        if (hasTargetAgentType() != other.hasTargetAgentType()) return false;
+        if (hasTargetAgentType()) {
+          if (targetAgentType_ != other.targetAgentType_) return false;
+        }
+        if (hasCheckpointStepIndex() != other.hasCheckpointStepIndex()) return false;
+        if (hasCheckpointStepIndex()) {
+          if (getCheckpointStepIndex()
+              != other.getCheckpointStepIndex()) return false;
+        }
+        if (hasTotalStepCount() != other.hasTotalStepCount()) return false;
+        if (hasTotalStepCount()) {
+          if (getTotalStepCount()
+              != other.getTotalStepCount()) return false;
+        }
+        if (hasForkedTrajectoryId() != other.hasForkedTrajectoryId()) return false;
+        if (hasForkedTrajectoryId()) {
+          if (!getForkedTrajectoryId()
+              .equals(other.getForkedTrajectoryId())) return false;
+        }
+        if (hasLatencyMs() != other.hasLatencyMs()) return false;
+        if (hasLatencyMs()) {
+          if (getLatencyMs()
+              != other.getLatencyMs()) return false;
+        }
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+      }
+
+      @java.lang.Override
+      public int hashCode() {
+        if (memoizedHashCode != 0) {
+          return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        if (hasTargetAgentType()) {
+          hash = (37 * hash) + TARGET_AGENT_TYPE_FIELD_NUMBER;
+          hash = (53 * hash) + targetAgentType_;
+        }
+        if (hasCheckpointStepIndex()) {
+          hash = (37 * hash) + CHECKPOINT_STEP_INDEX_FIELD_NUMBER;
+          hash = (53 * hash) + getCheckpointStepIndex();
+        }
+        if (hasTotalStepCount()) {
+          hash = (37 * hash) + TOTAL_STEP_COUNT_FIELD_NUMBER;
+          hash = (53 * hash) + getTotalStepCount();
+        }
+        if (hasForkedTrajectoryId()) {
+          hash = (37 * hash) + FORKED_TRAJECTORY_ID_FIELD_NUMBER;
+          hash = (53 * hash) + getForkedTrajectoryId().hashCode();
+        }
+        if (hasLatencyMs()) {
+          hash = (37 * hash) + LATENCY_MS_FIELD_NUMBER;
+          hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+              getLatencyMs());
+        }
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+      }
+
+      public static com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent parseFrom(
+          java.nio.ByteBuffer data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent parseFrom(
+          java.nio.ByteBuffer data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent parseFrom(
+          com.google.protobuf.ByteString data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent parseFrom(
+          com.google.protobuf.ByteString data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent parseFrom(byte[] data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent parseFrom(
+          byte[] data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent parseFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseWithIOException(PARSER, input);
+      }
+      public static com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent parseFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      public static com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent parseDelimitedFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseDelimitedWithIOException(PARSER, input);
+      }
+
+      public static com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent parseDelimitedFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+      }
+      public static com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent parseFrom(
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseWithIOException(PARSER, input);
+      }
+      public static com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent parseFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      @java.lang.Override
+      public Builder newBuilderForType() { return newBuilder(); }
+      public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+      }
+      public static Builder newBuilder(com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+      }
+      @java.lang.Override
+      public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+            ? new Builder() : new Builder().mergeFrom(this);
+      }
+
+      @java.lang.Override
+      protected Builder newBuilderForType(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+      }
+      /**
+       * <pre>
+       * Logged when the user forks a conversation from the Fork button.
+       * EventEnvelope.trajectory_id maps to the source conversation (its agent
+       * and activity_surface are also on EventEnvelope).
+       * </pre>
+       *
+       * Protobuf type {@code android_studio.GeminiTelemetryEvent.UiEvent.ConversationForkEvent}
+       */
+      public static final class Builder extends
+          com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+          // @@protoc_insertion_point(builder_implements:android_studio.GeminiTelemetryEvent.UiEvent.ConversationForkEvent)
+          com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEventOrBuilder {
+        public static final com.google.protobuf.Descriptors.Descriptor
+            getDescriptor() {
+          return com.google.wireless.android.sdk.stats.AndroidStudioStats.internal_static_android_studio_GeminiTelemetryEvent_UiEvent_ConversationForkEvent_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+            internalGetFieldAccessorTable() {
+          return com.google.wireless.android.sdk.stats.AndroidStudioStats.internal_static_android_studio_GeminiTelemetryEvent_UiEvent_ConversationForkEvent_fieldAccessorTable
+              .ensureFieldAccessorsInitialized(
+                  com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent.class, com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent.Builder.class);
+        }
+
+        // Construct using com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent.newBuilder()
+        private Builder() {
+
+        }
+
+        private Builder(
+            com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+          super(parent);
+
+        }
+        @java.lang.Override
+        public Builder clear() {
+          super.clear();
+          bitField0_ = 0;
+          targetAgentType_ = 0;
+          checkpointStepIndex_ = 0;
+          totalStepCount_ = 0;
+          forkedTrajectoryId_ = "";
+          latencyMs_ = 0L;
+          return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+            getDescriptorForType() {
+          return com.google.wireless.android.sdk.stats.AndroidStudioStats.internal_static_android_studio_GeminiTelemetryEvent_UiEvent_ConversationForkEvent_descriptor;
+        }
+
+        @java.lang.Override
+        public com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent getDefaultInstanceForType() {
+          return com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent build() {
+          com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent result = buildPartial();
+          if (!result.isInitialized()) {
+            throw newUninitializedMessageException(result);
+          }
+          return result;
+        }
+
+        @java.lang.Override
+        public com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent buildPartial() {
+          com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent result = new com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent(this);
+          if (bitField0_ != 0) { buildPartial0(result); }
+          onBuilt();
+          return result;
+        }
+
+        private void buildPartial0(com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent result) {
+          int from_bitField0_ = bitField0_;
+          int to_bitField0_ = 0;
+          if (((from_bitField0_ & 0x00000001) != 0)) {
+            result.targetAgentType_ = targetAgentType_;
+            to_bitField0_ |= 0x00000001;
+          }
+          if (((from_bitField0_ & 0x00000002) != 0)) {
+            result.checkpointStepIndex_ = checkpointStepIndex_;
+            to_bitField0_ |= 0x00000002;
+          }
+          if (((from_bitField0_ & 0x00000004) != 0)) {
+            result.totalStepCount_ = totalStepCount_;
+            to_bitField0_ |= 0x00000004;
+          }
+          if (((from_bitField0_ & 0x00000008) != 0)) {
+            result.forkedTrajectoryId_ = forkedTrajectoryId_;
+            to_bitField0_ |= 0x00000008;
+          }
+          if (((from_bitField0_ & 0x00000010) != 0)) {
+            result.latencyMs_ = latencyMs_;
+            to_bitField0_ |= 0x00000010;
+          }
+          result.bitField0_ |= to_bitField0_;
+        }
+
+        @java.lang.Override
+        public Builder clone() {
+          return super.clone();
+        }
+        @java.lang.Override
+        public Builder setField(
+            com.google.protobuf.Descriptors.FieldDescriptor field,
+            java.lang.Object value) {
+          return super.setField(field, value);
+        }
+        @java.lang.Override
+        public Builder clearField(
+            com.google.protobuf.Descriptors.FieldDescriptor field) {
+          return super.clearField(field);
+        }
+        @java.lang.Override
+        public Builder clearOneof(
+            com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+          return super.clearOneof(oneof);
+        }
+        @java.lang.Override
+        public Builder setRepeatedField(
+            com.google.protobuf.Descriptors.FieldDescriptor field,
+            int index, java.lang.Object value) {
+          return super.setRepeatedField(field, index, value);
+        }
+        @java.lang.Override
+        public Builder addRepeatedField(
+            com.google.protobuf.Descriptors.FieldDescriptor field,
+            java.lang.Object value) {
+          return super.addRepeatedField(field, value);
+        }
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+          if (other instanceof com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent) {
+            return mergeFrom((com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent)other);
+          } else {
+            super.mergeFrom(other);
+            return this;
+          }
+        }
+
+        public Builder mergeFrom(com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent other) {
+          if (other == com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent.getDefaultInstance()) return this;
+          if (other.hasTargetAgentType()) {
+            setTargetAgentType(other.getTargetAgentType());
+          }
+          if (other.hasCheckpointStepIndex()) {
+            setCheckpointStepIndex(other.getCheckpointStepIndex());
+          }
+          if (other.hasTotalStepCount()) {
+            setTotalStepCount(other.getTotalStepCount());
+          }
+          if (other.hasForkedTrajectoryId()) {
+            forkedTrajectoryId_ = other.forkedTrajectoryId_;
+            bitField0_ |= 0x00000008;
+            onChanged();
+          }
+          if (other.hasLatencyMs()) {
+            setLatencyMs(other.getLatencyMs());
+          }
+          this.mergeUnknownFields(other.getUnknownFields());
+          onChanged();
+          return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+          return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+          if (extensionRegistry == null) {
+            throw new java.lang.NullPointerException();
+          }
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 8: {
+                  int tmpRaw = input.readEnum();
+                  com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.AgentInfo.AgentType tmpValue =
+                      com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.AgentInfo.AgentType.forNumber(tmpRaw);
+                  if (tmpValue == null) {
+                    mergeUnknownVarintField(1, tmpRaw);
+                  } else {
+                    targetAgentType_ = tmpRaw;
+                    bitField0_ |= 0x00000001;
+                  }
+                  break;
+                } // case 8
+                case 16: {
+                  checkpointStepIndex_ = input.readInt32();
+                  bitField0_ |= 0x00000002;
+                  break;
+                } // case 16
+                case 24: {
+                  totalStepCount_ = input.readInt32();
+                  bitField0_ |= 0x00000004;
+                  break;
+                } // case 24
+                case 34: {
+                  forkedTrajectoryId_ = input.readBytes();
+                  bitField0_ |= 0x00000008;
+                  break;
+                } // case 34
+                case 40: {
+                  latencyMs_ = input.readInt64();
+                  bitField0_ |= 0x00000010;
+                  break;
+                } // case 40
+                default: {
+                  if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                    done = true; // was an endgroup tag
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.unwrapIOException();
+          } finally {
+            onChanged();
+          } // finally
+          return this;
+        }
+        private int bitField0_;
+
+        private int targetAgentType_ = 0;
+        /**
+         * <pre>
+         * Agent the forked conversation continues with. Unknown or custom agents
+         * map to OTHER.
+         * </pre>
+         *
+         * <code>optional .android_studio.GeminiTelemetryEvent.AgentInfo.AgentType target_agent_type = 1;</code>
+         * @return Whether the targetAgentType field is set.
+         */
+        @java.lang.Override public boolean hasTargetAgentType() {
+          return ((bitField0_ & 0x00000001) != 0);
+        }
+        /**
+         * <pre>
+         * Agent the forked conversation continues with. Unknown or custom agents
+         * map to OTHER.
+         * </pre>
+         *
+         * <code>optional .android_studio.GeminiTelemetryEvent.AgentInfo.AgentType target_agent_type = 1;</code>
+         * @return The targetAgentType.
+         */
+        @java.lang.Override
+        public com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.AgentInfo.AgentType getTargetAgentType() {
+          com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.AgentInfo.AgentType result = com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.AgentInfo.AgentType.forNumber(targetAgentType_);
+          return result == null ? com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.AgentInfo.AgentType.AGENT_TYPE_UNSPECIFIED : result;
+        }
+        /**
+         * <pre>
+         * Agent the forked conversation continues with. Unknown or custom agents
+         * map to OTHER.
+         * </pre>
+         *
+         * <code>optional .android_studio.GeminiTelemetryEvent.AgentInfo.AgentType target_agent_type = 1;</code>
+         * @param value The targetAgentType to set.
+         * @return This builder for chaining.
+         */
+        public Builder setTargetAgentType(com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.AgentInfo.AgentType value) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          bitField0_ |= 0x00000001;
+          targetAgentType_ = value.getNumber();
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         * Agent the forked conversation continues with. Unknown or custom agents
+         * map to OTHER.
+         * </pre>
+         *
+         * <code>optional .android_studio.GeminiTelemetryEvent.AgentInfo.AgentType target_agent_type = 1;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearTargetAgentType() {
+          bitField0_ = (bitField0_ & ~0x00000001);
+          targetAgentType_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private int checkpointStepIndex_ ;
+        /**
+         * <pre>
+         * 0-based index of the last step copied into the fork in the source
+         * trajectory. Equal to total_step_count - 1 for a whole-conversation
+         * fork; unset if the checkpoint step cannot be determined or the
+         * trajectory has no steps.
+         * </pre>
+         *
+         * <code>optional int32 checkpoint_step_index = 2;</code>
+         * @return Whether the checkpointStepIndex field is set.
+         */
+        @java.lang.Override
+        public boolean hasCheckpointStepIndex() {
+          return ((bitField0_ & 0x00000002) != 0);
+        }
+        /**
+         * <pre>
+         * 0-based index of the last step copied into the fork in the source
+         * trajectory. Equal to total_step_count - 1 for a whole-conversation
+         * fork; unset if the checkpoint step cannot be determined or the
+         * trajectory has no steps.
+         * </pre>
+         *
+         * <code>optional int32 checkpoint_step_index = 2;</code>
+         * @return The checkpointStepIndex.
+         */
+        @java.lang.Override
+        public int getCheckpointStepIndex() {
+          return checkpointStepIndex_;
+        }
+        /**
+         * <pre>
+         * 0-based index of the last step copied into the fork in the source
+         * trajectory. Equal to total_step_count - 1 for a whole-conversation
+         * fork; unset if the checkpoint step cannot be determined or the
+         * trajectory has no steps.
+         * </pre>
+         *
+         * <code>optional int32 checkpoint_step_index = 2;</code>
+         * @param value The checkpointStepIndex to set.
+         * @return This builder for chaining.
+         */
+        public Builder setCheckpointStepIndex(int value) {
+
+          checkpointStepIndex_ = value;
+          bitField0_ |= 0x00000002;
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         * 0-based index of the last step copied into the fork in the source
+         * trajectory. Equal to total_step_count - 1 for a whole-conversation
+         * fork; unset if the checkpoint step cannot be determined or the
+         * trajectory has no steps.
+         * </pre>
+         *
+         * <code>optional int32 checkpoint_step_index = 2;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearCheckpointStepIndex() {
+          bitField0_ = (bitField0_ & ~0x00000002);
+          checkpointStepIndex_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private int totalStepCount_ ;
+        /**
+         * <pre>
+         * Total number of steps in the source conversation trajectory at fork
+         * time.
+         * </pre>
+         *
+         * <code>optional int32 total_step_count = 3;</code>
+         * @return Whether the totalStepCount field is set.
+         */
+        @java.lang.Override
+        public boolean hasTotalStepCount() {
+          return ((bitField0_ & 0x00000004) != 0);
+        }
+        /**
+         * <pre>
+         * Total number of steps in the source conversation trajectory at fork
+         * time.
+         * </pre>
+         *
+         * <code>optional int32 total_step_count = 3;</code>
+         * @return The totalStepCount.
+         */
+        @java.lang.Override
+        public int getTotalStepCount() {
+          return totalStepCount_;
+        }
+        /**
+         * <pre>
+         * Total number of steps in the source conversation trajectory at fork
+         * time.
+         * </pre>
+         *
+         * <code>optional int32 total_step_count = 3;</code>
+         * @param value The totalStepCount to set.
+         * @return This builder for chaining.
+         */
+        public Builder setTotalStepCount(int value) {
+
+          totalStepCount_ = value;
+          bitField0_ |= 0x00000004;
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         * Total number of steps in the source conversation trajectory at fork
+         * time.
+         * </pre>
+         *
+         * <code>optional int32 total_step_count = 3;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearTotalStepCount() {
+          bitField0_ = (bitField0_ & ~0x00000004);
+          totalStepCount_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private java.lang.Object forkedTrajectoryId_ = "";
+        /**
+         * <pre>
+         * Trajectory ID of the newly created forked conversation (the source
+         * conversation is in EventEnvelope.trajectory_id). Unset if the fork
+         * failed.
+         * </pre>
+         *
+         * <code>optional string forked_trajectory_id = 4;</code>
+         * @return Whether the forkedTrajectoryId field is set.
+         */
+        public boolean hasForkedTrajectoryId() {
+          return ((bitField0_ & 0x00000008) != 0);
+        }
+        /**
+         * <pre>
+         * Trajectory ID of the newly created forked conversation (the source
+         * conversation is in EventEnvelope.trajectory_id). Unset if the fork
+         * failed.
+         * </pre>
+         *
+         * <code>optional string forked_trajectory_id = 4;</code>
+         * @return The forkedTrajectoryId.
+         */
+        public java.lang.String getForkedTrajectoryId() {
+          java.lang.Object ref = forkedTrajectoryId_;
+          if (!(ref instanceof java.lang.String)) {
+            com.google.protobuf.ByteString bs =
+                (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            if (bs.isValidUtf8()) {
+              forkedTrajectoryId_ = s;
+            }
+            return s;
+          } else {
+            return (java.lang.String) ref;
+          }
+        }
+        /**
+         * <pre>
+         * Trajectory ID of the newly created forked conversation (the source
+         * conversation is in EventEnvelope.trajectory_id). Unset if the fork
+         * failed.
+         * </pre>
+         *
+         * <code>optional string forked_trajectory_id = 4;</code>
+         * @return The bytes for forkedTrajectoryId.
+         */
+        public com.google.protobuf.ByteString
+            getForkedTrajectoryIdBytes() {
+          java.lang.Object ref = forkedTrajectoryId_;
+          if (ref instanceof String) {
+            com.google.protobuf.ByteString b = 
+                com.google.protobuf.ByteString.copyFromUtf8(
+                    (java.lang.String) ref);
+            forkedTrajectoryId_ = b;
+            return b;
+          } else {
+            return (com.google.protobuf.ByteString) ref;
+          }
+        }
+        /**
+         * <pre>
+         * Trajectory ID of the newly created forked conversation (the source
+         * conversation is in EventEnvelope.trajectory_id). Unset if the fork
+         * failed.
+         * </pre>
+         *
+         * <code>optional string forked_trajectory_id = 4;</code>
+         * @param value The forkedTrajectoryId to set.
+         * @return This builder for chaining.
+         */
+        public Builder setForkedTrajectoryId(
+            java.lang.String value) {
+          if (value == null) { throw new NullPointerException(); }
+          forkedTrajectoryId_ = value;
+          bitField0_ |= 0x00000008;
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         * Trajectory ID of the newly created forked conversation (the source
+         * conversation is in EventEnvelope.trajectory_id). Unset if the fork
+         * failed.
+         * </pre>
+         *
+         * <code>optional string forked_trajectory_id = 4;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearForkedTrajectoryId() {
+          forkedTrajectoryId_ = getDefaultInstance().getForkedTrajectoryId();
+          bitField0_ = (bitField0_ & ~0x00000008);
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         * Trajectory ID of the newly created forked conversation (the source
+         * conversation is in EventEnvelope.trajectory_id). Unset if the fork
+         * failed.
+         * </pre>
+         *
+         * <code>optional string forked_trajectory_id = 4;</code>
+         * @param value The bytes for forkedTrajectoryId to set.
+         * @return This builder for chaining.
+         */
+        public Builder setForkedTrajectoryIdBytes(
+            com.google.protobuf.ByteString value) {
+          if (value == null) { throw new NullPointerException(); }
+          forkedTrajectoryId_ = value;
+          bitField0_ |= 0x00000008;
+          onChanged();
+          return this;
+        }
+
+        private long latencyMs_ ;
+        /**
+         * <pre>
+         * Elapsed time of the fork operation (hydrating, copying blobs, and
+         * persisting the forked conversation) in milliseconds. Excludes any
+         * subsequent target agent installation.
+         * </pre>
+         *
+         * <code>optional int64 latency_ms = 5;</code>
+         * @return Whether the latencyMs field is set.
+         */
+        @java.lang.Override
+        public boolean hasLatencyMs() {
+          return ((bitField0_ & 0x00000010) != 0);
+        }
+        /**
+         * <pre>
+         * Elapsed time of the fork operation (hydrating, copying blobs, and
+         * persisting the forked conversation) in milliseconds. Excludes any
+         * subsequent target agent installation.
+         * </pre>
+         *
+         * <code>optional int64 latency_ms = 5;</code>
+         * @return The latencyMs.
+         */
+        @java.lang.Override
+        public long getLatencyMs() {
+          return latencyMs_;
+        }
+        /**
+         * <pre>
+         * Elapsed time of the fork operation (hydrating, copying blobs, and
+         * persisting the forked conversation) in milliseconds. Excludes any
+         * subsequent target agent installation.
+         * </pre>
+         *
+         * <code>optional int64 latency_ms = 5;</code>
+         * @param value The latencyMs to set.
+         * @return This builder for chaining.
+         */
+        public Builder setLatencyMs(long value) {
+
+          latencyMs_ = value;
+          bitField0_ |= 0x00000010;
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         * Elapsed time of the fork operation (hydrating, copying blobs, and
+         * persisting the forked conversation) in milliseconds. Excludes any
+         * subsequent target agent installation.
+         * </pre>
+         *
+         * <code>optional int64 latency_ms = 5;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearLatencyMs() {
+          bitField0_ = (bitField0_ & ~0x00000010);
+          latencyMs_ = 0L;
+          onChanged();
+          return this;
+        }
+        @java.lang.Override
+        public final Builder setUnknownFields(
+            final com.google.protobuf.UnknownFieldSet unknownFields) {
+          return super.setUnknownFields(unknownFields);
+        }
+
+        @java.lang.Override
+        public final Builder mergeUnknownFields(
+            final com.google.protobuf.UnknownFieldSet unknownFields) {
+          return super.mergeUnknownFields(unknownFields);
+        }
+
+
+        // @@protoc_insertion_point(builder_scope:android_studio.GeminiTelemetryEvent.UiEvent.ConversationForkEvent)
+      }
+
+      // @@protoc_insertion_point(class_scope:android_studio.GeminiTelemetryEvent.UiEvent.ConversationForkEvent)
+      private static final com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent DEFAULT_INSTANCE;
+      static {
+        DEFAULT_INSTANCE = new com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent();
+      }
+
+      public static com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+      }
+
+      @java.lang.Deprecated public static final com.google.protobuf.Parser<ConversationForkEvent>
+          PARSER = new com.google.protobuf.AbstractParser<ConversationForkEvent>() {
+        @java.lang.Override
+        public ConversationForkEvent parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.setUnfinishedMessage(builder.buildPartial());
+          } catch (com.google.protobuf.UninitializedMessageException e) {
+            throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+          } catch (java.io.IOException e) {
+            throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                .setUnfinishedMessage(builder.buildPartial());
+          }
+          return builder.buildPartial();
+        }
+      };
+
+      public static com.google.protobuf.Parser<ConversationForkEvent> parser() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Parser<ConversationForkEvent> getParserForType() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+      }
+
+    }
+
     private int eventCase_ = 0;
     @SuppressWarnings("serial")
     private java.lang.Object event_;
@@ -16496,6 +17768,7 @@ private static final long serialVersionUID = 0L;
       USER_QUERY_FINISHED(4),
       MODEL_PICKER_EVENT(5),
       THINKING_LEVEL_PICKER_EVENT(6),
+      CONVERSATION_FORK_EVENT(7),
       EVENT_NOT_SET(0);
       private final int value;
       private EventCase(int value) {
@@ -16519,6 +17792,7 @@ private static final long serialVersionUID = 0L;
           case 4: return USER_QUERY_FINISHED;
           case 5: return MODEL_PICKER_EVENT;
           case 6: return THINKING_LEVEL_PICKER_EVENT;
+          case 7: return CONVERSATION_FORK_EVENT;
           case 0: return EVENT_NOT_SET;
           default: return null;
         }
@@ -16720,6 +17994,37 @@ private static final long serialVersionUID = 0L;
       return com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ThinkingLevelPickerEvent.getDefaultInstance();
     }
 
+    public static final int CONVERSATION_FORK_EVENT_FIELD_NUMBER = 7;
+    /**
+     * <code>.android_studio.GeminiTelemetryEvent.UiEvent.ConversationForkEvent conversation_fork_event = 7;</code>
+     * @return Whether the conversationForkEvent field is set.
+     */
+    @java.lang.Override
+    public boolean hasConversationForkEvent() {
+      return eventCase_ == 7;
+    }
+    /**
+     * <code>.android_studio.GeminiTelemetryEvent.UiEvent.ConversationForkEvent conversation_fork_event = 7;</code>
+     * @return The conversationForkEvent.
+     */
+    @java.lang.Override
+    public com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent getConversationForkEvent() {
+      if (eventCase_ == 7) {
+         return (com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent) event_;
+      }
+      return com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent.getDefaultInstance();
+    }
+    /**
+     * <code>.android_studio.GeminiTelemetryEvent.UiEvent.ConversationForkEvent conversation_fork_event = 7;</code>
+     */
+    @java.lang.Override
+    public com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEventOrBuilder getConversationForkEventOrBuilder() {
+      if (eventCase_ == 7) {
+         return (com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent) event_;
+      }
+      return com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent.getDefaultInstance();
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -16751,6 +18056,9 @@ private static final long serialVersionUID = 0L;
       }
       if (eventCase_ == 6) {
         output.writeMessage(6, (com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ThinkingLevelPickerEvent) event_);
+      }
+      if (eventCase_ == 7) {
+        output.writeMessage(7, (com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent) event_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -16784,6 +18092,10 @@ private static final long serialVersionUID = 0L;
       if (eventCase_ == 6) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(6, (com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ThinkingLevelPickerEvent) event_);
+      }
+      if (eventCase_ == 7) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(7, (com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent) event_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -16826,6 +18138,10 @@ private static final long serialVersionUID = 0L;
           if (!getThinkingLevelPickerEvent()
               .equals(other.getThinkingLevelPickerEvent())) return false;
           break;
+        case 7:
+          if (!getConversationForkEvent()
+              .equals(other.getConversationForkEvent())) return false;
+          break;
         case 0:
         default:
       }
@@ -16864,6 +18180,10 @@ private static final long serialVersionUID = 0L;
         case 6:
           hash = (37 * hash) + THINKING_LEVEL_PICKER_EVENT_FIELD_NUMBER;
           hash = (53 * hash) + getThinkingLevelPickerEvent().hashCode();
+          break;
+        case 7:
+          hash = (37 * hash) + CONVERSATION_FORK_EVENT_FIELD_NUMBER;
+          hash = (53 * hash) + getConversationForkEvent().hashCode();
           break;
         case 0:
         default:
@@ -17017,6 +18337,9 @@ private static final long serialVersionUID = 0L;
         if (thinkingLevelPickerEventBuilder_ != null) {
           thinkingLevelPickerEventBuilder_.clear();
         }
+        if (conversationForkEventBuilder_ != null) {
+          conversationForkEventBuilder_.clear();
+        }
         eventCase_ = 0;
         event_ = null;
         return this;
@@ -17081,6 +18404,10 @@ private static final long serialVersionUID = 0L;
         if (eventCase_ == 6 &&
             thinkingLevelPickerEventBuilder_ != null) {
           result.event_ = thinkingLevelPickerEventBuilder_.build();
+        }
+        if (eventCase_ == 7 &&
+            conversationForkEventBuilder_ != null) {
+          result.event_ = conversationForkEventBuilder_.build();
         }
       }
 
@@ -17151,6 +18478,10 @@ private static final long serialVersionUID = 0L;
           }
           case THINKING_LEVEL_PICKER_EVENT: {
             mergeThinkingLevelPickerEvent(other.getThinkingLevelPickerEvent());
+            break;
+          }
+          case CONVERSATION_FORK_EVENT: {
+            mergeConversationForkEvent(other.getConversationForkEvent());
             break;
           }
           case EVENT_NOT_SET: {
@@ -17225,6 +18556,13 @@ private static final long serialVersionUID = 0L;
                 eventCase_ = 6;
                 break;
               } // case 50
+              case 58: {
+                input.readMessage(
+                    getConversationForkEventFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                eventCase_ = 7;
+                break;
+              } // case 58
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -18107,6 +19445,148 @@ private static final long serialVersionUID = 0L;
         eventCase_ = 6;
         onChanged();
         return thinkingLevelPickerEventBuilder_;
+      }
+
+      private com.google.protobuf.SingleFieldBuilderV3<
+          com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent, com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent.Builder, com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEventOrBuilder> conversationForkEventBuilder_;
+      /**
+       * <code>.android_studio.GeminiTelemetryEvent.UiEvent.ConversationForkEvent conversation_fork_event = 7;</code>
+       * @return Whether the conversationForkEvent field is set.
+       */
+      @java.lang.Override
+      public boolean hasConversationForkEvent() {
+        return eventCase_ == 7;
+      }
+      /**
+       * <code>.android_studio.GeminiTelemetryEvent.UiEvent.ConversationForkEvent conversation_fork_event = 7;</code>
+       * @return The conversationForkEvent.
+       */
+      @java.lang.Override
+      public com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent getConversationForkEvent() {
+        if (conversationForkEventBuilder_ == null) {
+          if (eventCase_ == 7) {
+            return (com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent) event_;
+          }
+          return com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent.getDefaultInstance();
+        } else {
+          if (eventCase_ == 7) {
+            return conversationForkEventBuilder_.getMessage();
+          }
+          return com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent.getDefaultInstance();
+        }
+      }
+      /**
+       * <code>.android_studio.GeminiTelemetryEvent.UiEvent.ConversationForkEvent conversation_fork_event = 7;</code>
+       */
+      public Builder setConversationForkEvent(com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent value) {
+        if (conversationForkEventBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          event_ = value;
+          onChanged();
+        } else {
+          conversationForkEventBuilder_.setMessage(value);
+        }
+        eventCase_ = 7;
+        return this;
+      }
+      /**
+       * <code>.android_studio.GeminiTelemetryEvent.UiEvent.ConversationForkEvent conversation_fork_event = 7;</code>
+       */
+      public Builder setConversationForkEvent(
+          com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent.Builder builderForValue) {
+        if (conversationForkEventBuilder_ == null) {
+          event_ = builderForValue.build();
+          onChanged();
+        } else {
+          conversationForkEventBuilder_.setMessage(builderForValue.build());
+        }
+        eventCase_ = 7;
+        return this;
+      }
+      /**
+       * <code>.android_studio.GeminiTelemetryEvent.UiEvent.ConversationForkEvent conversation_fork_event = 7;</code>
+       */
+      public Builder mergeConversationForkEvent(com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent value) {
+        if (conversationForkEventBuilder_ == null) {
+          if (eventCase_ == 7 &&
+              event_ != com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent.getDefaultInstance()) {
+            event_ = com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent.newBuilder((com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent) event_)
+                .mergeFrom(value).buildPartial();
+          } else {
+            event_ = value;
+          }
+          onChanged();
+        } else {
+          if (eventCase_ == 7) {
+            conversationForkEventBuilder_.mergeFrom(value);
+          } else {
+            conversationForkEventBuilder_.setMessage(value);
+          }
+        }
+        eventCase_ = 7;
+        return this;
+      }
+      /**
+       * <code>.android_studio.GeminiTelemetryEvent.UiEvent.ConversationForkEvent conversation_fork_event = 7;</code>
+       */
+      public Builder clearConversationForkEvent() {
+        if (conversationForkEventBuilder_ == null) {
+          if (eventCase_ == 7) {
+            eventCase_ = 0;
+            event_ = null;
+            onChanged();
+          }
+        } else {
+          if (eventCase_ == 7) {
+            eventCase_ = 0;
+            event_ = null;
+          }
+          conversationForkEventBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>.android_studio.GeminiTelemetryEvent.UiEvent.ConversationForkEvent conversation_fork_event = 7;</code>
+       */
+      public com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent.Builder getConversationForkEventBuilder() {
+        return getConversationForkEventFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.android_studio.GeminiTelemetryEvent.UiEvent.ConversationForkEvent conversation_fork_event = 7;</code>
+       */
+      @java.lang.Override
+      public com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEventOrBuilder getConversationForkEventOrBuilder() {
+        if ((eventCase_ == 7) && (conversationForkEventBuilder_ != null)) {
+          return conversationForkEventBuilder_.getMessageOrBuilder();
+        } else {
+          if (eventCase_ == 7) {
+            return (com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent) event_;
+          }
+          return com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent.getDefaultInstance();
+        }
+      }
+      /**
+       * <code>.android_studio.GeminiTelemetryEvent.UiEvent.ConversationForkEvent conversation_fork_event = 7;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilderV3<
+          com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent, com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent.Builder, com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEventOrBuilder> 
+          getConversationForkEventFieldBuilder() {
+        if (conversationForkEventBuilder_ == null) {
+          if (!(eventCase_ == 7)) {
+            event_ = com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent.getDefaultInstance();
+          }
+          conversationForkEventBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent, com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent.Builder, com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEventOrBuilder>(
+                  (com.google.wireless.android.sdk.stats.GeminiTelemetryEvent.UiEvent.ConversationForkEvent) event_,
+                  getParentForChildren(),
+                  isClean());
+          event_ = null;
+        }
+        eventCase_ = 7;
+        onChanged();
+        return conversationForkEventBuilder_;
       }
       @java.lang.Override
       public final Builder setUnknownFields(

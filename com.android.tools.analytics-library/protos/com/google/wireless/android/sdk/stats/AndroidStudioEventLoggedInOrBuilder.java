@@ -307,4 +307,19 @@ public interface AndroidStudioEventLoggedInOrBuilder extends
    * <code>optional .android_studio.SkillsEventLoggedIn skills_event = 249 [lazy = true];</code>
    */
   com.google.wireless.android.sdk.stats.SkillsEventLoggedInOrBuilder getSkillsEventOrBuilder();
+
+  /**
+   * <code>optional .android_studio.GeminiTelemetryEventLoggedIn gemini_telemetry_event = 255 [lazy = true];</code>
+   * @return Whether the geminiTelemetryEvent field is set.
+   */
+  boolean hasGeminiTelemetryEvent();
+  /**
+   * <code>optional .android_studio.GeminiTelemetryEventLoggedIn gemini_telemetry_event = 255 [lazy = true];</code>
+   * @return The geminiTelemetryEvent.
+   */
+  com.google.wireless.android.sdk.stats.GeminiTelemetryEventLoggedIn getGeminiTelemetryEvent();
+  /**
+   * <code>optional .android_studio.GeminiTelemetryEventLoggedIn gemini_telemetry_event = 255 [lazy = true];</code>
+   */
+  com.google.wireless.android.sdk.stats.GeminiTelemetryEventLoggedInOrBuilder getGeminiTelemetryEventOrBuilder();
 }

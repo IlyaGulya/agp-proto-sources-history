@@ -3681,6 +3681,23 @@ private static final long serialVersionUID = 0L;
      * <code>IN_MEMORY_COMPOSE_PREVIEW_TOOL_EVENT = 394;</code>
      */
     IN_MEMORY_COMPOSE_PREVIEW_TOOL_EVENT(394),
+    /**
+     * <pre>
+     * Logged at the end of every period during which Studio was in use.
+     * </pre>
+     *
+     * <code>STUDIO_ACTIVE_PERIOD_EVENT = 395;</code>
+     */
+    STUDIO_ACTIVE_PERIOD_EVENT(395),
+    /**
+     * <pre>
+     * Periodic report of how long a tool window was visible and focused.
+     * Complements STUDIO_TOOL_WINDOW_ACTION_STATS, which is still logged.
+     * </pre>
+     *
+     * <code>STUDIO_TOOL_WINDOW_USAGE_STATS = 396;</code>
+     */
+    STUDIO_TOOL_WINDOW_USAGE_STATS(396),
     ;
 
     /**
@@ -6633,6 +6650,23 @@ private static final long serialVersionUID = 0L;
      * <code>IN_MEMORY_COMPOSE_PREVIEW_TOOL_EVENT = 394;</code>
      */
     public static final int IN_MEMORY_COMPOSE_PREVIEW_TOOL_EVENT_VALUE = 394;
+    /**
+     * <pre>
+     * Logged at the end of every period during which Studio was in use.
+     * </pre>
+     *
+     * <code>STUDIO_ACTIVE_PERIOD_EVENT = 395;</code>
+     */
+    public static final int STUDIO_ACTIVE_PERIOD_EVENT_VALUE = 395;
+    /**
+     * <pre>
+     * Periodic report of how long a tool window was visible and focused.
+     * Complements STUDIO_TOOL_WINDOW_ACTION_STATS, which is still logged.
+     * </pre>
+     *
+     * <code>STUDIO_TOOL_WINDOW_USAGE_STATS = 396;</code>
+     */
+    public static final int STUDIO_TOOL_WINDOW_USAGE_STATS_VALUE = 396;
 
 
     public final int getNumber() {
@@ -7045,6 +7079,8 @@ private static final long serialVersionUID = 0L;
         case 392: return IMPORT_PROJECT_EVENT;
         case 393: return EXTERNAL_UPDATE_MANAGER_EVENT;
         case 394: return IN_MEMORY_COMPOSE_PREVIEW_TOOL_EVENT;
+        case 395: return STUDIO_ACTIVE_PERIOD_EVENT;
+        case 396: return STUDIO_TOOL_WINDOW_USAGE_STATS;
         default: return null;
       }
     }
@@ -14044,7 +14080,7 @@ private static final long serialVersionUID = 0L;
        *
        * <code>optional uint32 min_sdk = 2 [deprecated = true];</code>
        * @deprecated android_studio.AndroidStudioEvent.TemplatesUsage.TemplateModule.min_sdk is deprecated.
-       *     See studio_stats.proto;l=2298
+       *     See studio_stats.proto;l=2313
        * @return Whether the minSdk field is set.
        */
       @java.lang.Deprecated boolean hasMinSdk();
@@ -14055,7 +14091,7 @@ private static final long serialVersionUID = 0L;
        *
        * <code>optional uint32 min_sdk = 2 [deprecated = true];</code>
        * @deprecated android_studio.AndroidStudioEvent.TemplatesUsage.TemplateModule.min_sdk is deprecated.
-       *     See studio_stats.proto;l=2298
+       *     See studio_stats.proto;l=2313
        * @return The minSdk.
        */
       @java.lang.Deprecated int getMinSdk();
@@ -14586,7 +14622,7 @@ private static final long serialVersionUID = 0L;
        *
        * <code>optional uint32 min_sdk = 2 [deprecated = true];</code>
        * @deprecated android_studio.AndroidStudioEvent.TemplatesUsage.TemplateModule.min_sdk is deprecated.
-       *     See studio_stats.proto;l=2298
+       *     See studio_stats.proto;l=2313
        * @return Whether the minSdk field is set.
        */
       @java.lang.Override
@@ -14600,7 +14636,7 @@ private static final long serialVersionUID = 0L;
        *
        * <code>optional uint32 min_sdk = 2 [deprecated = true];</code>
        * @deprecated android_studio.AndroidStudioEvent.TemplatesUsage.TemplateModule.min_sdk is deprecated.
-       *     See studio_stats.proto;l=2298
+       *     See studio_stats.proto;l=2313
        * @return The minSdk.
        */
       @java.lang.Override
@@ -15272,7 +15308,7 @@ private static final long serialVersionUID = 0L;
          *
          * <code>optional uint32 min_sdk = 2 [deprecated = true];</code>
          * @deprecated android_studio.AndroidStudioEvent.TemplatesUsage.TemplateModule.min_sdk is deprecated.
-         *     See studio_stats.proto;l=2298
+         *     See studio_stats.proto;l=2313
          * @return Whether the minSdk field is set.
          */
         @java.lang.Override
@@ -15286,7 +15322,7 @@ private static final long serialVersionUID = 0L;
          *
          * <code>optional uint32 min_sdk = 2 [deprecated = true];</code>
          * @deprecated android_studio.AndroidStudioEvent.TemplatesUsage.TemplateModule.min_sdk is deprecated.
-         *     See studio_stats.proto;l=2298
+         *     See studio_stats.proto;l=2313
          * @return The minSdk.
          */
         @java.lang.Override
@@ -15300,7 +15336,7 @@ private static final long serialVersionUID = 0L;
          *
          * <code>optional uint32 min_sdk = 2 [deprecated = true];</code>
          * @deprecated android_studio.AndroidStudioEvent.TemplatesUsage.TemplateModule.min_sdk is deprecated.
-         *     See studio_stats.proto;l=2298
+         *     See studio_stats.proto;l=2313
          * @param value The minSdk to set.
          * @return This builder for chaining.
          */
@@ -15318,7 +15354,7 @@ private static final long serialVersionUID = 0L;
          *
          * <code>optional uint32 min_sdk = 2 [deprecated = true];</code>
          * @deprecated android_studio.AndroidStudioEvent.TemplatesUsage.TemplateModule.min_sdk is deprecated.
-         *     See studio_stats.proto;l=2298
+         *     See studio_stats.proto;l=2313
          * @return This builder for chaining.
          */
         @java.lang.Deprecated public Builder clearMinSdk() {
@@ -28553,6 +28589,82 @@ private static final long serialVersionUID = 0L;
     return inMemoryComposePreviewToolEvent_ == null ? com.google.wireless.android.sdk.stats.InMemoryComposePreviewToolEvent.getDefaultInstance() : inMemoryComposePreviewToolEvent_;
   }
 
+  public static final int STUDIO_ACTIVE_PERIOD_EVENT_FIELD_NUMBER = 268;
+  private com.google.wireless.android.sdk.stats.StudioActivePeriodEvent studioActivePeriodEvent_;
+  /**
+   * <pre>
+   * set when kind = STUDIO_ACTIVE_PERIOD_EVENT
+   * </pre>
+   *
+   * <code>optional .android_studio.StudioActivePeriodEvent studio_active_period_event = 268 [lazy = true];</code>
+   * @return Whether the studioActivePeriodEvent field is set.
+   */
+  @java.lang.Override
+  public boolean hasStudioActivePeriodEvent() {
+    return ((bitField8_ & 0x00000010) != 0);
+  }
+  /**
+   * <pre>
+   * set when kind = STUDIO_ACTIVE_PERIOD_EVENT
+   * </pre>
+   *
+   * <code>optional .android_studio.StudioActivePeriodEvent studio_active_period_event = 268 [lazy = true];</code>
+   * @return The studioActivePeriodEvent.
+   */
+  @java.lang.Override
+  public com.google.wireless.android.sdk.stats.StudioActivePeriodEvent getStudioActivePeriodEvent() {
+    return studioActivePeriodEvent_ == null ? com.google.wireless.android.sdk.stats.StudioActivePeriodEvent.getDefaultInstance() : studioActivePeriodEvent_;
+  }
+  /**
+   * <pre>
+   * set when kind = STUDIO_ACTIVE_PERIOD_EVENT
+   * </pre>
+   *
+   * <code>optional .android_studio.StudioActivePeriodEvent studio_active_period_event = 268 [lazy = true];</code>
+   */
+  @java.lang.Override
+  public com.google.wireless.android.sdk.stats.StudioActivePeriodEventOrBuilder getStudioActivePeriodEventOrBuilder() {
+    return studioActivePeriodEvent_ == null ? com.google.wireless.android.sdk.stats.StudioActivePeriodEvent.getDefaultInstance() : studioActivePeriodEvent_;
+  }
+
+  public static final int STUDIO_TOOL_WINDOW_USAGE_STATS_FIELD_NUMBER = 269;
+  private com.google.wireless.android.sdk.stats.StudioToolWindowUsageStats studioToolWindowUsageStats_;
+  /**
+   * <pre>
+   * set when kind = STUDIO_TOOL_WINDOW_USAGE_STATS
+   * </pre>
+   *
+   * <code>optional .android_studio.StudioToolWindowUsageStats studio_tool_window_usage_stats = 269 [lazy = true];</code>
+   * @return Whether the studioToolWindowUsageStats field is set.
+   */
+  @java.lang.Override
+  public boolean hasStudioToolWindowUsageStats() {
+    return ((bitField8_ & 0x00000020) != 0);
+  }
+  /**
+   * <pre>
+   * set when kind = STUDIO_TOOL_WINDOW_USAGE_STATS
+   * </pre>
+   *
+   * <code>optional .android_studio.StudioToolWindowUsageStats studio_tool_window_usage_stats = 269 [lazy = true];</code>
+   * @return The studioToolWindowUsageStats.
+   */
+  @java.lang.Override
+  public com.google.wireless.android.sdk.stats.StudioToolWindowUsageStats getStudioToolWindowUsageStats() {
+    return studioToolWindowUsageStats_ == null ? com.google.wireless.android.sdk.stats.StudioToolWindowUsageStats.getDefaultInstance() : studioToolWindowUsageStats_;
+  }
+  /**
+   * <pre>
+   * set when kind = STUDIO_TOOL_WINDOW_USAGE_STATS
+   * </pre>
+   *
+   * <code>optional .android_studio.StudioToolWindowUsageStats studio_tool_window_usage_stats = 269 [lazy = true];</code>
+   */
+  @java.lang.Override
+  public com.google.wireless.android.sdk.stats.StudioToolWindowUsageStatsOrBuilder getStudioToolWindowUsageStatsOrBuilder() {
+    return studioToolWindowUsageStats_ == null ? com.google.wireless.android.sdk.stats.StudioToolWindowUsageStats.getDefaultInstance() : studioToolWindowUsageStats_;
+  }
+
   private byte memoizedIsInitialized = -1;
   @java.lang.Override
   public final boolean isInitialized() {
@@ -29367,6 +29479,12 @@ private static final long serialVersionUID = 0L;
     }
     if (((bitField8_ & 0x00000008) != 0)) {
       output.writeMessage(267, getInMemoryComposePreviewToolEvent());
+    }
+    if (((bitField8_ & 0x00000010) != 0)) {
+      output.writeMessage(268, getStudioActivePeriodEvent());
+    }
+    if (((bitField8_ & 0x00000020) != 0)) {
+      output.writeMessage(269, getStudioToolWindowUsageStats());
     }
     getUnknownFields().writeTo(output);
   }
@@ -30450,6 +30568,14 @@ private static final long serialVersionUID = 0L;
     if (((bitField8_ & 0x00000008) != 0)) {
       size += com.google.protobuf.CodedOutputStream
         .computeMessageSize(267, getInMemoryComposePreviewToolEvent());
+    }
+    if (((bitField8_ & 0x00000010) != 0)) {
+      size += com.google.protobuf.CodedOutputStream
+        .computeMessageSize(268, getStudioActivePeriodEvent());
+    }
+    if (((bitField8_ & 0x00000020) != 0)) {
+      size += com.google.protobuf.CodedOutputStream
+        .computeMessageSize(269, getStudioToolWindowUsageStats());
     }
     size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
@@ -31769,6 +31895,16 @@ private static final long serialVersionUID = 0L;
       if (!getInMemoryComposePreviewToolEvent()
           .equals(other.getInMemoryComposePreviewToolEvent())) return false;
     }
+    if (hasStudioActivePeriodEvent() != other.hasStudioActivePeriodEvent()) return false;
+    if (hasStudioActivePeriodEvent()) {
+      if (!getStudioActivePeriodEvent()
+          .equals(other.getStudioActivePeriodEvent())) return false;
+    }
+    if (hasStudioToolWindowUsageStats() != other.hasStudioToolWindowUsageStats()) return false;
+    if (hasStudioToolWindowUsageStats()) {
+      if (!getStudioToolWindowUsageStats()
+          .equals(other.getStudioToolWindowUsageStats())) return false;
+    }
     if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
   }
@@ -32850,6 +32986,14 @@ private static final long serialVersionUID = 0L;
       hash = (37 * hash) + IN_MEMORY_COMPOSE_PREVIEW_TOOL_EVENT_FIELD_NUMBER;
       hash = (53 * hash) + getInMemoryComposePreviewToolEvent().hashCode();
     }
+    if (hasStudioActivePeriodEvent()) {
+      hash = (37 * hash) + STUDIO_ACTIVE_PERIOD_EVENT_FIELD_NUMBER;
+      hash = (53 * hash) + getStudioActivePeriodEvent().hashCode();
+    }
+    if (hasStudioToolWindowUsageStats()) {
+      hash = (37 * hash) + STUDIO_TOOL_WINDOW_USAGE_STATS_FIELD_NUMBER;
+      hash = (53 * hash) + getStudioToolWindowUsageStats().hashCode();
+    }
     hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
     return hash;
@@ -33224,6 +33368,8 @@ private static final long serialVersionUID = 0L;
         getImportProjectEventFieldBuilder();
         getExternalUpdateManagerEventFieldBuilder();
         getInMemoryComposePreviewToolEventFieldBuilder();
+        getStudioActivePeriodEventFieldBuilder();
+        getStudioToolWindowUsageStatsFieldBuilder();
       }
     }
     @java.lang.Override
@@ -34491,6 +34637,16 @@ private static final long serialVersionUID = 0L;
       if (inMemoryComposePreviewToolEventBuilder_ != null) {
         inMemoryComposePreviewToolEventBuilder_.dispose();
         inMemoryComposePreviewToolEventBuilder_ = null;
+      }
+      studioActivePeriodEvent_ = null;
+      if (studioActivePeriodEventBuilder_ != null) {
+        studioActivePeriodEventBuilder_.dispose();
+        studioActivePeriodEventBuilder_ = null;
+      }
+      studioToolWindowUsageStats_ = null;
+      if (studioToolWindowUsageStatsBuilder_ != null) {
+        studioToolWindowUsageStatsBuilder_.dispose();
+        studioToolWindowUsageStatsBuilder_ = null;
       }
       return this;
     }
@@ -36166,6 +36322,18 @@ private static final long serialVersionUID = 0L;
             : inMemoryComposePreviewToolEventBuilder_.build();
         to_bitField8_ |= 0x00000008;
       }
+      if (((from_bitField8_ & 0x00000800) != 0)) {
+        result.studioActivePeriodEvent_ = studioActivePeriodEventBuilder_ == null
+            ? studioActivePeriodEvent_
+            : studioActivePeriodEventBuilder_.build();
+        to_bitField8_ |= 0x00000010;
+      }
+      if (((from_bitField8_ & 0x00001000) != 0)) {
+        result.studioToolWindowUsageStats_ = studioToolWindowUsageStatsBuilder_ == null
+            ? studioToolWindowUsageStats_
+            : studioToolWindowUsageStatsBuilder_.build();
+        to_bitField8_ |= 0x00000020;
+      }
       result.bitField7_ |= to_bitField7_;
       result.bitField8_ |= to_bitField8_;
     }
@@ -37141,6 +37309,12 @@ private static final long serialVersionUID = 0L;
       }
       if (other.hasInMemoryComposePreviewToolEvent()) {
         mergeInMemoryComposePreviewToolEvent(other.getInMemoryComposePreviewToolEvent());
+      }
+      if (other.hasStudioActivePeriodEvent()) {
+        mergeStudioActivePeriodEvent(other.getStudioActivePeriodEvent());
+      }
+      if (other.hasStudioToolWindowUsageStats()) {
+        mergeStudioToolWindowUsageStats(other.getStudioToolWindowUsageStats());
       }
       this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
@@ -39111,6 +39285,20 @@ private static final long serialVersionUID = 0L;
               bitField8_ |= 0x00000400;
               break;
             } // case 2138
+            case 2146: {
+              input.readMessage(
+                  getStudioActivePeriodEventFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField8_ |= 0x00000800;
+              break;
+            } // case 2146
+            case 2154: {
+              input.readMessage(
+                  getStudioToolWindowUsageStatsFieldBuilder().getBuilder(),
+                  extensionRegistry);
+              bitField8_ |= 0x00001000;
+              break;
+            } // case 2154
             default: {
               if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                 done = true; // was an endgroup tag
@@ -80515,6 +80703,320 @@ private static final long serialVersionUID = 0L;
         inMemoryComposePreviewToolEvent_ = null;
       }
       return inMemoryComposePreviewToolEventBuilder_;
+    }
+
+    private com.google.wireless.android.sdk.stats.StudioActivePeriodEvent studioActivePeriodEvent_;
+    private com.google.protobuf.SingleFieldBuilderV3<
+        com.google.wireless.android.sdk.stats.StudioActivePeriodEvent, com.google.wireless.android.sdk.stats.StudioActivePeriodEvent.Builder, com.google.wireless.android.sdk.stats.StudioActivePeriodEventOrBuilder> studioActivePeriodEventBuilder_;
+    /**
+     * <pre>
+     * set when kind = STUDIO_ACTIVE_PERIOD_EVENT
+     * </pre>
+     *
+     * <code>optional .android_studio.StudioActivePeriodEvent studio_active_period_event = 268 [lazy = true];</code>
+     * @return Whether the studioActivePeriodEvent field is set.
+     */
+    public boolean hasStudioActivePeriodEvent() {
+      return ((bitField8_ & 0x00000800) != 0);
+    }
+    /**
+     * <pre>
+     * set when kind = STUDIO_ACTIVE_PERIOD_EVENT
+     * </pre>
+     *
+     * <code>optional .android_studio.StudioActivePeriodEvent studio_active_period_event = 268 [lazy = true];</code>
+     * @return The studioActivePeriodEvent.
+     */
+    public com.google.wireless.android.sdk.stats.StudioActivePeriodEvent getStudioActivePeriodEvent() {
+      if (studioActivePeriodEventBuilder_ == null) {
+        return studioActivePeriodEvent_ == null ? com.google.wireless.android.sdk.stats.StudioActivePeriodEvent.getDefaultInstance() : studioActivePeriodEvent_;
+      } else {
+        return studioActivePeriodEventBuilder_.getMessage();
+      }
+    }
+    /**
+     * <pre>
+     * set when kind = STUDIO_ACTIVE_PERIOD_EVENT
+     * </pre>
+     *
+     * <code>optional .android_studio.StudioActivePeriodEvent studio_active_period_event = 268 [lazy = true];</code>
+     */
+    public Builder setStudioActivePeriodEvent(com.google.wireless.android.sdk.stats.StudioActivePeriodEvent value) {
+      if (studioActivePeriodEventBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        studioActivePeriodEvent_ = value;
+      } else {
+        studioActivePeriodEventBuilder_.setMessage(value);
+      }
+      bitField8_ |= 0x00000800;
+      onChanged();
+      return this;
+    }
+    /**
+     * <pre>
+     * set when kind = STUDIO_ACTIVE_PERIOD_EVENT
+     * </pre>
+     *
+     * <code>optional .android_studio.StudioActivePeriodEvent studio_active_period_event = 268 [lazy = true];</code>
+     */
+    public Builder setStudioActivePeriodEvent(
+        com.google.wireless.android.sdk.stats.StudioActivePeriodEvent.Builder builderForValue) {
+      if (studioActivePeriodEventBuilder_ == null) {
+        studioActivePeriodEvent_ = builderForValue.build();
+      } else {
+        studioActivePeriodEventBuilder_.setMessage(builderForValue.build());
+      }
+      bitField8_ |= 0x00000800;
+      onChanged();
+      return this;
+    }
+    /**
+     * <pre>
+     * set when kind = STUDIO_ACTIVE_PERIOD_EVENT
+     * </pre>
+     *
+     * <code>optional .android_studio.StudioActivePeriodEvent studio_active_period_event = 268 [lazy = true];</code>
+     */
+    public Builder mergeStudioActivePeriodEvent(com.google.wireless.android.sdk.stats.StudioActivePeriodEvent value) {
+      if (studioActivePeriodEventBuilder_ == null) {
+        if (((bitField8_ & 0x00000800) != 0) &&
+          studioActivePeriodEvent_ != null &&
+          studioActivePeriodEvent_ != com.google.wireless.android.sdk.stats.StudioActivePeriodEvent.getDefaultInstance()) {
+          getStudioActivePeriodEventBuilder().mergeFrom(value);
+        } else {
+          studioActivePeriodEvent_ = value;
+        }
+      } else {
+        studioActivePeriodEventBuilder_.mergeFrom(value);
+      }
+      if (studioActivePeriodEvent_ != null) {
+        bitField8_ |= 0x00000800;
+        onChanged();
+      }
+      return this;
+    }
+    /**
+     * <pre>
+     * set when kind = STUDIO_ACTIVE_PERIOD_EVENT
+     * </pre>
+     *
+     * <code>optional .android_studio.StudioActivePeriodEvent studio_active_period_event = 268 [lazy = true];</code>
+     */
+    public Builder clearStudioActivePeriodEvent() {
+      bitField8_ = (bitField8_ & ~0x00000800);
+      studioActivePeriodEvent_ = null;
+      if (studioActivePeriodEventBuilder_ != null) {
+        studioActivePeriodEventBuilder_.dispose();
+        studioActivePeriodEventBuilder_ = null;
+      }
+      onChanged();
+      return this;
+    }
+    /**
+     * <pre>
+     * set when kind = STUDIO_ACTIVE_PERIOD_EVENT
+     * </pre>
+     *
+     * <code>optional .android_studio.StudioActivePeriodEvent studio_active_period_event = 268 [lazy = true];</code>
+     */
+    public com.google.wireless.android.sdk.stats.StudioActivePeriodEvent.Builder getStudioActivePeriodEventBuilder() {
+      bitField8_ |= 0x00000800;
+      onChanged();
+      return getStudioActivePeriodEventFieldBuilder().getBuilder();
+    }
+    /**
+     * <pre>
+     * set when kind = STUDIO_ACTIVE_PERIOD_EVENT
+     * </pre>
+     *
+     * <code>optional .android_studio.StudioActivePeriodEvent studio_active_period_event = 268 [lazy = true];</code>
+     */
+    public com.google.wireless.android.sdk.stats.StudioActivePeriodEventOrBuilder getStudioActivePeriodEventOrBuilder() {
+      if (studioActivePeriodEventBuilder_ != null) {
+        return studioActivePeriodEventBuilder_.getMessageOrBuilder();
+      } else {
+        return studioActivePeriodEvent_ == null ?
+            com.google.wireless.android.sdk.stats.StudioActivePeriodEvent.getDefaultInstance() : studioActivePeriodEvent_;
+      }
+    }
+    /**
+     * <pre>
+     * set when kind = STUDIO_ACTIVE_PERIOD_EVENT
+     * </pre>
+     *
+     * <code>optional .android_studio.StudioActivePeriodEvent studio_active_period_event = 268 [lazy = true];</code>
+     */
+    private com.google.protobuf.SingleFieldBuilderV3<
+        com.google.wireless.android.sdk.stats.StudioActivePeriodEvent, com.google.wireless.android.sdk.stats.StudioActivePeriodEvent.Builder, com.google.wireless.android.sdk.stats.StudioActivePeriodEventOrBuilder> 
+        getStudioActivePeriodEventFieldBuilder() {
+      if (studioActivePeriodEventBuilder_ == null) {
+        studioActivePeriodEventBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            com.google.wireless.android.sdk.stats.StudioActivePeriodEvent, com.google.wireless.android.sdk.stats.StudioActivePeriodEvent.Builder, com.google.wireless.android.sdk.stats.StudioActivePeriodEventOrBuilder>(
+                getStudioActivePeriodEvent(),
+                getParentForChildren(),
+                isClean());
+        studioActivePeriodEvent_ = null;
+      }
+      return studioActivePeriodEventBuilder_;
+    }
+
+    private com.google.wireless.android.sdk.stats.StudioToolWindowUsageStats studioToolWindowUsageStats_;
+    private com.google.protobuf.SingleFieldBuilderV3<
+        com.google.wireless.android.sdk.stats.StudioToolWindowUsageStats, com.google.wireless.android.sdk.stats.StudioToolWindowUsageStats.Builder, com.google.wireless.android.sdk.stats.StudioToolWindowUsageStatsOrBuilder> studioToolWindowUsageStatsBuilder_;
+    /**
+     * <pre>
+     * set when kind = STUDIO_TOOL_WINDOW_USAGE_STATS
+     * </pre>
+     *
+     * <code>optional .android_studio.StudioToolWindowUsageStats studio_tool_window_usage_stats = 269 [lazy = true];</code>
+     * @return Whether the studioToolWindowUsageStats field is set.
+     */
+    public boolean hasStudioToolWindowUsageStats() {
+      return ((bitField8_ & 0x00001000) != 0);
+    }
+    /**
+     * <pre>
+     * set when kind = STUDIO_TOOL_WINDOW_USAGE_STATS
+     * </pre>
+     *
+     * <code>optional .android_studio.StudioToolWindowUsageStats studio_tool_window_usage_stats = 269 [lazy = true];</code>
+     * @return The studioToolWindowUsageStats.
+     */
+    public com.google.wireless.android.sdk.stats.StudioToolWindowUsageStats getStudioToolWindowUsageStats() {
+      if (studioToolWindowUsageStatsBuilder_ == null) {
+        return studioToolWindowUsageStats_ == null ? com.google.wireless.android.sdk.stats.StudioToolWindowUsageStats.getDefaultInstance() : studioToolWindowUsageStats_;
+      } else {
+        return studioToolWindowUsageStatsBuilder_.getMessage();
+      }
+    }
+    /**
+     * <pre>
+     * set when kind = STUDIO_TOOL_WINDOW_USAGE_STATS
+     * </pre>
+     *
+     * <code>optional .android_studio.StudioToolWindowUsageStats studio_tool_window_usage_stats = 269 [lazy = true];</code>
+     */
+    public Builder setStudioToolWindowUsageStats(com.google.wireless.android.sdk.stats.StudioToolWindowUsageStats value) {
+      if (studioToolWindowUsageStatsBuilder_ == null) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        studioToolWindowUsageStats_ = value;
+      } else {
+        studioToolWindowUsageStatsBuilder_.setMessage(value);
+      }
+      bitField8_ |= 0x00001000;
+      onChanged();
+      return this;
+    }
+    /**
+     * <pre>
+     * set when kind = STUDIO_TOOL_WINDOW_USAGE_STATS
+     * </pre>
+     *
+     * <code>optional .android_studio.StudioToolWindowUsageStats studio_tool_window_usage_stats = 269 [lazy = true];</code>
+     */
+    public Builder setStudioToolWindowUsageStats(
+        com.google.wireless.android.sdk.stats.StudioToolWindowUsageStats.Builder builderForValue) {
+      if (studioToolWindowUsageStatsBuilder_ == null) {
+        studioToolWindowUsageStats_ = builderForValue.build();
+      } else {
+        studioToolWindowUsageStatsBuilder_.setMessage(builderForValue.build());
+      }
+      bitField8_ |= 0x00001000;
+      onChanged();
+      return this;
+    }
+    /**
+     * <pre>
+     * set when kind = STUDIO_TOOL_WINDOW_USAGE_STATS
+     * </pre>
+     *
+     * <code>optional .android_studio.StudioToolWindowUsageStats studio_tool_window_usage_stats = 269 [lazy = true];</code>
+     */
+    public Builder mergeStudioToolWindowUsageStats(com.google.wireless.android.sdk.stats.StudioToolWindowUsageStats value) {
+      if (studioToolWindowUsageStatsBuilder_ == null) {
+        if (((bitField8_ & 0x00001000) != 0) &&
+          studioToolWindowUsageStats_ != null &&
+          studioToolWindowUsageStats_ != com.google.wireless.android.sdk.stats.StudioToolWindowUsageStats.getDefaultInstance()) {
+          getStudioToolWindowUsageStatsBuilder().mergeFrom(value);
+        } else {
+          studioToolWindowUsageStats_ = value;
+        }
+      } else {
+        studioToolWindowUsageStatsBuilder_.mergeFrom(value);
+      }
+      if (studioToolWindowUsageStats_ != null) {
+        bitField8_ |= 0x00001000;
+        onChanged();
+      }
+      return this;
+    }
+    /**
+     * <pre>
+     * set when kind = STUDIO_TOOL_WINDOW_USAGE_STATS
+     * </pre>
+     *
+     * <code>optional .android_studio.StudioToolWindowUsageStats studio_tool_window_usage_stats = 269 [lazy = true];</code>
+     */
+    public Builder clearStudioToolWindowUsageStats() {
+      bitField8_ = (bitField8_ & ~0x00001000);
+      studioToolWindowUsageStats_ = null;
+      if (studioToolWindowUsageStatsBuilder_ != null) {
+        studioToolWindowUsageStatsBuilder_.dispose();
+        studioToolWindowUsageStatsBuilder_ = null;
+      }
+      onChanged();
+      return this;
+    }
+    /**
+     * <pre>
+     * set when kind = STUDIO_TOOL_WINDOW_USAGE_STATS
+     * </pre>
+     *
+     * <code>optional .android_studio.StudioToolWindowUsageStats studio_tool_window_usage_stats = 269 [lazy = true];</code>
+     */
+    public com.google.wireless.android.sdk.stats.StudioToolWindowUsageStats.Builder getStudioToolWindowUsageStatsBuilder() {
+      bitField8_ |= 0x00001000;
+      onChanged();
+      return getStudioToolWindowUsageStatsFieldBuilder().getBuilder();
+    }
+    /**
+     * <pre>
+     * set when kind = STUDIO_TOOL_WINDOW_USAGE_STATS
+     * </pre>
+     *
+     * <code>optional .android_studio.StudioToolWindowUsageStats studio_tool_window_usage_stats = 269 [lazy = true];</code>
+     */
+    public com.google.wireless.android.sdk.stats.StudioToolWindowUsageStatsOrBuilder getStudioToolWindowUsageStatsOrBuilder() {
+      if (studioToolWindowUsageStatsBuilder_ != null) {
+        return studioToolWindowUsageStatsBuilder_.getMessageOrBuilder();
+      } else {
+        return studioToolWindowUsageStats_ == null ?
+            com.google.wireless.android.sdk.stats.StudioToolWindowUsageStats.getDefaultInstance() : studioToolWindowUsageStats_;
+      }
+    }
+    /**
+     * <pre>
+     * set when kind = STUDIO_TOOL_WINDOW_USAGE_STATS
+     * </pre>
+     *
+     * <code>optional .android_studio.StudioToolWindowUsageStats studio_tool_window_usage_stats = 269 [lazy = true];</code>
+     */
+    private com.google.protobuf.SingleFieldBuilderV3<
+        com.google.wireless.android.sdk.stats.StudioToolWindowUsageStats, com.google.wireless.android.sdk.stats.StudioToolWindowUsageStats.Builder, com.google.wireless.android.sdk.stats.StudioToolWindowUsageStatsOrBuilder> 
+        getStudioToolWindowUsageStatsFieldBuilder() {
+      if (studioToolWindowUsageStatsBuilder_ == null) {
+        studioToolWindowUsageStatsBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+            com.google.wireless.android.sdk.stats.StudioToolWindowUsageStats, com.google.wireless.android.sdk.stats.StudioToolWindowUsageStats.Builder, com.google.wireless.android.sdk.stats.StudioToolWindowUsageStatsOrBuilder>(
+                getStudioToolWindowUsageStats(),
+                getParentForChildren(),
+                isClean());
+        studioToolWindowUsageStats_ = null;
+      }
+      return studioToolWindowUsageStatsBuilder_;
     }
     @java.lang.Override
     public final Builder setUnknownFields(
